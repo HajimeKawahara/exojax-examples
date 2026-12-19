@@ -1,0 +1,5 @@
+# Pin the ExoJAX revision used at transfer, including RORR mixing.
+ExoJAX @ git+https://github.com/HajimeKawahara/exojax.git@1d7fcd13bbeff4d3f12734a5f78f4cf8f3f50acd
+astropy
+corner
+numpyro
