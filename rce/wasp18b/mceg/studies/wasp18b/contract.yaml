@@ -1,0 +1,2423 @@
+schema_version: '0.6'
+model:
+  id: exojax.wasp18b
+  name: WASP-18b conditional RCE retrieval
+  description: |
+    Can the corrected column supply local likelihood derivatives? Both [branches](#claim/local@1)
+    passed near one parameter vector. The local test pairs each derivative with independently
+    corrected neighbouring equilibria. It leaves [prior-wide support](#claim/support@1) open.
+    [Two A continuations](#claim/a482@1) stalled. The earlier rejected November candidate remains
+    in the separate ExoJAX RCE contract. The three opacity groups define a different physical input.
+  implementation: &implementation
+    repository: https://github.com/HajimeKawahara/exojax
+    revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+    entry_points: [tools/rce/likelihood.py:log_likelihood, tools/rce/replay_corrected.py:replay]
+subjects:
+  - id: corrected_replay
+    implementation: *implementation
+    selected_files:
+      tools/rce/likelihood.py: 3d853b540040b9b7d7cb4b8bd8151f6cb51decae6139da4e1d1c8678dc2a556c
+      tools/rce/replay_corrected.py: b27eed32bff269c65a3ebfa3d4ee7e318d907fb72c99d8d7c712118a72006dc3
+      mceg/contracts/radiative_convective_equilibrium.yaml: 16db7b7e743f95fb44fde1e1a5efe9c7059ed73391d72bd2f2bb6a05d54f63e5
+  - id: projected_energy
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [tools/rce/thermal.py:energy, tools/rce/thermal.py:analyze, tools/rce/limiter.py:first_change]
+    selected_files:
+      tools/rce/thermal.py: c5f292e9081bc544a9787d26e303154be01455a79080db8d66a9ec67ce9aec1c
+      tools/rce/limiter.py: 3627b433701b3f2dca32b2e94a83cd11d6c608c184b65e925e069d075254273d
+      mceg/studies/wasp18b/corrected.json: 6b72c61cccfc195c9088ba3a3e7e91292ad45d5884c87851b66411101e0513da
+  - id: front_projection
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/diagnose_rce_p8_a482_turn_2026_12_15.py:review]
+    selected_files:
+      results/diagnose_rce_p8_a482_turn_2026_12_15.py: 0c3260784dd74e8038f98b5cb9736d1911b13788476a3df9bdf4cfcd9a6b1873
+      mceg/studies/wasp18b/corrected.json: 6b72c61cccfc195c9088ba3a3e7e91292ad45d5884c87851b66411101e0513da
+  - id: opacity_lineage
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/compare_rce_p8_opacity_2026_12_15.py:compare]
+    selected_files:
+      results/compare_rce_p8_opacity_2026_12_15.py: ff8c93272a06af757344e79bdfda096d53768cb16e024daaa1f8a37c2a7f3f64
+      tools/rce/branch.py: bf03b0d22dd051dd88a787ddf553070eda775a1e13cfd2e1c762cc967a9b1023
+      mceg/studies/wasp18b/corrected.json: 6b72c61cccfc195c9088ba3a3e7e91292ad45d5884c87851b66411101e0513da
+  - id: front_location
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/analyze_rce_p8_displacement_2026_12_15.py:compare]
+    selected_files:
+      results/analyze_rce_p8_displacement_2026_12_15.py: 458692242795371d992daacddc6796bf59da1cbd907634e8c007433673e8caa8
+      mceg/studies/wasp18b/corrected.json: 6b72c61cccfc195c9088ba3a3e7e91292ad45d5884c87851b66411101e0513da
+  - id: front_continuation
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [tools/rce/turn.py:correct, tools/rce/turn.py:partner, results/measure_rce_p8_turn_2026_12_15.py:trace, results/measure_rce_p8_local_2026_12_15.py:run]
+    selected_files:
+      results/measure_rce_p8_local_2026_12_15.py: ffbfcb7bf33179ec77ab55a2e6b9478d82a3e9ead94cf659637953aa07e1277d
+      results/_rce_p8_independent_2026_12_15.py: 723e2ec069eb96c233c08078c4cbe40af21995e5da4e4900467777d5224facdd
+      tools/rce/turn.py: f7334159adc9f5785994bde8c33cf134247196c0c2402f1732321c6ad215c7bd
+      tools/rce/branch.py: bf03b0d22dd051dd88a787ddf553070eda775a1e13cfd2e1c762cc967a9b1023
+      results/measure_rce_p8_turn_2026_12_15.py: 83fdeb9a78090ce6931f50058bda23a0d76ee6105b49ac61f4f97590d730cc44
+      mceg/studies/wasp18b/corrected.json: 6b72c61cccfc195c9088ba3a3e7e91292ad45d5884c87851b66411101e0513da
+      results/review_rce_p8_turn_2026_12_15.py: 20c411bc2a66b327dd974620c4d707d0e7c534e6a030381f611822b2b031d557
+  - id: front_shift
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [tools/rce/front.py:correct, results/measure_rce_p8_front_2026_12_15.py:trace, results/measure_rce_p8_local_2026_12_15.py:run]
+    selected_files:
+      results/measure_rce_p8_local_2026_12_15.py: ffbfcb7bf33179ec77ab55a2e6b9478d82a3e9ead94cf659637953aa07e1277d
+      results/_rce_p8_independent_2026_12_15.py: 723e2ec069eb96c233c08078c4cbe40af21995e5da4e4900467777d5224facdd
+      tools/rce/front.py: 4eb0fd29b9680c7c63cfebc01e2d8a5dc23cf9d9da3fb4946aaf99fedf2f1458
+      results/measure_rce_p8_front_2026_12_15.py: 3642509c73570a9ac81167c1fc33faa6c3f783435a2ecc536865b88b8c5fed9f
+      results/check_rce_p8_front_2026_12_15.py: 134bccc0f8fda52e10b82f6e80710379d1ee300155ab4604f50fe253d73d7abf
+      results/measure_rce_p8_turn_2026_12_15.py: 83fdeb9a78090ce6931f50058bda23a0d76ee6105b49ac61f4f97590d730cc44
+      results/analyze_rce_p8_front_2026_12_15.py: 0ee898c84d3ad4c1e9e662110f23574c80acaf5ac7e1ae5a9411ce89ff4a5bd3
+  - id: grid_sensitivity
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/measure_rce_p8_reuse_2026_12_15.py:run, results/measure_rce_p8_common_grid_2026_12_15.py:run, results/analyze_rce_p8_common_grid_2026_12_15.py:review, tools/rce/response.py:implicit]
+    selected_files:
+      results/measure_rce_p8_common_grid_2026_12_15.py: c6c07d34fe5f8f3914c3b5ed1962743204e5387d07f3ba312171c146b672ea15
+      results/analyze_rce_p8_common_grid_2026_12_15.py: 6f4994e3d478b0e27826f029a43082cbf8c2a918d1cb7076352207148a731a14
+      results/measure_rce_p8_reuse_2026_12_15.py: b4785e9353d8ec4965fad9b67d83d0a4430fe8aa1cee1e3d46b19a4a5a4423e3
+      results/_rce_p8_implicit_2026_12_15.py: 835f92cdf779a7033ea6f6cd474c048e84bacf610d6ea4fad29ee9e89ceba263
+      results/_rce_p8_independent_2026_12_15.py: 723e2ec069eb96c233c08078c4cbe40af21995e5da4e4900467777d5224facdd
+      tools/rce/response.py: 05a6bc5d42e8de1d225696af712aaa29d46d1c4d25ce2de6f4fc5d796b636024
+      results/measure_rce_p8_krylov_2026_12_15.py: acf2a89a1de57a4c302018b3683b54881fe1f5313259bca7bbfe4385b5bdaa39
+      results/measure_rce_p8_transition_2026_12_15.py: ba992bcbdae12f75e7d8be1513e960e2d2a7e8163b661900bf60063fcb285043
+  - id: resolved_lines
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/measure_rce_p8_line_tables_2026_12_15.py:run, results/analyze_rce_p8_line_tables_2026_12_15.py:analyze, results/_rce_p8_line_tables_2026_12_15.py:coefficients]
+    selected_files:
+      results/check_rce_p8_line_gas_2026_12_15.py: bf2d8072519c960e0b4cf613b117924ca0f67912433c861d080dea12e33ad0c9
+      results/retry_rce_p8_line_tables_2026_12_15.py: 75ba790971ac451f9856086895b70a29e2344572efaba25c390fb43dfc4ee094
+      tools/rce/element_basis.py: ab30f55114adcbc2a5280f9a916104290e80f85999b786b1774cd2cb6787927b
+      results/check_rce_p8_chemistry_derivatives_2026_12_15.py: a365b9e7a1bb726f0e6b4031f89ba5b0ba8fabbb2ea12acab437ed1457b3fcf7
+      results/measure_rce_p8_line_tables_2026_12_15.py: 7791f16bf5df8421450f0a5f96a19dc5ec88432278bbe47053e549ee5bd3e70a
+      results/analyze_rce_p8_line_tables_2026_12_15.py: 793538a12f3051099fc3e3c5037bfeaeb3351ce5e99e8b9ca86617ce48aa80ee
+      results/_rce_p8_line_tables_2026_12_15.py: 8468595627bedc3ac293b41a37cb146d6747c38e590f00d0bb7c40c8b2b6f8f6
+      src/exojax/opacity/diffgrid/core.py: 7c1fcdf2633e8abacd1f9cc0c282430fed877942f6f0a60895bd5ef45709e82e
+  - id: source_transfer
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/replay_rce_p8_line_tables_2026_12_15.py:prior, results/replay_rce_p8_line_tables_2026_12_15.py:active, results/replay_rce_p8_line_tables_2026_12_15.py:review, results/_rce_p8_line_tables_2026_12_15.py:coefficients, results/diagnose_rce_wasp18b_p8_cell_source_ncp_v3.py:configured]
+    selected_files:
+      results/replay_rce_p8_line_tables_2026_12_15.py: c14aff6bb11ad0b6f1c873e9235251d24b33c76b627eca1864c9655a70319464
+      results/_rce_p8_line_tables_2026_12_15.py: 8468595627bedc3ac293b41a37cb146d6747c38e590f00d0bb7c40c8b2b6f8f6
+      results/measure_rce_p8_line_tables_2026_12_15.py: 7791f16bf5df8421450f0a5f96a19dc5ec88432278bbe47053e549ee5bd3e70a
+      results/analyze_rce_p8_line_tables_2026_12_15.py: 793538a12f3051099fc3e3c5037bfeaeb3351ce5e99e8b9ca86617ce48aa80ee
+      results/retry_rce_p8_line_tables_2026_12_15.py: 75ba790971ac451f9856086895b70a29e2344572efaba25c390fb43dfc4ee094
+      results/diagnose_rce_wasp18b_p8_cell_source_ncp_v3.py: 6e8cea24944d1cab987c55a71607d0e5a67c1ac6251f13da5eb73b3e0315dcf0
+      results/_rce_wasp18b_p8_cell_source.py: 0900640cbd16c840f993828d5fa38e4a9a3dd1e039a3a5f203c4ce501d14d70f
+      examples/_rce_wasp18b.py: 89bb891e0fe50824790ae933ee3f8989d3afa9b3018d48b9042fe8a8a22c1836
+      src/exojax/opacity/diffgrid/core.py: 7c1fcdf2633e8abacd1f9cc0c282430fed877942f6f0a60895bd5ef45709e82e
+  - id: radiation_comparison
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/measure_rce_p8_pressure_2026_12_15.py:prepared, results/measure_rce_p8_pressure_2026_12_15.py:reference, results/analyze_rce_p8_pressure_2026_12_15.py:evaluate, results/analyze_rce_p8_pressure_2026_12_15.py:compare, results/measure_rce_p8_matched_2026_12_15.py:correct, results/analyze_rce_p8_matched_2026_12_15.py:compare]
+    selected_files:
+      results/measure_rce_p8_pressure_2026_12_15.py: 6f748bf7b7dd2fdf702f593f777e697c18e8e70a5784cd33cca0a9e128b403ff
+      results/analyze_rce_p8_pressure_2026_12_15.py: 44b1290bb3b0b92a3ea18c8b22f217d0ba657116259e3a333ac869d81279a00d
+      results/measure_rce_p8_matched_2026_12_15.py: 7fa2e9d41eb5f962d7c8301c85bfab960e3ffa9319753a6fcabe3c51e8468d40
+      results/analyze_rce_p8_matched_2026_12_15.py: a6868275541f96a6315a1e6450a3280de7696acffd7a9c29b898d8146e846830
+      results/measure_rce_p8_common_grid_2026_12_15.py: c6c07d34fe5f8f3914c3b5ed1962743204e5387d07f3ba312171c146b672ea15
+      results/measure_rce_p8_krylov_2026_12_15.py: acf2a89a1de57a4c302018b3683b54881fe1f5313259bca7bbfe4385b5bdaa39
+      tools/rce/response.py: 05a6bc5d42e8de1d225696af712aaa29d46d1c4d25ce2de6f4fc5d796b636024
+      results/_rce_wasp18b_p8_cell_source.py: 0900640cbd16c840f993828d5fa38e4a9a3dd1e039a3a5f203c4ce501d14d70f
+      results/_rce_p8_independent_2026_12_15.py: 723e2ec069eb96c233c08078c4cbe40af21995e5da4e4900467777d5224facdd
+  - id: instrument_width
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/analyze_rce_p8_instrument_2026_12_15.py:anchor, results/analyze_rce_p8_instrument_2026_12_15.py:compare, results/analyze_rce_p8_instrument_2026_12_15.py:evaluate, results/measure_rce_p8_resolved_2026_12_15.py:replay]
+    selected_files:
+      results/analyze_rce_p8_instrument_2026_12_15.py: d560cc7328d0977cf88b08061e0ead550f509861c550a7f19145995ed7bf25c2
+      results/measure_rce_p8_resolved_2026_12_15.py: 483f5ff5429d84951bd9725f5b7282baca24df842ff50e324e72f7efca0a1e88
+      results/measure_rce_p8_reuse_2026_12_15.py: b4785e9353d8ec4965fad9b67d83d0a4430fe8aa1cee1e3d46b19a4a5a4423e3
+      examples/_rce_observation.py: f94028d230b953c415d225e7a35c81c62dc44d75c665c8854698593cad349440
+      results/measure_rce_p8_transition_2026_12_15.py: ba992bcbdae12f75e7d8be1513e960e2d2a7e8163b661900bf60063fcb285043
+      results/analyze_rce_p8_energy_2026_12_15.py: 45ddd97d1f7763fa29a55053be15034192311eb0bf5eb517a09a37efb076e38e
+  - id: candidate_lines
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/check_rce_p8_transfer_lines_2026_12_15.py:evaluate, results/restart_rce_p8_pressure_2026_12_15.py:transfer, results/restart_rce_p8_pressure_2026_12_15.py:stopped, results/restart_rce_p8_pressure_2026_12_15.py:prepared, results/restart_rce_p8_pressure_2026_12_15.py:correct, results/restart_rce_p8_pressure_2026_12_15.py:evaluate, results/check_rce_p8_candidate_lines_2026_12_15.py:reference, results/check_rce_p8_candidate_lines_2026_12_15.py:profile, results/check_rce_p8_candidate_lines_2026_12_15.py:widths, results/check_rce_p8_candidate_lines_2026_12_15.py:review, results/replay_rce_p8_line_tables_2026_12_15.py:active, results/measure_rce_p8_line_tables_2026_12_15.py:run, results/_rce_p8_line_tables_2026_12_15.py:coefficients, results/analyze_rce_p8_line_tables_2026_12_15.py:review, results/analyze_rce_p8_pressure_2026_12_15.py:evaluate, results/analyze_rce_p8_instrument_2026_12_15.py:instruments, results/check_rce_p8_extended_lines_2026_12_15.py:evaluate, results/extend_rce_p8_corrections_2026_12_15.py:evaluate, results/extend_rce_p8_corrections_2026_12_15.py:correct, results/continue_rce_p8_corrections_2026_12_15.py:evaluate, results/continue_rce_p8_corrections_2026_12_15.py:resume, results/continue_rce_p8_corrections_2026_12_15.py:configured]
+    selected_files:
+      results/check_rce_p8_transfer_lines_2026_12_15.py: 09199d7d2b1f4a4a5b4871fac731e4eca320b1c8dfa00d15e7dfdd8ea3c4059c
+      results/restart_rce_p8_pressure_2026_12_15.py: 9d0fd1de2daaf1695798e7006eb272d51382d31b6603374b2e4e987f410bcc05
+      results/check_rce_p8_candidate_lines_2026_12_15.py: 7defb33c971ac8887cf1cc528c7e85275a2b0341a19a3208cd7bcdc218e00c3f
+      results/replay_rce_p8_line_tables_2026_12_15.py: c14aff6bb11ad0b6f1c873e9235251d24b33c76b627eca1864c9655a70319464
+      results/measure_rce_p8_line_tables_2026_12_15.py: 7791f16bf5df8421450f0a5f96a19dc5ec88432278bbe47053e549ee5bd3e70a
+      results/_rce_p8_line_tables_2026_12_15.py: 8468595627bedc3ac293b41a37cb146d6747c38e590f00d0bb7c40c8b2b6f8f6
+      results/analyze_rce_p8_line_tables_2026_12_15.py: 793538a12f3051099fc3e3c5037bfeaeb3351ce5e99e8b9ca86617ce48aa80ee
+      results/analyze_rce_p8_pressure_2026_12_15.py: 44b1290bb3b0b92a3ea18c8b22f217d0ba657116259e3a333ac869d81279a00d
+      results/analyze_rce_p8_instrument_2026_12_15.py: d560cc7328d0977cf88b08061e0ead550f509861c550a7f19145995ed7bf25c2
+      results/check_rce_p8_extended_lines_2026_12_15.py: c48f64227e0e36ce6cd691a8e1792d49d6b425e067d9f40cd0d163fdf2cee78a
+      results/extend_rce_p8_corrections_2026_12_15.py: 3eb1454a1726b07fb0aabbe6b78fbfdc85d6c240a1883969c951befc5e37a7a6
+      results/continue_rce_p8_corrections_2026_12_15.py: 8aaeef120d0b294cf726f5c0d2879d6506bc4b692ad5f985a1dcebfa702a3934
+  - id: chunk_endpoints
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/check_rce_p8_chunk_edges_2026_12_15.py:joins, results/check_rce_p8_chunk_edges_2026_12_15.py:detector, results/check_rce_p8_chunk_edges_2026_12_15.py:estimate, results/check_rce_p8_chunk_edges_2026_12_15.py:assess, results/analyze_rce_p8_line_tables_2026_12_15.py:review, results/analyze_rce_p8_instrument_2026_12_15.py:anchor, results/measure_rce_p8_resolved_2026_12_15.py:replay, examples/_rce_observation.py:pixel_flux_ratio, examples/_rce_wasp18b.py:response_samples]
+    selected_files:
+      results/check_rce_p8_chunk_edges_2026_12_15.py: 7f57de01c8aa6eb559a3d061b2bcc8fd4f2f2cb35b8380f7485f18b73b518672
+      results/analyze_rce_p8_line_tables_2026_12_15.py: 793538a12f3051099fc3e3c5037bfeaeb3351ce5e99e8b9ca86617ce48aa80ee
+      results/analyze_rce_p8_instrument_2026_12_15.py: d560cc7328d0977cf88b08061e0ead550f509861c550a7f19145995ed7bf25c2
+      results/measure_rce_p8_resolved_2026_12_15.py: 483f5ff5429d84951bd9725f5b7282baca24df842ff50e324e72f7efca0a1e88
+      examples/_rce_observation.py: f94028d230b953c415d225e7a35c81c62dc44d75c665c8854698593cad349440
+      examples/_rce_wasp18b.py: 89bb891e0fe50824790ae933ee3f8989d3afa9b3018d48b9042fe8a8a22c1836
+  - id: front_response
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/measure_rce_p8_front_response_2026_12_15.py:run, results/measure_rce_p8_front_response_2026_12_15.py:check_matrix, results/measure_rce_p8_front_response_2026_12_15.py:audit, results/analyze_rce_p8_front_response_2026_12_15.py:review, results/measure_rce_p8_transition_2026_12_15.py:response, results/measure_rce_p8_common_grid_2026_12_15.py:spectrum, results/analyze_rce_p8_common_grid_2026_12_15.py:compare, results/measure_rce_p8_turn_2026_12_15.py:certify]
+    selected_files:
+      results/measure_rce_p8_front_response_2026_12_15.py: 5a6c73cb5ca22118a47aa5fbbe4354692e1f24fe150c609b5264d73aa3b7c3f9
+      results/analyze_rce_p8_front_response_2026_12_15.py: 1c42a1f97e1e32cf0811cd3d39fd561e2aa0342111125ca385b4720c1c6edcd2
+      results/measure_rce_p8_transition_2026_12_15.py: ba992bcbdae12f75e7d8be1513e960e2d2a7e8163b661900bf60063fcb285043
+      results/measure_rce_p8_common_grid_2026_12_15.py: c6c07d34fe5f8f3914c3b5ed1962743204e5387d07f3ba312171c146b672ea15
+      results/measure_rce_p8_local_2026_12_15.py: ffbfcb7bf33179ec77ab55a2e6b9478d82a3e9ead94cf659637953aa07e1277d
+      results/_rce_p8_independent_2026_12_15.py: 723e2ec069eb96c233c08078c4cbe40af21995e5da4e4900467777d5224facdd
+      results/analyze_rce_p8_common_grid_2026_12_15.py: 6f4994e3d478b0e27826f029a43082cbf8c2a918d1cb7076352207148a731a14
+      results/measure_rce_p8_turn_2026_12_15.py: 83fdeb9a78090ce6931f50058bda23a0d76ee6105b49ac61f4f97590d730cc44
+  - id: quadrature_replay
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/retry_rce_p8_quadrature_2026_12_15.py:diagnose, results/retry_rce_p8_quadrature_2026_12_15.py:weights, results/retry_rce_p8_quadrature_2026_12_15.py:run, results/retry_rce_p8_quadrature_2026_12_15.py:audit, results/retry_rce_p8_quadrature_2026_12_15.py:evaluate, results/measure_rce_p8_pressure_2026_12_15.py:prepared, results/measure_rce_p8_pressure_2026_12_15.py:reference, results/analyze_rce_p8_pressure_2026_12_15.py:evaluate, results/analyze_rce_p8_pressure_2026_12_15.py:compare, results/measure_rce_p8_matched_2026_12_15.py:correct, results/measure_rce_p8_common_grid_2026_12_15.py:spectrum, results/_rce_wasp18b_p8_ng64_thermal_setup.py:prepared, examples/rce_wasp18b_validation.py:variant_column, examples/_rce_wasp18b.py:Wasp18bColumn, src/exojax/opacity/ckd/mixing.py:mix_ckd_rorr]
+    selected_files:
+      results/retry_rce_p8_quadrature_2026_12_15.py: 4dd01c3e660eac651f7231e59febf0f15f64f67d27fe0e9a11acd59c2d9151d2
+      results/measure_rce_p8_pressure_2026_12_15.py: 6f748bf7b7dd2fdf702f593f777e697c18e8e70a5784cd33cca0a9e128b403ff
+      results/analyze_rce_p8_pressure_2026_12_15.py: 44b1290bb3b0b92a3ea18c8b22f217d0ba657116259e3a333ac869d81279a00d
+      results/measure_rce_p8_matched_2026_12_15.py: 7fa2e9d41eb5f962d7c8301c85bfab960e3ffa9319753a6fcabe3c51e8468d40
+      results/measure_rce_p8_common_grid_2026_12_15.py: c6c07d34fe5f8f3914c3b5ed1962743204e5387d07f3ba312171c146b672ea15
+      results/_rce_wasp18b_p8_ng64_thermal_setup.py: 321c423f328b236c077f0bf9f156207f238adecacea7d068e5ab53e301effdd7
+      examples/rce_wasp18b_validation.py: b02b51e39a6602810f2e0a3b357b7a8bea444984458b0e9dc4d97abfe5c80486
+      examples/_rce_wasp18b.py: 89bb891e0fe50824790ae933ee3f8989d3afa9b3018d48b9042fe8a8a22c1836
+      src/exojax/opacity/ckd/mixing.py: a7bb3052b4c73d61b74cf2602bf79468351a48735befd58a61d3df8ff7a24639
+  - id: candidate_energy
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/check_rce_p8_candidate_energy_2026_12_15.py:rates, results/check_rce_p8_candidate_energy_2026_12_15.py:references, results/check_rce_p8_candidate_energy_2026_12_15.py:anchor, results/check_rce_p8_candidate_energy_2026_12_15.py:run, results/check_rce_p8_candidate_energy_2026_12_15.py:responses, results/check_rce_p8_candidate_energy_2026_12_15.py:audit, results/check_rce_p8_candidate_energy_2026_12_15.py:review, results/_rce_wasp18b_p8_convective_stability.py:reduce_energy, results/measure_rce_p8_pressure_2026_12_15.py:anchor, results/measure_rce_p8_pressure_2026_12_15.py:prepared, results/measure_rce_p8_transition_2026_12_15.py:response, results/measure_rce_p8_front_response_2026_12_15.py:check_matrix, results/measure_rce_p8_turn_2026_12_15.py:certify, results/measure_rce_p8_turn_2026_12_15.py:physical_audit]
+    selected_files:
+      results/check_rce_p8_candidate_energy_2026_12_15.py: e38afa3a3aee2b0554abc99503ff459921e9ed51361bc88509788d6bb043f4c4
+      results/_rce_wasp18b_p8_convective_stability.py: 2e70a1cdc590f476112ff511a37a26bb6f1c5507ae6648a0f9e607cd7284a065
+      results/measure_rce_p8_pressure_2026_12_15.py: 6f748bf7b7dd2fdf702f593f777e697c18e8e70a5784cd33cca0a9e128b403ff
+      results/measure_rce_p8_transition_2026_12_15.py: ba992bcbdae12f75e7d8be1513e960e2d2a7e8163b661900bf60063fcb285043
+      results/measure_rce_p8_front_response_2026_12_15.py: 5a6c73cb5ca22118a47aa5fbbe4354692e1f24fe150c609b5264d73aa3b7c3f9
+      results/measure_rce_p8_turn_2026_12_15.py: 83fdeb9a78090ce6931f50058bda23a0d76ee6105b49ac61f4f97590d730cc44
+  - id: longer_pressure
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/extend_rce_p8_corrections_2026_12_15.py:diagnose, results/extend_rce_p8_corrections_2026_12_15.py:correct, results/extend_rce_p8_corrections_2026_12_15.py:implicit, results/extend_rce_p8_corrections_2026_12_15.py:configured, results/extend_rce_p8_corrections_2026_12_15.py:audit, results/extend_rce_p8_corrections_2026_12_15.py:evaluate, results/extend_rce_p8_corrections_2026_12_15.py:main, results/retry_rce_p8_quadrature_2026_12_15.py:weights, results/retry_rce_p8_quadrature_2026_12_15.py:run, results/retry_rce_p8_quadrature_2026_12_15.py:audit, results/measure_rce_p8_pressure_2026_12_15.py:prepared, results/measure_rce_p8_pressure_2026_12_15.py:reference, results/analyze_rce_p8_pressure_2026_12_15.py:evaluate, results/analyze_rce_p8_pressure_2026_12_15.py:compare, results/analyze_rce_p8_pressure_2026_12_15.py:review, results/measure_rce_p8_matched_2026_12_15.py:correct, results/measure_rce_p8_matched_2026_12_15.py:controls, results/measure_rce_p8_matched_2026_12_15.py:audit, results/measure_rce_p8_common_grid_2026_12_15.py:run, results/measure_rce_p8_common_grid_2026_12_15.py:spectrum, results/measure_rce_p8_common_grid_2026_12_15.py:audit, results/measure_rce_p8_krylov_2026_12_15.py:measure, results/measure_rce_p8_krylov_2026_12_15.py:assess, tools/rce/branch.py:active_step, tools/rce/response.py:implicit]
+    selected_files:
+      results/extend_rce_p8_corrections_2026_12_15.py: 3eb1454a1726b07fb0aabbe6b78fbfdc85d6c240a1883969c951befc5e37a7a6
+      results/retry_rce_p8_quadrature_2026_12_15.py: 4dd01c3e660eac651f7231e59febf0f15f64f67d27fe0e9a11acd59c2d9151d2
+      results/measure_rce_p8_pressure_2026_12_15.py: 6f748bf7b7dd2fdf702f593f777e697c18e8e70a5784cd33cca0a9e128b403ff
+      results/analyze_rce_p8_pressure_2026_12_15.py: 44b1290bb3b0b92a3ea18c8b22f217d0ba657116259e3a333ac869d81279a00d
+      results/measure_rce_p8_matched_2026_12_15.py: 7fa2e9d41eb5f962d7c8301c85bfab960e3ffa9319753a6fcabe3c51e8468d40
+      results/measure_rce_p8_common_grid_2026_12_15.py: c6c07d34fe5f8f3914c3b5ed1962743204e5387d07f3ba312171c146b672ea15
+      results/measure_rce_p8_krylov_2026_12_15.py: acf2a89a1de57a4c302018b3683b54881fe1f5313259bca7bbfe4385b5bdaa39
+      tools/rce/branch.py: bf03b0d22dd051dd88a787ddf553070eda775a1e13cfd2e1c762cc967a9b1023
+      tools/rce/response.py: 05a6bc5d42e8de1d225696af712aaa29d46d1c4d25ce2de6f4fc5d796b636024
+  - id: resumed_pressure
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/check_rce_p8_transfer_2026_12_15.py:review, results/restart_rce_p8_pressure_2026_12_15.py:transfer, results/restart_rce_p8_pressure_2026_12_15.py:stopped, results/restart_rce_p8_pressure_2026_12_15.py:prepared, results/restart_rce_p8_pressure_2026_12_15.py:correct, results/restart_rce_p8_pressure_2026_12_15.py:evaluate, results/continue_rce_p8_corrections_2026_12_15.py:stopped, results/continue_rce_p8_corrections_2026_12_15.py:resume, results/continue_rce_p8_corrections_2026_12_15.py:configured, results/continue_rce_p8_corrections_2026_12_15.py:evaluate, results/continue_rce_p8_corrections_2026_12_15.py:main, results/extend_rce_p8_corrections_2026_12_15.py:correct, results/extend_rce_p8_corrections_2026_12_15.py:evaluate, results/extend_rce_p8_corrections_2026_12_15.py:implicit, results/extend_rce_p8_corrections_2026_12_15.py:audit, results/retry_rce_p8_quadrature_2026_12_15.py:weights, results/retry_rce_p8_quadrature_2026_12_15.py:run, results/retry_rce_p8_quadrature_2026_12_15.py:audit, results/measure_rce_p8_pressure_2026_12_15.py:prepared, results/measure_rce_p8_pressure_2026_12_15.py:reference, results/analyze_rce_p8_pressure_2026_12_15.py:evaluate, results/analyze_rce_p8_pressure_2026_12_15.py:compare, results/measure_rce_p8_common_grid_2026_12_15.py:run, results/measure_rce_p8_common_grid_2026_12_15.py:audit, results/measure_rce_p8_common_grid_2026_12_15.py:spectrum, results/measure_rce_p8_krylov_2026_12_15.py:assess, tools/rce/response.py:implicit]
+    selected_files:
+      results/check_rce_p8_transfer_2026_12_15.py: 137d56ca9104c2c45c6b063ab2f544e5dc190028129c322ca57ebb5338871edd
+      results/restart_rce_p8_pressure_2026_12_15.py: 9d0fd1de2daaf1695798e7006eb272d51382d31b6603374b2e4e987f410bcc05
+      results/continue_rce_p8_corrections_2026_12_15.py: 8aaeef120d0b294cf726f5c0d2879d6506bc4b692ad5f985a1dcebfa702a3934
+      results/extend_rce_p8_corrections_2026_12_15.py: 3eb1454a1726b07fb0aabbe6b78fbfdc85d6c240a1883969c951befc5e37a7a6
+      results/retry_rce_p8_quadrature_2026_12_15.py: 4dd01c3e660eac651f7231e59febf0f15f64f67d27fe0e9a11acd59c2d9151d2
+      results/measure_rce_p8_pressure_2026_12_15.py: 6f748bf7b7dd2fdf702f593f777e697c18e8e70a5784cd33cca0a9e128b403ff
+      results/analyze_rce_p8_pressure_2026_12_15.py: 44b1290bb3b0b92a3ea18c8b22f217d0ba657116259e3a333ac869d81279a00d
+      results/measure_rce_p8_common_grid_2026_12_15.py: c6c07d34fe5f8f3914c3b5ed1962743204e5387d07f3ba312171c146b672ea15
+      results/measure_rce_p8_krylov_2026_12_15.py: acf2a89a1de57a4c302018b3683b54881fe1f5313259bca7bbfe4385b5bdaa39
+      tools/rce/response.py: 05a6bc5d42e8de1d225696af712aaa29d46d1c4d25ce2de6f4fc5d796b636024
+  - id: corrected_energy
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/restart_rce_p8_pressure_2026_12_15.py:transfer, results/restart_rce_p8_pressure_2026_12_15.py:stopped, results/restart_rce_p8_pressure_2026_12_15.py:prepared, results/restart_rce_p8_pressure_2026_12_15.py:correct, results/restart_rce_p8_pressure_2026_12_15.py:evaluate, results/check_rce_p8_extended_energy_2026_12_15.py:review, results/continue_rce_p8_corrections_2026_12_15.py:configured, results/continue_rce_p8_corrections_2026_12_15.py:evaluate, results/extend_rce_p8_corrections_2026_12_15.py:correct, results/extend_rce_p8_corrections_2026_12_15.py:implicit, results/check_rce_p8_candidate_energy_2026_12_15.py:rates, results/check_rce_p8_candidate_energy_2026_12_15.py:references, results/check_rce_p8_candidate_energy_2026_12_15.py:anchor, results/check_rce_p8_candidate_energy_2026_12_15.py:run, results/check_rce_p8_candidate_energy_2026_12_15.py:responses, results/check_rce_p8_candidate_energy_2026_12_15.py:audit, results/check_rce_p8_candidate_energy_2026_12_15.py:review, results/_rce_wasp18b_p8_convective_stability.py:reduce_energy, results/measure_rce_p8_pressure_2026_12_15.py:anchor, results/measure_rce_p8_pressure_2026_12_15.py:prepared, results/measure_rce_p8_transition_2026_12_15.py:response, results/measure_rce_p8_front_response_2026_12_15.py:check_matrix, results/measure_rce_p8_turn_2026_12_15.py:certify, results/measure_rce_p8_turn_2026_12_15.py:physical_audit]
+    selected_files:
+      results/restart_rce_p8_pressure_2026_12_15.py: 9d0fd1de2daaf1695798e7006eb272d51382d31b6603374b2e4e987f410bcc05
+      results/check_rce_p8_extended_energy_2026_12_15.py: 259a00b43cd0d31f0ce1d5631ba1ddc1de872fa99f113daff79e2d6e31177d11
+      results/continue_rce_p8_corrections_2026_12_15.py: 8aaeef120d0b294cf726f5c0d2879d6506bc4b692ad5f985a1dcebfa702a3934
+      results/extend_rce_p8_corrections_2026_12_15.py: 3eb1454a1726b07fb0aabbe6b78fbfdc85d6c240a1883969c951befc5e37a7a6
+      results/check_rce_p8_candidate_energy_2026_12_15.py: e38afa3a3aee2b0554abc99503ff459921e9ed51361bc88509788d6bb043f4c4
+      results/_rce_wasp18b_p8_convective_stability.py: 2e70a1cdc590f476112ff511a37a26bb6f1c5507ae6648a0f9e607cd7284a065
+      results/measure_rce_p8_pressure_2026_12_15.py: 6f748bf7b7dd2fdf702f593f777e697c18e8e70a5784cd33cca0a9e128b403ff
+      results/measure_rce_p8_transition_2026_12_15.py: ba992bcbdae12f75e7d8be1513e960e2d2a7e8163b661900bf60063fcb285043
+      results/measure_rce_p8_front_response_2026_12_15.py: 5a6c73cb5ca22118a47aa5fbbe4354692e1f24fe150c609b5264d73aa3b7c3f9
+      results/measure_rce_p8_turn_2026_12_15.py: 83fdeb9a78090ce6931f50058bda23a0d76ee6105b49ac61f4f97590d730cc44
+  - id: prior_energy
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/analyze_rce_p7_thermal_mode_2026_12_15.py:review, results/check_rce_p7_thermal_mode_2026_12_15.py:inputs, results/check_rce_p7_thermal_mode_2026_12_15.py:evaluate, results/check_rce_p7_thermal_mode_2026_12_15.py:review, results/_rce_p7_energy_2026_12_15.py:rates, results/_rce_wasp18b_p8_convective_stability.py:reduce_energy, results/_rce_p7_response_2026_12_15.py:prepare, results/_rce_p7_centered_2026_12_15.py:opened, results/measure_rce_p7_bank_2026_12_15.py:inputs, results/measure_rce_p7_bank_2026_12_15.py:run, results/analyze_rce_p7_bank_2026_12_15.py:analyze]
+    selected_files:
+      results/check_rce_p7_thermal_mode_2026_12_15.py: d8672d7d9bfbbaa4be80aaf4b8e41e8af88950c371495b81110327fab14df6a9
+      results/_rce_p7_energy_2026_12_15.py: 871dac522946a481466e622808c05273bc91a5a4f58e40568b346d1e73791303
+      results/_rce_wasp18b_p8_convective_stability.py: 2e70a1cdc590f476112ff511a37a26bb6f1c5507ae6648a0f9e607cd7284a065
+      results/_rce_p7_response_2026_12_15.py: 80c72a171e763492f948f0af74b7e9e2cea168842101ce9a32f9df855eb2fce9
+      results/_rce_p7_centered_2026_12_15.py: d4afb413a661767105b1b719833b0be4fd8f925c9e6f8f87f32cd19ce60b0086
+      results/measure_rce_p7_bank_2026_12_15.py: b83b1c3916ec4fba2b89ad42f0b573b2ed5c5f07bef68e8803e2dc94f212ffe5
+      results/analyze_rce_p7_bank_2026_12_15.py: ca03eba701220b87ef5f126a06a1ee1f955c121ad8d1bc647f45737f66ac7867
+      results/analyze_rce_p7_thermal_mode_2026_12_15.py: e76befdf20f8b14399ef00f6847f22b74deceaf9e47e23ba4d905d9636dfc4c7
+  - id: nearby_equilibria
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/run_rce_p7_neighboring_roots_2026_12_15.py:run, results/check_rce_p7_neighboring_roots_2026_12_15.py:experiment, results/check_rce_p7_neighboring_roots_2026_12_15.py:review, results/check_rce_p7_neighboring_roots_2026_12_15.py:compare, results/check_rce_p7_thermal_mode_2026_12_15.py:inputs, results/analyze_rce_p7_thermal_mode_2026_12_15.py:review, results/check_rce_p7_bounded_2026_12_15.py:prepare, results/check_rce_p7_bounded_2026_12_15.py:verified_changes, results/measure_rce_p7_grid_seed_2026_12_15.py:measure, results/analyze_rce_p7_grid_seed_2026_12_15.py:analyze, results/check_rce_p7_grid_refresh_2026_12_15.py:step, results/check_rce_p7_grid_refresh_2026_12_15.py:solve, results/check_rce_p7_grid_refresh_2026_12_15.py:replay, results/check_rce_p7_adjacent_masks_2026_12_15.py:choose, results/_rce_p7_energy_2026_12_15.py:rates, results/_rce_wasp18b_p8_convective_stability.py:reduce_energy]
+    selected_files:
+      results/check_rce_p7_neighboring_roots_2026_12_15.py: 75c5e83be929faf88e02991a5bb7f365f02902694780a19ebc220e5bc664bbe2
+      results/check_rce_p7_thermal_mode_2026_12_15.py: d8672d7d9bfbbaa4be80aaf4b8e41e8af88950c371495b81110327fab14df6a9
+      results/analyze_rce_p7_thermal_mode_2026_12_15.py: e76befdf20f8b14399ef00f6847f22b74deceaf9e47e23ba4d905d9636dfc4c7
+      results/check_rce_p7_bounded_2026_12_15.py: 94bae2288aa45a3f2bba8e4b05e7ffd331f5051b1baf4f3006f36615db38427d
+      results/measure_rce_p7_grid_seed_2026_12_15.py: e37ac092d19c7bea01b9afffad0424da2dfde8d72fba3be5068c319d6a770adb
+      results/analyze_rce_p7_grid_seed_2026_12_15.py: 26ced08d4044a94cbea9083c168cc939c5f7baebeeb685c8122da8a4a188b78c
+      results/check_rce_p7_grid_refresh_2026_12_15.py: c62853205cfce5b195adca00644190dc9294f51ebbb835bdc1277704654f6d41
+      results/check_rce_p7_adjacent_masks_2026_12_15.py: b18b9f66357941294d290d2734800267e585e2b58a9e2bcf0d65ba165c73317f
+      results/_rce_p7_energy_2026_12_15.py: 871dac522946a481466e622808c05273bc91a5a4f58e40568b346d1e73791303
+      results/_rce_wasp18b_p8_convective_stability.py: 2e70a1cdc590f476112ff511a37a26bb6f1c5507ae6648a0f9e607cd7284a065
+      results/run_rce_p7_neighboring_roots_2026_12_15.py: 8ad30bf6d5948e53dc9f2cee544b651f30a2cecfdac36202d7c61d8665922513
+  - id: displaced_front
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/check_rce_p7_displaced_starts_2026_12_16.py:references, results/check_rce_p7_displaced_starts_2026_12_16.py:displace, results/check_rce_p7_displaced_starts_2026_12_16.py:experiment, results/check_rce_p7_displaced_starts_2026_12_16.py:check, results/check_rce_p7_displaced_starts_2026_12_16.py:review, results/check_rce_p7_paired_residuals_2026_12_16.py:solve, results/check_rce_p7_paired_residuals_2026_12_16.py:replay, results/check_rce_p7_bounded_2026_12_15.py:prepare, results/check_rce_p7_bounded_2026_12_15.py:verified_changes, results/measure_rce_p7_grid_seed_2026_12_15.py:measure, results/measure_rce_p7_grid_seed_2026_12_15.py:replay_failure, results/analyze_rce_p7_grid_seed_2026_12_15.py:analyze, results/check_rce_p7_grid_refresh_2026_12_15.py:step, results/check_rce_p7_grid_refresh_2026_12_15.py:solve, results/check_rce_p7_grid_refresh_2026_12_15.py:replay, results/check_rce_p7_adjacent_masks_2026_12_15.py:choose, results/_rce_p7_energy_2026_12_15.py:rates, results/analyze_rce_p7_candidate_2026_12_15.py:comparison, results/analyze_rce_p7_recovery_2026_12_15.py:root, results/_rce_wasp18b_p8_convective_stability.py:reduce_energy]
+    selected_files:
+      results/check_rce_p7_displaced_starts_2026_12_16.py: 63ef14b5ee0f005d619bb48d4eeb090c40b3640bd24e28da7c25650d8976392e
+      results/check_rce_p7_paired_residuals_2026_12_16.py: 5b1e6c97ee1448bd93781cfdde48b6e004db1b9b6bdb39d9db41cc2104a86157
+      results/check_rce_p7_bounded_2026_12_15.py: 94bae2288aa45a3f2bba8e4b05e7ffd331f5051b1baf4f3006f36615db38427d
+      results/measure_rce_p7_grid_seed_2026_12_15.py: e37ac092d19c7bea01b9afffad0424da2dfde8d72fba3be5068c319d6a770adb
+      results/analyze_rce_p7_grid_seed_2026_12_15.py: 26ced08d4044a94cbea9083c168cc939c5f7baebeeb685c8122da8a4a188b78c
+      results/check_rce_p7_grid_refresh_2026_12_15.py: c62853205cfce5b195adca00644190dc9294f51ebbb835bdc1277704654f6d41
+      results/check_rce_p7_adjacent_masks_2026_12_15.py: b18b9f66357941294d290d2734800267e585e2b58a9e2bcf0d65ba165c73317f
+      results/_rce_p7_energy_2026_12_15.py: 871dac522946a481466e622808c05273bc91a5a4f58e40568b346d1e73791303
+      results/analyze_rce_p7_candidate_2026_12_15.py: 421bb432d3b21195df02439d387482af08237ac709c5f757c071e8b02b06f064
+      results/analyze_rce_p7_recovery_2026_12_15.py: a4dbf7a75a49561e2460470da34332d2bf09dcf3cffaa3ebd1c23731d76edb65
+      results/_rce_wasp18b_p8_convective_stability.py: 2e70a1cdc590f476112ff511a37a26bb6f1c5507ae6648a0f9e607cd7284a065
+  - id: measured_grids
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax
+      revision: b3e1dc822b4be28f9189910305ae4bb91c666349+local-p8-20261215
+      entry_points: [results/retry_rce_p8_common_grid_2026_12_18.py:interruption, results/retry_rce_p8_common_grid_2026_12_18.py:review, results/measure_rce_p8_reuse_2026_12_15.py:run, results/measure_rce_p8_common_grid_2026_12_15.py:run, results/analyze_rce_p8_common_grid_2026_12_15.py:review, tools/rce/response.py:implicit]
+    selected_files:
+      results/retry_rce_p8_common_grid_2026_12_18.py: 3a46c58be760d91fb3db062e8c925f4e702cfc71e80b8217587fb8ae30b1d719
+      results/measure_rce_p8_common_grid_2026_12_15.py: c6c07d34fe5f8f3914c3b5ed1962743204e5387d07f3ba312171c146b672ea15
+      results/analyze_rce_p8_common_grid_2026_12_15.py: 6f4994e3d478b0e27826f029a43082cbf8c2a918d1cb7076352207148a731a14
+      results/measure_rce_p8_reuse_2026_12_15.py: b4785e9353d8ec4965fad9b67d83d0a4430fe8aa1cee1e3d46b19a4a5a4423e3
+      results/_rce_p8_implicit_2026_12_15.py: 835f92cdf779a7033ea6f6cd474c048e84bacf610d6ea4fad29ee9e89ceba263
+      results/_rce_p8_independent_2026_12_15.py: 723e2ec069eb96c233c08078c4cbe40af21995e5da4e4900467777d5224facdd
+      tools/rce/response.py: 05a6bc5d42e8de1d225696af712aaa29d46d1c4d25ce2de6f4fc5d796b636024
+      results/measure_rce_p8_krylov_2026_12_15.py: acf2a89a1de57a4c302018b3683b54881fe1f5313259bca7bbfe4385b5bdaa39
+      results/measure_rce_p8_transition_2026_12_15.py: ba992bcbdae12f75e7d8be1513e960e2d2a7e8163b661900bf60063fcb285043
+contexts:
+  - id: december
+    scope: A C450 and B C482 at the archived point, their local probes and the six certified grids.
+    settings:
+      opacity_model: 1e43410603f8038b768c4fbb3faa8bf3d2024fd0e3fad638598840d7cb70dc56
+      parent_model: 7321fae007f7969674871b038fe9c7c9f6f320eef79f9a3947467184d2559b17
+      equilibrium_model: exojax.rce.entropy_stability@1
+      equilibrium_sha256: 674acf52da6d714b3c44de017f1fa6bf6e8503dc523284501e0a260951374c37
+      log10_metallicity: 0.5
+      carbon_to_oxygen: 0.2182862883383252
+      log_irradiation: -2.120263536200091
+      internal_flux_cgs: 90725.990704
+      resolving_power: 700
+      bins: 121
+      data_status: candidate
+  - id: entropy_dynamics
+    scope: Paired matrices at corrected A C450 and B C482. Instantaneous isentropic adjustment with a massless radiative lower boundary.
+    settings:
+      opacity_model: 1e43410603f8038b768c4fbb3faa8bf3d2024fd0e3fad638598840d7cb70dc56
+      entropy_conversion: 10000
+      first_step_K: 0.01
+      second_step_K: 0.005
+      flux_derivative_relative_tolerance: 0.005
+      mixed_seed: 5522
+      boundary_factors: '1.25, 0.5, 0.25'
+  - id: uv_change
+    scope: Parent and corrected C482 responses on the B branch at the December point.
+    settings:
+      parent: 7321fae007f7969674871b038fe9c7c9f6f320eef79f9a3947467184d2559b17
+      corrected: 1e43410603f8038b768c4fbb3faa8bf3d2024fd0e3fad638598840d7cb70dc56
+      changed_chunks: '304, 313'
+      samples_per_band: 1025
+      bands: 5522
+      bins: 121
+      data_status: candidate
+  - id: varied_irradiation
+    scope: Nearby C482 states at the same composition. The prescribed temperature replaces log irradiation as the continuation coordinate.
+    settings:
+      grid_reference: b
+      initial_profile: failed_a_v5
+      node_index: 169
+      center_K: 2311.68
+      first_radius_K: 7.0
+      second_radius_K: 3.5
+      original_irradiation_factor: 0.12
+      log_irradiation_guard: 0.002
+      temperature_guard_K: 12
+  - id: translated_front
+    scope: An additional 482-layer initialization under the original irradiation. Both previously stalled profiles remain in the record.
+    settings:
+      layers: 482
+      reference_node: 169
+      proposed_node: 170
+      comparison_node: 176
+      irradiation: 0.12
+  - id: common_response
+    scope: Two branches at the same inputs on 354 and 418 layers, and a finer reference specific to each branch.
+    settings:
+      resolution: 700
+      bins: 121
+      direction: '0.4, -0.3, 0.2'
+      widths: '2e-5, 1e-5'
+      fine_A: 450
+      fine_B: 482
+      inputs: '0.5, 0.2182862883383252, log(0.12)'
+  - id: line_sampling
+    scope: Coarsen each axis separately at the measured temperature and total response on each finer grid.
+    settings:
+      resolution: 700
+      spectral_samples: 681951
+      species: 8
+      nominal_temperature_knots: 16
+      nominal_pressure_knots: 32
+      strides: '1, 2, 4'
+      broadband_changed: false
+  - id: same_faces
+    scope: Equilibrium and derivative checks using corrected P8 broadband radiation at the P7 candidate. Compare the two models with matching pressure grids.
+    settings:
+      layers: '32, 62, 122'
+      pressure_source: P7 interior refinements at fixed endpoint layers
+      composition_and_irradiation: The interior initialization using half the distance to the first boundary in the original P7 box
+      groups: 3
+      resolution: 700
+      bins: 121
+      direction: '0.4, -0.3, 0.2'
+      widths: '2e-5, 1e-5'
+      reference: Compare each P8 calculation of the P7 reference atmosphere against its verified spectrum with the same cell source
+      increments: Change the resolved source at fixed temperature, then solve the corrected broadband model and compare the two equilibria
+      fine_grid_branch_assigned: false
+  - id: response_width
+    scope: Repeat the seven October Gaussian response trials at the two second P8 sampler requests and their four directional offsets.
+    settings:
+      resolving_power: '400, 500, 700, 1000, 1600'
+      fixed_fwhm_nm: '1.8, 2.0'
+      maximum_bin_sigma: 0.1
+      maximum_norm: 0.3
+      reference: 700
+      bins: 121
+      spatial_grids: A C450 and B C482
+      calibration_changed: false
+  - id: refined_lines
+    scope: The two corrected profiles at the first candidate starting point. Hold each equilibrium and its derivative fixed.
+    settings:
+      pressure_layers: '62, 122'
+      line_data: Eight species, 681951 samples. Compare the same three pressure and three inverse temperature samplings as the cold tests.
+      reconstruction: The same local cell source as the original corrected calculation
+      detector: Use the native tables at five fixed resolving powers and two wavelength widths. Reproduce R700 at the matched temperature and all three temperature derivatives.
+      native_replay: Limits of 1e-6 in supplied error units and 1e-4 for a relative derivative difference
+      increments: Peak below 0.1 supplied errors and weighted norm below 0.3. Compare coarse and fine increments separately.
+      limitation: No new equilibrium is inferred by subsampling a resolved observation table.
+  - id: endpoint_choice
+    scope: Detector sensitivity to 83 repeated samples between the 84 line-table chunks for each available fixed profile and its pressure and temperature subsets.
+    settings:
+      resolution: 700
+      bins: 121
+      reference: Last sample of the preceding chunk
+      test: Use the first sample of the following chunk and repeat the full detector calculation. Use absolute linear contributions to allow any choice at each shared coordinate.
+      bound: Include both the spectral and derivative errors in the likelihood gradient, without relying on cancellation.
+      limitations: No change to either the interior opacity values or the original seam convention.
+  - id: front_controls
+    scope: One newly identified C482 root. Compare its equilibrium response to A C450 and B C482 at the original coordinates.
+    settings:
+      front: 170
+      layers: 482
+      spectral_reference: B C482 with front at node 176
+      direction: '0.4, -0.3, 0.2'
+      central_widths: '0.00002, 0.00001'
+      controls: Fresh full temperature matrix, four direct products, three parameter derivatives, native solutions, 65 independent energy blocks and 84 resolved spectral segments
+      historical_identity_assumed: false
+  - id: candidate_modes
+    scope: Fixed physical parameters of the P7 candidate. Linear entropy dynamics with a massless bottom boundary and instantaneous adjustment inside convective groups.
+    settings:
+      reference: Three final P7 physical matrices on 32, 62 and 122 layers
+      corrected: A separate dense Jacobian at the exact 122 layer P8 state used for the iterative response
+      parameter_step: 0.00001
+      directions: Four independent temperature checks and three forcing checks
+      weighting: Each entropy group carries the sum of cell mass times temperature
+      physical_selection: false
+  - id: p7_anchor_four
+    scope: The 32-layer P7 radiative equilibrium at prior index 4 with log10 metallicity -1, C/O 0.6 and irradiation 0.1.
+    settings:
+      capacity: Use local equilibrium heat capacities, the mass per unit area of each cell and the stored pressure faces. The bottom boundary has no thermal inertia.
+      projection: Eliminate the bottom temperature from the first variation of the bottom flux. Compare log temperature and entropy coordinates on the same radiative column.
+      displacement: Scale the eigenvector to 1 K at its largest temperature component. Use both signs at 0.001, 0.01, 0.1, 1 and 5 K in the initial log temperature derivative.
+      checks: Use fresh direct fluxes in blocks of 32 bands. For both smallest amplitudes require relative heating and entropy errors and maximum absolute normalized mode error below 0.005. Require both signed peak slopes to be positive and the bottom change under 0.1 cgs.
+      limits: This is an initial heating test of the P7 equilibrium. The corrected P8 candidate and long time behavior require separate evidence.
+  - id: anchor_four_displacements
+    scope: Three independent initial states at P7 anchor 4 and two displacements into the prior.
+    settings:
+      points: Add zero, 0.001 or 0.05 times the vector [0.4, 0.3, 0.2] to the original three parameters. Keep the same log coordinates.
+      reference: Measure a new equilibrium from the trilinear initial log temperature at each point.
+      alternatives: Take a step along the same growing mode until layer 9 equals the temperature of layer 8 or 10 in the initial profile. Do not impose temperature equality on the solve.
+      comparison: Compare the returned temperatures, final convective sets, thermal responses and linear energy rates at identical parameters. Record all failures.
+      limits: These are starting conditions for equilibrium solvers. The displacements do not simulate physical evolution.
+  - id: candidate_front
+    scope: Equilibria at seven measured P7 positions and a control from the prior bank.
+    settings:
+      selection: Use the three starts and every coordinate extremum among the 105 evaluated positions of the six fixed draws per stream. Resolve repeated indices once. Keep anchor 4 as an independent control.
+      intervention: Locate the largest decrease in log temperature with depth. Copy the hotter value to its neighbor or the cooler value to its neighbor before iterating. Hold the composition and forcing fixed.
+      correction: Solve again with the same capped Newton update, fresh matrix and paired residual check from both displacements. Record every failure.
+      comparison: Check the final interfaces, temperature within 0.05 K, temperature derivatives within 0.005 plus 0.005 times each absolute reference response and local thermal rates.
+      limits: These are equilibrium searches. Counting their outcomes does not assign physical branch probabilities.
+assumptions:
+  - statement: Fixed geometry and stellar spectrum, gas equilibrium, instantaneous isentropic adjustment and independent supplied errors.
+    evidence: [replay]
+limitations:
+  - statement: The archived forward operator includes CKD mixing, a targeted opacity correction and resolved observation synthesis. Its derivative is local to a regular root. Neither branch has an inferred probability.
+    evidence: [replay, stalled]
+domains:
+  - kind: scientific_applicability
+    status: unknown
+    description: Opacity, instability, root selection, prior coverage and observational systematics require separate checks.
+    conditions: []
+    evidence: [replay, stalled]
+equations:
+  - id: standardize
+    revision: '1'
+    description: Express a depth residual in units of the supplied error.
+    scope: One bin with positive error.
+    sympy:
+      expression: "Equality(Symbol('z'), Mul(Pow(Symbol('w'), Integer(-1)), Add(Mul(Integer(-1), Symbol('f')), Symbol('y'))))"
+    symbols:
+      y: &y {latex: y, description: Observed eclipse depth, unit: '1'}
+      f: &f {latex: f, description: Resolved equilibrium eclipse depth, unit: '1'}
+      w: &w {latex: '\sigma', description: Supplied depth standard deviation, unit: '1'}
+      z: &z {latex: z, description: Standardized depth residual, unit: '1'}
+  - id: normal
+    revision: '1'
+    description: Normalized Gaussian log density contribution.
+    scope: Sum across the 121 independent bins.
+    sympy:
+      expression: "Equality(Symbol('l'), Add(Mul(Integer(-1), Rational(1, 2), Pow(Symbol('z'), Integer(2))), Mul(Integer(-1), Rational(1, 2), log(Mul(Integer(2), pi, Pow(Symbol('w'), Integer(2)))))))"
+    symbols:
+      z: *z
+      w: *w
+      l: &l {latex: '\ell', description: Log likelihood per bin, unit: '1'}
+  - id: heating
+    revision: '1'
+    description: Upward net radiative flux entering minus leaving the group.
+    scope: The internal convective fluxes cancel when summing adjacent cells.
+    sympy:
+      expression: "Equality(Symbol('q'), Add(Symbol('b'), Mul(Integer(-1), Symbol('t'))))"
+    symbols:
+      b: &bottom {latex: 'F_b', description: Flux at the lower face, unit: 'erg cm^-2 s^-1'}
+      t: &top {latex: 'F_t', description: Flux at the upper face, unit: 'erg cm^-2 s^-1'}
+      q: &heating {latex: 'Q', description: Net heating per area, unit: 'erg cm^-2 s^-1'}
+  - id: entropy_capacity
+    revision: '1'
+    description: Convert the column sum of mass times temperature to cgs energy per unit SI specific entropy.
+    scope: Sum over each contiguous convective group or individual radiative cell.
+    sympy:
+      expression: "Equality(Symbol('c'), Mul(Integer(10000), Symbol('w')))"
+    symbols:
+      w: &mass_temperature {latex: 'W', description: Sum of cell mass per area times temperature, unit: 'g K cm^-2'}
+      c: &capacity {latex: 'C', description: Group energy change per unit entropy, unit: 'erg cm^-2 / (J kg^-1 K^-1)'}
+  - id: rate
+    revision: '1'
+    description: All cells in an isentropic group share a specific entropy rate.
+    scope: Fixed group membership with positive temperature and mass.
+    sympy:
+      expression: "Equality(Symbol('r'), Mul(Pow(Symbol('c'), Integer(-1)), Symbol('q')))"
+    symbols:
+      q: *heating
+      c: *capacity
+      r: &rate {latex: '\dot{s}', description: Group entropy tendency, unit: 'J kg^-1 K^-1 s^-1'}
+quantities:
+  - {id: y, revision: '1', domain: Real, <<: *y}
+  - {id: f, revision: '1', domain: Real, <<: *f}
+  - {id: w, revision: '1', domain: Positive real, <<: *w}
+  - {id: z, revision: '1', domain: Real, <<: *z}
+  - {id: l, revision: '1', domain: Real, <<: *l}
+  - {id: bottom, revision: '1', domain: Real, <<: *bottom}
+  - {id: top, revision: '1', domain: Real, <<: *top}
+  - {id: heating, revision: '1', domain: Real, <<: *heating}
+  - {id: mass_temperature, revision: '1', domain: Positive real, <<: *mass_temperature}
+  - {id: capacity, revision: '1', domain: Positive real, <<: *capacity}
+  - {id: rate, revision: '1', domain: Real, <<: *rate}
+mathematical_models:
+  - id: wasp18b.corrected
+    revision: '1'
+    scope: One R700 bin given the numerical prediction from the three-group gas RCE model.
+    description: Independent normal likelihood conditional on a specified entropy-stable branch.
+    quantities:
+      y: {role: input, quantity: {id: y, revision: '1'}}
+      f: {role: input, quantity: {id: f, revision: '1'}}
+      w: {role: input, quantity: {id: w, revision: '1'}}
+      z: {role: derived, quantity: {id: z, revision: '1'}}
+      l: {role: derived, quantity: {id: l, revision: '1'}}
+    relations:
+      - id: residual
+        role: Measurement
+        equation: {id: standardize, revision: '1'}
+        quantities: {y: y, f: f, w: w, z: z}
+      - id: log_density
+        role: Sampling density
+        kind: distribution
+        equation: {id: normal, revision: '1'}
+        quantities: {z: z, w: w, l: l}
+  - id: wasp18b.thermal
+    revision: '1'
+    description: Local energy dynamics on the active entropy constraints.
+    scope: Each contiguous group on the selected pressure grid at fixed parameters.
+    quantities:
+      b: {role: input, quantity: {id: bottom, revision: '1'}}
+      t: {role: input, quantity: {id: top, revision: '1'}}
+      w: {role: input, quantity: {id: mass_temperature, revision: '1'}}
+      q: {role: derived, quantity: {id: heating, revision: '1'}}
+      c: {role: derived, quantity: {id: capacity, revision: '1'}}
+      r: {role: derived, quantity: {id: rate, revision: '1'}}
+    relations:
+      - {id: flux_difference, role: Heating, equation: {id: heating, revision: '1'}, quantities: {q: q, b: b, t: t}}
+      - {id: capacity, role: Conversion, equation: {id: entropy_capacity, revision: '1'}, quantities: {c: c, w: w}}
+      - {id: tendency, role: Evolution, equation: {id: rate, revision: '1'}, quantities: {r: r, q: q, c: c}}
+evidence:
+  - id: projection
+    kind: numerical_test
+    result: passed
+    subject: front_projection
+    context: december
+    summary: Both fixed-matrix projections have a fitted local maximum close to 2311.681 K. The projected residual remains negative.
+    scope: Nonlinear trial records within 2, 0.7 and 0.2 K of each stopped front at node 169.
+    sources: [mceg/studies/wasp18b/a482.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/a482.json, sha256: 37f28605072f55f651df26af51cbecc6f434899f5862244abb7418ee42c6266b}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: trajectories and archive
+      note: Each trial residual is projected against its trajectory's last physical matrix. Each projection cancels the other temperature columns to first order.
+    content: |
+      The weight vector is proportional to the inverse transpose of the active
+      Jacobian applied to the unit vector at row 169. Its entry at 169 is one.
+      The absolute sum of weights times the corresponding tolerances bounds
+      the allowed projection within that active set. The fitted curve is local
+      to the recorded trials. It cannot certify a physical fold.
+  - id: replay
+    kind: numerical_test
+    result: passed
+    subject: corrected_replay
+    context: december
+    summary: Six native equilibria, six within-branch spectral grid comparisons and two sets of seventeen certified gradient probes passed.
+    scope: The 2026-12-06 calculations and the 2026-12-15 CPU likelihood replay.
+    sources: [mceg/studies/wasp18b/corrected.json]
+    artifacts: &archive
+      - source: mceg/studies/wasp18b/corrected.json
+        sha256: 6b72c61cccfc195c9088ba3a3e7e91292ad45d5884c87851b66411101e0513da
+    provenance:
+      role: primary
+      inspection: inspected
+      location: roots, gradients, pressure and archive
+      note: Synthesis from the paired GPU reports and measurements. Use MCEG audit with /archive for local source and result verification.
+    content: |
+      Within each branch, changes in the predicted spectrum are below 0.000157 standard
+      deviations per bin. Differences in piecewise constant cell temperatures reach
+      78.58 K (A) and 399.50 K (B). The observed chi-square near 32198 is a diagnostic
+      at the anchor. No fit was performed.
+    reviews:
+      - scope: Certified grid, two central derivatives and sixteen independent re-solves per branch
+        method: Recomputed likelihood, score and central differences from archived spectra in float64
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+  - id: stalled
+    kind: numerical_test
+    result: failed
+    subject: corrected_replay
+    context: december
+    summary: Both A C482 attempts ended with a largest normalized residual above 862.
+    scope: Two finite continuations only. Existence of another A root is open.
+    sources: [mceg/studies/wasp18b/corrected.json]
+    artifacts: *archive
+    provenance:
+      role: primary
+      inspection: inspected
+      location: failed_a_c482 and the corresponding source and audit pairs in archive
+      note: Both final residuals and the negative equilibrium flags were checked against the two continuation reports.
+  - id: ultraviolet
+    kind: numerical_test
+    subject: opacity_lineage
+    context: uv_change
+    summary: Resolving the 32 UV bands and solving again changed temperature by up to 46.972 K and depth by up to 0.002025 times the supplied bin error.
+    scope: Same grid, composition, irradiation, binning, observations and uncertainties at one parameter vector.
+    result: passed
+    sources: [mceg/studies/wasp18b/opacity.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/opacity.json, sha256: 6f3e02080ffa04de08d65522f8b2a11800d6d4c8887333711c2d0c1e8a1c89b7}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: measured, predicted_parent_to_corrected and parent_resolution_screen
+      note: Independently replayed the two certified responses. The signed 5522-band coarsening sensitivities use only the parent matrix and temperature.
+    reviews:
+      - scope: Transfer of the parent gradient to the corrected model
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        method: Matched both temperature arrays to their own spectra. Recomputed the likelihood scores and compared the linear predictor with the physical change.
+  - id: original_energy
+    subject: projected_energy
+    context: entropy_dynamics
+    kind: numerical_test
+    result: failed
+    scope: Three projected perturbation directions at 0.01 and 0.005 K on each branch, both signs.
+    summary: All 24 projected perturbations dissipated energy initially. Three of the twelve centered flux comparisons failed the 0.005 relative tolerance.
+    sources: &thermal_file [mceg/studies/wasp18b/thermal.json]
+    artifacts: &thermal_pin
+      - {source: mceg/studies/wasp18b/thermal.json, sha256: f81762d112b6461117cc2c58b5eb7841fa48ddc3f5dd76dcc005e2a89ed9e1ca}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: branches, thermal and original_comparisons
+      note: Mixed steps failed at both widths on B and at the wider width on A. The original measurements are retained.
+  - id: local_energy
+    subject: projected_energy
+    context: entropy_dynamics
+    kind: numerical_test
+    result: passed
+    scope: Linear modes, the original finite energy rates and twelve additional mixed perturbations near the first slope change.
+    summary: All 868 linear modes had negative real parts. All 36 finite perturbations had negative initial energy rates. Both smaller pairs stayed in the original interpolation regime and passed on each grid.
+    sources: *thermal_file
+    artifacts: *thermal_pin
+    provenance:
+      role: primary
+      inspection: inspected
+      location: branches, linear, limiter and signed_probes
+      note: Bracketed the first slope change on each grid. The sign that crosses it provides a separate control.
+    reviews:
+      - scope: Local stability under instantaneous convection
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        method: Matched both native anchors, checked feasibility and inspected the one-sided and centered flux responses on both sides of the minmod boundary.
+  - id: displacement
+    kind: numerical_test
+    result: passed
+    subject: front_location
+    context: december
+    scope: Three pairs per branch. We locate the face between the two layers with the greatest decrease in log temperature.
+    summary: About 91.84 percent of the log-pressure weighted squared difference between B C418 and C482 occurs between their two front faces. The faces coincide for A C418 and C450.
+    sources: [mceg/studies/wasp18b/displacement.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/displacement.json, sha256: 0ece683ad9e2e37dd91cf3a0c75ae6368019735555528e2ca033ae851191fb9f}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: comparisons
+      note: The common-cell maximum equals the earlier physical comparison on each grid pair. The integrated differences retain the original cell values and weights in log pressure.
+    content: |
+      To compare shapes, move one front onto the other with a linear map
+      in log pressure on each side inside the refined region. Reverse
+      the mapping and repeat. The rigid translation diagnostic compares
+      only the shared pressure range relative to each front. All three
+      diagnostics retain the original temperatures. The unchanged pressure
+      comparison is the physical measurement.
+  - id: failed_line_gas
+    subject: resolved_lines
+    context: line_sampling
+    kind: numerical_test
+    result: failed
+    scope: The CPU chemistry preceding the fixed-profile observation at A C450 and B C482.
+    summary: The original CPU run stopped before the first wavelength. One of the 451 A nodes failed. All 483 B nodes passed.
+    sources: [mceg/studies/wasp18b/reference_gas.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/reference_gas.json, sha256: ae44a38f06d6109404e5b52c79cd6f958affd5853cb315d94d12579b824f6b72}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: branches.a.initial, branches.a.cases and archive
+      note: Node 11 reached the original iteration limit of 1000 at 3183.547 K.
+    reviews:
+      - scope: The CPU chemistry preceding the fixed-profile observation at A C450 and B C482.
+        method: Evaluate the original solver on both measured profiles using the same linearization as the resolved observation.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: corrected_line_gas
+    subject: resolved_lines
+    context: line_sampling
+    kind: numerical_test
+    result: passed
+    scope: The CPU chemistry preceding the fixed-profile observation at A C450 and B C482.
+    summary: All 934 nodes passed. The original-basis stationarity residual at the failed node was 3.680e-16 and the maximum mole fraction change across A was 2.221e-16.
+    sources: [mceg/studies/wasp18b/reference_gas.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/reference_gas.json, sha256: ae44a38f06d6109404e5b52c79cd6f958affd5853cb315d94d12579b824f6b72}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: branches, tolerance and archive
+      note: The prescribed profile and its thermal response stay fixed. Chemistry is differentiated at that same profile.
+    reviews:
+      - scope: The CPU chemistry preceding the fixed-profile observation at A C450 and B C482.
+        method: Reconstruct the residual in the original chemical basis. Check convergence, element inventory, charge, two finite differences and the transpose identity.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: irradiation_turn
+    subject: front_continuation
+    context: varied_irradiation
+    kind: numerical_test
+    result: passed
+    scope: Local continuation in the prescribed temperature of node 169 under the corrected C482 equations, at the original composition.
+    summary: All six equilibria passed with 65 independent flux intervals. Two profiles at a common irradiation differed by 13.974 K. The largest sampled log shift was -2.258309e-4.
+    sources: [mceg/studies/wasp18b/turn.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/turn.json, sha256: f2506ee7009274ae2d2d0c617f2a5566164e97fba15588ccb38be75be6f92333}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: trials, comparison, pair_separation_K, interruption, shared_flux_checks and archive
+      note: The original temperature equation remains active. The prescribed value trades one unknown temperature for a free irradiation amplitude. The sixth state restores fixed irradiation.
+    reviews:
+      - scope: Local continuation in the prescribed temperature of node 169 under the corrected C482 equations, at the original composition.
+        method: Replay each correction and every independent interval, compare the two central quadratic estimates and check the partner position, nominal masks and balances.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: legacy_transfer
+    subject: source_transfer
+    context: line_sampling
+    kind: numerical_test
+    result: failed
+    scope: Replay of the corrected A C450 observation from the unmodified opacity table with the default CPU thermal source and a fixed physical temperature profile.
+    summary: The largest bin difference was 1.59962e-4 supplied standard deviations. The relative response discrepancies were 2.1225e-3, 7.1039e-4, 1.3833e-4.
+    sources: [mceg/studies/wasp18b/line_source.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/line_source.json, sha256: 7325c1a50b6e02a44842a466764e74e7f973d0652c3ec1a606fbe169111dd3a7}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: difference, temperature_fixed, default_source_passed and archive
+      note: This compares source reconstructions using identical line tables. No opacity increment was inferred from the mismatched calculation.
+    reviews:
+      - scope: Replay of the corrected A C450 observation from the unmodified opacity table with the default CPU thermal source and a fixed physical temperature profile.
+        method: Verify all 84 coefficient segments and reconstruct the 121 depths and all three Jacobian columns from the saved monochromatic arrays.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: instrument_trials
+    subject: instrument_width
+    context: response_width
+    kind: numerical_test
+    result: passed
+    scope: Seven Gaussian spectral responses at the second corrected A and B requests. Numerical sensitivity for this observation, including two nested differences per response.
+    summary: All fourteen response comparisons passed at both requested positions and their respective anchors. Maximum error of the October replay was 1.9342e-13 supplied errors.
+    sources: [mceg/studies/wasp18b/instrument.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/instrument.json, sha256: b8051eb693219a4fad020a7ffbbdf719467af388b9d6ff324fbc28017f608f2f}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: control, branches, profiles, constant_resolution_pairs and archive
+      note: The maximum change of a weighted derivative column divided by its reference norm was 0.0069424. These comparisons use the same resolved spectra for all widths.
+    reviews:
+      - scope: Seven Gaussian spectral responses at the second corrected A and B requests. Numerical sensitivity for this observation, including two nested differences per response.
+        method: Rebuild the seven October trials and transform the measured high resolution fluxes and total derivatives for every request, anchor and finite difference using the same detector weights.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: native_cells
+    subject: source_transfer
+    context: line_sampling
+    kind: numerical_test
+    result: passed
+    scope: Eight line species, two prescribed corrected profiles, 121 bins and all three derivatives at fixed thermal inputs with the cell source.
+    summary: Both 681951-sample spectra passed. The largest bin discrepancy was 3.9232e-15 supplied errors. The maximum relative difference over all derivative columns was 1.0377e-14.
+    sources: [mceg/studies/wasp18b/lines.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/lines.json, sha256: 85fda8af7a0a323dfe454a86836c3a11af09a4a1e118ef7ae0ed502812504125}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: branches, operator, cell_source and archive
+      note: The changes use the same corrected temperatures and thermal responses at every subset. No equilibrium is relabeled or refitted.
+    reviews:
+      - scope: Eight line species, two prescribed corrected profiles, 121 bins and all three derivatives at fixed thermal inputs with the cell source.
+        method: Check the operator, original depth and response arrays, source control and restoration. Assemble 84 measured pieces per profile, remove the repeated endpoints and repeat the detector calculation for each grid.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: cold_edge_changes
+    subject: chunk_endpoints
+    context: endpoint_choice
+    kind: numerical_test
+    result: passed
+    scope: All 83 shared coordinates of the five line table settings at A C450 and B C482 under the original cold forcing.
+    summary: Both profiles had different samples at all 83 boundaries. The maximum bounds on the peak and norm were 7.0226e-8 and 1.0104e-7 in supplied errors. The largest relative derivative bound was 3.0345e-8.
+    sources: [mceg/studies/wasp18b/line_seams.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/line_seams.json, sha256: dbd35de33ce930b4bf17660c6372f629a35594d270afe1852c1c43cf9088eaa4}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: positions, branches, choices and archive
+      note: The direct change of every boundary agreed with the linear prediction to 3.5328e-15 or less in units of the supplied errors.
+    reviews:
+      - scope: All 83 shared coordinates of the five line table settings at A C450 and B C482 under the original cold forcing.
+        method: Check the shared coordinates and largest duplicate discrepancy against the audited spectra. Propagate each difference through a measured detector column and bound sums by absolute contributions. Replay a complete alternate assembly to check superposition.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: translated_root
+    subject: front_shift
+    context: translated_front
+    kind: numerical_test
+    result: passed
+    scope: One additional C482 initialization with the steepest temperature drop at node 170 at the original irradiation, composition and pressure grid.
+    summary: The native and independent maxima were 1.5540e-5 and 1.5475e-5 cgs. The largest temperature difference from B C482 was 610.14 K.
+    sources: [mceg/studies/wasp18b/front.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/front.json, sha256: 1cb78fa577f8b586239571e6171bde38e5b2220e6a8d87ca55fd20e6f6ae11b2}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: trials, comparison, from_A450, to_B482, shared_flux_checks and archive
+      note: The maximum difference from the original failed A profile was 340.68 K. Both comparisons use the same 482 layers. The failed profile is a diagnostic reference only.
+    reviews:
+      - scope: One additional C482 initialization with the steepest temperature drop at node 170 at the original irradiation, composition and pressure grid.
+        method: Rebuild the specified shift, check the correction path and native zero-update certificate, reassemble the 65-interval flux sum, and compare the drop and temperatures with A C450 and B C482 at the same forcing.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: weight_stop
+    subject: radiation_comparison
+    context: same_faces
+    kind: numerical_test
+    result: failed
+    scope: The original pressure grid at the measured P7 candidate after replacing all eight broadband tables with the approved 64 point data.
+    summary: All eight tables changed from 16 to 64 quadrature nodes. The unchanged pressure grid returned the original column with 16 cached weights.
+    sources: [mceg/studies/wasp18b/quadrature.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/quadrature.json, sha256: e2ebc77d767d5017a89b549dda078361e1d67ed07c7468c0c997ce2612df1606}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: old, new, inputs, error, species and archive
+      note: The failed call occurred before the first flux evaluation returned. It yields no information about physical support.
+    reviews:
+      - scope: The original pressure grid at the measured P7 candidate after replacing all eight broadband tables with the approved 64 point data.
+        method: Inspect the first failed request and the pressure-grid selection. Read and hash the original and replacement coefficients for each species. Replay the mixing call on a single test row using both sets of weights.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: weight_control
+    subject: quadrature_replay
+    context: same_faces
+    kind: numerical_test
+    result: passed
+    scope: The original pressure grid at the measured P7 candidate after replacing all eight broadband tables with the approved 64 point data.
+    summary: The absolute mean difference was 1.30917e-16 for the controlled row.
+    sources: [mceg/studies/wasp18b/quadrature.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/quadrature.json, sha256: e2ebc77d767d5017a89b549dda078361e1d67ed07c7468c0c997ce2612df1606}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: new, mean_error, mixture_verified and archive
+      note: The application to a physical atmosphere is a separate trial.
+    reviews:
+      - scope: The original pressure grid at the measured P7 candidate after replacing all eight broadband tables with the approved 64 point data.
+        method: Use the original table weights, test rejection with the old dimensions, compare the output mean with the weighted sum of the species depths, and test restoration on normal and exceptional exit.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: reference_linear_energy
+    subject: candidate_energy
+    context: candidate_modes
+    kind: numerical_test
+    result: passed
+    scope: Linear entropy perturbations at the P7 candidate on 32, 62 and 122 layers. Perturbations stay on each original active set.
+    summary: All 216 linear modes decay. The slowest decay times in days were 806.876, 826.305, 832.048.
+    sources: [mceg/studies/wasp18b/reference_energy.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/reference_energy.json, sha256: ce66cd5c6e417f7f824d5853f4ed58530ca15ab92fc6ffbd85e1d252474232bf}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: layers, parameters, reference and archive
+      note: Maximum relative energy balance error in the linear reduction was 2.9249e-16. The largest instantaneous growth rate of the norm was -1.3844e-8 per second.
+    reviews:
+      - scope: Linear entropy perturbations at the P7 candidate on 32, 62 and 122 layers. Perturbations stay on each original active set.
+        method: Use each certified final matrix. Eliminate the bottom flux, group the cell energies and compare eigenvalues before and after the similarity transform to the weighted norm.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: front_measurements
+    subject: front_response
+    context: front_controls
+    kind: numerical_test
+    result: passed
+    scope: Corrected C482 with a drop at node 170. Five independently equilibrated columns on a single local mask at the original cold parameters and two nested displacements.
+    summary: The peak imbalance was 0.0000045961 cgs. The largest test error divided by its allowance was 0.016785 for temperature and 5.7124e-7 for the likelihood score.
+    sources: [mceg/studies/wasp18b/front_response.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/front_response.json, sha256: d414b8d73191cfcf8dc3caebe28b160183891a0c2a01ec9cc07759a1deb6016a}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: checks, spectral_checks, comparisons, candidate_score and archive
+      note: The detector response compares to a measured reference on B at its own temperature. All 452 modes decay and the longest linear timescale is 675.08 days.
+    reviews:
+      - scope: Corrected C482 with a drop at node 170. Five independently equilibrated columns on a single local mask at the original cold parameters and two nested displacements.
+        method: Compare the fresh matrix with four direct actions and the forcing with three central differences. Repeat the native and 65 interval tests and differentiate the equilibrium. Compare two central differences through the resolved 121 bin operator and the likelihood on both data vectors.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: stopped_32
+    subject: longer_pressure
+    context: same_faces
+    kind: numerical_test
+    result: failed
+    scope: The original 32 correction limit at the measured P7 candidate on 32 layers with the matched 64 point quadrature.
+    summary: The last trial proposed 0.099114 K at a maximum unconstrained flux residual of 9.87161e+4 cgs.
+    sources: [mceg/studies/wasp18b/correction_32.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/correction_32.json, sha256: 37214f512f548ee70d3e36f1c49047af15bb47bb7acf6e14204d08e7ba224901}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: steps_K, flux_cgs, active, request and archive
+      note: The recorded run returned no equilibrium. All original measurements enter the physical audit on a fresh execution.
+    reviews:
+      - scope: The original 32 correction limit at the measured P7 candidate on 32 layers with the matched 64 point quadrature.
+        method: Check the request against the P7 state, reproduce the matching rule and replay every correction with the two loops. Check the active rows, accepted test and final correction.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: stopped_62
+    subject: longer_pressure
+    context: same_faces
+    kind: numerical_test
+    result: failed
+    scope: The original 32 correction limit at the measured P7 candidate on 62 layers with the matched 64 point quadrature.
+    summary: The last trial proposed 3.6851 K at a maximum unconstrained flux residual of 2.66725e+6 cgs.
+    sources: [mceg/studies/wasp18b/correction_62.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/correction_62.json, sha256: 9a52d3221d935091088b8059c84a18b6ada69fed6cd3660651ad46f2faeb8cbb}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: steps_K, flux_cgs, active, request and archive
+      note: The recorded run returned no equilibrium. All original measurements enter the physical audit on a fresh execution.
+    reviews:
+      - scope: The original 32 correction limit at the measured P7 candidate on 62 layers with the matched 64 point quadrature.
+        method: Check the request against the P7 state, reproduce the matching rule and replay every correction with the two loops. Check the active rows, accepted test and final correction.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: secant_stop
+    subject: longer_pressure
+    context: same_faces
+    kind: numerical_test
+    result: failed
+    scope: Reproduce the 96 measured corrections on 62 layers from the prescribed P7 profile under the corrected broadband model.
+    summary: The last correction was 1.6412e-5 K. The maximum residual over free flux equations was 3.6142e+1 cgs.
+    sources: [mceg/studies/wasp18b/secant_prefix.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/secant_prefix.json, sha256: 8b112817e24a5f89c1168bf68a20cf79d233daa423c098adb7efc40dd5442dc1}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: prefix, steps_K, flux_cgs and archive
+      note: The replay verifies the numerical sequence. No spectrum from this stopped run enters the physical likelihood.
+    reviews:
+      - scope: Reproduce the 96 measured corrections on 62 layers from the prescribed P7 profile under the corrected broadband model.
+        method: Check the source and pressure request, replay each residual and active set with the 96-step loop and measure the remaining correction and equation residuals.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: fine_stop
+    subject: resumed_pressure
+    context: same_faces
+    kind: numerical_test
+    result: failed
+    scope: The first candidate attempt on 122 layers with the forward P7 profile, P7 matrix and a budget of 369 corrections.
+    summary: The peak flux residual over all faces grew from 1.03596e7 to 5.72830e8 cgs. The four proposed maximum changes were 61.66, 156.61, 151.08 and 224.44 K. The following linearized solve reported an active set cycle.
+    sources: [mceg/studies/wasp18b/transfer.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/transfer.json, sha256: f08b805d577a1f4e166b318ca8bdedf04a046404deb79627a68034d42cdf649d}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: history, reason, verified_prefix, transferred_K and archive
+      note: The fifth residual was never saved. The record verifies the prefix and the reported stop. It cannot independently reconstruct that cycle.
+    reviews:
+      - scope: The first candidate attempt on 122 layers with the forward P7 profile, P7 matrix and a budget of 369 corrections.
+        method: Check the failed stage and its input hashes. Replay the exact first four positions, masks and secant updates from the recorded residuals. Test the coarse seed separately on the same parameters and pressure endpoints.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: candidate_columns
+    subject: resumed_pressure
+    context: same_faces
+    kind: numerical_test
+    result: passed
+    scope: Three reconverged corrected P8 columns at one measured P7 candidate. Compare the P7 and P8 contributions at common pressure faces and inspect all five states per grid.
+    summary: On 32, 62 and 122 layers the centers required 64, 112, 6 correction evaluations and 35, 51, 14 iterative derivative actions. The largest independent energy imbalance was 4.7937e-3 cgs.
+    sources: [mceg/studies/wasp18b/candidate_grids.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/candidate_grids.json, sha256: a10350d0bc643acea81cf9defd75f7fd4e3b47dba12f499bc408ce485a10625a}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: cases, pressure_comparisons and archive including the three pressure audits and roots
+      note: The largest fractions of the directional limits were 1.0246e-4 for temperature and 1.3621e-6 for the log likelihood. The 32-layer column used 64 weights for eight species and restored the original 16 weights at exit.
+    reviews:
+      - scope: Three reconverged corrected P8 columns at one measured P7 candidate. Compare the P7 and P8 contributions at common pressure faces and inspect all five states per grid.
+        method: Keep the old requests fixed. Audit the original correction prefixes, the restored quadrature on the unchanged grid, the recorded secant paths, the three joint derivatives, the restart with a new 122-layer matrix, four new neighboring equilibria and the spectra across 84 intervals per grid.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: energy_replay
+    subject: corrected_energy
+    context: candidate_modes
+    kind: numerical_test
+    result: passed
+    scope: Linear entropy perturbations at the corrected P8 candidate on 122 layers. Only this equilibrium and the three local derivative columns.
+    summary: All 122 linear modes decay. The slowest decay time was 422.352 days.
+    sources: [mceg/studies/wasp18b/candidate_energy.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/candidate_energy.json, sha256: 241f49aeb1cae734721bf24b1d9fdc3f9959351f7754b05868870c2616e298ce}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: thermal, checks, independent_flux_error_cgs, parameter_jvp and archive
+      note: Maximum relative energy balance error in the linear reduction was 3.4905e-16. The largest instantaneous growth rate of the norm was -1.4132e-8 per second.
+    reviews:
+      - scope: Linear entropy perturbations at the corrected P8 candidate on 122 layers. Only this equilibrium and the three local derivative columns.
+        method: Repeat the certified column and independent fluxes at the saved temperature. Check the full temperature matrix, compare all joint derivatives and solve the massless bottom constraint before reducing the heating rates.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: refined_spectra
+    subject: candidate_lines
+    context: refined_lines
+    kind: numerical_test
+    result: passed
+    scope: Vary the sampling of the resolved line tables and the detector widths at fixed measured P8 candidate temperatures and thermal responses on the 62 and 122-layer pressure grids.
+    summary: The last observed changes in the uncertainty weighted norm were 0.0001897 and 0.0001896 along inverse temperature, and 0.009822 and 0.009730 along pressure, on 62 and 122 layers respectively.
+    sources: [mceg/studies/wasp18b/candidate_lines.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/candidate_lines.json, sha256: e1c53a69c4e8ebc2c848dbbe93713f2d84ff2b2f59e16e9cb02bc1ad3126ff05}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: branches, checks, widths, native and archive
+      note: Across the seven detector trials the largest changes were 0.21542 and 0.21563. The effects are evaluated separately.
+    reviews:
+      - scope: Vary the sampling of the resolved line tables and the detector widths at fixed measured P8 candidate temperatures and thermal responses on the 62 and 122-layer pressure grids.
+        method: Reassemble all 681951 samples and the three derivative rows from each set of 84 chunks with the same cell source. Verify replay at resolving power 700. Compare two nested refinements on each axis and vary the detector at fixed resolved flux.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: growing_perturbation
+    subject: prior_energy
+    context: p7_anchor_four
+    kind: numerical_test
+    result: failed
+    scope: The 32-layer radiative P7 equilibrium at prior index 4, at log10 metal scale -1, C/O 0.6 and irradiation 0.1. Small thermal perturbations at fixed inputs.
+    summary: One mode grows at 5.1590954e-5 per second. Its largest temperature component is at node 9 near 0.0011971 bar. Both signs of the perturbation give growth in all five direct checks.
+    sources: [mceg/studies/wasp18b/growing_mode.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/growing_mode.json, sha256: 1f8477fd5b251a9067b7cc9e164aa1f3f0b0490c25e560af2093f29885c998fe}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: mode, checks, nominal_flux_error and archive
+      note: The two smallest direct heating errors were below 7.74e-7 in relative norm. The initial review expected an extra line reader record. The separate audit verifies the three thermal bindings and the inactive line reader.
+    reviews:
+      - scope: The 32-layer radiative P7 equilibrium at prior index 4, at log10 metal scale -1, C/O 0.6 and irradiation 0.1. Small thermal perturbations at fixed inputs.
+        method: Build the energy equation in log temperatures and entropy coordinates. Eliminate the massless bottom, compare the mode in both coordinates, and perturb it above and below equilibrium at five amplitudes. Compute direct fluxes without automatic derivatives or equilibrium correction.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: anchor_energy
+    subject: prior_energy
+    context: p7_anchor_four
+    kind: numerical_test
+    result: failed
+    scope: The 32-layer radiative P7 equilibrium at prior index 4, at log10 metal scale -1, C/O 0.6 and irradiation 0.1. Small thermal perturbations at fixed inputs.
+    summary: Among 1424 modes at 45 certified states only the one at index 4 has a positive real growth rate.
+    sources: [mceg/studies/wasp18b/bank.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/bank.json, sha256: 0d6e98cafe99b6eab0631c01e55e0535a0805162dd34b824046f3cb4db880822}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: linear_energy and states at index 4
+      note: The native energy imbalance here is 2.11e-6 cgs or less. The entropy check passes without any active interface.
+    reviews:
+      - scope: The 32-layer radiative P7 equilibrium at prior index 4, at log10 metal scale -1, C/O 0.6 and irradiation 0.1. Small thermal perturbations at fixed inputs.
+        method: Build the energy equation in log temperatures and entropy coordinates. Eliminate the massless bottom, compare the mode in both coordinates, and perturb it above and below equilibrium at five amplitudes. Compute direct fluxes without automatic derivatives or equilibrium correction.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: checked_neighbors
+    subject: nearby_equilibria
+    context: anchor_four_displacements
+    kind: numerical_test
+    result: passed
+    scope: Three P7 initial temperature profiles at each of three points. One prior anchor and two displacements into the interior at fixed pressure resolution.
+    summary: The three temperatures of layer 9 at the original inputs were 2913.291, 2216.788, 2700.504 K in upper, lower and interpolated order. All nine physical solves converged.
+    sources: [mceg/studies/wasp18b/neighbors.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/neighbors.json, sha256: 024326fe63cf69a933540d25b7868ee9b05302bf032c1bee458d915d0a05f6bf}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: points, checks, comparisons, failures and archive
+      note: The smallest maximum temperature separation across the nine pairs was 212.787 K. All final masks were empty.
+    reviews:
+      - scope: Three P7 initial temperature profiles at each of three points. One prior anchor and two displacements into the interior at fixed pressure resolution.
+        method: Check each initial log temperature, nonlinear path, convective set, native residual and full temperature response. Compare the final profiles at the same parameters. Evaluate the linear energy operator of each solution and retain all failed attempts.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: displaced_trials
+    subject: displaced_front
+    context: candidate_front
+    kind: numerical_test
+    result: passed
+    scope: Two displaced starts at a known multistable P7 control and at seven positions from the six-draw fixed pilot.
+    summary: All 16 trials converged. For the 14 candidate trials the largest temperature difference was 5.7235e-9 K. The largest response difference used 5.7640e-8 of its tolerance.
+    sources: [mceg/studies/wasp18b/displaced_starts.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/displaced_starts.json, sha256: 47352e4124d436412fc22d6acbc44a84c5199842ef46bbfebc87dc09ebceab27}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: tests.hot, tests.cool and archive
+      note: The initial shifts at the candidate positions ranged from 108.05 to 278.02 K. All final pilot masks matched.
+    reviews:
+      - scope: Two displaced starts at a known multistable P7 control and at seven positions from the six-draw fixed pilot.
+        method: Move the steepest decrease in log temperature by one node in each direction. Recompute the equilibrium with fresh derivatives and paired residual checks. Compare the mask, temperature, response and linear energy modes at each position.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: grid_gradient
+    subject: measured_grids
+    context: common_response
+    kind: numerical_test
+    result: passed
+    scope: Two cold profiles at fixed physical parameters. C354 and C418 for both, then C450 for A and C482 for B.
+    summary: All four repeated or new inputs passed. The largest relative directional difference was 3.1877e-9. Within one branch the largest spectral distance was 0.00066645 and the largest fractional change of a scaled response column was 0.0024027.
+    sources: [mceg/studies/wasp18b/response.json]
+    artifacts:
+      - {source: mceg/studies/wasp18b/response.json, sha256: 92372f8593034262e2d768da8b35a6d12de7304439a2ba6770010ee4603ef9c6}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: interruptions, measured, scores, comparisons and archive
+      note: The first C354 run stopped on memory pressure during the central B correction. The repeat reproduced the saved iterations. No partial measurement entered the comparison. Scaling divides by the larger of one and the norm on the second grid.
+    reviews:
+      - scope: Two cold profiles at fixed physical parameters. C354 and C418 for both, then C450 for A and C482 for B.
+        method: Verify the original interruption and unchanged requests and limits. Recheck the complete roots, local active sets, independent flux sums, directional differences and full scores. Compare temperature responses on the union of the pressure intervals and spectral responses on the same bins.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+claims:
+  - id: projected_extremum
+    revision: '1'
+    kind: numerical_verification
+    statement: All six fits peak inside the sampled intervals and outside the projected equilibrium tolerance.
+    scope: Two discrete correction paths and three fitting radii, with membership held fixed.
+  - id: local
+    revision: '1'
+    kind: numerical_verification
+    statement: Both local scores agree with the independently corrected finite differences and the six within-branch spectral increments meet the stated noise budget.
+    scope: Archived parameter point, finite differences and grid pairs only.
+    mathematical_models: &models [{id: wasp18b.corrected, revision: '1'}]
+    quantities: [{id: f, revision: '1'}, {id: l, revision: '1'}]
+  - id: a482
+    revision: '1'
+    kind: numerical_verification
+    statement: At least one of the two archived A C482 candidates satisfies native balance.
+    scope: The two failed continuations under the targeted opacity correction.
+    mathematical_models: *models
+  - id: support
+    revision: '1'
+    kind: physical_validation
+    statement: The corrected physical target is sufficiently resolved, stable and differentiable across the intended prior for retrieval.
+    scope: The full provisional three-dimensional box.
+    mathematical_models: *models
+  - id: response_change
+    revision: '1'
+    kind: numerical_verification
+    statement: The B metallicity response changes by more than one percent in noise-weighted Euclidean norm under the ultraviolet correction.
+    scope: Two audited C482 roots at identical inputs with their own total spectral derivatives.
+    mathematical_models: *models
+  - id: original_widths
+    revision: '1'
+    kind: numerical_verification
+    statement: All centered flux responses agree with the equilibrium Jacobians within 0.005 relative error at both original widths.
+    scope: Two equilibria and three perturbation directions.
+    mathematical_models: &energy_model [{id: wasp18b.thermal, revision: '1'}]
+  - id: local_decay
+    revision: '1'
+    kind: numerical_verification
+    statement: All computed linear modes decay and all feasible probes have a negative initial energy derivative. Flux comparisons within the tested local slope regime pass.
+    scope: Instantaneous isentropic projection at A C450 and B C482. This is an initial rate test, with no time integration or probability assigned to either equilibrium.
+    mathematical_models: *energy_model
+  - id: common_cells
+    revision: '1'
+    kind: numerical_verification
+    scope: Six pairs of certified corrected roots. Cell temperatures are constant over their native pressure intervals.
+    statement: The B C418 to C482 difference is concentrated between the two front faces. A C418 and C450 have different temperatures at a common front location.
+  - id: direct_observation_gas
+    revision: '1'
+    kind: numerical_verification
+    scope: The CPU chemistry preceding the fixed-profile observation at A C450 and B C482.
+    statement: Every layer meets the original gas equilibrium tolerance on the first CPU attempt.
+    mathematical_models: [{id: wasp18b.corrected, revision: '1'}]
+  - id: verified_gas_retry
+    revision: '1'
+    kind: numerical_verification
+    scope: The CPU chemistry preceding the fixed-profile observation at A C450 and B C482.
+    statement: Centering conserved element potentials on failed gas rows recovers the fixed profiles with verified local derivatives at the previously stalled node.
+    mathematical_models: [{id: wasp18b.corrected, revision: '1'}]
+  - id: sampled_maximum
+    revision: '1'
+    kind: numerical_verification
+    scope: Local continuation in the prescribed temperature of node 169 under the corrected C482 equations, at the original composition.
+    statement: Both measured three-point sequences have an interior maximum below the requested irradiation. A separate fixed-irradiation solve recovers a second distinct root on this local family.
+    mathematical_models: [{id: wasp18b.corrected, revision: '1'}]
+  - id: nominal_source
+    revision: '1'
+    kind: numerical_verification
+    scope: Replay of the corrected A C450 observation from the unmodified opacity table with the default CPU thermal source and a fixed physical temperature profile.
+    statement: The default transfer reproduces the corrected A spectrum within 1e-6 supplied errors and every response column within a relative tolerance of 1e-4.
+    mathematical_models: [{id: wasp18b.corrected, revision: '1'}]
+  - id: finite_width_test
+    revision: '1'
+    kind: numerical_verification
+    scope: Seven Gaussian spectral responses at the second corrected A and B requests. Numerical sensitivity for this observation, including two nested differences per response.
+    statement: Each trial differs from R700 by less than 0.1 supplied errors per bin and 0.3 in weighted norm at both requested positions. The measured directional derivatives meet the original checks.
+    mathematical_models: [{id: wasp18b.corrected, revision: '1'}]
+  - id: replay_cells
+    revision: '1'
+    kind: numerical_verification
+    scope: Eight line species, two prescribed corrected profiles, 121 bins and all three derivatives at fixed thermal inputs with the cell source.
+    statement: The native line tables and cell source reproduce the observation and total spectral derivatives on both profiles before the pressure and temperature subsets are compared.
+    mathematical_models: [{id: wasp18b.corrected, revision: '1'}]
+  - id: cold_edge_limit
+    revision: '1'
+    kind: numerical_verification
+    scope: All 83 shared coordinates of the five line table settings at A C450 and B C482 under the original cold forcing.
+    statement: Choosing either stored value at each repeated coordinate changes the binned spectra by less than the spectral budgets. The induced change in each weighted spectral response column is below 1e-4 of its norm.
+    mathematical_models: [{id: wasp18b.corrected, revision: '1'}]
+  - id: additional_profile
+    revision: '1'
+    kind: numerical_verification
+    scope: One additional C482 initialization with the steepest temperature drop at node 170 at the original irradiation, composition and pressure grid.
+    statement: The translated initialization gives a physical solution at the original inputs which differs from B C482 and has its steepest temperature drop at node 170.
+    mathematical_models: [{id: wasp18b.corrected, revision: '1'}]
+  - id: matching_weights
+    revision: '1'
+    kind: numerical_verification
+    scope: The original pressure grid at the measured P7 candidate after replacing all eight broadband tables with the approved 64 point data.
+    statement: The reused 32-layer column passes the quadrature rule required by the installed absorption coefficients to the mixing routine.
+    mathematical_models: [{id: wasp18b.corrected, revision: '1'}]
+  - id: single_mixture
+    revision: '1'
+    kind: numerical_verification
+    scope: The original pressure grid at the measured P7 candidate after replacing all eight broadband tables with the approved 64 point data.
+    statement: The 64 point rule shared by the eight opacity files reproduces the sum of the input mean optical depths on the test row. The original rule is restored at exit.
+    mathematical_models: [{id: wasp18b.corrected, revision: '1'}]
+  - id: pressure_modes
+    revision: '1'
+    kind: numerical_verification
+    scope: Linear entropy perturbations at the P7 candidate on 32, 62 and 122 layers. Perturbations stay on each original active set.
+    statement: Every measured eigenmode decays and the symmetric part in the capacity weighted norm is negative definite.
+    mathematical_models: [{id: wasp18b.thermal, revision: '1'}]
+  - id: front_tangent
+    revision: '1'
+    kind: numerical_verification
+    scope: Corrected C482 with a drop at node 170. Five independently equilibrated columns on a single local mask at the original cold parameters and two nested displacements.
+    statement: The displaced profile passes the local temperature, spectral and likelihood derivative checks. All modes of its linearized entropy adjustment decay under the specified evolution.
+    mathematical_models: [{id: wasp18b.corrected, revision: '1'}, {id: wasp18b.thermal, revision: '1'}]
+  - id: short_budget_32
+    revision: '1'
+    kind: numerical_verification
+    scope: The original 32 correction limit at the measured P7 candidate on 32 layers with the matched 64 point quadrature.
+    statement: The central solution reaches the original physical criteria within 32 corrections.
+    mathematical_models: [{id: wasp18b.corrected, revision: '1'}]
+  - id: short_budget_62
+    revision: '1'
+    kind: numerical_verification
+    scope: The original 32 correction limit at the measured P7 candidate on 62 layers with the matched 64 point quadrature.
+    statement: The central solution reaches the original physical criteria within 32 corrections.
+    mathematical_models: [{id: wasp18b.corrected, revision: '1'}]
+  - id: uniform_budget
+    revision: '1'
+    kind: numerical_verification
+    scope: Reproduce the 96 measured corrections on 62 layers from the prescribed P7 profile under the corrected broadband model.
+    statement: The original 96-step extension reaches a verified equilibrium on 62 layers.
+    mathematical_models: [{id: wasp18b.corrected, revision: '1'}]
+  - id: secant_fine
+    revision: '1'
+    kind: numerical_verification
+    scope: The first candidate attempt on 122 layers with the forward P7 profile, P7 matrix and a budget of 369 corrections.
+    statement: The direct secant iteration reaches a certified 122-layer candidate equilibrium from the original P7 profile.
+    mathematical_models: [{id: wasp18b.corrected, revision: '1'}]
+  - id: matched_response
+    revision: '1'
+    kind: numerical_verification
+    scope: Three reconverged corrected P8 columns at one measured P7 candidate. Compare the P7 and P8 contributions at common pressure faces and inspect all five states per grid.
+    statement: At this fixed composition and irradiation all three corrected pressure calculations pass the stated equilibrium, native, independent flux, local response and spectral tests.
+    mathematical_models: [{id: wasp18b.corrected, revision: '1'}]
+  - id: dense_candidate
+    revision: '1'
+    kind: numerical_verification
+    scope: Linear entropy perturbations at the corrected P8 candidate on 122 layers. Only this equilibrium and the three local derivative columns.
+    statement: Every measured eigenmode decays and the symmetric part in the capacity weighted norm is negative definite. The direct thermal response agrees with the recorded iterative derivative.
+    mathematical_models: [{id: wasp18b.thermal, revision: '1'}]
+  - id: repeated_line_steps
+    revision: '1'
+    kind: numerical_verification
+    scope: Vary the sampling of the resolved line tables and the detector widths at fixed measured P8 candidate temperatures and thermal responses on the 62 and 122-layer pressure grids.
+    statement: Both measured spectra and responses replay with the nominal detector. Separate trials measure the changes from sampling the fixed line tables and from the detector width.
+    mathematical_models: [{id: wasp18b.corrected, revision: '1'}]
+  - id: stable_anchor_four
+    revision: '1'
+    kind: numerical_verification
+    scope: The 32-layer radiative P7 equilibrium at prior index 4, at log10 metal scale -1, C/O 0.6 and irradiation 0.1. Small thermal perturbations at fixed inputs.
+    statement: Every linear thermal perturbation decays at this P7 equilibrium.
+    mathematical_models: [{id: wasp18b.thermal, revision: '1'}]
+  - id: distinct_thermal_states
+    revision: '1'
+    kind: numerical_verification
+    scope: Three P7 initial temperature profiles at each of three points. One prior anchor and two displacements into the interior at fixed pressure resolution.
+    statement: At all three inputs the bounded solver reaches three distinct radiative equilibria. Two have only decaying modes. One has a growing mode.
+    mathematical_models: [{id: wasp18b.thermal, revision: '1'}]
+  - id: displaced_roots
+    revision: '1'
+    kind: numerical_verification
+    scope: Two displaced starts at a known multistable P7 control and at seven positions from the six-draw fixed pilot.
+    statement: Both perturbations recover the reference solution and its response at the seven tested P7 pilot positions. The same perturbations recover different stable solutions at the prior control.
+    mathematical_models: [{id: wasp18b.thermal, revision: '1'}]
+  - id: common_derivatives
+    revision: '1'
+    kind: numerical_verification
+    scope: Two cold profiles at fixed physical parameters. C354 and C418 for both, then C450 for A and C482 for B.
+    statement: At the measured cold inputs each refinement changes the normalized spectrum by less than 0.001 and the three scaled spectral derivative columns by less than 0.25 percent. A pointwise thermal derivative can still change by more than 4700 K per unit of log irradiation.
+    mathematical_models: [{id: wasp18b.corrected, revision: '1'}]
+assessments:
+  - id: grid_location
+    kind: evidence_support
+    claim: common_cells
+    claim_revision: '1'
+    subject: front_location
+    context: december
+    evidence: [displacement]
+    method: {id: union, revision: '1', description: Integrate squared differences over the union of cell faces and compare three registrations of the temperature drop.}
+    reasons:
+      - The B C418 to C482 log pressure shift is 0.001312. The physical maximum and RMS differences are 399.50 K and 3.761 K. Local registration gives 63.13 K and 1.064 K. Rigid translation gives 118.98 K and 1.540 K.
+      - A C418 and C450 differ by up to 78.58 K. Their common front position leaves the aligned difference unchanged.
+      - This test locates a finite discrepancy within the column. Neither moving cell faces nor finite grid differences establish continuum convergence.
+    status: supported
+    origin: reviewed
+  - id: front_stagnation
+    kind: evidence_support
+    claim: projected_extremum
+    claim_revision: '1'
+    subject: front_projection
+    context: december
+    method: {id: scalar_fit, revision: '1', description: Project each measured residual and fit local quadratics at three scales.}
+    evidence: [projection]
+    reasons:
+      - The vertices span 2311.68056 to 2311.68112 K and their residuals are between -186.61 and -186.59 cgs. The allowed magnitude is below 0.32 cgs.
+      - The maximum fit error in these windows is below 0.0013 cgs. Extrapolation beyond those windows is untested.
+    status: supported
+    origin: reviewed
+  - id: corrected_local
+    kind: evidence_support
+    claim: local
+    claim_revision: '1'
+    subject: corrected_replay
+    context: december
+    method: &review {id: paired, revision: '1', description: Check the selected reports and replay their responses.}
+    evidence: [replay]
+    reasons: [The noise-weighted relative spectral errors are below 0.005 at both steps for all four directions. Both scores and all six same-branch comparisons pass.]
+    status: supported
+    origin: reviewed
+    mathematical_model_pins: &pin
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+  - id: corrected_a482
+    kind: evidence_support
+    claim: a482
+    claim_revision: '1'
+    subject: corrected_replay
+    context: december
+    method: *review
+    evidence: [stalled]
+    reasons: [The required maximum normalized residual is at most one. Both audited candidates exceed 862.]
+    status: contradicted
+    origin: reviewed
+    mathematical_model_pins: *pin
+  - id: corrected_support
+    kind: evidence_support
+    claim: support
+    claim_revision: '1'
+    subject: corrected_replay
+    context: december
+    method: *review
+    evidence: [replay, stalled]
+    reasons:
+      - The archived directional tests cover a neighbourhood of one vector. A stable spectrum alone cannot establish front convergence.
+      - Global opacity error, stability, branch selection, switching and physical synthetic recovery need separate evidence.
+    status: unknown
+    origin: reviewed
+    mathematical_model_pins: *pin
+  - id: opacity_response
+    kind: evidence_support
+    claim: response_change
+    claim_revision: '1'
+    subject: opacity_lineage
+    context: uv_change
+    method: {id: lineage, revision: '1', description: Divide the norm of the difference by the norm of the parent response after weighting each bin by its inverse standard error.}
+    evidence: [ultraviolet]
+    reasons:
+      - The relative changes were 0.02117 in metallicity, 0.00217 in C/O and 0.00132 in log irradiation. The candidate log likelihood increased by 1.4841.
+      - Below the largest temperature jump the affine prediction was -69.99 K and the measured change was -36.47 K. The tangent ranking cannot certify the remaining global opacity error.
+    status: supported
+    origin: reviewed
+    mathematical_model_pins: *pin
+  - id: mixed_widths
+    kind: evidence_support
+    claim: original_widths
+    claim_revision: '1'
+    subject: projected_energy
+    context: entropy_dynamics
+    method: {id: centered, revision: '1', description: Compare the direct centered radiative response with the linear action in relative Euclidean norm.}
+    evidence: [original_energy]
+    reasons:
+      - The mixed errors reached 0.04225 on A and 0.02547 on B. Three comparisons exceeded 0.005.
+    status: contradicted
+    origin: reviewed
+    mathematical_model_pins: &energy_pins
+      - {id: wasp18b.thermal, revision: '1', sha256: e975649ddd2c7fdc05f8241338d7624484b538f443f64dcc333b4cf8d2245abb}
+  - id: local_stability
+    kind: evidence_support
+    claim: local_decay
+    claim_revision: '1'
+    subject: projected_energy
+    context: entropy_dynamics
+    method: {id: projected, revision: '1', description: "Project onto equal entropy groups, eliminate the bottom constraint and evaluate the initial energy derivative with fresh physical fluxes."}
+    evidence: [original_energy, local_energy]
+    reasons:
+      - The slowest linear decay times are about 675 days for both equilibria under the declared heat capacities.
+      - At 0.16772947 bar the first minmod change is near -0.00017009 K on A and -0.00004296 K on B. The two smaller steps and their individual signs pass on each grid.
+      - These probes do not determine global stability, the probability of either branch or regularity at a switch.
+    status: supported
+    origin: reviewed
+    mathematical_model_pins: *energy_pins
+  - id: cpu_gas
+    kind: evidence_support
+    claim: direct_observation_gas
+    claim_revision: '1'
+    subject: resolved_lines
+    context: line_sampling
+    evidence: [failed_line_gas]
+    method:
+      id: inspect_cpu_gas
+      revision: '1'
+      description: Evaluate the original solver on both measured profiles using the same linearization as the resolved observation.
+    reasons:
+      - The residual at that node was 3.25108e-14 and the unchanged threshold was 3e-14.
+      - Temperature and pressure were inside the tabulated domain.
+    status: contradicted
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+  - id: cpu_centering
+    kind: evidence_support
+    claim: verified_gas_retry
+    claim_revision: '1'
+    subject: resolved_lines
+    context: line_sampling
+    evidence: [corrected_line_gas]
+    method:
+      id: inspect_cpu_centering
+      revision: '1'
+      description: Reconstruct the residual in the original chemical basis. Check convergence, element inventory, charge, two finite differences and the transpose identity.
+    reasons:
+      - The maximum scaled finite difference error was 0.001724 and the transpose error was 2.77e-8 against limits of one.
+      - The two layers at the bottom boundaries are included. The calculation does not reestablish broadband balance or guarantee every new request.
+    status: supported
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+  - id: local_turn
+    kind: evidence_support
+    claim: sampled_maximum
+    claim_revision: '1'
+    subject: front_continuation
+    context: varied_irradiation
+    evidence: [irradiation_turn]
+    method:
+      id: inspect_local_turn
+      revision: '1'
+      description: Replay each correction and every independent interval, compare the two central quadratic estimates and check the partner position, nominal masks and balances.
+    reasons:
+      - The shift at 2311.68 K exceeds those at 2304.68 and 2318.68 K. The narrower pair has the same order. The two fitted peak log shifts are -2.258304e-4 and -2.258303e-4.
+      - All native states converged with zero additional iterations. The largest independent flux imbalance was 3.56846e-5 in cgs units. Every input to the repeated job agreed with its interrupted preparation.
+      - The finite samples support a nearby turn. They cannot rule out another path to the requested irradiation or give the two roots physical probabilities.
+    status: supported
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+  - id: default_source
+    kind: evidence_support
+    claim: nominal_source
+    claim_revision: '1'
+    subject: source_transfer
+    context: line_sampling
+    evidence: [legacy_transfer]
+    method:
+      id: inspect_default_source
+      revision: '1'
+      description: Verify all 84 coefficient segments and reconstruct the 121 depths and all three Jacobian columns from the saved monochromatic arrays.
+    reasons:
+      - The replay failed at the nominal spectrum check. The norm across bins was 6.8156e-4 and the signed change in conditional log likelihood on restoring the reference was -0.0831633.
+      - The CPU transfer used the default thermal source. The reference archive specifies a cell reconstruction. Both use the same physical temperature and total response.
+    status: contradicted
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+  - id: gaussian_widths
+    kind: evidence_support
+    claim: finite_width_test
+    claim_revision: '1'
+    subject: instrument_width
+    context: response_width
+    evidence: [instrument_trials]
+    method:
+      id: inspect_gaussian_widths
+      revision: '1'
+      description: Rebuild the seven October trials and transform the measured high resolution fluxes and total derivatives for every request, anchor and finite difference using the same detector weights.
+    reasons:
+      - Largest deviation from R700 was 0.010578 supplied errors in one bin, 0.031603 in weighted norm and 0.031587 in weighted norm at the two anchors.
+      - The maximum weighted directional spectral error was 2.7870e-9. The largest normalized finite difference error was 0.000022392.
+      - Widths were fixed sensitivity trials. The test does not calibrate a wavelength dependent line spread function or justify the observing error model.
+    status: supported
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+  - id: resolved_replay
+    kind: evidence_support
+    claim: replay_cells
+    claim_revision: '1'
+    subject: source_transfer
+    context: line_sampling
+    evidence: [native_cells]
+    method:
+      id: inspect_resolved_replay
+      revision: '1'
+      description: Check the operator, original depth and response arrays, source control and restoration. Assemble 84 measured pieces per profile, remove the repeated endpoints and repeat the detector calculation for each grid.
+    reasons:
+      - The fine increment in spectral norm was below the coarse one in 4 of four comparisons and the derivative norms decreased in 12 of twelve column comparisons.
+      - The largest fine spectrum increment in weighted norm was 1.3799e-3. The largest relative derivative increment was 2.6294e-3.
+      - The native comparison checks the specified observation implementation. Subsets of the original tables cannot exclude a bias in the finest values or measure convergence throughout the prior.
+    status: supported
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+  - id: cold_boundaries
+    kind: evidence_support
+    claim: cold_edge_limit
+    claim_revision: '1'
+    subject: chunk_endpoints
+    context: endpoint_choice
+    evidence: [cold_edge_changes]
+    method:
+      id: inspect_cold_boundaries
+      revision: '1'
+      description: Check the shared coordinates and largest duplicate discrepancy against the audited spectra. Propagate each difference through a measured detector column and bound sums by absolute contributions. Replay a complete alternate assembly to check superposition.
+    reasons:
+      - The largest estimated upper bounds on the absolute changes of log likelihood and any physical score component were 5.3170e-6 and 2.1330e-5. These include both the changed residual and the changed Jacobian.
+      - The spectra retain the last coordinate of the preceding chunk. An error shared between the two stored values and changes to interior samples are outside this test.
+    status: supported
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+  - id: shifted_root
+    kind: evidence_support
+    claim: additional_profile
+    claim_revision: '1'
+    subject: front_shift
+    context: translated_front
+    evidence: [translated_root]
+    method:
+      id: inspect_shifted_root
+      revision: '1'
+      description: Rebuild the specified shift, check the correction path and native zero-update certificate, reassemble the 65-interval flux sum, and compare the drop and temperatures with A C450 and B C482 at the same forcing.
+    reasons:
+      - The candidate was stationary at zero change of log irradiation. The node with the steepest drop differed from that of B by six layers.
+      - The drop at node 169 approached a local turn under the earlier continuation. The new root at node 170 does not verify either earlier attempt, identify a historical branch or give it a probability.
+    status: supported
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+  - id: original_weights
+    kind: evidence_support
+    claim: matching_weights
+    claim_revision: '1'
+    subject: radiation_comparison
+    context: same_faces
+    evidence: [weight_stop]
+    method:
+      id: inspect_original_weights
+      revision: '1'
+      description: Inspect the first failed request and the pressure-grid selection. Read and hash the original and replacement coefficients for each species. Replay the mixing call on a single test row using both sets of weights.
+    reasons:
+      - The original inputs select the fast return in the column constructor. The 16 element rule gives the same shape error on a single mixture row.
+      - The calculation at 62 and 122 layers constructs new columns from the installed tables. This stop concerns the original 32-layer driver.
+    status: contradicted
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+  - id: checked_weights
+    kind: evidence_support
+    claim: single_mixture
+    claim_revision: '1'
+    subject: quadrature_replay
+    context: same_faces
+    evidence: [weight_control]
+    method:
+      id: inspect_checked_weights
+      revision: '1'
+      description: Use the original table weights, test rejection with the old dimensions, compare the output mean with the weighted sum of the species depths, and test restoration on normal and exceptional exit.
+    reasons:
+      - Only the broadband mixing rule changes during this binding. The coefficient data, species order, pressure coordinates and solver inputs are unchanged.
+      - The single-row test covers the shape and first moment of the mixture. It gives no certificate of equilibrium.
+    status: supported
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+  - id: reference_modes
+    kind: evidence_support
+    claim: pressure_modes
+    claim_revision: '1'
+    subject: candidate_energy
+    context: candidate_modes
+    evidence: [reference_linear_energy]
+    method:
+      id: inspect_reference_modes
+      revision: '1'
+      description: Use each certified final matrix. Eliminate the bottom flux, group the cell energies and compare eigenvalues before and after the similarity transform to the weighted norm.
+    reasons:
+      - The reference grids all use the same forcing and composition. The successive changes in the slowest decay time were 19.429 and 5.743 days.
+      - A negative instantaneous norm rate implies contraction for the specified linear time evolution. These local tests leave the existence and physical probabilities of other equilibria open.
+    status: supported
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.thermal, revision: '1', sha256: e975649ddd2c7fdc05f8241338d7624484b538f443f64dcc333b4cf8d2245abb}
+  - id: front_verified
+    kind: evidence_support
+    claim: front_tangent
+    claim_revision: '1'
+    subject: front_response
+    context: front_controls
+    evidence: [front_measurements]
+    method:
+      id: inspect_front_verified
+      revision: '1'
+      description: Compare the fresh matrix with four direct actions and the forcing with three central differences. Repeat the native and 65 interval tests and differentiate the equilibrium. Compare two central differences through the resolved 121 bin operator and the likelihood on both data vectors.
+    reasons:
+      - The maximum weighted relative error in the directional spectral derivative was 1.6793e-9. The largest fraction of the parameter action tolerance was 0.073510.
+      - At the same C482 nodes the two solutions were separated by 0.0045220 in the norm weighted by supplied errors. The maximum relative change of a derivative column was 0.023177.
+      - Local stability and derivative accuracy give no probabilities for occupying these solutions. The comparison with A C450 changes grid and does not certify a common history.
+    status: supported
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+      - {id: wasp18b.thermal, revision: '1', sha256: e975649ddd2c7fdc05f8241338d7624484b538f443f64dcc333b4cf8d2245abb}
+  - id: pressure_stop_32
+    kind: evidence_support
+    claim: short_budget_32
+    claim_revision: '1'
+    subject: longer_pressure
+    context: same_faces
+    evidence: [stopped_32]
+    method:
+      id: inspect_pressure_stop_32
+      revision: '1'
+      description: Check the request against the P7 state, reproduce the matching rule and replay every correction with the two loops. Check the active rows, accepted test and final correction.
+    reasons:
+      - The first correction estimate was 636.09 K. At the final iteration the residual and update still exceeded their limits.
+      - The equations, reference profile, parameters and solver checks can be held fixed while allowing additional secant steps. The new loop reproduced the first 32 iterations exactly from their residuals.
+    status: contradicted
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+  - id: pressure_stop_62
+    kind: evidence_support
+    claim: short_budget_62
+    claim_revision: '1'
+    subject: longer_pressure
+    context: same_faces
+    evidence: [stopped_62]
+    method:
+      id: inspect_pressure_stop_62
+      revision: '1'
+      description: Check the request against the P7 state, reproduce the matching rule and replay every correction with the two loops. Check the active rows, accepted test and final correction.
+    reasons:
+      - The first correction estimate was 202.09 K. At the final iteration the residual and update still exceeded their limits.
+      - The equations, reference profile, parameters and solver checks can be held fixed while allowing additional secant steps. The new loop reproduced the first 32 iterations exactly from their residuals.
+    status: contradicted
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+  - id: secant_limit
+    kind: evidence_support
+    claim: uniform_budget
+    claim_revision: '1'
+    subject: longer_pressure
+    context: same_faces
+    evidence: [secant_stop]
+    method:
+      id: inspect_secant_limit
+      revision: '1'
+      description: Check the source and pressure request, replay each residual and active set with the 96-step loop and measure the remaining correction and equation residuals.
+    reasons:
+      - All 96 stored residuals reproduce the correction path. The last point did not pass the specified equilibrium test.
+      - The final correction decreased substantially from 202.09 K. A repeat can use the identical sequence to recover the full matrix of updates.
+    status: contradicted
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+  - id: cycle_122
+    kind: evidence_support
+    claim: secant_fine
+    claim_revision: '1'
+    subject: resumed_pressure
+    context: same_faces
+    evidence: [fine_stop]
+    method:
+      id: inspect_cycle_122
+      revision: '1'
+      description: Check the failed stage and its input hashes. Replay the exact first four positions, masks and secant updates from the recorded residuals. Test the coarse seed separately on the same parameters and pressure endpoints.
+    reasons:
+      - The physical solver stopped in the central correction with no equilibrium or spectrum. Extending its iteration budget cannot complete that step.
+      - Interface 120 changed status twice within the four saved steps. The measured sequence leaves the cause of the subsequent cycle open.
+      - The lack of a result at this starting profile supplies no physical bound on support.
+    status: contradicted
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+  - id: candidate_checked
+    kind: evidence_support
+    claim: matched_response
+    claim_revision: '1'
+    subject: resumed_pressure
+    context: same_faces
+    evidence: [candidate_columns]
+    method:
+      id: inspect_candidate_checked
+      revision: '1'
+      description: Keep the old requests fixed. Audit the original correction prefixes, the restored quadrature on the unchanged grid, the recorded secant paths, the three joint derivatives, the restart with a new 122-layer matrix, four new neighboring equilibria and the spectra across 84 intervals per grid.
+    reasons:
+      - The first 32 corrections at 32 and 62 layers reproduce the earlier stops exactly. The same physical criteria apply on all three grids. The comparison includes native certification and 65 disjoint integration intervals at all 15 new equilibria.
+      - On 122 layers the fixed P7 residual was reproduced exactly before the restart. Combining the coarse P8 temperature and the new matrix reduced the maximum first-step discrepancy from the final state to 0.064 K. Only this combination and the original attempt have physical evaluations after the first step.
+      - The maximum bin discrepancies for the separate P7 replay were 2.6063e-14, 1.8545e-14, 1.5180e-14 in units of the supplied error. The largest relative difference between directional spectral derivatives was 7.5855e-9.
+      - The successive measured spectral changes had weighted norms of 0.52146, 0.10365. The result checks local physical evaluations. It does not establish adequate resolution across the prior.
+    status: supported
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+  - id: corrected_modes
+    kind: evidence_support
+    claim: dense_candidate
+    claim_revision: '1'
+    subject: corrected_energy
+    context: candidate_modes
+    evidence: [energy_replay]
+    method:
+      id: inspect_corrected_modes
+      revision: '1'
+      description: Repeat the certified column and independent fluxes at the saved temperature. Check the full temperature matrix, compare all joint derivatives and solve the massless bottom constraint before reducing the heating rates.
+    reasons:
+      - The dense matrix reproduces 17 joint directions from the earlier experiment. The largest normalized action difference was 3.8390e-10. The largest fractions of the mixed response tolerance were 1.9979e-5, 6.7958e-7, 1.3617e-6.
+      - A negative instantaneous norm rate implies contraction for the specified linear time evolution. These local tests leave the existence and physical probabilities of other equilibria open.
+    status: supported
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.thermal, revision: '1', sha256: e975649ddd2c7fdc05f8241338d7624484b538f443f64dcc333b4cf8d2245abb}
+  - id: resolved_candidate
+    kind: evidence_support
+    claim: repeated_line_steps
+    claim_revision: '1'
+    subject: candidate_lines
+    context: refined_lines
+    evidence: [refined_spectra]
+    method:
+      id: inspect_resolved_candidate
+      revision: '1'
+      description: Reassemble all 681951 samples and the three derivative rows from each set of 84 chunks with the same cell source. Verify replay at resolving power 700. Compare two nested refinements on each axis and vary the detector at fixed resolved flux.
+    reasons:
+      - The maximum nominal bin discrepancies were 1.6147e-14 and 2.5173e-14 in units of the supplied uncertainty.
+      - Each atmosphere is fixed in these tests. They do not assess the full broadband opacity error or calibrate a physical line spread function.
+    status: supported
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+  - id: anchor_instability
+    kind: evidence_support
+    claim: stable_anchor_four
+    claim_revision: '1'
+    subject: prior_energy
+    context: p7_anchor_four
+    evidence: [growing_perturbation, anchor_energy]
+    method:
+      id: inspect_anchor_instability
+      revision: '1'
+      description: Build the energy equation in log temperatures and entropy coordinates. Eliminate the massless bottom, compare the mode in both coordinates, and perturb it above and below equilibrium at five amplitudes. Compute direct fluxes without automatic derivatives or equilibrium correction.
+    reasons:
+      - The growing mode has an e-folding time of 5.3842 hours in the linearized model. Even the smallest signed perturbations produce heating on the positive side and cooling on the negative side at the dominant node.
+      - The peak difference from the predicted mode was below 3.57e-5 at the two smallest amplitudes. This concerns initial rates, with no integration of a nonlinear trajectory.
+      - A converged result can be thermally unstable. Retain this state and its likelihood in the numerical record. The test does not decide physical branch weights or imply instability of the corrected P8 candidate.
+    status: contradicted
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.thermal, revision: '1', sha256: e975649ddd2c7fdc05f8241338d7624484b538f443f64dcc333b4cf8d2245abb}
+  - id: profile_multiplicity
+    kind: evidence_support
+    claim: distinct_thermal_states
+    claim_revision: '1'
+    subject: nearby_equilibria
+    context: anchor_four_displacements
+    evidence: [checked_neighbors]
+    method:
+      id: inspect_profile_multiplicity
+      revision: '1'
+      description: Check each initial log temperature, nonlinear path, convective set, native residual and full temperature response. Compare the final profiles at the same parameters. Evaluate the linear energy operator of each solution and retain all failed attempts.
+    reasons:
+      - The first setup stopped before evaluation because it compared four final bindings with the single startup binding. A separate launcher checks the original stop and startup binding. Every measured report must still have all four bindings.
+      - The prescribed shifts move only the initial temperatures. The two displacements sample nearby inputs strictly inside the prior. All three equilibria remain present at the tested offsets.
+      - The number of certified equilibria is a lower bound. This test cannot determine the occupation probability of each profile or predict the result of a nonlinear time integration.
+    status: supported
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.thermal, revision: '1', sha256: e975649ddd2c7fdc05f8241338d7624484b538f443f64dcc333b4cf8d2245abb}
+  - id: displacement_test
+    kind: evidence_support
+    claim: displaced_roots
+    claim_revision: '1'
+    subject: displaced_front
+    context: candidate_front
+    evidence: [displaced_trials]
+    method:
+      id: inspect_displacement_test
+      revision: '1'
+      description: Move the steepest decrease in log temperature by one node in each direction. Recompute the equilibrium with fresh derivatives and paired residual checks. Compare the mask, temperature, response and linear energy modes at each position.
+    reasons:
+      - At the prior control the two displacements lead to 2913.29 and 2216.79 K at node 9, in agreement with the independent neighborhood test. Their initial reference was 2700.50 K.
+      - The candidate positions comprise the three starts and the coordinate extrema of the original 105 evaluations. Other equilibria may exist. These starts provide neither a count of all solutions nor prior probabilities.
+    status: supported
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.thermal, revision: '1', sha256: e975649ddd2c7fdc05f8241338d7624484b538f443f64dcc333b4cf8d2245abb}
+  - id: rechecked_common
+    kind: evidence_support
+    claim: common_derivatives
+    claim_revision: '1'
+    subject: measured_grids
+    context: common_response
+    evidence: [grid_gradient]
+    method:
+      id: inspect_rechecked_common
+      revision: '1'
+      description: Verify the original interruption and unchanged requests and limits. Recheck the complete roots, local active sets, independent flux sums, directional differences and full scores. Compare temperature responses on the union of the pressure intervals and spectral responses on the same bins.
+    reasons:
+      - The spectral differences shrink in both comparisons. The change in the metallicity response decreases for B but increases for A. The reference grids and refinement ratios differ.
+      - The largest change in temperature response to log irradiation was 4798.84 K per unit. The local directional test and the grid comparison cannot certify convergence of all thermal features or responses across the prior.
+    status: supported
+    origin: reviewed
+    mathematical_model_pins:
+      - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+follow_ups:
+  - id: a_front
+    target_kind: assessment
+    target: corrected_a482
+    action: Test a separately initialized or continued root under the unchanged physical equations. Preserve both failures.
+    completion: Independent native certification and branch comparison, or a resolved endpoint with physical justification.
+  - id: validate_physics
+    target_kind: assessment
+    target: corrected_support
+    action: Test active convection and finite perturbations at the paired roots. Check opacity, grid dependence and deterministic prior support before interpreting a retrieval.
+    completion: Independent physical and numerical evidence for every claim across the declared domain.
+  - id: validate_inference
+    target_kind: assessment
+    target: corrected_support
+    action: Check numerical rejection separately from prior bounds. Run synthetic recovery and assess independent chains, effective sample sizes and divergences.
+    completion: Verified sampling on the stated target with failure counts and replayable inputs.
+  - id: mixed_slope
+    target_kind: assessment
+    target: mixed_widths
+    action: Predict the first minmod change on each grid and sample both sides with signed physical perturbations.
+    completion: Correctly identify the switching cells and test both smaller widths under the same flux tolerance.
+  - id: repair_line_gas
+    target_kind: assessment
+    target: cpu_gas
+    action: Reevaluate the same layer using the centered element potentials and check the original optimality conditions, composition and derivative.
+    completion: Both complete profiles satisfy the original tolerance and two independent differences check the failed layer.
+  - id: match_transfer
+    target_kind: assessment
+    target: default_source
+    action: Repeat both line-table trials with the exact cell source in the reference archive, checking its restoration and every coefficient file.
+    completion: Recover both native observations to below 1e-6 of each error and the response columns to below 1e-4 relative before interpreting the coarsening increments.
+  - id: pair_native_weights
+    target_kind: assessment
+    target: original_weights
+    action: Use the common weights of the verified coefficient files for the duration of the replacement and repeat the unchanged 32-layer request.
+    completion: The runtime check, original physical and spectral audits and derivative verification pass with the 64 weights. Confirm restoration of the 16 point rule.
+  - id: extend_pressure_32
+    target_kind: assessment
+    target: pressure_stop_32
+    action: Repeat the identical request with a longer correction loop. At convergence use the final secant matrix as a local preconditioner for measured derivatives and probes.
+    completion: Require the same equilibrium, directional derivative, independent energy and observation tests on 32 layers.
+  - id: extend_pressure_62
+    target_kind: assessment
+    target: pressure_stop_62
+    action: Repeat the identical request with a longer correction loop. At convergence use the final secant matrix as a local preconditioner for measured derivatives and probes.
+    completion: Require the same equilibrium, directional derivative, independent energy and observation tests on 62 layers.
+  - id: continue_prefix
+    target_kind: assessment
+    target: secant_limit
+    action: Reproduce the original state and the last residual in fresh evaluations. Continue from the complete sequence with a limit proportional to the number of log temperatures.
+    completion: Match the entire earlier path and pass all original equilibrium, derivative, independent energy and observation tests.
+  - id: transfer_candidate
+    target_kind: assessment
+    target: cycle_122
+    action: Repeat the same request using the certified 62-layer temperature profile interpolated in log pressure and a fresh physical matrix on 122 layers.
+    completion: Replay the original fixed P7 residual. Verify the new equilibrium, independent fluxes, total derivatives, all four neighboring states and the matched detector spectrum.
+  - id: test_anchor_neighborhood
+    target_kind: assessment
+    target: anchor_instability
+    action: Check both directions from this P7 mode and a prescribed inward displacement. Keep failures visible and measure the stability of each certified alternative.
+    completion: Compare temperatures, active masks and growth rates of independent physical solutions at the same inputs and after a prescribed inward change.
+    sources:
+      - mceg/studies/wasp18b/bank.json
+      - mceg/studies/wasp18b/growing_mode.json
+follow_up_resolutions:
+  - follow_up: test_anchor_neighborhood
+    evidence: [growing_perturbation, checked_neighbors]
+    note: Two temperature displacements and an independent central solve at each of the three prescribed points give two decaying equilibria and a growing equilibrium. The original stability claim remains contradicted.
+  - follow_up: mixed_slope
+    evidence: [original_energy, local_energy]
+    note: The predicted first cells changed only on the crossing probe. Both narrower pairs passed on each grid. The original wide comparison remains contradicted.
+  - follow_up: repair_line_gas
+    evidence: [corrected_line_gas]
+    note: Both profiles and the independent tests of the previously stalled gas derivative passed at the original tolerances.
+  - follow_up: match_transfer
+    evidence: [legacy_transfer, native_cells]
+    note: Both spectra and all columns recovered their native references using the documented source reconstruction. The original mismatch stays in the record.
+  - follow_up: a_front
+    evidence: [stalled, irradiation_turn, translated_root]
+    note: The additional initialization passed both independent checks at the original parameters. Its comparison to A C450 and B C482 answers the alternative initialization question. Both earlier failures retain their assessments and the historical identity remains open.
+  - follow_up: transfer_candidate
+    evidence: [fine_stop, candidate_columns]
+    note: The identical pressure request and initial P7 residual led to a converged solution in six correction evaluations after the transfer to 122 layers and the new matrix. All four probes and the independent equilibrium and derivative checks passed.
+  - follow_up: pair_native_weights
+    evidence: [weight_stop, weight_control, candidate_columns]
+    note: The matching quadrature was bound and restored on the original pressure grid. All five native certificates and the independent derivative and spectral audits passed after the additional corrections.
+  - follow_up: extend_pressure_32
+    evidence: [stopped_32, candidate_columns]
+    note: The same 32 first steps continued to a certified 32-layer equilibrium and passed all measured derivative and observation checks.
+  - follow_up: extend_pressure_62
+    evidence: [stopped_62, candidate_columns]
+    note: The 62-layer extended solve kept the same request and original steps, reached native convergence and passed all independent derivative and observation checks.
+  - follow_up: continue_prefix
+    evidence: [secant_stop, candidate_columns]
+    note: Remeasuring the first and last residuals gave exact matches. Rebuilding the whole update sequence preserved all 96 steps. The new center and all four displacements passed the independent energy, native, derivative and observation tests.
+decisions:
+  - id: separate_equilibrium_from_stability
+    revision: '1'
+    question: How should an unstable P7 prior solution affect the numerical tests and a physical interpretation?
+    subject: prior_energy
+    context: p7_anchor_four
+    scope: The converged P7 state at anchor 4 in the discrete prior and conclusions about stability at those parameters.
+    options:
+      - id: retain_and_label
+        description: Include the physical measurement in the numerical record and identify its thermal instability. Withhold a physical interpretation that assumes unique stable support.
+      - id: veto_input
+        description: Discard the entire parameter point when the interpolated solve reaches the growing state.
+        rejection_reason: Two other measured equilibria at those parameters have only decaying modes.
+      - id: choose_first_decay
+        description: Use whichever of the two decaying states the solver reaches first.
+        rejection_reason: The ordering of initial temperatures has no measured relationship to the probability of occupation.
+    selected: retain_and_label
+    basis:
+      - {kind: assessment, id: anchor_instability, sha256: 6b0e7a61d7ced5a5f503563b813fd62bbc20d3ad877d72a68fb329c312d25f7d}
+      - {kind: assessment, id: profile_multiplicity, sha256: f12aa48f419ea85da8b396f5770e2ad35af52c6330a0918fd17e4b0d0346c853}
+    reasons:
+      - Both signs of the initial temperature displacement reproduce growth near the measured equilibrium. The numerical flux and response checks remain valid.
+      - The growth persists at the two prescribed interior offsets. The two different decaying solutions at all three inputs preclude a unique solution based on the convective pattern alone.
+    limitations:
+      - The equilibrium and heating checks apply to one pressure grid and one opacity model. They give no physical mixture probabilities or finite time evolution.
+    reconsider_when:
+      - Independent forcing histories, thermal evolution or a changed atmosphere supply a physical branch rule.
+  - id: retain_growing_anchor
+    revision: '1'
+    question: Does convergence at a discrete P7 input establish a stable equilibrium suitable for a single branch interpretation?
+    subject: nearby_equilibria
+    context: anchor_four_displacements
+    scope: P7 anchor 4 and the two prescribed nearby inputs.
+    options:
+      - id: measure_neighbors
+        description: Preserve the unstable equilibrium and test both directions of its growing mode with the same bounded corrections.
+      - id: discard
+        description: Return zero probability at any input with a growing mode after the first Newton solve.
+        rejection_reason: Growth at one equilibrium does not exclude another stable solution at the same parameters.
+      - id: ignore
+        description: Assume physical stability whenever the flux balance and entropy conditions pass.
+        rejection_reason: The direct perturbations and both forms of the local energy equation reproduce positive growth at this equilibrium.
+    selected: measure_neighbors
+    basis:
+      - {kind: assessment, id: anchor_instability, sha256: 6b0e7a61d7ced5a5f503563b813fd62bbc20d3ad877d72a68fb329c312d25f7d}
+    reasons:
+      - Responses near equilibria with different stability may define different likelihoods. The numerical record must preserve this distinction.
+    limitations:
+      - Initializing the solver in two additional states cannot establish transition rates or prior probabilities.
+    reconsider_when:
+      - The energy operator, opacity data, pressure grid or equilibrium constraints change.
+  - id: continue_same_request
+    revision: '1'
+    question: Should the last trial after 96 corrections be accepted as the atmosphere for the likelihood?
+    subject: longer_pressure
+    context: same_faces
+    scope: The remaining two measured pressure grids at the same fixed P7 candidate.
+    options:
+      - id: resume
+        description: Reconstruct the complete measured sequence. Check both endpoints again. Scale the limit to three times the number of temperature unknowns on each remaining pressure grid.
+      - id: accept
+        description: Accept the last state based on the small proposed temperature change.
+        rejection_reason: The last flux error still exceeds the equilibrium tolerance.
+      - id: discard
+        description: Classify the candidate as out of support.
+        rejection_reason: A limit on secant iterations has no probabilistic interpretation.
+    selected: resume
+    basis:
+      - {kind: assessment, id: pressure_stop_62, sha256: a6e57fa5ca8b2ea8cb20b57f9cacc6e63abaf00147388d7c57d37cb90b8b7157}
+      - {kind: assessment, id: secant_limit, sha256: 063f6525fae058d493ac510476930766a7f6a67cbf009625940265c18be54589}
+    reasons:
+      - The 62-layer correction fell from 3.69 K at the earlier stop to 1.64e-5 K at the second limit. The corresponding free flux residual fell to 36.1 cgs.
+      - Each measured update adds information in one temperature direction. The number of unknown temperatures grows from 33 to 63 to 123. The new limits give 189 and 369 attempts on the latter two grids.
+      - The column with 122 layers has no measured prefix. Use the same scaled limit from the first evaluation. Preserve all original tolerances and budgets for the derivative checks.
+    limitations:
+      - The scaled limits are operational choices. There is no bound on the number of nonlinear corrections needed for an arbitrary grid.
+      - The first and last fluxes and the complete sequence of previous step proposals must match exactly. All displaced states require fresh physical calculations.
+    reconsider_when:
+      - An earlier flux or proposal changes, a certified state cannot be found, or a physical or spectral derivative check fails.
+  - id: choose_local_reference
+    revision: '1'
+    question: How should a local corrected P8 trial choose starting temperatures for new physical requests?
+    subject: corrected_energy
+    context: candidate_modes
+    scope: A numerical path and local synthetic fits anchored to the measured 122-layer candidate with a radiative temperature profile.
+    options:
+      - id: common_center
+        description: Predict each initial state from the same verified P8 solution and physical derivative. Solve the full equations and verify each actually requested response.
+      - id: p7_only
+        description: Use only the old P7 predictor and numerical matrix at every position.
+        rejection_reason: The starting point stalled on 122 layers, and the thermal rate differs even where spectra are close.
+      - id: previous
+        description: Start each new evaluation from the solution at the previous proposal.
+        rejection_reason: This can select different equilibria after a reversal or a change of evaluation order.
+    selected: common_center
+    basis:
+      - {kind: assessment, id: cycle_122, sha256: 704f336550e4bb88f8c356cf37eb65441604270429ed74d3f50e0f7579f8acfe}
+      - {kind: assessment, id: candidate_checked, sha256: eefdbbc1dbd2961f32ff503e4e23e853f31143a7ed7b86b53aee6a3be541aea4}
+      - {kind: assessment, id: reference_modes, sha256: b9a099d562cccaede9e2689e74ed86281b56a8d369bc15699b65abb6e3a14459}
+      - {kind: assessment, id: corrected_modes, sha256: d82f245031f848589b1127b0332f03da6f049099d609ef1778dce11aaa3ce718}
+    reasons:
+      - The corrected center passes the independent equilibrium, dense and iterative response checks. All linear heating modes decay under the specified adjustment.
+      - The last pressure refinement meets both spectral budgets at this candidate. The profile transfer and fresh matrix eliminated the observed numerical cycle.
+    limitations:
+      - The initialization identifies a local numerical experiment. It cannot determine whether other stable equilibria have physical weight or which one the planet occupies.
+      - The predicted temperatures only initialize the nonlinear solve. The earlier entries cannot certify a new parameter, derivative or observation.
+    reconsider_when:
+      - Repeated inputs disagree or any native, response, active constraint, independent flux or spectral check fails.
+  - id: transfer_temperature
+    revision: '1'
+    question: How should the 122-layer calculation continue after the linearized active set cycle?
+    scope: Fixed candidate under the same corrected broadband and cell radiation.
+    subject: resumed_pressure
+    context: same_faces
+    options:
+      - id: fresh
+        description: Interpolate temperature linearly in log pressure from the certified 62-layer equilibrium. Evaluate the first correction matrix on the fine grid.
+      - id: wait
+        description: Permit more secant corrections using the same matrix sequence.
+        rejection_reason: The algorithm stopped inside a linearized step. No next correction was available.
+      - id: discard
+        description: Exclude this atmospheric composition from the prior.
+        rejection_reason: Failure of a linearization supplies no constraint on physical equilibrium.
+    selected: fresh
+    basis:
+      - {kind: assessment, id: cycle_122, sha256: 704f336550e4bb88f8c356cf37eb65441604270429ed74d3f50e0f7579f8acfe}
+      - {kind: assessment, id: secant_limit, sha256: 063f6525fae058d493ac510476930766a7f6a67cbf009625940265c18be54589}
+    reasons:
+      - The failed sequence activated and deactivated interface 120 before any convergence. A new seed and a new matrix test a different numerical route to the same equations.
+      - The two pressure grids have common endpoints and identical physical inputs. The coarse column has a certified root and native state.
+    limitations:
+      - Changing both initial data and update matrix does not isolate which change matters. A successful result could follow a different equilibrium than an independent path.
+      - This procedure requires a fixed reference for each sampler experiment. It cannot choose one branch over another during sampling.
+    reconsider_when:
+      - The fixed temperature residual changes, a derivative test fails or independent solutions disagree at the same measured inputs.
+  - id: bind_mixture
+    revision: '1'
+    question: Which quadrature should the matched calculation use when it reuses the 32-layer pressure column?
+    scope: Original 32-layer pressure grid with the corrected P8 line tables and the original P7 replay.
+    subject: radiation_comparison
+    context: same_faces
+    options:
+      - id: table_rule
+        description: Bind the 64 weights that accompany the eight corrected tables for the physical calculation and restore the original 16 weights for the replay.
+      - id: old_rule
+        description: Keep the 16 weights whenever the pressure grid has 32 layers.
+        rejection_reason: The corrected tables contain 64 coefficients per mixture. The single-row mixing test with the cached weights failed the shape check.
+      - id: persistent_rule
+        description: Keep the 64 weights active after the corrected calculation.
+        rejection_reason: The independent P7 calculation still requires its own quadrature.
+    selected: table_rule
+    basis:
+      - {kind: assessment, id: original_weights, sha256: d9c6c8f56e8919e0e220dae56c6c127de909300b01de0dffc9ea73ee66b6f407}
+      - {kind: assessment, id: checked_weights, sha256: bbfb133f3bafe8c0b6aa8d9b0650451f5bec558f129e7f994cb7272d47b93132}
+      - {kind: assessment, id: candidate_checked, sha256: eefdbbc1dbd2961f32ff503e4e23e853f31143a7ed7b86b53aee6a3be541aea4}
+    reasons:
+      - The measured mixing check preserves the reference weighted mean. The matching 32-layer center and four displaced states all passed the native and independent checks.
+      - The temperature and derivative calculations use the same coefficients. The original P7 detector replay agrees after restoration.
+    limitations:
+      - The weights apply only to the measured tables. A matching dimension alone cannot verify the distribution of opacity.
+    reconsider_when:
+      - A table, quadrature, mixture operator or reference observation changes, or the replay checks fail.
+  - id: continue_secant
+    revision: '1'
+    question: Should reaching the matched correction budget classify the P7 candidate as inadmissible for the corrected radiation?
+    subject: longer_pressure
+    context: same_faces
+    scope: Fixed candidate input on 32, 62 and 122 layers. Keep every atmosphere and detector guard.
+    options:
+      - id: continue
+        description: Permit up to 96 corrections from the same profile. Reuse the center secant matrix within one request to propose local changes. Verify every derivative by fresh joint actions.
+      - id: exclude
+        description: Reject the candidate parameters based on the first 32 corrections.
+        rejection_reason: The last steps and flux residuals are much smaller than the peak values. Iteration count is not a physical condition.
+      - id: accept
+        description: Use the last iterate when its temperature is close to the previous one.
+        rejection_reason: The independent energy and native equilibrium conditions would remain unverified. A step alone cannot supply a physical likelihood.
+    selected: continue
+    basis:
+      - {kind: assessment, id: pressure_stop_32, sha256: 38a40e9268bae7db13ff1f35b70dbafb5f2ae4d30bb26a10a63f1ceef989f955}
+      - {kind: assessment, id: pressure_stop_62, sha256: a6e57fa5ca8b2ea8cb20b57f9cacc6e63abaf00147388d7c57d37cb90b8b7157}
+      - {kind: assessment, id: checked_weights, sha256: bbfb133f3bafe8c0b6aa8d9b0650451f5bec558f129e7f994cb7272d47b93132}
+    reasons:
+      - All 32 corrections at both resolutions reappear exactly when the new implementation receives the recorded residuals. The parameter vectors and input hashes match.
+      - A finite limit of three times the original count tests whether additional progress suffices. Use this limit directly at the next refinement. Bound the Krylov work by the temperature dimension plus three parameter directions.
+      - Keep the reference matrix local to a single parameter vector and its finite difference probes. No NUTS proposal provides the initial state of another.
+    limitations:
+      - Finer grids can change the equilibrium. A small local residual does not settle the physical selection or the convergence of each observable.
+      - Each preconditioner is an approximation. No reported sensitivity can use it in place of an evaluated physical derivative.
+    reconsider_when:
+      - A correction cycles, runs out of budget, leaves the domain or fails any independent control.
+  - id: line_retry
+    revision: '1'
+    question: How should the verified line table experiment handle the CPU chemistry stop?
+    scope: Gas in the two fixed high resolution spectra.
+    subject: resolved_lines
+    context: line_sampling
+    options:
+      - id: centered
+        description: Keep the nominal solve and retry unconverged finite rows using a different potential reference.
+      - id: cold
+        description: Use only the first CPU solve.
+        rejection_reason: A layer on the A profile remained above the tolerance.
+    selected: centered
+    basis:
+      - {kind: assessment, id: cpu_gas, sha256: 8282f42dad69757a09bb15c6286145f05e9c8d356fe14cbcbb15c8391488f5c8}
+      - {kind: assessment, id: cpu_centering, sha256: 20a525fed19b98b2d1fd0bf5743550d68dc8baddf540252dbfda12955b98e681}
+    reasons: [The same thermochemical state and derivative passed independent checks after centering.]
+    limitations: [A separate comparison to the original spectrum and total Jacobian remains necessary.]
+    reconsider_when: [A reference state or gradient changes or the measured spectrum fails its native replay.]
+  - id: sensitivity_scope
+    revision: '1'
+    question: Which perturbations can test a derivative inside one slope regime?
+    scope: Thermal perturbations at the two December anchor states.
+    subject: projected_energy
+    context: entropy_dynamics
+    options:
+      - id: bracket
+        description: Keep the crossing test and require agreement for two smaller displacements on both sides within the local regime.
+      - id: original
+        description: Interpret both original mixed differences as local derivatives.
+        rejection_reason: The wide steps span multiple slope choices and three centered comparisons fail.
+    selected: bracket
+    basis:
+      - {kind: assessment, id: mixed_widths, sha256: 3d780aa40267b9d301b21d1a4e376dadf972ab43a1a4e4ef78edf51c8df86b39}
+      - {kind: assessment, id: local_stability, sha256: 58daa1e35f55d35d44a41d63baa53c240cd1863d5454ffbbde9c0611cfabb7ce}
+    reasons: [The predicted switch and the signed flux error coincide. The original tolerance suffices within each tested neighborhood.]
+    limitations: [No derivative at a switch is certified. Perturbations are local to two anchor profiles.]
+    reconsider_when: [A solver or interpolation change moves a switching surface or a local test fails.]
+  - id: compare_fronts
+    revision: '1'
+    question: Which continuation test at the original irradiation addresses the apparent turn?
+    subject: front_continuation
+    context: varied_irradiation
+    scope: Interpret the local scan and distinguish alternative C482 profiles at the original input.
+    options:
+      - id: translated
+        description: Test the adjacent drop location independently at the original irradiation. Compare any accepted profile with both A C450 and B C482.
+      - id: adjust
+        description: Substitute the partner pair or peak irradiation for the original target.
+        rejection_reason: Every measured continuation state uses a different irradiation.
+      - id: eliminate
+        description: Declare that only B exists on C482.
+        rejection_reason: A local maximum at one prescribed temperature index cannot establish global exclusion.
+    selected: translated
+    basis:
+      - {kind: assessment, id: local_turn, sha256: 7ba4b9af7648307fb3b9e13fd1956b8c8274ce03887d697ffafbd84c2476eacc}
+      - {kind: assessment, id: corrected_a482, sha256: e284bc78aa803122dcd28ddc40a49cfeb22d153f9b47ef80b00603ff4edf8c9d}
+      - {kind: assessment, id: front_stagnation, sha256: 4af924255b7415eee9191b2a7fbfe01ba13c21c8f711b63442ff1a20c8e1ab83}
+    reasons:
+      - The two measured widths show an irradiation maximum below the requested value. Two independent physical roots exist at one nearby irradiation.
+      - The two original stalled corrections constrain one initialization. The adjacent face offers a directly testable alternative at the same physical input.
+    limitations:
+      - A nearby solution can still carry a different front location, derivative and stability. It must retain a distinct identity.
+    reconsider_when:
+      - An independent path recovers the original root or further pressure refinement moves the temperature transition.
+  - id: use_same_source
+    revision: '1'
+    question: Which source reconstruction isolates the effects of the line opacity grid?
+    subject: source_transfer
+    context: line_sampling
+    scope: Resolved postprocessing at the original corrected temperature distributions and fixed total temperature responses.
+    options:
+      - id: cell
+        description: Bind the archived cell source during every transfer, restore the previous routine and require recovery of both reference spectra before interpreting offsets.
+      - id: retain
+        description: Use the default thermal source and compare the table changes there.
+        rejection_reason: That alternative changes a second part of the measurement operator. It cannot attribute the difference to line table spacing alone.
+    selected: cell
+    basis:
+      - {kind: assessment, id: default_source, sha256: 9da6e9bd4c58747829e1cc2f16f79ae6a6b1fc8d7b1b1f07918440c16850946a}
+      - {kind: assessment, id: cpu_centering, sha256: 20a525fed19b98b2d1fd0bf5743550d68dc8baddf540252dbfda12955b98e681}
+    reasons:
+      - The nominal line table on A failed the replay of the corrected observation. The source binding differs between the default and archived calculations.
+      - The centered gas control remains applicable to the same temperature inputs.
+    limitations:
+      - These transfers use fixed thermal profiles. They probe the observation operator and leave errors in the broadband energy balance open.
+    reconsider_when:
+      - Either nominal spectrum or its three derivative columns fail to reproduce with the archived cell source.
+  - id: retain_displaced
+    revision: '1'
+    question: Does the solution with the temperature drop at node 170 complete either original A C482 trial?
+    subject: corrected_replay
+    context: december
+    scope: Two unsuccessful A C482 attempts and one accepted alternative at the same forcing.
+    options:
+      - id: separate
+        description: Retain the failures and measure the derivative and thermal stability of the new solution under a separate label.
+      - id: identify
+        description: Append the displaced root to the historical A sequence.
+        rejection_reason: The front moved between pressure cells. The new calculation does not establish continuous branch identity.
+      - id: discard
+        description: Exclude the displaced solution from further comparisons.
+        rejection_reason: The new solution satisfies the energy and convective checks at the requested forcing.
+    selected: separate
+    basis:
+      - {kind: assessment, id: corrected_a482, sha256: e284bc78aa803122dcd28ddc40a49cfeb22d153f9b47ef80b00603ff4edf8c9d}
+      - {kind: assessment, id: local_turn, sha256: 7ba4b9af7648307fb3b9e13fd1956b8c8274ce03887d697ffafbd84c2476eacc}
+      - {kind: assessment, id: shifted_root, sha256: 3a57c82e394e315f65b22d8efff3411ed13a6b724c5cd26c71cebe5b7a846948}
+    reasons:
+      - Both earlier residuals exceed the admissible value. The local turn near node 169 and the successful shift to node 170 explain why the initialization matters.
+      - The new state and B differ at identical parameters. Each needs a separate physical response.
+    limitations:
+      - Three numerical trials cannot determine how many solutions exist or their relative probabilities.
+    reconsider_when:
+      - Controlled continuation relates the displaced state to the historical profiles or an independent physical test rejects it.
+  - id: diagnostic_target
+    revision: '1'
+    question: Which target can exercise the sampler while physical support remains unresolved?
+    scope: The first corrected-model integration controls on the December roots.
+    subject: corrected_replay
+    context: december
+    options:
+      - id: conditional
+        description: Test separate branch injections with the original box, errors and a fixed key.
+      - id: mixture
+        description: Combine branches in the observed likelihood.
+        rejection_reason: The branch weights and their domains have no physical calibration.
+      - id: failure_filter
+        description: Assign zero density wherever correction fails.
+        rejection_reason: A failed numerical solve gives no evidence of physical exclusion.
+    selected: conditional
+    basis:
+      - {kind: assessment, id: corrected_local, sha256: 15941e4ce3b51bbfee46a88aa2f72efabc4a621ff411474e2f388bbe8b84974b}
+      - {kind: assessment, id: corrected_support, sha256: 202d3e77dab5aab61a07a8876b2eb2615a08c37fc2a2bb9d26c6e8225af2a53a}
+    reasons: [Both anchor responses can be checked independently. Deterministic replay permits an exact physical request at each new leaf.]
+    limitations: [An integration test cannot determine posterior probabilities or establish prior coverage.]
+    reconsider_when: [Independent prior coverage and physical recovery are available or a local derivative fails.]
+    reviews:
+      - scope: Exploratory computation only
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        method: Compared the certified domains and unresolved support with the original branch policy.

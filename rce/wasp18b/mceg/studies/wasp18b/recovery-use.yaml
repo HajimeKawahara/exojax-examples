@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.recovery
+purpose: Reproduce the local P7 injection fits at the specified noise seed.
+mode: scientific
+target:
+  contract: inference.yaml
+  subject: p7_fits
+  context: nominal
+  entry_point: tools/rce/recovery.py:fits
+requirements:
+  - assessment: fit_agreement
+    role: implementation
+    sha256: aa16bbf383322ecb19278fbe7d633c3bda231e27b031b1706002d09c10428ffb

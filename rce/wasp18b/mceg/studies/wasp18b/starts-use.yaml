@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.starts
+purpose: Run a short three-start numerical test on the candidate P7 product with its stated conditional errors.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: current_column
+  context: current_p7
+  entry_point: results/check_rce_p7_current_2026_12_15.py:solve
+requirements:
+  - assessment: conditional_start
+    role: implementation
+    sha256: bbd1accfa0bec668c2e5a0eb1dbf2edf50c719eaf154df57f306e3c2f9b0b424

@@ -1,0 +1,16 @@
+schema_version: '0.1'
+id: wasp18b.transition
+purpose: Repeat one measured synthetic transition per prescribed corrected atmosphere.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: physical
+  context: exact_requests
+  entry_point: tools/rce/physical_nuts.py:trajectory
+requirements:
+  - assessment: physical_request
+    role: implementation
+    sha256: 4598b0365e849e396ef432d0739adfb55d08c568746bdc6a1981b07f2738534f
+  - assessment: transition_replay
+    role: implementation
+    sha256: 2da2b749d398c62c74427ea1c5dd4ff075f5f561998b566058fef59ca5bc742e

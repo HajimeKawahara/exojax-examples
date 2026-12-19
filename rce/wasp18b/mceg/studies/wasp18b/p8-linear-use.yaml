@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.p8_linear
+purpose: Check the proposal against direct integration at the measured P8 tangent.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: tangent_sampler
+  context: transfer_metric
+  entry_point: tools/rce/nuts.py:run_chain
+requirements:
+  - assessment: tangent_metric
+    role: implementation
+    sha256: 3778710620524be4a5feb07373b78c66fb0ea9d39c052c139af46de241ad9b9f

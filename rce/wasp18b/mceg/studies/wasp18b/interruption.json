@@ -1,0 +1,45 @@
+{
+  "archive": {
+    "results/analyze_rce_p8_interrupt_2026_12_15.py": "dca129124c42cd30083ce89cbeb756e14152065812603bb1901793d613730b53",
+    "results/measure_rce_p8_transition_2026_12_15.py": "ba992bcbdae12f75e7d8be1513e960e2d2a7e8163b661900bf60063fcb285043",
+    "results/rce_p8_transition_2026_12_15_1_b_request.json": "925b76f3c690ce56f993be835cd3639b1ff747dc613ad09b564731e19b842549",
+    "results/rce_p8_transition_2026_12_15_1_b_root.json": "ce2cbe83a70b2f45db73f609984ff828be928a2e5c2607c3932d8d0a61ca1332",
+    "results/rce_p8_transition_2026_12_15_1_b_root_jvp0.npz": "aa7e4bbb26107bb103c6817365704d41328894d7da8f11f03e94421e55f2d5a8",
+    "results/rce_p8_transition_2026_12_15_1_b_root_jvp1.npz": "b8358873da5f3f07d78623fc5b3abb69106aa7fcac400740a1c86a5c9f71c146",
+    "results/rce_p8_transition_2026_12_15_1_b_root_jvp2.npz": "21deb45886c3de815558f091f720e4a5c4b771b555bfe51d7bdcf32a07d53f17",
+    "results/rce_p8_transition_2026_12_15_1_b_root_jvp3.npz": "10ebad30d2b1ab5f0f6ed9e7978ba268b1bba7913446531211d2673ecce40879",
+    "results/rce_p8_transition_2026_12_15_1_b_root_matrix.npz": "31cad1bca2e0a48879032e0237b1dc7012ee299efef45f61e1c43f2b1703b635",
+    "results/rce_p8_transition_2026_12_15_1_b_root_response.npz": "505aecf159b3dd72237e0e98b4f0308b066e7849dd136eab87aa1df8c9e9b6c2",
+    "results/rce_p8_transition_2026_12_15_1_b_root_task.json": "9699537290ed3da769ba3e44ed80ae7121c4cbe5dc15ad5a56e6815f5ea1f426",
+    "results/rce_p8_transition_2026_12_15_1_b_root_task.json.memory.jsonl": "f267a271e9698f0750fbc7a9cb4b605b309612665813eacc95c8054b779bfb7b",
+    "results/rce_p8_transition_2026_12_15_1_b_root_task.json.status.json": "d06e014d52b8fb4d91a14321aa079ba0b4a9a8fd3cf3e71289c711c5800c8654",
+    "results/rce_p8_transition_2026_12_15_1_controls.json": "7c051d826e381952145b47799aa907523ea860bc66a9f7160dcc2ce11ad001b5",
+    "results/rce_p8_transition_2026_12_15_1_plan.json": "730c60eec7e184503e5fc755c1c7c321f6cb982263d1f5a14c4eeeec0ca4a286",
+    "results/resume_rce_p8_dense_2026_12_15.py": "745600c8bc177c36fce142f0cbaf5af89ea6bdb73efd3b90233181f097b13773"
+  },
+  "branch": "b",
+  "completed_native_states": 5,
+  "completion_receipt": false,
+  "discarded_blocks": 8,
+  "elapsed_seconds": 9501.807514954358,
+  "error": "ValueError: Memory PSI reached 10 percent",
+  "hmc_ready": false,
+  "memory": {
+    "parent": {
+      "new_oom_kills": 0,
+      "peak_anonymous_bytes": 13210976256,
+      "peak_some_avg10": 13.77
+    },
+    "service": {
+      "new_oom_kills": 0,
+      "peak_anonymous_bytes": 13177401344,
+      "peak_some_avg10": 0.36
+    }
+  },
+  "physical_exclusion": false,
+  "sample_count": 9488,
+  "schema": "exojax.p8-interruption/1",
+  "scope": "Incomplete independent sum. All blocks require fresh measurement.",
+  "stage": "independent_native_2048",
+  "time": "2026-12-15T04:06:51.302535+00:00"
+}

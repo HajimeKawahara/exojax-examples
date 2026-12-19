@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.step_pair
+purpose: Compare the three recorded P7 transitions at the two fixed steps using both full paths and common signed integration times.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: paired_steps
+  context: energy_pairs
+  entry_point: results/compare_rce_p7_steps_2026_12_16.py:compare
+requirements:
+  - assessment: compared_steps
+    role: implementation
+    sha256: 90850f7cec51aa0c0f68660477ba1c3391202d53a70cf16a79bd18c5aa2fe108

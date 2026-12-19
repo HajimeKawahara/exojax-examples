@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.turning_path
+purpose: Check the integration and stopping rule on one measured 122-layer candidate trajectory.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: turning_path
+  context: corrected_turn
+  entry_point: tools/rce/physical_nuts.py:trajectory
+requirements:
+  - assessment: resolved_turn
+    role: implementation
+    sha256: d189b5046f1fb46dfb50d43ae767d6b56dd35ac4f5eb9428960524a1da3f10f2

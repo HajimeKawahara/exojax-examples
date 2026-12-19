@@ -1,0 +1,298 @@
+{
+  "archive": {
+    "mceg/studies/wasp18b/corrected.json": "6b72c61cccfc195c9088ba3a3e7e91292ad45d5884c87851b66411101e0513da",
+    "results/compare_rce_p8_opacity_2026_12_15.py": "ff8c93272a06af757344e79bdfda096d53768cb16e024daaa1f8a37c2a7f3f64",
+    "results/rce_p8_corrected_checks_2026-12-06_b_gradient.json": "565f172af78bc2ea2681a01af8c105d7b115567ab30cf601d3e0d8400578be53",
+    "results/rce_p8_corrected_checks_2026-12-06_b_gradient_audit.json": "eb415333b41c54e17bf3d72ddcdb4718f1603cb9046329f025bff2c838a2f3c7",
+    "results/rce_p8_corrected_checks_2026-12-06_b_gradient_implicit.npz": "8ef9abbc47cc822ee0882545e9586eded605aaa86ec85647aff8e7d4bfcaa9fc",
+    "results/rce_p8_corrected_checks_2026-12-06_b_spectrum.json": "204b1d64c519efc2f3996b4a225b0a70c002f82cb13487bc7ab97772f04202fa",
+    "results/rce_p8_corrected_checks_2026-12-06_b_spectrum.npz": "e49d44a0ff3ab7918b0b2c20064a9e3bd98d7f76d7c62e58d04aa3c5b691fd23",
+    "results/rce_p8_corrected_checks_2026-12-06_b_spectrum_audit.json": "daaef2524345049263223a736ce3047749babf1abd56200907c60218c3495dcb",
+    "results/rce_p8_global_opacity_2026-12-04.json": "9be67333b78edda5afedfab691d8c0a9c956bf142d8ee91640af481202d0584b",
+    "results/rce_p8_global_opacity_2026-12-04_audit.json": "687f4c88e9953460a8a9beacc63ad833126feb872dad7fe6f97a605fc9623178",
+    "results/rce_p8_global_opacity_2026-12-04_installed.npz": "25746ee2e836c31d9847141a0a117c010d022029206906a2493e07bba8aab695",
+    "results/rce_p8_global_opacity_2026-12-04_ng16.npz": "60593be166aaec3a458140f2343ec3f2d7dcc03fa2543ec239c45dfdf74ab601",
+    "results/rce_p8_global_opacity_2026-12-04_ng32.npz": "bc6e09bf8bf52529d4bc9369c91974c062964e52d434ff636ce38235ab10d0c2",
+    "results/rce_p8_global_opacity_2026-12-04_pressure_stride2.npz": "8132e32cd2f2310d50a897232f1912512b2d95f894a9ff4a429b148248f62501",
+    "results/rce_p8_global_opacity_2026-12-04_pressure_stride4.npz": "a9f7acb9f482f3a0601cd41e8a090f0c19ae469a6cace139fdacf79755b2d88e",
+    "results/rce_p8_global_opacity_2026-12-04_temperature_stride2.npz": "bc924b72ccbcee6c22b79e494a203f7d4436fd4d9b22d0c82406b1efefe25eb5",
+    "results/rce_p8_global_opacity_2026-12-04_temperature_stride4.npz": "c17247b30896fd9b371f96893f0985a7c8458856201a4f6ce7892334904fcf9c",
+    "results/rce_p8_real_gradients_2026-12-04.json": "6e1e0cfd3dcc17f8c89277bba3865fca38389937b74916415975656b70251e36",
+    "results/rce_p8_real_gradients_2026-12-04_audit.json": "d894e87db6f1f86c3b1cc0f65862d5d21cfa322ac3558031946ea32749fb97ae",
+    "results/rce_p8_real_gradients_2026-12-04_implicit.npz": "633d744597b0678746d51997c1dc418280e05953ee622cb30f12a215deedd9fc",
+    "results/rce_p8_real_gradients_2026-12-04_matrix.npz": "d77efa543e1f5fb43de39778474a5098709c495283f5a932ff4c9014d4398422",
+    "results/rce_p8_spectral_gradients_2026-12-04.json": "9c28b38a42b2f906fd58728fe8404a9d75a0028fc6f3c6fb39f9dcc6b363e683",
+    "results/rce_p8_spectral_gradients_2026-12-04.npz": "77925ce89688dc608b63b6ce99522634f0752eab1522f62889a32b4d7a0a9912",
+    "results/rce_p8_spectral_gradients_2026-12-04_audit.json": "f521e9de6fcda9957b15950d16839e1f2a9805cfa6c091bb5cb46708413b9d5a",
+    "results/rce_p8_uv_model_2026-12-05_v2.json": "a214df2d38f9400304e759b9691d90fe11350688d965b8ead5bc0ea21ae57016",
+    "results/rce_p8_uv_model_2026-12-05_v2_audit.json": "e409b26d28090458c06b9dc1278cb4834dab0644a94d75bc3057693706a0dcc7",
+    "results/rce_p8_uv_model_2026-12-05_v2_measurements.npz": "eaee078a37b4968def601d70abb68072643bf7603f9f50bf71e4b0a9f91b8f1d",
+    "results/rce_p8_uv_model_2026-12-05_v2_samples1025.json": "15fca46495c5729b563988e18d1b14bb25c1cfcb6eca55c241b750c95f8b3167",
+    "tools/rce/branch.py": "bf03b0d22dd051dd88a787ddf553070eda775a1e13cfd2e1c762cc967a9b1023"
+  },
+  "branch": "B",
+  "corrected_sha256": "1e43410603f8038b768c4fbb3faa8bf3d2024fd0e3fad638598840d7cb70dc56",
+  "first_node_below_largest_jump": 176,
+  "global_accuracy_verified": false,
+  "layers": 482,
+  "measured": {
+    "candidate_log_likelihood_change": 1.4840997328874488,
+    "changed_interfaces": [
+      180,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217
+    ],
+    "corrected_score": [
+      62.62954689196505,
+      -697.6909700193742,
+      9687.751540454337
+    ],
+    "front_shift_K": -36.469404569008475,
+    "max_temperature_change_K": 46.97184886378591,
+    "maximum_depth_change_sigma": 0.0020246560716824145,
+    "maximum_node": 171,
+    "parent_score": [
+      69.33421376765843,
+      -700.6135621507237,
+      9675.773176325665
+    ],
+    "predictor_error_front_K": -33.51710278874225,
+    "relative_weighted_response_change": [
+      0.02117137952305183,
+      0.002165926072686854,
+      0.0013204406443888897
+    ],
+    "weighted_depth_norm": 0.012337266089409117
+  },
+  "parent_resolution_screen": {
+    "g_quadrature": {
+      "coarse": {
+        "changed_interfaces": 11,
+        "fixed_mask_tangent_K": 112.27594099218273,
+        "maximum_flux_cgs": 265658.3436329961,
+        "maximum_node": 176,
+        "predicted_front_shift_K": 115.16676975955215,
+        "predicted_max_K": 115.16676975955215
+      },
+      "fine": {
+        "changed_interfaces": 2,
+        "fixed_mask_tangent_K": 2.465943569714073,
+        "maximum_flux_cgs": 28227.740809991956,
+        "maximum_node": 176,
+        "predicted_front_shift_K": 2.4688253578378863,
+        "predicted_max_K": 2.4688253578378863
+      },
+      "leading_groups": [
+        {
+          "band_start": 5008,
+          "band_stop": 5024,
+          "chunk_index": 313,
+          "signed_K": 2.7694202213915498
+        },
+        {
+          "band_start": 3728,
+          "band_stop": 3744,
+          "chunk_index": 233,
+          "signed_K": 2.5491175121258607
+        },
+        {
+          "band_start": 4848,
+          "band_stop": 4864,
+          "chunk_index": 303,
+          "signed_K": -2.2945453602002823
+        },
+        {
+          "band_start": 2384,
+          "band_stop": 2400,
+          "chunk_index": 149,
+          "signed_K": 1.9296223877700562
+        },
+        {
+          "band_start": 3760,
+          "band_stop": 3776,
+          "chunk_index": 235,
+          "signed_K": 1.8581162008018357
+        },
+        {
+          "band_start": 4032,
+          "band_stop": 4048,
+          "chunk_index": 252,
+          "signed_K": 1.4029090714089234
+        },
+        {
+          "band_start": 4080,
+          "band_stop": 4096,
+          "chunk_index": 255,
+          "signed_K": 1.2678481422622807
+        },
+        {
+          "band_start": 2304,
+          "band_stop": 2320,
+          "chunk_index": 144,
+          "signed_K": -1.0770382185674137
+        }
+      ],
+      "targeted_groups_K": 1.9469436958067257
+    },
+    "pressure_table": {
+      "coarse": {
+        "changed_interfaces": 0,
+        "fixed_mask_tangent_K": -1.651449460649201,
+        "maximum_flux_cgs": 359915.71372412145,
+        "maximum_node": 176,
+        "predicted_front_shift_K": -1.6508561606519834,
+        "predicted_max_K": 1.6508561606519834
+      },
+      "fine": {
+        "changed_interfaces": 0,
+        "fixed_mask_tangent_K": -0.5256835417761314,
+        "maximum_flux_cgs": 101692.26829843968,
+        "maximum_node": 176,
+        "predicted_front_shift_K": -0.5256237195821996,
+        "predicted_max_K": 0.5256237195821996
+      },
+      "leading_groups": [
+        {
+          "band_start": 4432,
+          "band_stop": 4448,
+          "chunk_index": 277,
+          "signed_K": -0.18195231596676323
+        },
+        {
+          "band_start": 4896,
+          "band_stop": 4912,
+          "chunk_index": 306,
+          "signed_K": -0.09861298445444204
+        },
+        {
+          "band_start": 4864,
+          "band_stop": 4880,
+          "chunk_index": 304,
+          "signed_K": -0.06801459632995671
+        },
+        {
+          "band_start": 5120,
+          "band_stop": 5136,
+          "chunk_index": 320,
+          "signed_K": -0.05628671920829725
+        },
+        {
+          "band_start": 5104,
+          "band_stop": 5120,
+          "chunk_index": 319,
+          "signed_K": -0.0545426289413663
+        },
+        {
+          "band_start": 4880,
+          "band_stop": 4896,
+          "chunk_index": 305,
+          "signed_K": -0.047801571667848694
+        },
+        {
+          "band_start": 4848,
+          "band_stop": 4864,
+          "chunk_index": 303,
+          "signed_K": -0.04773212557301351
+        },
+        {
+          "band_start": 4960,
+          "band_stop": 4976,
+          "chunk_index": 310,
+          "signed_K": -0.03285827223838206
+        }
+      ],
+      "targeted_groups_K": -0.07168760534517271
+    },
+    "temperature_table": {
+      "coarse": {
+        "changed_interfaces": 3,
+        "fixed_mask_tangent_K": -21.613234378366002,
+        "maximum_flux_cgs": 2409516.957298517,
+        "maximum_node": 176,
+        "predicted_front_shift_K": -21.50636990730618,
+        "predicted_max_K": 21.50636990730618
+      },
+      "fine": {
+        "changed_interfaces": 0,
+        "fixed_mask_tangent_K": -13.84705920454515,
+        "maximum_flux_cgs": 340579.55593289435,
+        "maximum_node": 176,
+        "predicted_front_shift_K": -13.805397750415068,
+        "predicted_max_K": 13.805397750415068
+      },
+      "leading_groups": [
+        {
+          "band_start": 5216,
+          "band_stop": 5232,
+          "chunk_index": 326,
+          "signed_K": 1.5199953834507225
+        },
+        {
+          "band_start": 5232,
+          "band_stop": 5248,
+          "chunk_index": 327,
+          "signed_K": 1.015251465365435
+        },
+        {
+          "band_start": 5312,
+          "band_stop": 5328,
+          "chunk_index": 332,
+          "signed_K": 0.9013436044178205
+        },
+        {
+          "band_start": 2384,
+          "band_stop": 2400,
+          "chunk_index": 149,
+          "signed_K": -0.8466958028001133
+        },
+        {
+          "band_start": 5264,
+          "band_stop": 5280,
+          "chunk_index": 329,
+          "signed_K": 0.7838091089116391
+        },
+        {
+          "band_start": 5248,
+          "band_stop": 5264,
+          "chunk_index": 328,
+          "signed_K": 0.7288766536984256
+        },
+        {
+          "band_start": 5376,
+          "band_stop": 5392,
+          "chunk_index": 336,
+          "signed_K": 0.7209294054331502
+        },
+        {
+          "band_start": 5296,
+          "band_stop": 5312,
+          "chunk_index": 331,
+          "signed_K": 0.7087396771142749
+        }
+      ],
+      "targeted_groups_K": 0.3267985356339663
+    }
+  },
+  "parent_sha256": "7321fae007f7969674871b038fe9c7c9f6f320eef79f9a3947467184d2559b17",
+  "point": [
+    0.5,
+    0.2182862883383252,
+    -2.120263536200091
+  ],
+  "predicted_parent_to_corrected": {
+    "changed_interfaces": 8,
+    "fixed_mask_tangent_K": -71.1752323968298,
+    "maximum_flux_cgs": 364773.3445850543,
+    "maximum_node": 176,
+    "predicted_front_shift_K": -69.98650735775072,
+    "predicted_max_K": 69.98650735775072
+  },
+  "schema": "exojax.p8-opacity-lineage/1",
+  "scope": "Only the parent-to-corrected comparison uses two equilibria. Coarsening tests use the parent tangent at one state. Chunk rankings are conditional on its mask."
+}

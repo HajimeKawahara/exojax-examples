@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.candidate_scores
+purpose: Inspect the local score dependence on the prescribed spectral covariance.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: candidate_gradients
+  context: candidate_stencils
+  entry_point: results/check_rce_p8_candidate_scores_2026_12_15.py:score
+requirements:
+  - assessment: candidate_covariance
+    role: implementation
+    sha256: e8f729f32f1f4d8971fc4dff2b678ad5c4a6dc6db8083cfce60465ec1072be4e

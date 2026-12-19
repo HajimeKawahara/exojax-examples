@@ -1,0 +1,16 @@
+schema_version: '0.1'
+id: wasp18b.continued_turn
+purpose: Continue the numerical test on the same corrected 122-layer candidate after validating two successive turns.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: successive_turns
+  context: two_turns
+  entry_point: results/replay_rce_requests_2026_12_19.py:replay
+requirements:
+  - assessment: two_physical_turns
+    role: implementation
+    sha256: b51f3609e06cd7a2a2095d0eb221022fc060b6016383f309845f41d19ab7301b
+  - assessment: both_replays
+    role: implementation
+    sha256: 48d28539b884c604e151a1c6631d537dc42ba63160d11495bac8dbfce102e17e

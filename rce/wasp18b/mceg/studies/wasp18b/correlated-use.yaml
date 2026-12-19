@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.correlated
+purpose: Verify the three nonlinear P7 transitions for the conditional correlated likelihood.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: correlated_paths
+  context: common_physical
+  entry_point: tools/rce/physical_nuts.py:trajectory
+requirements:
+  - assessment: physical_covariance
+    role: implementation
+    sha256: 5c1733b1da3c4ab826039bb33b7254d65cf8c15b3b4d2ae71ab5eebb1cec61a9

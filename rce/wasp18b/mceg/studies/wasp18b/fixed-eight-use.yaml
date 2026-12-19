@@ -1,0 +1,16 @@
+schema_version: '0.1'
+id: wasp18b.fixed_eight
+purpose: Verify 8 conditional fixed P7 draws per stream through the complete logit replay.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: logit_continuation
+  context: eight_draws
+  entry_point: results/replay_rce_requests_2026_12_19.py:replay
+requirements:
+  - assessment: fixed_eight
+    role: implementation
+    sha256: 517f427784a7b82d9822ed33cddf1e01383450128b8569914023ee53de4d8ea7
+  - assessment: offsets_eight
+    role: implementation
+    sha256: 3168fc8ea1bad21b38be205c20ef95f0fbe0b8fd621c0629b54202718338592f

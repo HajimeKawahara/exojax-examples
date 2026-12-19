@@ -1,0 +1,57 @@
+name: WASP-18b RCE
+
+on:
+  push:
+    branches: [main]
+    paths: ['rce/wasp18b/**', '.gitmodules', '.github/workflows/rce-wasp18b.yml']
+  pull_request:
+    paths: ['rce/wasp18b/**', '.gitmodules', '.github/workflows/rce-wasp18b.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: rce/wasp18b
+
+env:
+  JAX_PLATFORMS: cpu
+  JAX_ENABLE_X64: '1'
+  OMP_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  MPLBACKEND: Agg
+
+jobs:
+  checks:
+    name: ${{ matrix.suite }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [metadata, replay, examples]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Inspect the model records without the numerical runtime
+        if: matrix.suite == 'metadata'
+        run: |
+          python -m pip install -r mceg/requirements.txt
+          python -I -c 'from importlib.util import find_spec; assert not any(find_spec(m) for m in ("exojax", "jax", "numpyro"))'
+          python -m pytest -q --confcutdir=tests/mceg_metadata tests/mceg_metadata
+      - name: Run the compact numerical tests and replay all nine trajectories
+        if: matrix.suite == 'replay'
+        run: |
+          python -m pip install -r requirements.txt
+          PYTHONPATH=src python -m pytest -q tests/rce_study tests/model_contracts
+          python -B tools/replay_rce.py
+      - name: Test the atmospheric examples with the full provider
+        if: matrix.suite == 'examples'
+        run: |
+          python -m pip install ./vendor/exojax pytest
+          python -m pytest -q tests/unittests tests/integration/offline

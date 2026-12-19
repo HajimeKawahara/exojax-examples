@@ -1,0 +1,22 @@
+{
+  "schema": "exojax.rce-replayed/1",
+  "archive": {
+    "results/rce_p7_candidate_2026_12_15_refresh_bound.jsonl": "c4a636108e6b3d24e1554a559ad63fba43a2d1f98942bc6f273e24d847814870",
+    "results/rce_p7_candidate_2026_12_15_refresh_bound.log": "6c47c912b105c77633b5997730d1c3d574af51020807cc5a5220ce1e41d30ce0",
+    "results/check_rce_p7_replay_2026_12_15.py": "03b9c937dd38f205c4b1cd60cb6e40034ce92cbd95c32f5b622fa70caf5aa58c",
+    "results/rce_p7_candidate_2026_12_15_replayed.jsonl": "76c659f14c239b26563fdb9c23f6794322461db9eca6dd7c7bd9a30c94b8a71d",
+    "results/rce_p7_candidate_2026_12_15_replayed.log": "f5d75efbcef0357e5f09f793bf0f7a3da2d8a73f30e24dc7177e2c0e7c068ce4",
+    "results/check_rce_p7_refresh_2026_12_15.py": "f4982da57c7df1d109a01c033a6aa27fd989d08bcdb213ee317322a06b7bcdad",
+    "mceg/studies/wasp18b/candidate.json": "fc8d13357dc18d9a45069d2423656c589643faa10b151c0f088f6bc0b789c0c7"
+  },
+  "interruption": "log requires ndarray or scalar arguments, got <class 'list'> at position 0.",
+  "source": "Complete root measurements before the separate spectrum pass. The JSON decoder supplied lists at the logarithm call.",
+  "recheck": "Verify the failed record and log, replay all physical corrections, require the identical completed prefix, and restore numerical arrays before computing the spectra.",
+  "spectral_replay": {
+    "profiles": 7,
+    "chunks": 84,
+    "coefficient_reads": 672,
+    "maximum_difference_sigma": 0,
+    "maximum_derivative_per_sigma": 0
+  }
+}

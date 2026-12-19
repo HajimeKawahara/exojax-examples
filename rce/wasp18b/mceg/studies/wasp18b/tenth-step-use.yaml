@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.tenth_step
+purpose: Check the tenth P7 transitions at two step sizes from identical initial states.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: tenth_diagnostic
+  context: tenth_transition
+  entry_point: results/review_rce_p7_tenth_step_2026_12_18.py:review
+requirements:
+  - assessment: tenth_comparison
+    role: implementation
+    sha256: c2038dd7d0c4e6f770c7078f52a0aad72a45299c49eefdff9351158ebfedae58

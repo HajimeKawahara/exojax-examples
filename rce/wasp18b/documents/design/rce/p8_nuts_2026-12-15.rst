@@ -1,0 +1,3533 @@
+Preparing physical RCE trajectories, 2026-12-15
+================================================
+
+Which calculations can run?
+-----------------------------
+
+The 32-layer conditional P7 calculation is ready for further
+numerical NUTS runs from the three measured starts under its
+original checks. All 45 discrete prior tests and six synthetic
+fits passed the common initialization procedure. The thermal
+check separately found a growing mode at one prior anchor.
+Use ``wasp18b.conditional_start`` for the matched trial and
+``wasp18b.fixed_ten`` for the extension. Three streams of
+ten draws each had no divergences. They are too short for a
+reliable posterior estimate.
+
+The corrected 122-layer component completed two consecutive
+nonlinear NUTS transitions in one stream. Both turned naturally
+and moved. The CPU replay reproduces all 23 measured positions
+and requests the first new position of the third transition.
+See ``wasp18b.continued_turn`` and ``wasp18b.resume_candidate``.
+On synthetic data ``wasp18b.local_fit`` passes the numerical
+tests. ``wasp18b.local_recovery`` retains the failed C/O
+precision test. The figure under "What does it cost to restore
+the known C/O?" shows why these checks differ.
+
+The proposed scientific use ``wasp18b.preparation`` also requires
+an error model, resolution tests, physical support for the selected
+equilibria and recovery on the resulting target. The separate
+``wasp18b.observations`` use requires evidence from completed
+chains before interpretation. A successful numerical trial cannot
+supply those missing measurements.
+
+Three different experiments
+---------------------------
+
+The P6 control samples an injection with synthetic opacities. P7 uses the
+October 32-layer atmosphere with eight line opacity species. The corrected
+P8 experiments follow distinct equilibria on much finer pressure grids.
+Each result refers to its own model, starting rule and measurement. The P7
+observation uses the 121 candidate eclipse depths with fixed geometry and
+timing, the supplied independent errors and resolving power 700. Nothing in
+these experiments assigns physical probabilities to the equilibria.
+
+The P7 and P8 coordinates are log10 metal scale, C/O and natural log
+irradiation. The original bounds are [-1, 1], [0.2, 1.2] and [log(0.1), 0].
+NumPyro samples the logit coordinates. The log density includes the
+Jacobian for all three independent uniform priors. A requested point
+requires a physical evaluation on the prescribed branch. Each evaluation
+checks the nonlinear solution, active constraints and derivative separately.
+An absent result suspends a tree. Replaying the key with the exact measured
+response resumes it. A numerical failure invalidates the test and remains
+in the record. An earlier proposal never supplies a new temperature seed.
+
+Reading the evidence
+--------------------
+
+Use the optional MCEG environment described in ``mceg/README.md``. From
+the checkout, run the following commands with that environment active.
+
+.. code-block:: sh
+
+   python tools/review_rce_study.py --model wasp18b.thermal
+   python tools/review_rce_study.py --model wasp18b.conditional
+   python tools/review_rce_study.py --model wasp18b.retrieval
+   python tools/review_rce_study.py --plan wasp18b.preparation
+   python tools/review_rce_study.py --require synthetic.nuts
+
+The study uses MCEG at ``4b37f4fe76a741f7bc7d41a2c7c390b1ca431210``.
+All JSON names below are relative to ``mceg/studies/wasp18b``. Each record
+pins the local numerical measurements and code it uses. Add ``--archive``
+to recheck the local input maps on the research workstation. The physical
+drivers also verify their external opacity inputs. A file or model mismatch
+requires review before reusing a result. The inventory separates unfinished
+work from a failed integrity check. A recorded decision includes its reasons
+and the conditions under which it should be reconsidered.
+
+The preparation plan links each required assessment to a model digest
+and a claim. The proposed corrected P8 component has a separate trace
+from the 32-layer conditional calculation. Both use a measured depth
+in the residual. The injection tests retain the synthetic depth. This
+distinction changes the affected model digests in the review and
+leaves the numerical arrays and the existing test outcomes unchanged.
+
+Synthetic control
+-----------------
+
+Four P6 chains used 200 warmup and 1000 retained draws each. All 23608
+evaluations passed the numerical guards. There were 13 warmup divergences,
+zero retained divergences and zero retained trees at the depth cap. The
+largest rank-normalized R-hat was 1.0017. Both bulk and tail effective sample
+sizes exceeded 2800. The independent forward quadrature check agreed on
+nine moments within 1.33 Monte Carlo standard errors. See ``synthetic.json``
+and ``reference.json`` for the injection, checks and limits.
+
+The short example in the study guide uses only chain zero with 20
+warmup steps and four retained draws. Two runs, with two and four
+assigned logical CPUs, each reported 104 valid numerical evaluations,
+two warmup divergences and zero retained divergences. Their step counts
+and divergence flags agreed throughout. With two CPUs the first 20
+events starting at the injection also matched the longer reference after
+removing elapsed times. With four CPUs the peak change in the injection
+was 1.74e-12 of a supplied standard deviation. The two warmup lengths
+lead to different adaptation schedules. See ``short.json``. Preserve
+the numerical setup when resuming an existing chain.
+
+P7 numerical controls
+---------------------
+
+The original gas calculation stopped at 3771.07 K and 0.000264165 bar.
+Its residual was 3.077e-14 after 1000 iterations against a 3e-14 tolerance.
+Centering the elemental potentials preserved the original chemical system.
+The recomputed stationarity residual in the original basis was 8.80e-17.
+The temperature, pressure, abundances and derivative checks are recorded in
+``calibration.json``. The streamed response uses one chemistry calculation per
+root across 84 verified spectral chunks. The four repeated controls agreed
+to 3.38e-14 of a supplied standard deviation per bin.
+
+The restarted synthetic test used the same two injections and three
+starting points per injection. It needed 37 distinct spectra, including
+four retained from the interrupted run. The three noiseless fits recovered
+each coordinate to within 7.7e-12 of its prior width. With noise seed
+20261014, the chi squares were all 106.48205 for 121 bins. The largest
+difference from the injection was 2.00 local standard deviations in C/O.
+The three solutions agreed within 2.96e-5 of a prior width. The audit in
+``recovery.json`` checks each request, root and derivative. One noisy
+realization provides a recovery check at the nominal column.
+
+At two measured P7 solutions, ``guarded.json`` compares forward and
+reverse derivatives through the native equilibrium solver and the
+likelihood guard. The spectra and their first derivatives are supplied
+only at those points. Both relative gradient discrepancies were below
+1.9e-15. A one-unit change in the last place of an unsupported coordinate
+returned negative infinity, an explicit failure and zero derivative
+actions. The memory limit stayed at 8.5 GB. The compiler estimates for
+four stopped variants ranged from 8.96 to 30.78 GB. Evaluating the
+radiation in blocks and avoiding copies of the opacity tables in the
+invalid-state path reduced the estimate to 3.25 GB. This experiment
+checks the guard at known inputs. The physical sampler still requests a
+new solution, spectrum and total derivative at each new point.
+
+Two further controls address different sources of derivative uncertainty.
+
+* ``ties.json`` bounds the effect of reordering equal molecular optical
+  depths in the correlated-k mixture. On the same two profiles, the
+  largest temperature-response change was bounded by 5.30e-10 K per
+  unit change of a parameter. This is a first-order bound at fixed
+  optical depths and probabilities. Finite changes in the ordering of
+  nearly equal values and floating-point arithmetic lie outside it.
+* ``paired.json`` tests two simultaneous equilibria at each requested
+  position. Synthetic odds of three to one at the center vary with the
+  coordinates. Their derivative enters the likelihood. Seven tree
+  positions and four finite difference positions required 22 physical
+  spectra. Both transitions moved. The separate replay recovered all
+  six leapfrog steps and both termination decisions. Both trees stopped
+  at the depth cap. The decision ``compare_starts`` restricts the use of
+  these odds to the test.
+
+Reusing the line tables
+-----------------------
+
+Each resolved line opacity uses cubic Hermite interpolation in inverse
+temperature. The value and the temperature derivative at one pressure
+depend on two adjacent table entries and their slopes. The test in
+``results/check_rce_p7_line_window_2026_12_15.py`` retains those
+coefficients after the original reader has validated all 672 archives.
+The first measured profile determines the pair for each pressure.
+
+Subsequent spectra can use these entries when every layer of every
+profile in a batch lies strictly inside its original interval, with
+a floating point margin at each end. A miss sends the entire batch
+through the original reader. The lookup ignores the previous likelihood.
+It preserves the full wavenumber grid, continuum, scattering, chemistry,
+spectral transfer, clipping checks and detector binning. Measurements
+of this step exclude the time needed to solve the atmosphere.
+
+The first attempt passed a list of parameter values from JSON to
+an array validity check. It stopped before calculating a spectrum.
+``results/retry_rce_p7_line_window_2026_12_15.py`` verifies the original
+stop and passes the same values in float64 arrays. It preserves the
+full spectral calculation.
+
+The five batches in ``line_window.json`` used four distinct profiles
+and 5.214 GiB of retained data. The first profile took 864 seconds
+to load and evaluate and 225 seconds to repeat. Two other profiles
+took 427 seconds together. A batch with one profile outside the
+stored intervals took 889 seconds with the original reader. The
+earlier pair in reverse order took 434 seconds afterward.
+
+This sequence used 1344 archive reads compared with 3360 for five
+full reads. All derivative columns agreed exactly with the controls.
+The largest absolute spectral error was 6.34e-15 of the supplied
+uncertainty in a bin. The batch times include compilation and varying
+traffic on the shared disk. The continued NUTS experiments keep
+their original reading strategy.
+
+When the selected equilibrium changes
+-------------------------------------
+
+On the October P7 switching stencil, the historical rule used prior_10
+on the negative side and at the center, then prior_18 on the positive
+side. The two solutions at the center have separate log likelihood
+slopes, 70.41 and 108.01 per unit log10 metal scale. Differencing across
+the change of solution gives 29267.20. That difference includes the
+jump in the likelihood itself.
+
+The center has C/O 0.3, log10 metal scale 0.5 and irradiation factor
+0.12. The two spectra differ by only 0.1123 in the error-weighted norm.
+Their chi squares on the candidate data are 32352.87 and 32329.53.
+Even a small difference can change the log likelihood appreciably
+when both residuals are large. The conditional starting position has
+chi square 98.99. The switch test says little about the relative weight
+of the solutions near a good fit.
+
+The separate check in ``odds.json`` retains both solutions. It computes
+one likelihood over all 121 bins for each solution, then combines the two
+likelihoods with specified probabilities. It includes the change in these
+probabilities with the parameters. Three test laws cover equal odds,
+the original synthetic odds and a stress test balancing the contributions
+at the center. All nine directional comparisons passed. The largest
+error was 0.000506 of the allowed score discrepancy. Reversing the
+labels and odds preserved the results at all 14 pairs. These numerical
+controls do not establish a physical prior over equilibria.
+
+The wider check in ``switches.json`` includes all six switching
+triplets and twelve interior points. At the ambiguous triplet it
+computes both solutions at all three positions. The resulting 33
+profiles include a match to each of the 30 historical choices. At
+a fixed parameter the two solutions can differ by 948 K even when
+their binned spectra are close. The comparison across the historical
+switch gives a relative spectral derivative error of 146.3.
+
+Following the same specified equilibrium at each end of a difference
+gave seven passing comparisons of temperature, spectrum and score.
+The largest relative spectral derivative error fell to 2.25e-6 or
+less. All 1043 linearized energy modes had negative real parts, but
+the symmetric part of the operator admits transient growth at some
+positions. Neither test supplies physical odds. The MCEG decision
+``preserve_identity`` keeps the two solutions separate.
+
+Initial temperatures across the prior
+--------------------------------------
+
+The first linear step from the nominal P7 solution predicts a profile
+outside the allowed 1500 to 4500 K range at 11 of the 27 prior nodes.
+Across the 27 profiles, the predictions span 1029.97 to 5062.93 K.
+The same test on 4096 uniform prior draws gave 546 out-of-range
+profiles. These are invalid guesses for otherwise admissible parameters.
+The archived solutions at the prescribed nodes illustrate why such a
+failure must never be interpreted as zero probability.
+
+The alternative in ``grid_seed.json`` interpolates initial log temperatures
+using the eight vertices of each prior cell. The axes use the original
+physical coordinates. At each node the original profile is recovered
+exactly. Throughout the box, nonnegative weights that sum to one keep
+the initial temperature inside its tabulated interval. A separate
+calculation of the weights verified every test point to within
+3.56e-15 in log temperature. This property only concerns initialization.
+The active constraints, nonlinear solution and derivatives require
+independent checks on the new path.
+
+When an update repeats its choice of convective layers
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+An initial temperature can be inside the opacity table even when a
+full correction from that state is too large. Consider the 32-layer
+experiment with 33 temperatures including the bottom boundary.
+One update first chooses which of 32 interfaces are convective.
+The test in ``results/analyze_rce_p7_cycle_2026_12_15.py`` asks a narrower
+question. Can any such choice solve the linear equations at the
+point where the algorithm began cycling?
+
+For log temperature changes ``d`` the predicted residual is ``q + J d``.
+The residual ``q`` is measured at the trial temperatures. The matrix
+``J`` in this experiment was evaluated before the previous correction.
+All 33 flux residuals and 32 entropy excesses must satisfy their upper
+bounds. The top flux and one of the two residuals at interface two
+must also satisfy their lower bounds. This gives two systems of 67
+inequalities. Leaving out the other 31 lower bounds enlarges the
+feasible set for either choice.
+
+Write the inequalities as ``A d + b <= 0``. A feasible point would
+give a nonpositive weighted sum for any nonnegative row weights.
+Linear programming suggests such weights. For the check, convert the
+stored coefficients and the proposed weights to rational numbers.
+Compute the minimum of the weighted sum over all log temperatures
+from 7.31 to 8.42, a box enclosing 1500 to 4500 K. Each coordinate
+takes the endpoint giving the smaller contribution. A strictly
+positive minimum in both cases rules out every active set for
+that particular linear approximation.
+
+The numerical repeats start from the original interpolated temperatures.
+The first limits the largest absolute log temperature change to 0.04
+and computes a fresh physical matrix at each step. If the selection
+still cycles, a separate test starts the same linear calculation after
+toggling one interface or two neighbors. It chooses the solution with
+the smallest maximum change among those found. Each physical update
+still needs a new evaluation. The final tests of equilibrium and
+its derivative are unchanged.
+
+The first experiment in ``grid_roots.json`` used three candidate starts,
+four interior rays and the centers of the eight cells. It found eleven
+equilibria with verified derivatives. All 352 linearized energy modes
+at these states decayed. The three candidate starts reproduced the
+original active interfaces. The largest temperature difference in
+``grid_starts.json`` was 1.31e-9 K and the largest response difference
+was 1.03e-8 of its tolerance.
+
+All four stops were on the cooler side of the prior. Three repeated
+a previous choice of convective layers. The remaining calculation
+reached the correction limit. On the cold ray with C/O 0.24 the
+first step had a maximum log temperature change of 0.129. At the
+next state, the two rational lower bounds in ``cycle.json`` were
+0.002292 and 0.005850 in the chosen normalization. Even a complete
+search over active sets would fail for that frozen matrix. A new
+linearization can change this conclusion.
+
+The retry in ``grid_refresh.json`` repeated the same initial residuals
+and matrices at all four positions. At log metal scale -0.5, C/O 0.9
+and irradiation factor 0.223607 it converged in seven Newton steps.
+The native imbalance was 1.23e-5 cgs or less and all 32 linearized
+energy modes decayed. The other three positions cycled at the second,
+first and ninth calls to the linear solver respectively. This includes
+the cold ray with C/O 0.24. The second call on this ray uses a new
+matrix and a smaller first step, so the earlier bounds on the frozen
+system no longer apply.
+
+The last three positions were repeated in ``mask_trials.json``.
+On each cycle the test tried 32 single changes and 31 neighboring
+pairs in the starting mask. It checked the linear equations and
+inequalities and chose the admissible correction with the smallest
+maximum absolute change in log temperature. Each change was still
+limited to 0.04 before the physical evaluation.
+
+The cold ray required one alternative mask and ten iterations.
+The two other cell centers at C/O 0.4 required two and one mask
+changes respectively. They converged in 15 and 16 iterations.
+The maximum native imbalance across the three was 5.33e-6 cgs
+or less. All 95 linearized energy modes decayed. Each derivative
+passed the original checks. The combination of the three tests
+accounts for all 15 positions and 479 decaying modes. The starting
+temperatures and physical input coordinates did not change on retry.
+
+The decisions ``retain_grid_checks`` and ``select_linear_guess``
+preserve the four original failures and the three repeated cycles.
+These are discrete equilibrium tests. They supply neither a spectral
+likelihood over the full prior nor a unique selection when several
+stable profiles are possible.
+
+Full spectra at the discrete P7 inputs
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In ``bank.json`` each of the 27 archived profiles supplied the initial
+temperatures and convective interfaces at its own parameters. The
+independent checks also included three inward offsets at each of the
+four convective anchors and two other extreme profiles. The 45
+equilibria and their resolved responses all passed. All twelve
+second order inward differences kept the central active set.
+The largest relative spectral error was 2.79e-7. The largest
+temperature and synthetic score errors were 0.00301 and 3.95e-5
+of their respective mixed tolerances. The maximum native flux
+imbalance was 2.16e-4 cgs. This finite design checks derivatives
+in one direction per selected anchor.
+
+The 45 linear energy operators collectively had 1424 modes. One
+grew at prior index 4. This point has log10 metallicity -1, C/O 0.6
+and irradiation 0.1. The computed balance, entropy inequalities and
+regular derivative are compatible with growth of a small thermal
+perturbation. The equilibrium and its predictions stay in the
+numerical comparison.
+
+Direct heating at the growing P7 mode
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In ``growing_mode.json`` the coordinate with the largest temperature
+component is node 9, counting from zero, at 0.0011971 bar and
+2700.50 K. The log temperature and entropy formulations both predict
+a positive rate of 5.1590954e-5 per second. This gives a local
+e-folding time of 5.38 hours. The second largest rate is negative.
+These are rates in the linearized thermal model at fixed forcing.
+
+To check the sign independently, perturb the initial log temperatures
+along that mode. Normalize the vector to a 1 K temperature derivative
+at node 9. Recompute all heat fluxes directly with 32 bands per block
+and no automatic derivatives. Leave the temperature displacement in
+place during the calculation. For amplitudes of 0.001 and 0.01 K the
+relative errors of the centered heating differences were 4.79e-7
+and 7.73e-7. The largest absolute change in the normalized mode
+was 3.57e-5. Heating increased at the positive peak and decreased
+at the negative peak at both amplitudes and at 0.1, 1 and 5 K.
+At 5 K the normalized mode changed by 0.00830. Only the two smallest
+amplitudes enter the derivative criterion.
+
+The first review attempted to check the restoration of the resolved
+line reader. The thermal experiment uses the broadband column and
+does not open that reader. The separate analysis checks the exact
+input record, the three active bindings against the original
+experiment and restoration of all thermal adapters. It also checks
+the entropy form of the energy operator against the temperature
+form used to generate the perturbations. Reproduce the audit with
+
+.. code-block:: sh
+
+   python results/analyze_rce_p7_thermal_mode_2026_12_15.py
+
+A regular Newton solve can converge at this growing equilibrium.
+The decision ``retain_growing_anchor`` keeps it in the comparison.
+The neighboring tests prepare two alternative initial profiles by
+moving along the measured mode until the initial temperature at
+node 9 equals its upper or lower neighbor. No equality is imposed
+during the nonlinear solve. The experiment repeats at displacements
+of 0.001 and 0.05 times (0.4, 0.3, 0.2) in the three parameter
+coordinates. The calculation concerns a different atmosphere from
+the corrected 122-layer candidate.
+
+In ``neighbors.json`` all nine solves passed the same native checks.
+The first launch stopped before evaluating a profile. It compared
+the one existing solver binding to a reference with all four
+bindings present. The launcher
+``results/run_rce_p7_neighboring_roots_2026_12_15.py`` now checks
+the original setup stop and matches the initial solver alone at
+that stage. Both the initial and final records of each completed
+experiment must contain all four bindings.
+
+.. list-table:: Temperature at node 9 in kelvin after independent equilibrium solves
+   :header-rows: 1
+
+   * - Displacement multiplier
+     - Start toward layer 8
+     - Interpolated start
+     - Start toward layer 10
+   * - 0
+     - 2913.29
+     - 2700.50
+     - 2216.79
+   * - 0.001
+     - 2913.35
+     - 2700.32
+     - 2217.19
+   * - 0.05
+     - 2916.27
+     - 2690.99
+     - 2237.25
+
+The two outer columns have only decaying thermal modes. Every
+equilibrium in the middle column has one growing mode. All nine
+solutions are radiative. A choice based only on a convective mask
+therefore leaves the ambiguity intact. For each offset the three
+solves share the same parameters. The two nonzero displacements
+put all three coordinates strictly inside the prior. The study
+resolves ``test_anchor_neighborhood`` while retaining the original
+contradiction ``anchor_instability``. The table gives a lower bound
+of three distinct equilibria at each of these inputs.
+
+How the three profiles compare with the candidate depths
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In ``neighbor_spectra.json`` all nine profiles have independent
+spectra and responses. For each calculation the 121 measured
+eclipse depths reproduce the original residual at the first point
+of the fixed P7 pilot. Use that point as a reference. We compare
+chi squares within each error model.
+
+.. list-table:: Weighted squared residuals for the three profiles and their two offsets
+   :header-rows: 1
+
+   * - Error model
+     - Reference
+     - Minimum over nine
+     - Maximum over nine
+   * - Supplied errors
+     - 98.99
+     - 35899.32
+     - 36057.46
+   * - Fixed covariance
+     - 98.82
+     - 5884.01
+     - 5929.68
+
+The three profiles at each parameter vector have very similar
+predictions. The largest distance between any two in the whitened
+data space is 0.02414 with supplied errors and 0.02054 with the
+fixed covariance. At anchor 4 the log likelihood difference between
+the two decaying solutions is 2.89 or 0.98, respectively. A small
+spectral change can shift the likelihood ratio when both models
+share a large discrepancy with the data. All three inputs fit the
+candidate depths poorly for either choice of errors. This result
+gives no bound on the extent of the region with multiple equilibria
+or on its integrated probability.
+
+Displacing the temperature drop at the pilot positions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In ``displaced_starts.json`` the three starts and the extrema of
+each coordinate among the 105 fixed pilot requests give seven
+distinct points. At each point locate the steepest decrease in
+log temperature. Copy the hotter endpoint to its neighbor in one
+trial and the cooler endpoint to its neighbor in another. Solve
+again at the original parameters using bounded Newton steps and
+a new matrix at each iteration. Check both final residuals and
+recompute the temperature response.
+
+At prior anchor 4 this procedure recovered 2913.29 and 2216.79 K
+at node 9. Both solutions had decaying linear modes. These are
+the two distinct neighbors of the 2700.50 K solution in the
+earlier experiment. All fourteen trials at the
+pilot positions returned to the original temperature profiles
+within 5.73e-9 K after displacements of 108.05 to 278.02 K.
+The convective interfaces agreed, the response differences used
+at most 5.77e-8 of their tolerances and all modes decayed.
+
+This test detects two basins at a known control. It probes only
+two perturbations at each pilot position and gives no probability
+of selecting a branch elsewhere.
+
+One procedure for all the interior tests
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The separate experiment ``test_one_initializer`` asks whether a
+common numerical procedure recovers the same equilibria. It uses
+``results/check_rce_p7_bounded_2026_12_15.py``. The log temperature
+interpolation supplies only the initial state. Begin with the same
+empty convective mask, compute a fresh derivative on every Newton
+iteration and limit each update to 0.04 in log temperature. A cycling
+linear problem can use the alternate guesses above. Check the selected
+affine conditions, replay each correction and require the original
+native certificate and final derivative. The prescribed inputs cover
+all 15 interior tests. A different root at any position stops the
+comparison before a sampler run.
+
+The first control replayed the measured matrices and residuals at the
+four earlier stops through this procedure. The solutions and all
+intermediate steps matched. Changing an initial log temperature or
+a final mask stopped the corresponding checks. This replay reuses
+measurements and gives no additional independent equilibria.
+
+The uniform procedure passed all 15 interior checks in
+``bounded.json``. The final sets of convective interfaces agreed in
+all cases. The largest temperature difference was 1.20e-8 K. The
+largest derivative change used 1.53e-7 of its tolerance. Three
+profiles needed new initial active sets after a repeated mask.
+Those changes occurred four times in total. The full solves used
+4 to 16 Newton checks, followed by independent native certification.
+All 479 thermal modes decayed at these 15 positions. The earlier
+growing mode belongs to the separate prior design.
+
+The first discrete repeat stopped at anchor 3, at parameters
+(-1, 0.2, 0). In ``prior_stop.json`` the last Newton estimate with
+derivatives required a correction of 1.8671e-8 K. Evaluating the
+flux without derivatives at the same temperature gave 2.241e-8 K,
+above the threshold of 2e-8 K. The native solver later certified a
+changed temperature. The original run stopped before using that
+point in a spectrum. The paired check computes both residuals
+before handing the state to the native solver. When only the
+second check fails, it uses the same matrix for a bounded step
+and then recomputes the matrix and both stopping tests. The final
+native check must still return the input without changing it.
+
+The repeated prior study ``common_prior.json`` used all 27 anchors
+and the 18 inward displacements in the six derivative stencils. The
+first and third groups used the paired code. The middle group had
+already passed with both residuals at the same final temperatures.
+Replaying its two stopping checks allowed the original measurements
+to enter the comparison. Only anchor 3 needed an extra step. The
+two final temperature corrections were 1.1564e-8 and 1.1579e-8 K.
+The original tolerance remained 2e-8 K.
+
+At all 45 points the two initialization methods gave matching final
+convective interfaces. The largest temperature change was 1.61e-8 K.
+The largest bin change was 1.45e-12 of a supplied error, with relative
+spectral derivative changes below 1.66e-12. All six inward derivative
+tests passed. The linear energy check still had one growing mode
+among 1424 modes. It belonged to anchor 4. These comparisons give
+no branch probabilities. They check the discrete prior controls.
+
+The same bounded procedure also supplied all 37 distinct
+measurements for the six nominal P7 injection fits in
+``grid_recovery.json``. All 1184 linear thermal modes decayed.
+The largest noiseless error was 7.63e-12 of a prior width.
+With the same noise vector, the largest separation among three
+estimates was 2.96e-5 of a prior width. The largest distance
+from the truth was 1.9981 local standard deviations. All three
+chi squares rounded to 106.48205.
+
+Compare each fit with its counterpart in ``recovery.json``. The
+largest difference in a final estimate was 3.26e-13 of a prior
+width. The two sets of measured requests share four exact input
+vectors. At these inputs all convective interfaces agreed, the
+largest bin change was 4.40e-14 of a supplied error and the largest
+relative change in a spectral derivative was 1.24e-14. Only the
+common inputs support the direct spectral comparison.
+
+The three complete pilot trees in ``bounded_paths.json`` use the
+fixed pilot settings and independent candidate errors. They start
+each physical solve separately from the interpolated temperatures.
+The largest change at the three starting profiles of the
+original fixed pilot was 5.58e-10 K over all nodes. The independent
+integrations used 20 physical evaluations each, including the three
+starts. Every local mode at all 20 positions of the new trial
+decayed. No tree diverged or ended at the depth limit.
+
+.. list-table:: Matching the fixed pilot by stream
+   :header-rows: 1
+
+   * - Stream
+     - Steps in both trees
+     - Selected index in both trees
+     - Acceptance with grid initialization
+   * - 1
+     - 3
+     - 1
+     - 0.67295
+   * - 2
+     - 7
+     - 5
+     - 0.92280
+   * - 3
+     - 7
+     - 3
+     - 0.94564
+
+To compare the full paths, match ``states`` by request order in
+``fixed.json`` and ``bounded_paths.json`` after checking the common
+settings, observation hashes and directions. Over all 20 requests
+the largest absolute change in a parameter coordinate was 7.50e-13.
+The acceptance statistics changed by at most 2.77e-12. The weaker
+agreement at later positions is consistent with accumulated
+rounding. Equality of the sampled indices here provides a numerical
+test of the initialization method for these three streams only.
+
+A second transition from each of the same starts
+------------------------------------------------
+
+The continuation in ``grid_draws.json`` keeps the first 20
+positions. It uses 17 additional measurements, with both final
+residual checks on each new solve. Every one passed on the first
+final check. The three new trees needed 3, 7 and 7 steps. All
+six trees turned naturally and changed position. Across the 37
+measurements all 1184 linearized thermal modes decayed.
+
+The comparison with the first two draws of ``fixed_6.json`` uses
+the same four observation file hashes, 121 depths, uncertainties,
+starting parameters, random keys, inverse mass and step of 0.48.
+The expansion directions, step counts and selected indices agreed
+in every tree. The largest coordinate difference over all proposals
+was 7.50e-13. For the retained positions it was 1.36e-13. The
+largest change in the acceptance statistic remained 2.77e-12.
+This independent initialization check repeats the same transitions.
+It adds no independent draws to the fixed sample.
+
+P7 candidate initialization
+---------------------------
+
+The first two data-informed initialization steps reduced the chi square
+from 1933.31 to 116.24 and 99.40. The third proposed C/O was 0.14332, below
+the lower bound. The run stopped before a physical call there. The revised
+initialization takes half the distance to the first boundary when a full
+step is infeasible. This gives C/O 0.22381 and preserves the prior.
+``boundary.json`` retains the original path and the rejected proposal.
+
+The second check starts the same atmosphere from the prior_11 profile.
+Holding its derivative fixed for the first six corrections led to a trial
+temperature of 9865.83 K at row 12. The input check stopped before any
+opacity lookup at that temperature. Repeating the six corrections gave
+the same failure. At the solution reached from prior_00, the largest
+absolute eigenvalue of the fixed-matrix update was 1.63 with the prior_11
+matrix and 1.69 with the prior_00 matrix. An error in the corresponding
+direction grows on repeated updates. The changing matrix during the
+successful prior_00 solve explains why the fixed-matrix test alone cannot
+predict the outcome of a complete solve. See ``seed_loss.json`` and the
+decision ``refresh_temperature``.
+
+With the Jacobian evaluated at each new trial, the five estimated
+temperature corrections were 102.7, 12.46, 0.3181, 0.0002015 and
+3.57e-10 K. The same prior_11 predictor reached the nominal result
+within 3.57e-10 K. The independent native solver accepted it without
+another iteration. Its maximum flux imbalance was 7.54e-5 in cgs units
+against a tolerance of 0.1. The active sets agreed. The maximum response
+discrepancy divided by its tolerance was 4.23e-9.
+
+This motivates a smaller change for the conditional sampler. Calculate the
+first temperature guess with the same fixed prior_00 predictor, then
+evaluate the full Jacobian at that guess before correcting it. Subsequent
+updates use the original six-iteration interval. Save the derivatives
+used in every correction. Reconstruct the active set, the proposed
+temperatures and the stopping decision from those measurements.
+
+The resulting initial position was (0.25629175, 0.22381218, -0.44252933)
+with chi square 98.9938. Two centered differences of widths 0.0001 and
+0.00005 followed the same active set. The largest relative error in the
+weighted spectral directional derivative was 6.76e-8. The three singular
+values of the observation Jacobian divided row by row by the supplied
+errors were 194.77, 10.43 and 7.30. This is a local test in the stated
+parameter units. A nearby boundary can still truncate a large fraction
+of a Gaussian approximation.
+
+All seven spectra and all three columns of each Jacobian repeated exactly
+in a separate pass through the 672 coefficient archives. ``replay.json``
+records the interrupted read in which the decoded temperatures were Python
+lists. Restoring arrays at that boundary preserved every completed root.
+``candidate.json`` and the use ``wasp18b.starts`` record the admission
+test for the three short chains. Their initial C/O values were 0.22381,
+0.27387 and 0.20741. All retain the original lower bound of 0.2.
+
+``start_order.json`` extends the equal-depth calculation to the nine
+measured equilibrium states in this initialization, including the
+repeated starts. The upper bound on the first-order temperature response
+to changing the order within exact ties was 1.14e-9 K per unit change of
+a physical parameter. This was within tolerance at all nine states. The
+smallest distance to a temperature knot in the tables exceeded 0.11 K.
+
+Short trajectories on the measured P7 spectrum
+------------------------------------------------
+
+The adaptive test in ``conditional.json`` used the three physical
+starts above. Each chain took one warmup step at initial step size
+0.015 and two further draws. The depth limit of two allowed at most
+three leapfrog steps per tree. All nine trees took three steps. The
+30 distinct atmospheric evaluations comprised the three starts and
+27 leapfrog positions, including the proposals the sampler discarded.
+
+Each atmospheric correction required 8 or 9 iterations. The native
+solver accepted every final state without further updates. There were
+no divergences. The smallest tree acceptance statistic was
+0.59342. All six draws moved. Each tree stopped at the depth limit.
+Chi square ranged from 98.959 to 102.461
+over the tested positions.
+
+An independent calculation recovered every selected leaf from the
+measured positions and the random streams. The largest reverse
+integration discrepancy was 7.11e-15. This checks that the sampler
+can use the nonlinear equilibrium, spectrum and total derivative
+together. It provides no estimate of effective sample size. The
+recorded use ``wasp18b.conditional`` covers this numerical experiment.
+
+The three starts and all six draws were then solved independently
+using the predictor from ``prior_11`` in place of ``prior_00``.
+All nine pairs in ``selected.json`` agreed on the convective layers.
+The largest temperature difference was 1.01e-9 K. The largest spectral
+difference was 1.20e-12 of one supplied standard deviation. The largest
+difference of the log likelihood derivatives divided by its mixed
+tolerance was 7.91e-9. The linearized energy calculation found 288
+decaying modes in the repeat. This is evidence that these two
+initializations lead to the same equilibria at the nine tested
+positions. There could still be another solution.
+
+Checking the lower C/O boundary
+-------------------------------
+
+The local weighted linear fit at the initial P7 profile gives C/O
+0.14707 before applying the prior. In the unbounded Gaussian approximation
+67.62 percent of the probability lies below 0.2. Integrating this local
+density over the three original uniform intervals gives a mode at 0.2
+and a mean at 0.27556. These values select two physical test points.
+They use the first derivative at the measured initial atmosphere. They
+cannot establish either statistic for the nonlinear atmosphere.
+
+``geometry.json`` uses the TESS column of
+`Coulombe et al. (2023), Extended Data Table 1 <https://pure-oai.bham.ac.uk/ws/portalfiles/portal/223958345/s41586-023-06230-1.pdf#page=28>`_.
+For each of the radius ratio, scaled separation and impact parameter,
+the three levels are the median and the two offsets of one reported
+standard deviation. The 27 combinations have no assigned weights.
+At every combination the reduction refits the white eclipse time and
+retains all 121 original spectral masks. The model scales the depth with
+the squared radius ratio. Changing the irradiation factor by the squared
+ratio of new to old separations preserves the incident flux.
+
+An independent QR solve reproduced all 3388 fitted depths, including
+the nominal reduction, within 5.03e-11 of the supplied errors. Integration
+uses a product rule in the two composition parameters and analytic
+conditional moments for log irradiation. Increasing the quadrature order
+from 64 to 96 changed box probabilities, means and covariances by at most
+4.33e-15 in their respective units. All 27 local modes reached the lower
+C/O face. The means for log irradiation moved by -0.92 to +1.79 nominal
+bounded standard deviations. This range measures sensitivity across the
+design and has no probability interpretation.
+
+The two full nonlinear fits in ``face.json`` start from the bounded
+linear mode and mean. Their initial chi squares with the physical
+spectra were 98.61069 and 99.60542. The corresponding spectral changes
+from the linear prediction had weighted norms 0.0144 and 0.1950.
+Both fits reached (0.239234, 0.2, -0.446956) with chi square 98.61025.
+Each coordinate agreed to within 9.66e-8 between the two fits. The
+largest projected score divided by the corresponding weighted
+Jacobian norm was 2.11e-6 or less.
+
+At the fitted face the likelihood favors going out of the allowed
+region. The log likelihood derivative toward increasing C/O at the
+first fit was -4.181553. Two one-sided quadratic estimates gave
+-4.181547 and -4.181548. Those comparisons and the two at the
+predicted linear mode passed for temperature, spectrum and score.
+The 14 physical solutions used the same set of active constraints.
+The likelihood at the linear mean differs by only 0.50 log units
+from the best of these fits. The boundary mode leaves appreciable
+likelihood inside the prior. NUTS starts strictly inside the box.
+
+Cost of testing the sampler near the lower bound
+------------------------------------------------
+
+``wasp18b.linear`` freezes the initial P7 spectral Jacobian. This gives
+a Gaussian likelihood in the three physical parameters, truncated by
+the uniform priors. The implementation evaluates the same logit
+transformation as the nonlinear runs. The independent box integration
+places 18.35 percent of this distribution below C/O 0.22. The three
+starting points and random seeds match the short physical test.
+The two tree depths and two adaptation lengths use the same initial
+step size and fixed mass matrix.
+
+.. list-table:: Sampler checks on the bounded linear control
+   :header-rows: 1
+
+   * - Warmup
+     - Depth
+     - Stops at cap out of 3000
+     - Max R-hat
+     - Min ESS
+     - Calls per min ESS
+   * - 1
+     - 2
+     - 2977
+     - 1.0222
+     - 131
+     - 68.1
+   * - 200
+     - 2
+     - 2970
+     - 1.0143
+     - 139
+     - 64.5
+   * - 1
+     - 8
+     - 0
+     - 1.0047
+     - 1024
+     - 36.7
+   * - 200
+     - 8
+     - 0
+     - 1.0045
+     - 1209
+     - 41.1
+
+ESS is the minimum across the bulk and tail estimates for the three
+coordinates. Cost uses all retained leapfrog steps, including positions
+that were discarded. The reference in ``linear.json`` accounts for 118821
+density evaluations including the initial points and warmup. There were
+six warmup divergences in the longer adaptations and zero retained
+divergences. Both deeper runs reproduced the nine reference moments and
+the boundary probability within four Monte Carlo standard errors. A
+shallow limit costs fewer calls per draw but more calls per effective
+sample in this comparison. The physical likelihood still requires a
+new equilibrium and response at every new requested position.
+
+Proposal settings on independent random streams
+-----------------------------------------------
+
+The original starting metric uses the measured local curvature at the
+first position. The comparison in ``metrics.json`` considers the curvature
+at the bounded mean and the covariance of logit coordinates from an
+independent sample of the bounded linear density. It tests four fixed
+steps for each metric at depths two and five. Selection minimizes the
+larger of the two costs among the eligible pairs. A stop at depth five
+disqualifies a pair. No run adapts its settings.
+
+The selected logit covariance and step 0.48 were tested with three new
+seeds. At depth two, 2978 of 3000 draws reached the cap and the minimum
+ESS was 309. At depth eight, none of the 3000 draws diverged or reached
+the cap. The maximum rank R-hat was 1.0016 and the minimum ESS was 1276.
+All nine moments and the near-boundary probability agreed with the
+box integral within 1.61 Monte Carlo standard errors. The deeper check
+used 18846 retained evaluations, or 14.76 per minimum effective sample.
+This comparison includes changes in metric, step and adaptation. It
+measures the linear likelihood. The decision ``test_fixed_metric``
+proposes a separate nonlinear test on the same three new streams.
+
+The physical test in ``fixed.json`` used the same three P7 starts
+with the selected covariance in logit coordinates, a fixed step of
+0.48, no warmup and depth eight. The three trees turned after 3, 7
+and 7 steps. All three selected new positions. The acceptance statistics
+were 0.673, 0.923 and 0.946. None diverged. All 20 distinct requests
+passed the atmospheric and spectral checks. The maximum absolute reverse
+error in the transformed position or momentum was 1.78e-15. The separate
+selection audit reproduced all 17 comparisons of random numbers against
+the proposal probabilities.
+
+These results allow extending the same trajectories. The adaptive
+pilot also changed the metric, step and seeds. Comparing the two pilots
+does not isolate a causal effect of the depth setting. One draw at
+each start tells us little about mixing.
+
+Noisy synthetic P7 trajectories
+---------------------------------
+
+The separate ``pilot.json`` uses the noisy injection from the recovery
+experiment. Three starts each yielded a warmup transition with 15
+leapfrog steps, then two draws of seven steps each. All three warmups
+reached the depth cap. All six draws turned naturally and moved.
+Acceptance statistics for the draws ranged from 0.833 to 0.978.
+There were no divergences in either phase.
+
+The three initial evaluations and 87 further calls gave 90 independent
+physical solutions and spectra. The maximum native flux imbalance was
+7.10e-4 cgs. All 2880 measured linear energy modes decayed. Replaying
+the integration and random choices recovered all nine selected states.
+The largest reversal discrepancy was 2.85e-14 or less. These checks
+include discarded proposals. The experiment ends after two draws per
+start and cannot measure mixing or coverage.
+
+Why the first matrix matters
+-----------------------------
+
+Hold the active set fixed at a measured equilibrium and let ``J`` be
+its physical residual derivative. With a fixed correction matrix
+``M``, a small log temperature error propagates to first order as
+``I - inverse(M) J``. An eigenvalue of magnitude larger than one
+identifies a growing direction if the same matrix is used indefinitely.
+
+At each measured position the comparison uses two choices of ``M``.
+One is the derivative at the nominal atmosphere. The other is the
+derivative at the first predicted profile for this request. For each
+case the audit compares a direct solve with a generalized eigenvalue
+calculation for the matrix pair ``(M - J, M)``. It also reconstructs
+the actual correction sequence. Later refreshes can recover from early
+growth. A local test at the final solution cannot guarantee convergence
+from arbitrary temperatures.
+
+In ``pilot_matrix.json`` the first 66 positions of the noisy P7
+injection include six where the local error map with the nominal
+matrix had spectral radius at least one. These six nominal values
+ranged from 1.066 to 1.643. Recomputing the matrix at the initial
+prediction reduced that range to 0.066 through 0.189. With the
+same initial temperatures and subsequent refresh rule, all six
+needed eight iterations. The original counts were 14, 13, 13, 13,
+16 and 16. The largest temperature difference at a solution was
+2.23e-9 K. All active sets and response checks agreed.
+
+The two largest proposed corrections on the original paths were
+460.1 and 349.1 K. In the repeat these fell to 58.2 and 42.6 K.
+For two other requests, the first correction increased. The smaller
+local radius describes the behavior near the solution. The time
+spent evaluating the new derivative also matters for speed. These
+repeats preserve the original trajectories and their costs.
+
+In ``chords.json`` the two physical candidate pilots supply 30 and
+20 requests, counted separately. The nominal matrix gives a local
+spectral radius at least one at 44 of these 50 solutions. Computing
+the first matrix at each predicted profile gives radii from 0.0728
+to 0.2165. All 50 initial sequences showed decreasing correction
+sizes. The actual calculations took at most nine iterations, including
+a matrix refresh after six updates.
+
+The final 24 requests of the noisy injection provide a separate test
+in ``later_steps.json``. Four nominal matrices gave a local radius of
+at least one. A fresh first matrix reduced the iteration counts from
+13, 13, 20 and 14 to 9, 9, 16 and 10. The largest temperature
+difference at convergence was 1.63e-8 K and all active masks agreed.
+At request 77 the first radius fell from 1.901 to 1.075. Holding
+that new matrix fixed would still amplify a small error of the
+corresponding mode and reverse its sign. The actual proposed correction
+fell from 197.93 to 131.33 K, then rose to 133.32 K. After updates
+six and twelve the new matrices gave radii of 0.515 and 0.00349.
+Keep the later refreshes. The sign and magnitudes can be checked with
+the saved matrices. These four atmospheres had no convective layers.
+
+.. code-block:: python
+
+   import hashlib
+   import json
+   from pathlib import Path
+
+   import numpy as np
+   from scipy.linalg import eigvals
+
+   path = Path("results/rce_p7_later_steps_2026_12_15.jsonl")
+   audit = json.loads(Path("mceg/studies/wasp18b/later_steps.json").read_text())
+   assert hashlib.sha256(path.read_bytes()).hexdigest() == audit["archive"][str(path)]
+   roots = [r for r in map(json.loads, path.read_text().splitlines()) if r["event"] == "root"]
+   assert [r["index"] for r in roots] == [72, 74, 77, 80]
+   for r in roots:
+       assert not any(r["native"]["convective_mask"])
+       steps = [0] + [i for i, x in enumerate(r["path"]) if x["derivative"]]
+       matrices = [r["predictor_jacobian"]] + r["refreshed"]
+       assert len(steps) == len(matrices)
+       j = np.asarray(r["jacobian"])[:33, :33]
+       for step, matrix in zip(steps, matrices):
+           m = np.asarray(matrix)[:33, :33]
+           a = np.linalg.eigvals(np.eye(33) - np.linalg.solve(m, j))
+           b = eigvals(m - j, m)
+           np.testing.assert_allclose(max(abs(a)), max(abs(b)), atol=1e-9)
+           print(r["index"], step, a[np.argmax(abs(a))])
+
+The paired timing test in ``matrix_times.json`` measures the six
+earlier requests selected by their local radius. A warm solve preceded
+the timed pairs. The order alternated across pairs in one process.
+Using the derivative at the predicted temperature cut the total time
+from 2963.29 to 2640.75 seconds, a reduction of 10.9 percent. Five
+pairs were faster. Individual ratios ranged from 0.800 to 1.010. The
+number of evaluations without a derivative fell from 73 to 42. Both
+methods evaluated 18 matrices including the final derivatives. The
+solutions, active sets and responses passed the same checks. This
+comparison excludes the spectrum. The selected cases, shared CPU load
+and one pair per request limit what it predicts for a complete chain.
+
+Checking the score away from the starting point
+------------------------------------------------
+
+The measured comparison in ``tangent.json`` tests a shortcut. Freeze
+the spectrum and its first derivative at the first start, then use
+this linear model at every measured position. For the short adaptive
+pilot, two of 30 positions exceeded the spectrum budget. For the fixed
+pilot, nine of 20 exceeded it. These include one retained draw in each
+pilot. The largest weighted errors were 0.752 and 1.610 respectively.
+At the largest discrepancy in the fixed pilot the physical log
+likelihood was 2.390 below the prediction. Both samplers used the
+physical response throughout.
+
+A large departure from the initial linear prediction can reflect
+regular curvature, a different equilibrium or an incorrect derivative.
+For each pilot, select the measured position with the largest weighted
+spectral departure, including all discarded proposals. At that position
+the check uses the measured total derivative in the NumPyro potential.
+The Jacobian of the logit transformation contributes to the score.
+
+For each of the three transformed coordinates, use two centered
+differences. The first half-width is the smaller of 0.001 in logit
+space and the step corresponding locally to 0.000025 in the original
+coordinate. The second half-width is half as large. This choice limits
+the effect of the nonlinear change of coordinates on a finite difference.
+The comparison requires twelve new equilibria per pilot. All must
+satisfy the same native constraints. Changes of active set are reported
+separately from numerical errors. The spectral and score checks use
+a tolerance of 0.0001 times the larger of one and the corresponding
+derivative norm.
+
+All 24 displaced solves in ``scores_conditional.json`` and
+``scores_fixed.json`` passed with the same active set as the
+corresponding center. The largest scaled spectral discrepancies
+were 3.55e-7 and 3.02e-7 respectively. The corresponding discrepancies
+in the derivative of the complete transformed log density were
+3.91e-7 and 3.07e-7. The temperature comparisons used less than
+0.25 percent of their tolerance. The local derivatives agree with
+both differences at these two points. A single linear approximation
+at the first start misses the change along both paths.
+
+Reproducing the sampler without opacity tables
+----------------------------------------------
+
+The compressed information in ``requests_conditional.json`` and
+``requests_fixed.json`` is sufficient to rerun the original NumPyro
+sampler with its original random keys. At each measured position retain
+the 121 predicted depths minus the observed depths, the three columns of
+the physical spectral derivative and the original uncertainties. Setting
+the translated observation to zero leaves every Gaussian residual and
+derivative unchanged. There is no interpolation.
+
+The sampler must ask for every recorded position in order. The check
+repeats the integration and the random selections independently. With
+the numerical versions in the study guide, an isolated copy with just
+15 files reproduced all 50 evaluations across the two P7 trials. The
+nine adaptive and three fixed transitions include three warmup steps.
+No opacity tables, light curves or original solver checkpoints were
+present in the isolated copy.
+
+Removing a position or changing one coordinate by one floating point
+spacing stopped the replay. The tests also stopped for a changed seed,
+reordered requests, a zeroed residual or derivative, a modified program
+digest or a modified kernel digest. Adding one byte to the saved record
+failed the MCEG hash check. A complete repeat validates the numerical
+trace at these coordinates and contributes no additional samples.
+
+For a completed extension use
+``results/replay_rce_p7_continuations_2026_12_15.py``. The recorded
+pilot supplies its original settings, responses, visited positions
+and events up to its final draw. The check permits the termination
+marker to move with the draw limit. The separate numerical replay
+then covers every measured state and each event of the longer run.
+An isolated repeat of ``extended`` reproduced all 66 positions and
+21 transitions, including three warmup steps. The repeat stopped for
+changes to an early response, visit, event or seed and for changes
+to a response or visit after the pilot.
+
+When a finite proposal rounds to the lower limit
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The C/O interval runs from 0.2 to 1.2. Write the sampled coordinate
+as ``z`` and the fractional position in the box as ``u = sigmoid(z)``.
+A small positive ``u`` can be lost in the addition ``0.2 + u``.
+The original status callback still receives the finite ``z``, so
+a replay need never estimate its value by subtracting 0.2.
+
+In ``rounded_proposal.json`` a two-bin affine test deliberately uses
+an inverse mass of 1400 along C/O. With seed 46, one step gives
+``z = -41.9283`` and ``u = 6.1768e-19``. The reported physical
+coordinate rounds to 0.2. The earlier weight check returned a
+nonfinite value. Replaying in the unit interval gives the original
+acceptance statistic of 9.371e-27 and retains the initial point.
+The stress test uses no atmosphere.
+
+For the separate numerical check in ``logits_6.json``, replay the
+physical sampler on its original inputs. Save the logits from the
+existing callback. Verify that each maps exactly to its recorded
+physical position. For the independent audit use ``u`` as the key for
+the corresponding measured C/O. A translation preserves derivatives.
+Recover momenta, turning points and random choices in these coordinates
+and compare every independent leapfrog position with the saved logits.
+The maximum difference was 5.33e-15 over 105 positions. The control
+reproduced all 18 transitions. Its closest point was 0.00377 above
+the lower limit. This method leaves the physical evaluation, prior
+and trajectory unchanged.
+
+Extending the measured trajectories
+-----------------------------------
+
+Each independent stream may finish its last tree at a different time.
+The extension preserves every completed spectral batch. An early
+finisher waits until all three streams have reached their original draw
+limit. The audit checks the pilot against its own events and repeats the
+requests with the higher draw limit. It compares all visited coordinates
+and all events except the original end marker. A mismatch stops the run.
+The extension inherits the original step, metric, adaptation schedule
+and random keys. The program stops between complete spectral batches
+for a planned interruption. It rechecks each parent file before resuming.
+
+The entry point is ``results/extend_rce_p7_conditional_2026_12_15.py``.
+Use ``prepare`` with a fresh checkpoint path and the total draw count.
+Use ``resume`` with that path and a new output path for each segment.
+Use ``check`` for a partial segment and ``review`` for the completed one.
+Supply the same draw count each time. For the fixed proposal, also
+provide the same audited pilot with ``--fixed`` on every call. The
+separate ArviZ analysis accounts for either zero or one warmup step.
+The replay check tests numerical continuity. A chain can pass this check
+and still mix poorly.
+
+A further extension uses
+``results/continue_rce_p7_fixed_2026_12_15.py``. A completed parent
+has its own stopping count. Recheck it before increasing the number
+of draws. Check the old batches using the parent count, then compare
+the entire history of each stream through its last draw. Only after
+matching the recorded requests and events can the extra draws supply
+new requests. The physical parameters, observations, initial profiles,
+keys, inverse mass, step size and depth remain unchanged. The parent
+hash is retained with the new settings.
+
+In ``extended.json`` the three shallow paths each used one warmup and
+six retained draws. There were 66 physical evaluations including the
+three starts. All 21 transitions replayed and the maximum reverse
+error was 7.11e-15. There were no divergences. Seventeen of 18
+retained draws changed position. The depth limit ended 15 retained
+trees. The other three also took three steps but met a stopping
+condition. The rank R-hat estimates were 2.70 for the log metal scale,
+1.34 for C/O and 2.33 for log irradiation. With six draws per stream
+these are warning signs. They give no evidence for adequate mixing.
+
+An interruption during the fixed extension left 62 complete spectra
+and three new equilibrium solutions without a complete spectral batch.
+The bank and correlated run had three and one such solutions. After
+restart, the 62 complete measurements and their existing events were
+unchanged. Repeating the seven equilibrium solves reproduced every
+recorded field except elapsed time. Each unfinished spectral batch
+started again at its first interval.
+
+At four draws per stream the fixed proposal used 21, 29 and 25
+physical evaluations. All 75 spectra, responses and weighted choices
+are accounted for in ``fixed_more.json``. All twelve transitions moved
+with no divergence or depth limit. Mean acceptance statistics were
+0.847, 0.827 and 0.913. The rank R-hat estimates were 1.32, 2.51
+and 1.38 in parameter order. In particular, the C/O samples in the
+three chains still covered different regions. The six-draw extension
+takes these 75 calls as its prefix.
+
+Checking numerical readiness at the same draw count
+---------------------------------------------------
+
+In ``conditional_start.json`` the prior study has all 27 combinations
+of the three anchor values along each axis. Each measured bin falls
+inside the range of the 27 predictions considered separately. The
+best chi square of any one of these coarse profiles is 989.88. A
+binwise envelope cannot demonstrate a joint fit. The prior control
+also covers the 18 inward perturbations. All six synthetic fits at
+the nominal P7 column and the directional likelihood checks enter
+the review.
+
+The independent adaptive and fixed trials started at the same
+three positions. All three spectra and their full Jacobians agreed
+exactly at these positions. The table counts the original pilot
+prefixes once. Each trial retained six draws per stream.
+
+.. list-table:: Numerical diagnostics for two conditional P7 trials
+   :header-rows: 1
+
+   * - Diagnostic
+     - Shallow adaptive
+     - Fixed proposal
+   * - Physical evaluations including initial states
+     - 66
+     - 105
+   * - Failed evaluations
+     - 0
+     - 0
+   * - Movements among 18 retained draws
+     - 17
+     - 17
+   * - Retained divergences
+     - 0
+     - 0
+   * - Forced terminations at the depth limit
+     - 15
+     - 0
+   * - Rank R-hat for log10 metal scale
+     - 2.70
+     - 2.00
+   * - Rank R-hat for C/O
+     - 1.34
+     - 2.05
+   * - Rank R-hat for log irradiation
+     - 2.33
+     - 1.24
+
+All measured states in these trajectories had radiative solutions.
+The linear energy tests found no growing mode in 2112 and 3360
+modes, respectively, counting repeats across the two trials. The
+maximum energy balance error was 0.000968 cgs. The largest error on
+reversing the fixed integrations was 1.43e-14. The independent
+replay from ``requests_fixed_6.json`` recovered all 18 transitions.
+See ``fixed_6.json`` for effective sample sizes and the full set of
+diagnostics. The short series can give effective size estimates
+larger than the count of retained draws. None of these estimates
+establishes mixing.
+
+The MCEG use ``wasp18b.conditional_start`` covers further numerical
+sampling at this P7 target under the same checks. The observations
+are the candidate depths conditional on the supplied independent
+errors and fixed geometry and timing. This use excludes the
+corrected P8 target, scientific interpretation and extrapolation
+of the solver to unevaluated positions. The growing mode at a
+separate prior anchor is retained in the model history.
+
+The fixed extension through draw eight
+--------------------------------------
+
+``fixed_8.json`` and ``requests_fixed_8.json`` include the original
+six draws and two further draws per stream. The 167 physical calls
+split into 49, 63 and 55. Every equilibrium and gradient passed.
+All 5344 local thermal modes decayed. The 24 transitions had
+23 changes of position, no divergences and no forced stops.
+Independent integration reproduced every selection, including the
+164 random comparisons. The smallest probability margin was
+0.000721. The rank R-hat values were 1.53 for log metal scale,
+1.90 for C/O and 1.25 for log irradiation. The reported bulk and
+tail effective sizes were 33.1 for each coordinate on just 24
+retained draws. The chains are too short for reliable estimates.
+
+The seventh draw of stream two required 23 steps. Ten physical
+requests had C/O equal to 0.2 after rounding. All ten were
+discarded. The selected point had C/O 0.320780. The minimum logit
+over these proposals was -46.1145, with a positive offset of
+9.39e-21. Inverting the recorded C/O failed in the original weight
+check. Even when C/O was strictly above the limit, the maximum
+absolute logit error reached 0.0628. The audit in
+``results/continue_rce_p7_offset_2026_12_16.py`` verifies this
+failure separately. The translated offset check recovered all
+logits within 1.19e-14. The CPU replay in
+``results/replay_rce_p7_logits_2026_12_16.py`` also matched the
+events exactly without the original opacity tables. No proposal
+was clipped or removed from either path.
+
+Restarting after the rounding check
+------------------------------------
+
+``fixed_10.json`` extends each eight-draw trajectory by two
+draws. The first segment stopped at its time budget with 210
+certified measurements. Its last spectral batch was complete.
+The next segment consumed all those responses and added nine.
+The compact replay in ``requests_fixed_10.json`` reproduces
+the earlier 167 measurements in order and every old event
+up to the shorter run's final summary. There are 52 new
+positions. None of their C/O values rounded to 0.2.
+
+.. list-table:: Ten conditional P7 draws per stream at step 0.48
+   :header-rows: 1
+
+   * - Stream
+     - Physical calls
+     - Movements
+     - Mean acceptance statistic
+     - Steps at draw nine
+     - Steps at draw ten
+   * - 1
+     - 63
+     - 10
+     - 0.926
+     - 7
+     - 7
+   * - 2
+     - 75
+     - 10
+     - 0.748
+     - 3
+     - 9
+   * - 3
+     - 81
+     - 9
+     - 0.879
+     - 11
+     - 15
+
+There were no divergences or forced depth stops. All 219 measured
+equilibria passed the numerical checks and all 7008 linear thermal
+modes decayed. The largest reverse integration error was 1.43e-14
+or less. Rank R-hat was 1.45, 1.62 and 1.20 in parameter order.
+The corresponding bulk effective sample sizes were 12.9, 10.9
+and 19.5. These are short, unadapted paths. They do not support
+a posterior estimate.
+
+Stream two had a peak absolute energy error of 21.789 on draw
+ten. Its C/O values on the two new transitions ranged from
+0.2891 to 0.5990. This example shows that a large integration
+error can occur well inside the parameter box. Keep this error
+in the trial when evaluating its numerical efficiency.
+
+Checking a measured position on the C/O face
+---------------------------------------------
+
+The first rounded point in the second stream is evaluation 50
+counting from zero. At log metal scale 0.485130 and log irradiation
+-0.397770, the C/O logit was -39.680818. The fractional distance
+from the lower face was 5.85e-18. ``boundary_scores.json`` checks
+the repeated center and eleven neighboring physical equilibria.
+The repeated temperatures, spectrum and responses were identical.
+
+For each of the two interior coordinates use centered differences.
+At C/O 0.2 use the inward estimate
+
+.. code-block:: text
+
+   (4 (f(p + h) - f(p)) - (f(p + 2 h) - f(p))) / (2 h)
+
+for the temperature, spectrum and log likelihood. At the two widths
+2.5e-5 and 1.25e-5 the largest relative errors were 3.48e-6 in the
+spectrum and 1.41e-5 in the likelihood score, using a unit floor.
+The largest scaled temperature discrepancy used 0.0123 of its
+tolerance. All masks matched.
+
+For C/O the contribution to the logit score from the likelihood
+is -6.18e-18 after multiplication by the derivative of the sigmoid.
+The log prior in this coordinate has derivative ``1 - 2 u``.
+It gives one at the recorded precision. The symmetric perturbations
+of 0.001 and 0.0005 in the logit leave the rounded C/O unchanged.
+The resulting score for the full transformed density agrees with
+one to within 4.78e-12. These two tests address different questions.
+Only the inward physical probes resolve the C/O response of the
+measured atmosphere.
+
+A step size check at the measured positions
+-------------------------------------------
+
+The fixed proposal uses one matrix for all 105 requests. A good
+step size for the depth prediction near the start may be too large
+farther along a trajectory. In ``step_control.json`` replace each
+predicted depth locally by its tangent in physical parameters. Keep
+the exact logit map and prior. Let ``H`` be the Hessian of the
+negative log density of that local model and ``L L.T`` the inverse
+mass. For each step size ``h`` we inspect the largest eigenvalue of
+``h**2 L.T H L``.
+
+For a positive quadratic mode of scaled eigenvalue ``a`` the
+leapfrog matrix has determinant one and trace ``2 - a``. Above
+four a perturbation grows on repeated steps in that mode. Here
+each tangent describes only one point and omits second derivatives
+of the physical spectrum. The eigenvalues give a reason to test a
+different step. They cannot predict a divergence in the actual
+nonlinear trajectory.
+
+At step 0.48 the median was 0.442 and the maximum was 13.004.
+Six values exceeded four. Omitting the residual term in the
+likelihood Hessian gave a maximum of 11.548 and the same count
+above four. The full local formula agreed with automatic
+differentiation to 1.04e-14 after scaling each error by one plus
+the magnitude of the corresponding entry. Halving the step
+would reduce the maximum to 3.251 at the same points.
+
+To compare steps, preserve the exact internal coordinates and
+advance the original random key to the same draw. Test this
+procedure first by restarting each stream at the end of draw
+five. All three sixth draws reproduced every physical request
+and the original selected point, energy and acceptance statistic.
+The three maximum energy errors were 0.127, 6.643 and 1.284.
+The step comparison uses all three seventh draws. This choice
+followed inspection of a large excursion in the second stream.
+
+A separate check in ``pilot_curvature.json`` differentiates the
+measured gradients on each logit axis. These gradients include
+the total spectral response and the prior. Both widths passed
+the first derivative test. The full second derivatives failed
+the more demanding matrix comparison. At the fixed pilot point
+the two Hessians differed by 0.00697 in relative spectral norm.
+At the adaptive pilot point the difference was 0.00470. The limit
+was 0.0001. In the fixed proposal metric the two estimates of the
+largest scaled eigenvalue were 7.091 and 7.120 at the first point,
+and 2.237 and 2.246 at the second. The side of four is consistent
+at each point. This observation motivates a direct comparison of
+the integrator steps. NUTS needs the first derivative of the
+physical log likelihood.
+
+The strongest affine signal was at measurement 97, counting from
+zero. Its C/O was 0.561493. We tested the measured derivatives
+using twelve additional equilibria in ``step_curvature.json``.
+All masks agreed. The largest relative discrepancies were 5.50e-7
+in the spectra and 6.67e-8 in the total score. Both pass the limit
+of 1.e-4. For the additional derivative, the two full Hessians
+differed by 4.21e-4. Their scaled asymmetry reached 3.36e-5.
+The repeatability requirement on the full matrix still failed.
+
+The curvature neglected in the affine response changes the local
+stability comparison. For each width use the symmetric part of
+the measured matrix and the same mass as above.
+
+.. list-table:: Largest scaled eigenvalue at the same measured position
+   :header-rows: 1
+
+   * - Step
+     - Affine spectrum
+     - Physical, wider probes
+     - Physical, narrower probes
+   * - 0.48
+     - 13.004
+     - 17.036
+     - 17.029
+   * - 0.24
+     - 3.251
+     - 4.259
+     - 4.257
+   * - 0.16
+     - 1.445
+     - 1.893
+     - 1.892
+
+Thus the measured point still crosses the local threshold at
+half step. The decision ``check_third_step`` adds a comparison
+at 0.16. A trajectory with a new step may avoid this particular
+region. Both widths provide estimates for this position only.
+
+To locate an energy error, follow each side of the tree outward
+from the start. Denote the negative log density by ``U`` and the
+inverse mass by ``A``. For a leapfrog step of length ``h`` from
+``x`` to ``y`` in logits, let ``a`` and ``b`` be the gradients of
+``U`` at those endpoints. Eliminating the intermediate momentum
+gives a sum of two terms.
+
+.. code-block:: text
+
+   work_error  = U(y) - U(x) - (y - x).T (a + b) / 2
+   kick_change = h**2 (b.T A b - a.T A a) / 8
+   delta_H     = work_error + kick_change
+
+These identities use the actual nonlinear evaluations. They
+hold for either direction of integration. Accumulate the changes
+along the edges leading to each leaf. The maximum absolute error
+and the mean acceptance statistic must agree with the independent
+momentum replay to within 1.e-8. The order in which a tree requests
+spectra can jump between its ends. Differencing consecutive file
+entries would then connect unrelated points.
+
+Three matched draws at two step sizes
+---------------------------------------
+
+``half_step.json`` records 40 independent physical evaluations
+at step 0.24. The restart after a planned pause checked all 34
+completed measurements. All 1280 local thermal modes decayed.
+For ``step_pair.json`` the three starts match the original
+spectra, total derivatives, observations, logits and initial
+phase space states. Each tree turned, moved and passed both the
+weighted selection and endpoint energy checks.
+
+.. list-table:: Draw seven with identical starting momenta
+   :header-rows: 1
+
+   * - Stream
+     - Step
+     - Leapfrog steps
+     - Maximum absolute energy error
+     - Acceptance statistic
+   * - 1
+     - 0.48
+     - 7
+     - 0.10091
+     - 0.97131
+   * - 1
+     - 0.24
+     - 15
+     - 0.06751
+     - 0.99192
+   * - 2
+     - 0.48
+     - 23
+     - 48.38963
+     - 0.08696
+   * - 2
+     - 0.24
+     - 15
+     - 0.35956
+     - 0.97949
+   * - 3
+     - 0.48
+     - 7
+     - 0.15201
+     - 0.97740
+   * - 3
+     - 0.24
+     - 7
+     - 0.02803
+     - 0.99153
+
+The three step counts sum to 37 in both trials. In stream two
+at signed integration time -0.48, the original C/O was 0.576057
+and the energy error was 10.435. At -0.96 C/O had changed to
+0.202500 and the error to 47.775. Thus the large jump occurred
+before the first proposal rounded to 0.2. On this edge the
+trapezoidal work error contributed 53.137 and the change in the
+quadratic gradient term contributed -15.796.
+
+At step 0.24 the corresponding C/O values were 0.526881 and
+0.376841. The energy errors were 0.360 and -0.087. No half-step
+proposal rounded to the lower C/O limit. The absolute error was
+smaller at 13 of the 14 signed times common to the two trials.
+At +0.96 in the first stream it increased from 0.000331 to
+0.000732. The comparison concerns one transition at each of
+three starts. Peak error, mean acceptance and the number of
+physical solves need separate checks on other paths.
+
+One third of the original step
+-------------------------------
+
+The three seventh transitions in ``third_step.json`` use step 0.16
+and the same six-draw restart as the half step. The two planned
+pauses occurred after 39 and 81 measurements. Both segments passed
+their checks before the continuation. Each tree then finished with
+31 steps and moved without a divergence or a forced stop. The total
+of 96 measured positions includes the three repeated initial states.
+All 3072 linear energy modes decayed. No C/O value rounded to 0.2.
+
+The largest absolute energy changes were 0.02985, 0.12084 and
+0.01191. The acceptance statistics were 0.99665, 0.99663 and
+0.99781. At the eleven signed times shared by all three step sizes,
+the absolute energy error fell on each reduction of the step. For
+example, in the second stream at -0.96 the three signed changes were
+47.77545, -0.08705 and -0.03671. The three integrations at step
+0.16 required 93 steps combined. Each of the two earlier settings
+required 37. The smaller step helps diagnose the excursion. It
+costs more than twice as many physical evaluations in this test.
+
+Repeating the comparison with new momenta
+------------------------------------------
+
+The extreme error in stream two motivated the previous experiment.
+The test in ``fresh_48.json`` and ``fresh_24.json`` returns to all
+three starting positions of the original fixed pilot. Keep its
+observations, initialization, inverse mass and depth limit. Use
+seeds 20270501 through 20270503 at both step sizes. Remeasure
+the starting spectra and Jacobians. Each agrees exactly with
+the corresponding original response after the logit round trip.
+
+.. list-table:: Whole trajectories for the three new pairs
+   :header-rows: 1
+
+   * - Stream
+     - Steps at 0.48
+     - Steps at 0.24
+     - Peak absolute energy change at 0.48
+     - Peak absolute energy change at 0.24
+     - Acceptance at 0.48
+     - Acceptance at 0.24
+   * - 1
+     - 7
+     - 23
+     - 0.37061
+     - 0.75786
+     - 0.95751
+     - 0.93839
+   * - 2
+     - 15
+     - 15
+     - 0.06056
+     - 0.01035
+     - 0.98252
+     - 0.99548
+   * - 3
+     - 7
+     - 15
+     - 0.70034
+     - 0.06964
+     - 0.97986
+     - 0.99226
+
+All six transitions moved and turned without divergence. All 32
+and 56 measured states passed the physical checks, including the
+discarded positions. All 2816 linear thermal modes decayed. Each
+repeat checked the completed spectral batches before continuing.
+
+Compare one step of 0.48 with two of 0.24 on the same side of
+the initial point. At all fifteen common signed times the smaller
+step gave a smaller absolute energy error. In stream one the half
+step also extended the integration on the negative side from -0.96
+to -4.32. Its peak at -2.64 lies outside the interval common to the
+pair. The maximum over the whole tree can therefore increase even
+when the error at every matched time decreases.
+
+The combined number of steps increased from 29 to 53. The MCEG
+decision ``compare_path_lengths`` keeps the numerical comparison
+and the failed prediction of a uniform improvement at equal cost.
+Neither three fresh pairs nor the previous three determine the
+work needed per independent sample.
+
+Repeating draw ten inside the C/O interval
+-------------------------------------------
+
+``tenth_step.json`` compares steps 0.48 and 0.24 at the same
+three physical starts, logits and keys immediately before draw
+ten. Restarting at step 0.48 reproduced the tenth draw on each
+original path. All three shorter-step trials moved, turned and
+passed the numerical checks. None of these six transitions
+diverged, reached the depth limit or rounded C/O to its lower
+limit. The 56 evaluations for the new runs include three repeated
+starts. All 1792 linearized thermal modes decayed.
+
+.. list-table:: Absolute energy errors over the whole tenth transition
+   :header-rows: 1
+
+   * - Stream
+     - Steps at 0.48
+     - Steps at 0.24
+     - Peak at 0.48
+     - Peak at 0.24
+   * - 1
+     - 7
+     - 7
+     - 0.28278
+     - 0.00758
+   * - 2
+     - 9
+     - 15
+     - 21.78889
+     - 0.09588
+   * - 3
+     - 15
+     - 31
+     - 0.03551
+     - 0.01135
+
+In stream two the peak for step 0.48 occurs at signed time -3.84.
+Step 0.24 reaches only -3.36 on that side. All seven common times
+have smaller absolute errors at step 0.24. At -2.88 the difference
+is 1.04785 versus 0.01897. Across all streams, 23 of 25 shared times
+show smaller errors. Both exceptions occur in stream three, where
+the acceptance statistic also falls slightly, from 0.99659 to 0.99610.
+
+The first two jobs stopped after 18 completed spectra during
+interruptions of the computing session. The next job repeated
+the outstanding request and the one available equilibrium in
+that batch exactly, excluding elapsed time. It stopped at the
+time budget after 54 spectra. The final segment completed the
+remaining two. The original report writer removed the observation
+from the same settings dictionary used for comparison. Its check
+failed. ``review_rce_p7_tenth_step_2026_12_18.py`` gives the
+report writer a copy, omits the depths from its exported settings
+and verifies the input and each restart against the original logs.
+
+Combining the seventh draws, fresh momenta and tenth draws gives
+smaller errors at 51 of 54 common times and smaller peaks on
+eight of nine paths. This costs 143 steps instead of 97. The MCEG
+decision ``conservative_steps`` suggests 0.24 for a separate
+short P7 check focused on energy error. Two groups were selected
+after large excursions, and points within a path are dependent.
+The choice of step for efficient sampling remains open.
+
+Pressure resolution and thermal stability
+-----------------------------------------
+
+The corrected A and B profiles differ chiefly near a sharp temperature
+transition. Moving the transition across a fraction of a pressure interval
+can produce a large temperature difference at a fixed pressure.
+``displacement.json`` separates this shift from changes in profile shape.
+The unshifted profiles enter the spectra. Aligning the two transitions helps
+identify the source of a discrepancy without changing any physical input.
+
+The linearized energy balance groups adjacent layers under instantaneous
+entropy adjustment. All 868 modes of A C450 and B C482 decayed at the two
+anchors. All 36 measured nonlinear perturbations across the two anchors were feasible
+and dissipated energy.
+A mixed finite difference crossed a slope selection boundary at the original
+widths. The two narrower pairs passed on each branch. See ``thermal.json``.
+Local damping cannot distinguish the physical probability of two stable
+states. The earlier two failed A C482 attempts remain in ``a482.json``.
+
+Following the A C482 solutions near the stalled point
+-----------------------------------------------------
+
+Two questions concern different kinds of convergence. A solution at a
+given pressure grid must first satisfy the energy equations and convective
+constraints. Comparing such solutions across grids then tests whether the
+chosen observable is insensitive to resolution. A failed solve removes one
+of the comparisons. Moving a steep temperature drop by a fraction of a
+layer can strongly affect a pointwise temperature even if the spectrum
+changes very little.
+
+The continuation in ``turn.json`` trades the temperature of node 169 for
+log irradiation as an unknown. It keeps the full system of heating and
+convective equations. Each of the first five rows below prescribes a
+temperature. The last row fixes irradiation at the value obtained on the
+warmer side and solves for every temperature again.
+
+.. list-table:: Local C482 continuation at fixed composition
+   :header-rows: 1
+
+   * - Temperature at node 169 (K)
+     - Irradiation change (percent)
+     - Maximum independent flux imbalance (cgs)
+   * - 2304.68000
+     - -0.036556
+     - 5.38e-6
+   * - 2308.18000
+     - -0.026092
+     - 4.76e-6
+   * - 2311.68000
+     - -0.022581
+     - 3.57e-5
+   * - 2315.18000
+     - -0.026034
+     - 5.04e-6
+   * - 2318.68000
+     - -0.036452
+     - 6.91e-6
+   * - 2304.70615
+     - -0.036452
+     - 3.99e-6
+
+All six passed the native solver without a further correction. Each
+passed the independent 65-interval sum at the original tolerance of
+0.1 cgs. The same set of convective interfaces was active at all six
+solutions. The last two profiles have exactly equal physical inputs
+and differ by 13.97 K at node 169. Interpolation of log irradiation
+at offsets of 7 K and 3.5 K gives peaks at 2311.693 and 2311.695 K,
+both about 0.02258 percent below the requested irradiation. A local
+turn explains why continuation can stall. The finite measurements
+cannot establish a global limit or the stability of this pair.
+
+The first attempt stopped during data preparation at the memory pressure
+limit. The repeat used the same 34 input hashes and started from scratch.
+The local decision ``compare_fronts`` calls for a separate trial with
+the drop shifted by one layer at the original irradiation.
+
+The trial in ``front.json`` kept the original irradiation. Shifting
+the initial temperature drop to node 170 gave a solution after six
+corrections. The native solver then required zero corrections. The
+maximum native imbalance was 1.554e-5 cgs. Summing the 65 independent
+intervals gave 1.548e-5 cgs. The largest temperature drop was 358.69 K,
+between nodes 169 and 170. The layer indices start at zero.
+
+The root differs from B C482 by up to 610.14 K at exactly the same
+inputs and from the stalled A profile by up to 340.68 K. The drop on
+B lies six nodes deeper. Compared with A C450, the reconstructed
+pressure of the drop moved by 0.00394 in natural log pressure. Across
+that change of resolution the maximum temperature difference was
+375.52 K. Aligning the drops reduced it to 90.86 K. This comparison
+supports a distinct solution at the original input. Its relationship
+to the historical A sequence and its physical probability remain open.
+
+.. figure:: p8_front_2026-12-15.png
+   :alt: The local irradiation maximum falls below the requested value. Two solutions at the target irradiation place the sharp drop at different pressures.
+
+   The circle marks a return to the same irradiation at a lower
+   temperature. The two solid profiles on the right use identical
+   C482 pressure nodes and forcing. The dashed profile uses C450.
+   To plot the saved measurements, run
+   ``python results/plot_rce_p8_front_2026_12_15.py /tmp/front.png``
+   from the repository root with a new output path.
+
+Local response of the displaced solution
+------------------------------------------
+
+The fresh 965 by 483 matrix in ``front_response.json`` agrees with
+four separate directional derivatives. The three derivatives at
+fixed temperature differ from central differences by at most 0.074
+of their tolerance. The slowest of the 452 decaying modes has a decay
+time of 675.076 days. The corresponding time on B is 675.078 days.
+These local checks allow both solutions.
+
+The center and its four neighbors all passed the native check with
+zero further updates. The largest discrepancy in the independent
+energy sum was 4.60e-6 cgs. The observation replay on B agreed exactly.
+Two central differences at the displaced solution gave relative
+errors below 1.7e-9 for the weighted directional spectral response.
+
+The two C482 spectra differ by just 0.00452 in the norm weighted
+by the supplied errors. The corresponding difference from A C450
+is 0.000698. The largest relative difference of a C482 spectral
+derivative column is 2.32 percent when referenced to the displaced
+solution. In the metallicity score, the change in the derivative
+contributes 7.805 and the change in the predicted depths contributes
+0.00550. Both cold solutions have large residuals at the candidate
+depths. Those residuals multiply the change in derivative.
+
+Can the spectra distinguish two C482 solutions?
+-------------------------------------------------
+
+``distinguish_482.json`` holds the three physical coordinates fixed
+and compares two complete likelihoods. If the spectra have distance
+``D`` in the inverse covariance metric, the difference of their log
+likelihoods under a Gaussian injection has standard deviation ``D``
+and mean plus or minus ``D**2 / 2``. Choosing the larger likelihood
+therefore gives error probability ``Phi(-D/2)`` under either input,
+where ``Phi`` is the standard normal CDF. This compares two specified
+signals. No branch probability enters the rule.
+
+At the measured depths the log likelihood of B minus that of the
+displaced solution is -0.5283 for independent errors and -0.1671
+for the fixed common covariance. Both chi squares exceed 32000 in
+the first calculation and 5100 in the second. The two specified
+Gaussian injection error probabilities are 49.91 and 49.92 percent.
+As a separate stress test, translate each of the 1024 refitted
+eclipse residuals per block length from the P7 experiment to each
+spectrum. Across lengths, spectra and covariance choices, the fraction
+of wrong choices ranges from 47.17 to 52.83 percent. This transfer
+cannot calibrate a new visit at a different eclipse depth.
+
+For log odds ``eta`` of B and log likelihood difference ``g``,
+the derivative of the marginal log likelihood with respect to
+``eta`` is ``expit(eta + g) - expit(eta)``. Its largest absolute
+value is ``tanh(abs(g) / 4)`` at ``eta = -g / 2``. The checks use
+this value of ``eta``, zero and ``-g``. Direct covariance solves
+and automatic differentiation agree within 1.9e-12 in log density
+and in each derivative divided by one plus its absolute value.
+Neither these derivatives nor the choice errors estimate the physical
+chance of occupying B.
+
+A and B on the same pressure grids
+-----------------------------------
+
+Repeat the cold calculation at (0.5, 0.21828629, log(0.12)).
+On each of C354 and C418 keep the pressure boundaries identical
+for A and B. Compare each result to the next finer grid on that
+branch. The final A reference has 450 layers. The final B reference
+has 482. See ``response.json`` and ``wasp18b.cold_response``.
+
+The first C354 calculation stopped 926 seconds into the B correction.
+The parent memory pressure reading reached 12.94 percent against a
+10 percent limit. No out of memory event occurred. The next run kept
+both requests, all checks and resource limits unchanged. It reproduced
+the three saved iterations exactly. Only the completed run supplies
+measurements. Both branches on both grids passed the independent flux
+and spectral checks. The largest relative difference between a weighted
+directional derivative and the corresponding two-sided difference
+was 3.19e-9.
+
+.. list-table:: Consecutive refinements at the cold inputs
+   :header-rows: 1
+
+   * - Grids
+     - Spectral distance
+     - Metal response (%)
+     - C/O response (%)
+     - Irradiation response (%)
+   * - A 354 to 418
+     - 0.0001541
+     - 0.0793
+     - 0.0251
+     - 0.00542
+   * - A 418 to 450
+     - 0.0000340
+     - 0.0979
+     - 0.0273
+     - 0.00787
+   * - B 354 to 418
+     - 0.0006665
+     - 0.2403
+     - 0.1242
+     - 0.01511
+   * - B 418 to 482
+     - 0.0002177
+     - 0.1460
+     - 0.00597
+     - 0.00642
+
+Divide each spectrum and each derivative by the supplied errors
+before taking norms across the 121 bins. Report a derivative change
+relative to the larger of one and the norm on the second grid.
+The distances between spectra shrink. All three derivative changes
+decrease on B. Each increases slightly on A. The layer counts and
+refinement ratios do not give a common order of convergence.
+
+To compare the thermal responses, split log pressure at every
+boundary from either grid and retain the original layer value on
+each resulting interval. Near 1.36e-4 bar on B, the derivative of
+temperature with respect to log irradiation changes by as much as
+4799 K per unit between C354 and C418. This is a difference in
+slopes. For a log irradiation increment of 0.001 it corresponds
+locally to about 4.8 K of difference in predicted temperature change.
+The root mean square slope difference weighted by log pressure
+width is 108.7 K per unit. Between C418 and C482 the maximum and
+root mean square differences fall to 920 and 25.1 K per unit.
+Small spectral changes alone cannot resolve this thin region.
+
+On C354 and C418, A and B differ by 0.005072 and 0.004973 in
+the same spectral norm. The change in the metallicity derivative
+between branches is about 2.2 percent, appreciably larger than
+within either branch. Against the measured spectrum, the change
+in that derivative accounts for -7.332 and -7.286 in the change
+of the metallicity score. Changing just the predicted depths
+contributes -0.00540 and -0.00578.
+
+The two choice experiments in ``distinguish_354.json`` and
+``distinguish_418.json`` use the same rule as on C482. With
+independent errors the respective Gaussian misclassification
+rates are 49.899 and 49.901 percent. With the fixed covariance
+they are 49.919 and 49.917 percent. The empirical transfer gives
+474 to 544 wrong choices out of 1024 for each setting.
+At the observed depths, the independent log likelihood differences
+for B minus A are -0.651 and -0.582. Both solutions have chi
+squares above 32000 in that comparison. This cold test cannot
+set probabilities for the branches near a good fit or identify
+the displaced C482 solution as the continuation of A.
+
+A pressure comparison close to the candidate fit
+-------------------------------------------------
+
+The cold switching case has a large residual against the observations.
+A second pressure test uses the measured P7 starting parameters
+(0.25629175, 0.22381218, -0.44252933). The three grids use the original
+32 layers, then bisect the 30 interior layers once and twice. This
+gives 62 and 122 layers. Both endpoint layers and all pressure nodes
+of the line opacity tables stay fixed. Interpolation of a table onto
+more layers cannot test the accuracy of the table itself.
+
+For P7 the test constructs each initial profile from the same
+32-layer equilibrium. It interpolates log temperature against log
+pressure. The temperature derivative matrix is checked on a cosine
+direction against a direct derivative through the atmospheric model.
+All three joint derivatives then include the response of the
+equilibrium temperature. Each root needs a native zero-update
+certificate and the same energy and convective tolerances.
+
+The observation has its own thermal source reconstruction. The P7
+reference uses a shared source at layer interfaces. The corrected
+calculation uses a separate reconstruction in each cell. To separate
+the two changes, first evaluate both observation operators on the
+same P7 profile and temperature derivative. Then change the broadband
+model, solve the column again and keep the cell source on both sides
+of the comparison. This order defines the reported increments. Their
+individual sizes can depend on the order.
+
+For the P8 replay the detector spectrum of the P7 reference must agree
+with the calculation using the cell source at the same pressure faces.
+This replaces the unexecuted ``matched_2026_12_15`` plan, which compared
+different sources in its replay. All central states retain the same
+composition and irradiation, supplied errors and resolving power.
+None of these steps assigns this profile to either of the two cold
+solutions.
+
+The first paired test is in ``source32.json``. The original spectrum
+repeats exactly. The largest relative change of a weighted derivative
+column on replay is 1.59e-15. The independent implementation constructs
+one solver before the calculation and four more operations during it.
+The replay checks the names, order and eight tables at each stage.
+An earlier check expected the final reference list at both stages.
+
+At fixed temperatures the cell reconstruction changes the largest bin
+by 0.241 supplied errors and the weighted norm by 1.405. The difference
+of log likelihood is -0.62469. The changes in the three weighted
+derivative columns relative to their original norms are 23.7, 44.3
+and 1.94 percent. The log likelihood derivative with respect to log
+irradiation changes from -62.08 to +164.42. The metallicity derivative
+also changes sign. A sampler can integrate the specified 32-layer target
+correctly while a numerical change to that target favors a different
+direction at the same point. These numbers do not predict a change of
+the posterior mean.
+
+To measure this distinction, ``source_fits.json`` holds the first
+derivative fixed in a local linear model. The four combinations use
+each of the two spectra with each of the two derivatives at that point.
+Changing the spectrum alone moves the bounded C/O mean up by 0.233
+standard deviations. Changing the derivative alone moves it down by
+0.208. Together they move it down by 0.063, from 0.27556 to 0.27171.
+The joint effect includes the interaction of the changes. The other two
+coordinates also show partial cancellation. All four modes are on the
+lower C/O face. The crossed combinations are diagnostic calculations.
+Each physical evaluation continues to use its own exact derivative.
+
+A second temperature comparison uses the same pressure range for both
+refinements. The range begins at the shared top layer center and ends
+at the bottom boundary. Interpolate temperature and each of its three
+derivatives linearly in log pressure. Their differences are linear
+between consecutive points of the union of the three grids. The
+largest absolute difference is attained at a point of this union,
+which can be missed by inspecting the coarse centers alone.
+
+On an interval of width ``h`` in log pressure with differences ``a``
+and ``b`` at its ends, the integral of the squared difference is
+``h (a² + ab + b²) / 3``. Sum these integrals, divide by the full
+log pressure width and take the square root. The comparison checks
+the result against two-point Gaussian quadrature. It measures the
+differences of the reconstructed profiles. It gives no bound on what
+happens below the pressure scale resolved by these grids.
+
+The 62-layer run retained the base column and constructed another
+column on the refined pressure faces. The original check expected
+one solver binding. It stopped before writing a receipt. The refined
+check reproduces that stop and requires both bindings to match all
+eight original tables. It then checks the four derivative and entropy
+bindings in order. The 32-layer run still requires a single solver.
+The native checks and the two sets of 672 archive reads are unchanged.
+
+From 32 to 62 layers the P7 shared-source spectrum changes by at most
+0.0585 supplied errors in one bin and 0.311 in weighted norm. The
+latter exceeds the target of 0.3. With cell reconstruction on both
+grids the maximum and norm are 0.145 and 0.824. The largest relative
+change in a weighted derivative column is for C/O in both cases,
+18.2 and 55.1 percent respectively. The comparison at fixed 62-layer
+temperature gives a smaller source effect than the original test at
+32 layers. It changes the spectrum by 0.307 in norm and the C/O
+derivative column by 6.49 percent. A change of vertical resolution
+and a change of the observation calculation are separate tests.
+
+All three P7 solutions in ``pressure.json`` passed the native checks
+without a further update. The largest imbalance was 0.000253 cgs or
+less. All three responses and the direct temperature derivative check
+were within 2.82 percent of their respective tolerances.
+
+For 62 to 122 layers the peak and norm fall to 0.00683 and 0.03883
+with a shared source and to 0.03348 and 0.20623 with a cell source.
+The three relative response differences fall to 0.793, 1.21 and 0.162
+percent with the shared source and 2.58, 5.11 and 0.286 percent with
+the cell source. Both spectra pass the stated increment limits.
+The total shared-source change from 32 to 122 layers is 0.346 in
+weighted norm. The finest step therefore gives no justification for
+using the original coarse grid without a resolution correction.
+
+At the same 122-layer temperatures, changing only the source changes
+the spectrum by 0.0714 in weighted norm. A smaller spectral difference
+can still affect a nearly stationary likelihood. With the cell source
+the log likelihood derivative with respect to log irradiation is
++29.94 on 62 layers and -4.01 on 122 layers. The log likelihood itself
+increases by 0.0378. The direction of a single gradient at a candidate
+and the movement of a fitted distribution are different measurements.
+
+The following calculation repeats the consecutive cell comparisons
+from the three P7 records. Use the numerical environment in the study
+guide and include ``results`` in ``PYTHONPATH``.
+
+.. code-block:: python
+
+   from analyze_rce_p8_pressure_2026_12_15 import trial, compare
+   def cell(a):
+       return a.t, a.dt7, a.prediction, a.j7
+   grids = [trial.anchor(n) for n in (32, 62, 122)]
+   for a, b in zip(grids, grids[1:]):
+       effect = compare(a, cell(a), b, cell(b))
+       print(a.layers, b.layers, effect["norm_sigma"], effect["relative_J"])
+
+At fixed inputs all three P7 columns are radiative at the candidate.
+The massless boundary leaves 32, 62 and 122 linear entropy modes.
+All 216 decay under the specified evolution. The slowest decay times
+are 806.88, 826.31 and 832.05 days. The largest eigenvalue of the
+symmetric part remains negative in the entropy norm weighted by
+mass times temperature. See ``reference_energy.json``. These are rates
+of the physical linearization. They give no time scale for a Markov
+chain and no test of the absence of other equilibria.
+
+The first corrected 32-layer execution stopped before returning the
+initial flux. The installed coefficients use 64 quadrature points
+for each of the eight species. The original pressure grid takes a
+shortcut that returns the original column. Its cached weights still
+had length 16. The mixing routine rejected the mismatch. The refined
+grids build new columns and read the weights of the installed tables.
+
+``quadrature.json`` records the check of all 16 input files, the
+original stop and the replay of the shape error on a single mixture
+row. Using the replacement weights, the difference between the mean
+optical depth of the mixture and the sum of the eight input means
+was 1.31e-16. ``results/retry_rce_p8_quadrature_2026_12_15.py``
+binds the common rule while the replacement tables are installed.
+Both ordinary and exceptional exits restore the original weights.
+The repeated 32-layer request has the same SHA-256 as the original.
+Its result requires fresh physical and spectral checks.
+
+Correction limits at the candidate
+-------------------------------------
+
+The next 32-layer calculation passed the mixture operation with all
+64 weights. At the final trial its proposed temperature change was
+0.0991 K, down from 636 K. The remaining radiative imbalance was
+9.87e4 cgs. On the separate 62-layer calculation the initial and last
+proposals were 202 and 3.69 K. The latter imbalance was 2.67e6 cgs.
+Both runs stopped after 32 evaluations and supplied no likelihood.
+``correction_32.json`` and ``correction_62.json`` retain the changes
+of convective mask during these solves.
+
+The decision ``continue_secant`` allows up to 96 steps from the same
+profile. The extended loop reproduces every original correction from
+the recorded residuals on both grids. At a successful center the
+matrix of secant updates preconditions the physical derivative solve
+and proposes the four nearby temperature corrections. Each accepted
+derivative needs a fresh joint product. Every atmospheric state needs
+a native certificate and the independent flux sum. The matrix stays
+local to a single request.
+
+On 32 layers the first 32 iterations agreed exactly with the earlier
+attempt. The center converged after 64 evaluations. The four
+displaced columns took five, five, three and three evaluations. All
+five states remained radiative. The independently summed fluxes gave
+a peak imbalance of 0.003425 cgs or less. The largest relative error
+in the directional spectrum was below 1e-8. The maximum per-bin
+difference on the separate P7 replay was 2.61e-14 in units of the
+supplied errors.
+
+The 62-layer trial also recovered the first 32 evaluations. It stopped
+again after 96. The next proposed correction measured 1.64e-5 K and
+the remaining flux imbalance was 36.1 cgs. These values fail the
+original criteria. The CPU replay in ``secant_prefix.json`` recovered
+the same active constraints, updates and residual sequence. The MCEG
+decision ``continue_same_request`` permits three attempts per unknown
+log temperature, including the bottom boundary. This gives limits of
+189 and 369 on the two remaining grids.
+
+The continuation verifies the request and measures the first and last
+residuals of the stopped run again. Rebuild the secant matrix using
+the original residuals and the same trial coordinates. Every later
+residual and each displaced column require new physical evaluations.
+Applied to the first 32 measurements of the completed 32-layer case,
+the procedure reproduced all 64 steps. Changing either endpoint or
+an interior residual caused a stop in the control. The 122-layer
+experiment begins at its own P7 column without a recorded prefix.
+
+On 62 layers the two fresh endpoint residuals matched exactly. The
+continued path agreed at all 96 original evaluations. It reached
+equilibrium at evaluation 112 with a proposed temperature step of
+1.02e-9 K. The independent imbalance over the center and its four
+neighbors was at most 0.00480 cgs. The four neighbors took five, five,
+three and three evaluations and none of the five states contained a
+convective layer. The two finite differences in temperature used less
+than 0.005 percent of their mixed tolerance. The largest relative
+spectral derivative difference was 2.09e-9.
+
+Across the two corrected grids the maximum change in one bin was
+0.0792 of a supplied error. The norm over 121 bins was 0.5215, above
+the 0.3 target. With the finer derivative in the denominator the three
+relative changes in spectral response were 0.0235, 0.0751 and 0.0189.
+The chi square fell from 99.5822 to 99.2269. These quantities concern
+one atmospheric composition and irradiation.
+
+On the first 122-layer attempt, the peak flux residual across the
+faces grew from 1.036e7 to 5.728e8 cgs. The first four proposed
+temperature changes had maxima of 61.66, 156.61, 151.08 and 224.44 K.
+The third linearized solution assigned convection at interface 120.
+The fourth returned to an entirely radiative column. The next solve
+stopped when a choice of active constraints repeated. The first
+four steps replay exactly in ``transfer.json``. There was no saved
+residual from the fifth solve with which to reconstruct its cycle.
+
+The follow-up ``transfer_candidate`` keeps the identical 122-layer
+request. First repeat the original fixed P7 residual. Interpolate
+the certified 62-layer P8 temperatures linearly in log pressure.
+Both grids include the same top node and bottom boundary. Measure
+a new 122-layer temperature matrix at the interpolated state and
+use it to start the secant iteration. The maximum difference
+between that starting temperature and the original P7 profile is
+48.57 K. This test changes two inputs to the numerical solver
+together. The final physical residuals, derivatives and independent
+controls use the original 122-layer grid.
+
+The repeated P7 flux and stability residuals matched the original
+request exactly. With the transferred state and its new matrix the
+maximum proposed temperature changes decreased from 9.28 K to
+0.0637 K, 0.000407 K, 3.69e-6 K, 1.12e-7 K and 1.44e-9 K. No
+interface entered convection. The last peak flux discrepancy in
+this solve was 0.000836 cgs.
+
+The saved matrices also allow a comparison with each change alone.
+For each initial state, use its actual corrected residual and solve
+the linearized problem with either matrix. Apply the original 0.04
+bound on the absolute log temperature change. Compare the resulting
+temperature with the converged 122-layer center at the same pressure
+nodes, including the bottom. The table gives the maximum discrepancy
+in kelvin.
+
+.. list-table:: One proposed step at the same physical parameters
+   :header-rows: 1
+
+   * - Starting state
+     - Before updating
+     - After using the P7 matrix
+     - After using the new matrix
+   * - P7
+     - 48.445
+     - 54.762
+     - 3.201
+   * - Interpolated P8
+     - 9.342
+     - 5.166
+     - 0.06395
+
+The original pair moved away from the eventual root. The new matrix
+reduced the error for both initial states. The transferred state
+by itself started closer in temperature even though its largest
+initial flux discrepancy was nearly twice as large. These comparisons
+measure one update. Only the original and combined procedures have
+nonlinear measurements after the first step.
+
+Run the following from the checkout in the numerical environment
+with ``results`` and ``tools/rce`` on ``PYTHONPATH``.
+
+.. code-block:: python
+
+   import numpy as np
+   import branch
+   import restart_rce_p8_pressure_2026_12_15 as grid
+
+   a = grid.trial.anchor(122)
+   saved = grid.read(grid.ROOT/("results/rce_p8_"+grid.tag(122)+"_p7_root.json"))
+   seed = saved["transfer"]
+   final = np.array(saved["points"][0]["temperature_K"])
+   for x, q in [(a.x, saved["fixed_temperature"]), (np.array(seed["x"]), seed["q"])]:
+       print("initial", np.max(abs(np.exp(x)-final)))
+       for matrix in [a.jac, np.array(seed["matrix"])]:
+           step, mask = branch.active_step(q, matrix, a.mask)
+           updated = np.exp(x+step/max(1., np.max(abs(step))/.04))
+           print("updated", np.max(abs(updated-final)))
+
+What the 122-layer calculation changes
+--------------------------------------
+
+All 15 physical states in ``candidate_grids.json`` passed the native
+and independent flux checks. The largest imbalance across the 65
+independent intervals was 0.00480 cgs or less. On 122 layers each
+of the four displaced solutions needed two correction evaluations.
+The largest relative difference between measured directional
+spectral derivatives and finite differences was 1.26e-9 there.
+This comparison tests differentiation at a fixed resolution.
+
+.. list-table:: Changes between corrected pressure calculations
+   :header-rows: 1
+
+   * - Layers
+     - Largest bin change in supplied errors
+     - Joint norm over 121 bins
+     - Change in log likelihood
+     - Within budget
+   * - 32 to 62
+     - 0.07914
+     - 0.52146
+     - +0.17765
+     - No
+   * - 62 to 122
+     - 0.01609
+     - 0.10365
+     - -0.00310
+     - Yes
+   * - 32 to 122
+     - 0.09429
+     - 0.61916
+     - +0.17455
+     - No
+
+The limits are 0.1 per bin and 0.3 jointly. At this candidate the
+last refinement passes both. Its relative spectral derivative changes
+are 1.90, 1.47 and 0.099 percent for log10 metal scale, C/O and
+log irradiation when normalized by the finer column. The field
+``relative_J`` uses the coarser column and gives 1.93, 1.46 and
+0.099 percent. The log likelihood derivative with respect to log
+irradiation changed from -63.52 to -48.97. A small change in the
+spectrum can still matter in a direction where large contributions
+to the score nearly cancel. The corrected chi square on 122 layers
+was 99.2331. The joint separation from P7 at this resolution was
+0.24640. The same checks elsewhere in the parameter box remain
+necessary.
+
+The profile comparison in ``temperatures.json`` uses the union of
+213 pressure nodes from 1.2864e-5 to 100 bar. It linearly interpolates
+each response in log pressure. Integrating the squared difference on
+every interval gives RMS changes of 7.082 and 1.840 K for the two
+successive refinements. The maximum changed from 25.94 to 9.34 K.
+The latter occurs near 0.0262 bar. For the three sensitivities, RMS
+changes in kelvin per unit of parameter decreased from 22.49, 17.89
+and 38.27 to 7.32, 5.93 and 12.20. The maxima also decreased in all
+three cases. Sampling differences only at the coarse nodes, as in
+``candidate_grids.json``, gives a smaller peak because it can miss
+a difference at a new node. These are the candidate profiles. The
+sharp transition in the cold C482 comparison occurs at different
+physical parameters.
+
+In ``fits.json``, keep the same expansion point and replace the
+spectrum, the response or both. Compare the means from bounded
+linear fits with the supplied independent errors. The entries below
+are changes divided by the standard deviation of the first fit in
+each pair. For example, the 62-layer fit supplies the scale in all
+three rows starting at 62 layers.
+
+.. list-table:: Sensitivity of the corrected tangent to pressure refinement
+   :header-rows: 1
+
+   * - Layers
+     - Replacement
+     - Log10 metal scale
+     - C/O
+     - Log irradiation
+   * - 32 to 62
+     - Both
+     - -0.2547
+     - +0.0244
+     - -0.0873
+   * - 62 to 122
+     - Spectrum
+     - -0.0589
+     - -0.0003
+     - -0.0316
+   * - 62 to 122
+     - Response
+     - +0.0390
+     - -0.0077
+     - +0.0253
+   * - 62 to 122
+     - Both
+     - -0.0184
+     - -0.0078
+     - -0.0056
+
+The smaller combined shifts for log10 metal scale and log irradiation
+include partial cancellation. Changes in means for different
+likelihoods need not add exactly. On 122 layers the linear mode
+still lies at the lower C/O limit of 0.2. The bounded mean is 0.291.
+These are local numerical comparisons of the fits.
+
+The independent matrix in ``candidate_energy.json`` reproduces the
+17 recorded joint derivatives. The largest absolute difference between
+the two computed thermal responses was 3.50e-6 K per unit parameter.
+The independent energy balance error was 0.000839 cgs or less.
+
+On this entirely radiative profile the linearized energy equations
+have 122 decaying modes. The largest instantaneous growth rate in
+the heat capacity weighted norm was -1.413e-8 per second. The slowest
+mode had an e-folding time of 422.35 days. Applying the same test to
+P7 on the same grid gave 832.05 days in ``reference_energy.json``.
+A similar spectrum can accompany quite different thermal relaxation
+times. The linear test concerns small perturbations of this profile
+at fixed forcing. It gives no branch probabilities.
+
+A local sampler check on the corrected grid
+--------------------------------------------
+
+The driver ``results/check_rce_p8_candidate_path_2026_12_15.py``
+requires the matched pressure and derivative audit. It uses the
+candidate data and the fixed logit covariance from the linear control.
+The step of 0.12 is a quarter of the earlier fixed step. This short
+integration check has a depth cap of two, one tree and no adaptation.
+
+Every request includes the earlier measurements used to generate it.
+Even the initial point after the logit round trip needs its own
+equilibrium and spectral calculation. At each point, repeat the P7
+observation with the cell source at its original parameters. Check
+that the first corrected measurement also recovers the matched P8
+profile and its two derivatives. Each later request must pass the
+same equilibrium, mixed finite difference and resolved spectral checks
+and preserve the active constraints. The final replay checks the
+trajectory and the random choices independently. This local experiment
+cannot assign physical odds to different equilibria or measure mixing.
+
+The numerical driver for the extended grid is
+``results/check_rce_p8_local_path_2026_12_15.py``. It preserves the
+starting rule across proposals. Evaluate the P7 temperature profile
+twice at the proposed parameters and compare the fluxes. Use the same
+122-layer P8 solution and its dense derivative to predict an initial
+log temperature from the displacement of the parameters from the
+center. The initial prediction and matrix have no dependence on the
+previous proposal. Every correction uses measured P8 residuals.
+Fresh joint products and spectra determine the values delivered to
+NumPyro. The dense reference must agree with the earlier pressure
+solve before a request can be prepared.
+
+In ``candidate_path.json`` the four requests on 122 layers passed
+all the local tests. At each point a center and four separately
+solved offsets supplied checks on the response. All 20 equilibria
+retained the reference convective set. The maximum disagreement
+in the independent flux calculation was 0.000839 cgs.
+
+.. list-table:: First numerical transition on the corrected 122-layer column
+   :header-rows: 1
+
+   * - Request
+     - Log10 metal scale
+     - C/O
+     - Log irradiation
+     - Chi square
+   * - 0
+     - 0.256292
+     - 0.223812
+     - -0.442529
+     - 99.23307
+   * - 1
+     - 0.258901
+     - 0.226625
+     - -0.442458
+     - 99.26512
+   * - 2
+     - 0.252535
+     - 0.221668
+     - -0.442725
+     - 99.21018
+   * - 3
+     - 0.247685
+     - 0.220066
+     - -0.443042
+     - 99.19500
+
+The tree selected request 2. The three random comparisons repeated
+to within 7.59e-14. The integration reversed exactly at the recorded
+precision. The largest energy error was 0.000151. The transition
+moved without divergence, with an acceptance statistic of 0.999935.
+It stopped at depth two before a turn. The fixed bank in
+``requests_candidate_path.json`` reproduces the complete event
+sequence. It cannot supply values for new positions.
+
+The separate check ``candidate_scores.json`` includes these four
+points and the centers of the 32, 62 and 122 layer pressure study.
+Using the supplied independent errors and then the fixed covariance
+gives fourteen log probability comparisons. The two implementations
+agree within 1.14e-12 in the value and 9.70e-15 in each derivative
+divided by one plus its magnitude. The two directional checks per
+case use at most 3.66e-6 of the error allowance. At the first request
+the logit score for metallicity changes sign from 0.477 to -1.021
+under the covariance change. Independent numerical agreement within
+each calculation leaves the choice of observational model open.
+
+Local recovery on the 122-layer column
+----------------------------------------
+
+Use the corrected 122-layer pressure transfer as the known signal.
+Keep the same geometry, 121 bins, independent errors and initial
+temperature rule as in the short tree. The tree first converts the
+initial position to logits and back. Its log metal scale differs
+from the injection by 5.55e-17 and its spectrum differs by 2.68e-14
+in weighted norm. Keep the original unrounded inputs when checking
+the exact recovery requests. Fit the exact signal and
+a copy with one Gaussian noise draw, using seed 20261014.
+The same two starting points test both injections. Each differs
+from the truth along all three physical coordinates. All five
+atmospheres at a requested position must pass the physical
+checks before a step can enter the fit.
+
+The local Gauss-Newton step minimizes the residual in units of
+the supplied errors using the measured total derivatives. Halve
+an infeasible step or one that fails to give an actual decrease
+in chi square. The initial budget is twelve evaluations per fit.
+The stopping test uses the unshortened correction. Its predicted
+spectral change must have norm at most 0.001 and each coordinate
+change must be at most 0.0001 of its prior width. An independent
+orthogonal projection checks the residual at the stopping point.
+Reaching this tolerance and recovering the injection are separate
+tests. A local error estimate ignores truncation by the prior.
+
+The second request stopped during table preparation after 279.84
+seconds. The memory pressure indicators for the service and its
+parent reached 10.14 and 10.82 percent against a limit of ten.
+No measurement had been made. ``recovery_stop.json`` records
+the matching request and limits of the separate repeat.
+
+The first three intermediate reports inherited a fixed layer
+label of 32 from a P7 summary. For each of them the original
+physical request, both audits, the 123 temperature nodes and all
+five masks of length 122 agree on the actual grid. Each pair of
+calculations used the same model digest within a request.
+``recovery_layers.json`` identifies the affected records. Keep
+their original hashes for replay. Subsequent receipts check the
+grid before assigning the layer count.
+
+Why a noisy fit can move away from the injection
+------------------------------------------------
+
+In ``fit_geometry.json`` let ``d`` be the change in the 121
+predicted depths from their injected values and ``e`` the
+realized noise, both divided by the supplied errors. The change
+in chi square from the injected parameters is
+``dot(d, d) - 2 dot(d, e)``. The second term can outweigh the
+first when the change in prediction happens to resemble the
+noise. This provides an exact check using only measured spectra.
+
+The first start in the noisy fit supplied five measured positions
+through the request for index ten. The index counts distinct
+responses from zero across all fits. At the fifth position C/O
+was 0.43105 and the log10 metal scale was 0.11077. The signal
+cost of 3.74144 and noise gain of 6.56714 give a net change of
+-2.82570 relative to 110.47937 at the truth. Replacing the measured
+change in spectrum by the derivative at the injection times the
+displacement gives +0.38308 instead.
+
+Divide each parameter by its prior width. At each point compute
+the singular vectors of the normalized spectral derivative in these
+coordinates. At the first and fifth points the least sensitive
+directions were (-0.381, 0.924, -0.020) and (-0.741, 0.669, -0.058).
+The smallest singular value stayed above six. At each of the last
+four points more than 99.7 percent of the squared proposed change
+was along the local weak direction. The decrease in chi square
+therefore has a measurable noise contribution along a changing
+combination of parameters. The original stopping test still applies.
+The five points were examined after seeing the trajectory.
+
+Converged fits and a failed precision check
+--------------------------------------------
+
+The four complete histories in ``local_recovery.json`` share
+their two initial measurements. Their 29 evaluations required
+27 distinct spectra and 135 equilibria including the neighboring
+probes. The largest independent flux discrepancy was 0.00489 cgs
+or less. The two score checks for each injection used at most
+6.88e-6 of their tolerance. All steps were accepted without
+shortening. The largest final proposed change was 0.000725 in
+weighted spectral norm and 0.000079 of a prior width.
+
+.. list-table:: Recovery of an injected C/O of 0.22381218
+   :header-rows: 1
+
+   * - Errors added
+     - Start
+     - Evaluations
+     - Final chi square
+     - Fitted C/O
+     - C/O offset in local standard deviations
+   * - None
+     - 1
+     - 3
+     - 1.15e-10
+     - 0.22381181
+     - Within 0.00001
+   * - None
+     - 2
+     - 3
+     - 6.97e-11
+     - 0.22381190
+     - Within 0.00001
+   * - Supplied
+     - 1
+     - 11
+     - 107.1913362
+     - 0.49408191
+     - 4.00791
+   * - Supplied
+     - 2
+     - 12
+     - 107.1913355
+     - 0.49411402
+     - 4.00939
+
+Without noise the largest parameter error was 5.21e-7 of a
+prior width or less. With noise the two endpoints differed by at
+most 6.53e-5 of a width, well inside the 0.001 agreement limit.
+Both missed the three standard deviation recovery limit on C/O.
+The other two coordinates met that limit. Both starts see the
+same observation. They give one example of a noise realization.
+
+In ``fit_replay.json`` a separate QR calculation uses physical
+coordinates to verify the corrections, stopping tests and local
+uncertainties. The record retains the synthetic signal and
+derivative at the injection and every measured position. To
+repeat the check on a CPU with NumPy and PyYAML, run
+``python -B results/replay_rce_p8_local_fits_2026_12_17.py``.
+The ``recovery`` results in order are ``[True, False]``. MCEG
+records ``verified_local_fits`` and ``corrected_injection`` for
+the numerical and precision checks separately.
+
+At the known input the local C/O scale was 0.13577. The squared
+projection of the supplied noise onto the three response columns
+was 1.64844, below the reference value of 7.81473 in
+``score_noise.json``. This evaluates a score at a fixed input.
+The noisy fits instead estimate the scale at their endpoints,
+where it is 0.06743 and 0.06742. A large displacement in units
+of these smaller scales need not imply that the noisy spectrum
+is unlikely at the true input.
+
+What does it cost to restore the known C/O?
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+``recovery_loss.json`` holds C/O at the injected value. For
+each endpoint freeze the spectral derivative there, then fit
+the other two coordinates without bounds. A second calculation
+uses the fitted covariance, including the remaining small
+correction at the endpoint. Both calculations give the same
+minimum increase in chi square within 1.e-8. Imposing the prior
+bounds on these two coordinates could only increase this minimum.
+
+The linear models predict increases of at least 16.06794 and
+16.07723. The actual injected spectrum has chi square 110.47937.
+Its inputs are feasible, so the minimum nonlinear increases
+relative to the two fits are at most 3.28804 in both cases.
+Further optimization at fixed C/O could lower the cost again.
+No assumption that either endpoint is a global minimum is needed.
+The difference measures the error of extending a tangent across
+this interval. It gives no posterior probability or coverage rate.
+
+.. figure:: p8_recovery_2026-12-17.png
+   :alt: Two noisy paths meet near C/O 0.494. At the injected value near 0.224, the linear approximation predicts a cost of 16.07 while the actual input costs 3.29.
+
+   The left panel shows the two starts converging while the metal
+   scale decreases. At right the curve uses the first endpoint.
+   The points use actual spectra. Run
+   ``python results/plot_rce_p8_recovery_2026_12_17.py /tmp/recovery.png``
+   with a new output path to reproduce the figure.
+
+Checking the C/O derivative directly
+--------------------------------------
+
+The two tests above concern different scales. To isolate the
+local derivative, let ``A`` be the spectral response divided by
+the supplied bin errors. Fix the C/O component of a displacement
+``d`` at one. Choose the changes of log metal scale and log
+irradiation to minimize the norm of ``A d``. The result at the
+first noisy endpoint was (-2.1147661, 1, -0.1661855). The inverse
+norm of ``A d`` is the estimated local standard deviation for
+C/O with both other coordinates free. Solving for the corresponding
+column of the inverse information matrix gives the same direction.
+
+For ``carbon_response.json`` a fresh central equilibrium gave
+the same prediction and all three derivatives exactly. Four new
+atmospheres used steps of plus and minus 2e-5 and 1e-5 along ``d``.
+Their active constraints agreed with the central ones. The two
+relative errors in the centered spectral slopes were 7.45e-8 and
+8.02e-8 against a limit of 1e-4. The largest normalized score
+discrepancy was below 0.000095 of its tolerance. All three
+calculations of the local C/O scale give 0.06743411.
+
+The two second differences of half chi square along this fixed
+direction give 173.515 and 173.519 per squared unit of C/O.
+Freezing the spectral response would give 219.908. These are
+diagnostics of local curvature along one line. Reoptimizing the
+other coordinates at each ratio can change that curvature.
+
+The MCEG decision ``separate_recovery_tests`` keeps the original
+precision failure. The noise realization favors a different
+combination of parameters. The first derivative at that fit
+reproduces small spectral changes, while the fixed linear
+approximation exaggerates the penalty for returning to the
+injected ratio. This example cannot establish the frequency of
+such displacements or validate a new uncertainty rule.
+
+How often could a new observation separate the two inputs?
+------------------------------------------------------------
+
+Freeze the actual spectra at the injection and at one noisy
+endpoint. Repeat with the other endpoint. In each comparison
+all three atmospheric parameters change together. The C/O values
+differ by about 0.2703. The choice of endpoints came from one
+earlier noise draw. These tests concern new draws with those
+two inputs held fixed.
+
+For Gaussian errors, whiten the two spectra and call their
+Euclidean distance ``d``. Project the whitened observation
+minus the injected spectrum onto the unit vector pointing
+toward the alternative. The result ``z`` has unit variance
+with mean zero at the injection and mean ``d`` at the alternative.
+The log likelihood ratio is ``d*z - d*d/2``. At equal prior odds
+the threshold is ``d/2``, giving an error rate of ``Phi(-d/2)``
+in either direction. Here ``Phi`` is the standard normal CDF.
+
+.. list-table:: Predicting the wrong member of a fixed pair
+   :header-rows: 1
+
+   * - Noise assumption
+     - Distance
+     - Gaussian prediction
+     - New Gaussian trials
+     - Refitted eclipse blocks
+   * - Independent
+     - 2.339
+     - 12.11 percent
+     - 12.04 to 12.31 percent
+     - 21.19 to 24.41 percent
+   * - Two common modes
+     - 2.101 to 2.102
+     - 14.67 percent
+     - 14.63 to 14.74 percent
+     - 12.79 to 15.72 percent
+
+``carbon_contrast.json`` uses 32768 independent Gaussian trials
+at each member. The pairs and noise models share the same basic
+draws. The last column uses only the injected input and the three
+sets of 1024 refitted fully eclipsed blocks. Those blocks come
+from one visit. Accounting for correlations changes the weights
+of the bins. It reduces the predicted separation and brings the
+observed error frequencies closer to the Gaussian predictions.
+The experiment leaves the physical spectra unchanged.
+
+This also puts a lower bound on the width needed for a confidence
+interval. Suppose it covers the true C/O with probability at least
+0.95 at each of the two inputs. Let ``c`` be the 95th percentile
+of the standard normal. Excluding the alternative is allowed on
+at most five percent of its repetitions. That exclusion is most
+frequent at the injection if those repetitions have the smallest
+likelihood ratio, hence ``z < d - c``. Its probability there is
+at most ``Phi(d - c)``. Subtracting this from the required 0.95
+coverage gives a lower bound on covering both C/O values. The same
+bound holds in the other direction. Including the injection for
+``z <= c`` and the alternative for ``z >= d - c`` attains the
+bound for these two points.
+
+With the supplied errors at least 19.38 percent of repetitions
+must then cover both values. The corresponding lower bound is
+27.38 percent with the fixed covariance. These are conditional
+bounds on repeated experiments. They give no posterior interval
+for this visit. A new fit on each noise realization would still
+be needed to measure the original optimizer's recovery rate.
+The MCEG decision ``interpret_carbon_error`` retains the original
+failed precision test and the separate discrimination results.
+
+Testing the proposal on the corrected tangent
+---------------------------------------------
+
+In ``candidate_metric.json`` the measured 122-layer depth and its
+three total derivatives define an affine response inside the original
+box. Two likelihoods use the same measurements. One keeps the supplied
+errors, the other includes the two fixed correlation directions found
+in the training data. A direct covariance solve checks the triangular
+transformation. Independent integrals over the bounded parameters give
+the reference moments and the probability near the lower C/O limit.
+
+Each row below uses three streams of 1000 draws with the same logit
+covariance from the P7 control and no adaptation. The shallow trial
+uses step 0.12 and the deep trial uses 0.48. The reported effective
+size is the smallest across bulk and tails.
+
+.. list-table:: Sampler settings at one corrected tangent
+   :header-rows: 1
+
+   * - Errors
+     - Depth cap
+     - Draws at cap
+     - Largest R-hat
+     - Minimum effective size
+     - Leapfrog steps
+   * - Independent
+     - 2
+     - 3000
+     - 1.1860
+     - 12.7
+     - 9000
+   * - Correlated
+     - 2
+     - 2999
+     - 1.7019
+     - 4.7
+     - 8998
+   * - Independent
+     - 8
+     - 0
+     - 1.0012
+     - 1059.3
+     - 19330
+   * - Correlated
+     - 8
+     - 0
+     - 1.0029
+     - 862.8
+     - 33228
+
+There were no divergences in any of the four trials. Only the two
+deep trials passed the complete checks. Their largest discrepancies
+from reference integration were 1.11 and 2.08 Monte Carlo standard
+errors, respectively. The short physical experiment tests evaluation,
+differentiation and tree selection. The decision
+``separate_proposal_checks`` keeps this use distinct from testing
+exploration of the affine distribution.
+
+A complete nonlinear turn at 122 layers
+-----------------------------------------
+
+In ``turning_path.json`` reuse the initial measurement and the
+random key of ``candidate_path.json``. Keep the supplied independent
+errors, priors and fixed mass matrix. Use the deeper settings from
+the diagonal control. Both the step and depth change together.
+Each new point requires a new atmosphere and spectrum, three
+derivative columns and four additional nonlinear probes.
+
+.. list-table:: Two physical transitions from the same 122-layer position
+   :header-rows: 1
+
+   * - Step
+     - Maximum depth
+     - Steps
+     - Termination
+     - Maximum absolute energy change
+     - Mean acceptance statistic
+     - Additional service hours
+   * - 0.12
+     - 2
+     - 3
+     - Depth limit
+     - 0.000151
+     - 0.999935
+     - 2.74
+   * - 0.48
+     - 8
+     - 7
+     - U-turn
+     - 0.224847
+     - 0.988421
+     - 6.84
+
+The deeper tree moved without divergence. The selected position
+had log10 metal scale 0.24324, C/O 0.28682 and log irradiation
+-0.44539. All eight centers and their 32 neighbors passed the
+physical checks with no active convective interface. The largest
+independent flux discrepancy was 0.00421 cgs or less. The largest
+scaled score discrepancy was 3.73e-15 and the two directional
+differences at each center used at most 3.83e-6 of their allowance.
+The matrix-free responses do not provide new thermal eigenvalues
+along the path. The dense energy check applies at the reference.
+
+Reversing the expansions gave a maximum discrepancy of 7.11e-15.
+The independent weighted selection agreed at all seven comparisons.
+The compact ``requests_turning_path.json`` reproduces all events on
+a CPU. Separate tests stopped when changing the step, seed, order,
+number of responses, score, depth cap, spectrum, selected position,
+kernel hash, retained index or layer count.
+
+``turn_response.json`` also checks every energy change from the
+measured gradients at adjacent positions. The times above sum the
+physical services and their audits. Both exclude the shared first
+measurement, scheduling and CPU request replay. A single transition
+provides no estimate of cost per independent sample or mixing.
+
+At the same coordinates the fixed tangent used to propose settings
+passes the original spectral error budget on the shallow path.
+It fails at two of the eight deeper positions. The weighted errors
+are 0.41811 and 0.30520 against a limit of 0.3. The largest single
+bin error is 0.06502 or less, below 0.1. Both failures occur at
+discarded positions. These still affect the integration and the
+choice of the final point. Keep the nonlinear spectra and gradients
+at every leaf. The MCEG decision ``retain_physical_turn`` links
+this failed approximation to the complete physical transition.
+
+A second physical transition from the same stream
+-------------------------------------------------
+
+Starting from the same key (20270111), increase the draw count
+from one to two. Keep the step of 0.48, depth limit of eight,
+fixed metric and zero warmup. The first eight positions and the
+first selection in ``continued_turn.json`` agree exactly with
+the earlier run. The second transition used 15 new positions.
+It turned naturally and moved to log10 metal scale 0.03677,
+C/O 0.24585 and log irradiation -0.47293. Its mean acceptance
+statistic was 0.943846. The maximum absolute energy change was
+0.247740. Neither transition diverged or reached the depth cap.
+
+Across the two transitions, 23 distinct centers and their 92
+perturbations passed the physical checks. No center had active
+convection. The largest scaled score discrepancy was 7.96e-13
+or less. The directional probes used at most 2.28e-5 of their
+allowance. Reversing each tree reproduced the states to within
+7.11e-15. All 22 weighted choices agreed in the independent audit.
+The CPU replay in ``requests_continued_turn.json`` uses all
+responses, including the discarded positions. The thermal
+eigenvalues along this path remain unmeasured.
+
+The second transition required 15.26 additional service hours.
+A memory pressure check stopped the fourth new request before
+the physical process started. The retry used the same inputs
+and was counted once. The combined 22.10 hours exclude the
+shared initialization, scheduling, replay and that brief stop.
+
+.. image:: p8_turn_2026-12-19.png
+   :alt: The approximation updated at step zero passes at the selected step three but exceeds the spectral error limit at six discarded positions.
+
+In ``second_response.json`` a fixed linear approximation from
+the initial point misses the error budget at seven new positions,
+including the selected one. Recomputing the derivative once at
+the start of this transition lowers the selected error norm from
+0.319 to 0.277. Six discarded positions still exceed 0.3 and two
+of those also exceed the single-bin threshold of 0.1. The largest
+norm is 1.072. Both comparisons used the same nonlinear path.
+The MCEG decision ``keep_nonlinear_continuation`` retains new
+physical calculations throughout each tree.
+
+For a restart check, increase only the draw count to three.
+The full archive and the compact replay agree on the first
+unmeasured request in ``next_request.json``. A cached point
+one representable float away in each coordinate leaves the
+request pending. The check ends there. Two completed transitions
+in one stream cannot establish mixing or posterior precision.
+
+Replaying the observation before changing line tables
+-----------------------------------------------------
+
+At the fixed corrected A C450 temperature profile the default thermal
+source produced a peak difference of 0.000160 supplied standard deviations
+and a weighted norm of 0.000682 against the original binned spectrum.
+The relative differences in the three derivative columns were 0.00212,
+0.000710 and 0.000138. These changes are small relative to the observational
+errors but fail the stricter replay test for the same calculation.
+The reference uses the cell source. The decision ``use_same_source`` in
+the physical contract requires reproducing that operator before measuring
+the effect of the pressure and temperature spacing of the line tables.
+The failed control in ``line_source.json`` retains all 84 segments.
+
+The matched calculation in ``lines.json`` reproduced the A C450 and
+B C482 spectra to within 3.93e-15 of the supplied error in each bin.
+The largest relative change in a weighted spectral derivative was
+1.04e-14. It used 681951 wavenumbers per profile. All 84 chunks and
+eight species were checked for each profile.
+
+The table reports upper bounds over the two profiles. Each comparison
+holds the temperatures and their derivatives fixed, changes one axis
+of the line tables and recomputes the resolved observation. The last
+column gives the largest relative change among the three weighted
+derivative columns.
+
+.. list-table:: Measured line table increments at two cold solutions
+   :header-rows: 1
+
+   * - Knots
+     - Peak in supplied errors
+     - Weighted norm
+     - Relative derivative change
+   * - Pressure 9 to 17
+     - 0.00180
+     - 0.00573
+     - 0.01034
+   * - Pressure 17 to 32
+     - 0.000422
+     - 0.00138
+     - 0.00263
+   * - Temperature 5 to 9
+     - 2.08e-5
+     - 8.52e-5
+     - 6.75e-5
+   * - Temperature 9 to 16
+     - 4.07e-6
+     - 1.55e-5
+     - 5.38e-6
+
+The increments shrank for each spectrum and all twelve derivative
+comparisons. At these poor fits even the final pressure change lowered
+the log likelihood by about 0.127. The coarser tables are subsets of
+the same files. This comparison cannot detect errors common to all
+subsets or quantify accuracy near the candidate fit.
+
+Adjacent line chunks share one coordinate. Their values differed at all
+83 boundaries, with a maximum scaled difference of 0.00539 or less in
+the resolved fluxes and derivatives. The original assembly keeps the
+last value in the preceding chunk. In ``line_seams.json``, propagating
+the absolute contribution of every possible substitution to the
+detector bounded the spectral change by 1.02e-7 in weighted norm and
+each relative derivative change by 3.04e-8. Directly replacing every
+boundary reproduced the linear prediction within 3.54e-15 supplied
+errors. These checks cover all five table choices on both profiles.
+They say nothing about errors shared by neighboring chunks.
+
+At the warmer candidate, ``candidate_lines.json`` repeats the test
+on the corrected 62- and 122-layer atmospheres. Both used the same
+681951 wavenumbers and all 84 chunks. Each held the equilibrated
+temperature and its physical response fixed. The independent replay
+with resolving power 700 had a peak discrepancy smaller than 2.52e-14
+in units of the supplied errors. All six spectral derivative changes
+per grid decreased on the last refinements.
+
+.. list-table:: Final line table changes at the candidate
+   :header-rows: 1
+
+   * - Layers
+     - Line table refinement
+     - Weighted norm
+     - Largest relative derivative change
+   * - 62
+     - Pressure
+     - 0.00982
+     - 0.00184
+   * - 122
+     - Pressure
+     - 0.00973
+     - 0.00188
+   * - 62
+     - Inverse temperature
+     - 0.000190
+     - 0.0000234
+   * - 122
+     - Inverse temperature
+     - 0.000190
+     - 0.0000244
+
+The 122-layer pressure increment changed the log likelihood by
+-0.000344 and its derivative with respect to log irradiation by
++1.182. A separate width comparison used resolving powers 400, 500,
+700, 1000 and 1600 and constant widths of 1.8 and 2.0 nm. The largest
+norm on the 122-layer grid was 0.21563 at resolving power 1600. The
+largest bin change was 0.08822 or less. The width and line table
+effects were tested separately. They leave the measured detector
+response and broadband heating uncertainty open.
+
+Numerical checks at physical sampler positions
+----------------------------------------------
+
+The first position on each branch uses a full temperature derivative
+matrix. Four temperature directions and three parameter directions test
+that calculation. At later positions, the old matrix preconditions a
+generalized conjugate residual solve. Each trial uses the opacity and
+entropy response at the current temperature. For a fixed pressure grid,
+these quantities depend on the temperature of their own row. The transfer
+calculation propagates each change through the entire column.
+
+Three more joint derivatives recompute the accepted directions directly.
+The audit substitutes these values into the final convergence tests. The
+implicit response, stopping decisions and order of all derivative calls
+must agree. The independent flux sum retains every vertical layer, every
+quadrature ordinate and all 65 spectral intervals. Within each wavelength
+group the second full interval also runs with fixed wavelengths to check
+the executable that accepts wavelength coordinates as inputs.
+
+The ratios reported at an active constraint change are linear estimates.
+At each endpoint the calculation projects the remaining inactive
+constraint along the straight segment between the two physical parameter
+vectors. A value of 0.75 means that this extrapolation reaches zero three
+quarters of the way along the segment. Agreement from both sides can help
+locate a switch. Proving a unique crossing would require more measurements
+between the two endpoints.
+
+The first B request
+-------------------
+
+The first dense calculation on B C482 saved the five nonlinear states
+before a memory pressure limit interrupted the independent flux sum.
+The repeat compared the temperatures exactly, discarded the first eight
+blocks and repeated the entire 65-block sum. Its largest imbalance was
+5.88e-6 in cgs units, within the original 0.1 criterion. The native active
+set changed at interface 217 between the anchor and this request. All
+four local perturbations used the new active set.
+
+Two distinct tests involve switches in the spectral calculation.
+
+* The positive direction changed the source reconstruction at cell 231.
+  The negative direction stayed on the local formula at both step sizes.
+  Its one-sided quadratic derivative gave a relative weighted spectral
+  error of 9.98e-10. Taking this difference requires three measured spectra
+  on the same side of a change.
+* The original audit flagged a line value near the lower clipping limit.
+  This check operates on log cross sections and uses all three response
+  columns. Both centered likelihood differences passed. The separate
+  line check still stopped the sampler. See ``clip_stop.json`` and the
+  MCEG decision ``inspect_threshold``.
+
+The separate transfer check in ``clip_transfer.json`` reproduces the
+single flagged value in all three columns. It lies at 0.91296758 microns
+in CO at row 234. Evaluating the stored interpolation polynomial with
+rational arithmetic puts the value 53.67 floating point spacings above
+the floor. Widening the search window by a factor of eight found 4692
+locations. In 4660 of them the interpolant is constant throughout the
+temperature interval on both pressure nodes. See ``clip_classes.json``.
+
+All 32 remaining values stayed on their respective sides of the floor
+over a temperature change of plus or minus 2e-8 K. The calculation
+propagated both slope choices through the column, then through the
+original 121 bins. Adding absolute contributions across wavelengths
+gave a maximum change below 7.48e-11 of one floating point spacing of
+the corresponding bin derivative. Every stored derivative was unchanged
+in double precision. This check applies to the recorded state only.
+The sampler verifies the original failed check and the new evidence
+together when replaying that request. Any new flag stops the tree.
+
+Sensitivity to spectral width
+-----------------------------
+
+``instrument.json`` repeats the detector calculation at the second
+requested point and anchor of each corrected cold atmosphere. Five
+Gaussian responses have fixed resolving powers of 400, 500, 700, 1000
+and 1600. The other two have fixed widths of 1.8 and 2.0 nm. The
+October reference spectra were reproduced within 1.94e-13 supplied
+errors. Relative to R700 the largest difference at the two requested
+points is 0.01058 errors per bin and 0.03161 in weighted norm.
+None of the three weighted derivative columns changes by more than
+0.695 percent in norm relative to its reference. Both directional
+checks pass for all fourteen cases. The trials give no calibration
+of the actual line spread function. The two atmospheres have large
+residuals against the measured depths. The result cannot be transferred
+to the candidate fit without a separate calculation there.
+
+The third request
+-----------------
+
+The first execution stopped during preparation of the opacity tables
+on B. The service registered 12.8 percent memory pressure against
+a 10 percent stop. It had recorded zero equilibria. The failure in
+``third_stop.json`` contributes no value to the density or the counts
+of physical solutions. The new plan uses byte-identical requests on
+A and B and the same resource limits. The independent review in
+``results/analyze_rce_p8_transition_retry_2026_12_15.py`` checks the
+original stop and the changed file locations before replaying either
+integration.
+
+On replay, the third A spectrum failed the automatic clipping check
+at 45 entries per derivative column. All three columns flagged the
+same CO entries at row 194. The original rejection is recorded in
+``threshold_a3/clip_stop.json``. Rereading all 672 coefficient files
+gave 43890 candidates under the widened test. Of these, 43505
+polynomials were constant over the relevant temperature interval.
+The 385 varying polynomials each stayed strictly on one side of the
+threshold within 2e-8 K of the saved temperature. The side checks
+used rational arithmetic.
+
+To check the effect at the detector, propagate both choices of slope
+in five groups of 77. Use absolute values to add the bounds across
+all groups before testing the three derivative columns. All 385
+sensitivity controls were nonzero. The maximum bound in
+``threshold_a3/clip_transfer.json`` was 8.75e-10 of a local double
+precision spacing, rounded upward. None of the 121 binned derivatives
+changed under either choice. Replaying this position requires the
+saved rejection and this separate measurement. A new threshold event
+still requires a new check.
+
+The final runs are in ``transition.json``. Each started at its own
+noiseless injection. The fixed step was 0.001 and the depth cap was
+two. Each tree visited its initial state and three new positions.
+The six new positions needed 30 nonlinear equilibria including the
+four local perturbations at each center. The maximum independent flux
+error was below 5.88e-6 cgs. All six derivative tests passed. Three
+of the six segments ended with a changed convective mask, at interfaces
+180 and 155 on A and 217 on B. The masks stayed fixed in every
+local derivative test. Intermediate points of a segment can still
+cross a switching surface.
+
+The largest error of a linear spectral prediction using either end
+of a segment was 1.06e-6 in weighted norm or less. The largest absolute
+integration energy error was 8.99e-7. All six random choices replayed
+and both draws retained the second new position. Reversing the
+integrations recovered their starts exactly in the recorded arithmetic.
+Neither integration diverged. Each stopped at the depth cap. This
+is evidence for executing one short trajectory per prescribed solution.
+It cannot establish mixing or population probabilities.
+
+Observation assumptions
+-----------------------
+
+``observation.json`` reconstructs the candidate measurements. Joint deletions
+of groups of integrations and refitting the white-light timing exposed
+correlated spectral changes. ``timing.json`` and ``windows.json`` identify
+their duration and location. ``correlation.json`` tests a common offset and
+normalization on alternating splits. Median coverage of the nominal
+95 percent log irradiation interval in the signed perturbation experiment
+rose from 60.25 to 93.63 percent. At the longest duration it remained
+between 55.42 and 76.70 percent. The groups share a single observation.
+These figures therefore cannot establish repeated-visit coverage.
+
+The external detector comparison in ``detector.json`` uses the figure data
+from `Coulombe et al. <https://doi.org/10.1038/s41586-023-06230-1>`_
+and `their archive <https://doi.org/10.5281/zenodo.7907569>`_ under CC BY 4.0.
+The integration times differ from the local product. The detector comparison
+does not replace any local time stamp, eclipse depth or uncertainty.
+The separate decision ``conditional_errors`` retains the supplied errors for
+the specified conditional experiment. It records the remaining uncertainty
+about a full observational likelihood.
+
+The calculation in ``local_errors.json`` compares all 29 other physical
+spectra on the short conditional paths against the starting spectrum.
+For each omitted group, refit the eclipse time and change the depth
+measurement. Keep the supplied errors fixed. Direct likelihood
+differences and the projection of the measured residual change onto
+the spectral difference agree to the stated numerical tolerance.
+
+Among 25143 comparisons from 867 deletions, 1686 reversed which of
+the two positions had the higher likelihood. The largest change was
+a drop from -1.73 to -9.39 in the log likelihood ratio. It occurred
+for a block of 78 integrations. Using the local derivative at the
+starting point, the estimated dispersion of log irradiation ranges
+from 1.78 to 4.03 times its value under independent errors. This
+projection ignores curvature and the C/O bound. It uses one visit
+and overlapping blocks. The decision ``local_noise`` keeps these
+diagnostics separate from the original conditional sampling weights.
+
+Injecting known signals into eclipse curves
+--------------------------------------------
+
+The simulated eclipses in ``injections.json`` preserve the time stamps,
+geometry, masks and weights. Each of the 121 curves uses the measured
+P7 depth at the conditional starting point. The timing fit uses the
+original white template with its separate pixel selection. Each trial
+resamples simultaneous blocks of standardized residuals with replacement.
+All integrations in a source block must be fully usable and have
+visibility above 0.999. Blocks come from the baseline before the eclipse
+or from the one after it. Each covariance estimate uses the opposite
+baseline to the one under test.
+
+The noiseless signal was recovered to within 1.89e-10 of a supplied
+standard deviation. The native time search and a separate least-squares
+fit checked the first and last simulations of each set. The interval
+calculation uses the linear P7 response at the fixed input and the original
+prior bounds. The intervals leave 2.5 percent of the marginal probability
+in each tail. A 32-point quadrature rule failed the probability accuracy
+check on the normal control. Orders 48 and 64 agreed on interval membership
+for every trial, with a maximum probability change below 3.25e-10.
+
+.. list-table:: Percent of 1024 injections containing the true log irradiation in the 95 percent interval after timing refits
+   :header-rows: 1
+
+   * - Test baseline
+     - Integrations per block
+     - Diagonal
+     - Two common modes
+     - Half empirical
+   * - Before
+     - 6
+     - 72.0
+     - 93.9
+     - 79.4
+   * - Before
+     - 26
+     - 65.0
+     - 92.8
+     - 70.1
+   * - Before
+     - 78
+     - 58.3
+     - 90.2
+     - 57.9
+   * - After
+     - 6
+     - 75.8
+     - 93.2
+     - 82.0
+   * - After
+     - 26
+     - 65.0
+     - 92.4
+     - 72.6
+   * - After
+     - 78
+     - 58.9
+     - 90.9
+     - 68.1
+
+The reference calculation used 4096 independent Gaussian noise vectors
+with parameters drawn from the full prior under the linear model.
+Coverage ranged from 94.68 to 95.39 percent across the three parameters.
+At the one fixed input, another 4096 Gaussian trials gave 92.48 percent
+coverage for C/O and 95.58 percent for log irradiation. The presence of
+the adjacent C/O boundary affects the fixed-input comparison.
+
+Adding an offset and a normalization improves irradiation coverage
+in all six comparisons. For the longest blocks, coverage still falls
+short of the fixed-input Gaussian control on both sides. Each side
+reuses a single fitted visit. Neither the estimated precision nor the
+interval coverage can be transferred to independent eclipses on this
+evidence. The decision ``keep_conditional_errors`` records the scope.
+
+Holding out the fully eclipsed exposures
+-----------------------------------------
+
+In ``totality.json``, none of the 709 available integrations during
+total eclipse supplies noise for estimating the covariance. For each
+of the original block lengths, center the two sets of out of eclipse
+injections separately and average the two covariance estimates. The
+first correlated model retains only positive excess variance in an
+offset and a normalization. The other uses the span of the three
+spectral derivatives at the fixed P7 input. Both preserve the original
+diagonal noise floor. The prescriptions are fixed for each test.
+
+The initial process ended before it could write the measurement file.
+The repeat started from the original seed 20270112 and completed all
+3072 simulated curves. There are 699, 659 and 578 possible starting
+positions for the three block lengths. Each simulated visit uses
+2652 simultaneous integrations. Both fixed and refitted eclipse
+times were tested. The quadrature comparison changed a probability
+by at most 6.55e-14.
+
+.. list-table:: Percent of 1024 refitted eclipse trials with the true log irradiation inside the nominal 95 percent interval
+   :header-rows: 1
+
+   * - Integrations per block
+     - Diagonal
+     - Two common modes
+     - Three derivative directions
+   * - 6
+     - 70.8
+     - 91.6
+     - 92.9
+   * - 26
+     - 58.0
+     - 88.0
+     - 92.1
+   * - 78
+     - 64.6
+     - 94.0
+     - 97.4
+
+The eclipse trials reuse the same fitted masks and templates as the
+other two pools. Keeping exposures disjoint checks one source of bias.
+It supplies no new visit.
+
+Testing likelihood ratios at the measured positions
+---------------------------------------------------
+
+The independent-error model also makes predictions about likelihood
+differences between actual nonlinear spectra. ``likelihood_ratios.json``
+uses the 46 distinct alternatives to the initial P7 spectrum in the
+short adaptive and fixed pilots. Each alternative uses all 121 measured
+bins. The test keeps the alternatives fixed, including proposals that
+the sampler discarded.
+
+For one trial let ``r`` be the residual relative to the injected signal
+and ``d`` the change from the injected spectrum to one alternative.
+Both are divided by the supplied uncertainties. For a fixed correlation
+prescription ``C`` the gain in twice the log likelihood is the squared
+length of ``r`` minus the squared length of ``r - d`` in the inverse
+covariance metric. Compare this with the expanded expression
+``2 r^T inv(C) d - d^T inv(C) d``. The maximum over the alternatives
+and zero agreed between calculations to 2.57e-13. One maximum per
+trial accounts for the common measurement in the 46 comparisons.
+
+For each prescription set the threshold at the Gaussian 95th percentile
+using 32768 draws with seed 20270113. The next 32768 Gaussian draws give
+an independent control. Across the 18 conditions, 4.79 to 5.10 percent
+of these controls exceeded the threshold. The correlated calculations
+here use training examples with the same duration as the test.
+
+.. list-table:: Percent of 1024 refitted eclipse trials above the threshold
+   :header-rows: 1
+
+   * - Integrations per block
+     - Diagonal
+     - Two common modes
+     - Three derivative directions
+   * - 6
+     - 29.10
+     - 6.54
+     - 6.35
+   * - 26
+     - 32.32
+     - 5.37
+     - 3.81
+   * - 78
+     - 27.64
+     - 1.37
+     - 1.07
+
+Under independent errors the simulated noise often makes an alternative
+appear unusually favorable. Accounting for common fluctuations reduces
+the rate. Both correlated prescriptions give low rates for the longest
+blocks. The physical alternatives came from the same visit used in this
+test. The percentages describe that fixed comparison. They are neither
+posterior probabilities nor general false detection rates. The MCEG
+decision ``hold_covariance_fixed`` calls for a separate experiment where
+the error prescription has no access to the test duration.
+
+One covariance across block lengths
+------------------------------------
+
+``fixed_noise.json`` averages the centered training covariances with
+equal weight per duration and baseline. A fixed offset and the nominal
+spectral shape define two directions in units of the supplied errors.
+Only excess variance in these directions is added. Every trial refits
+the white timing. The trials on either baseline use the other baseline
+for training. The eclipse trials use both baselines. No fit uses the
+test block length to select a covariance.
+
+The percentage above the same type of likelihood ratio threshold ranged
+from 1.07 to 9.67 across these nine tests. The local 95 percent interval
+for log irradiation contained the injected value in 87.99 to 96.29
+percent of trials. Training on both baselines gives an eclipse test rate
+of 5.76, 5.57 and 1.07 percent above the threshold in order of increasing
+block length. The shared templates and single visit limit what these
+repeated trials say about absolute uncertainty.
+
+For the numerical experiment, fix the covariance trained on both
+baselines. If ``L`` is its lower Cholesky factor in depth units, apply
+``diag(diag(L)) inv(L)`` to the residual and the full spectral
+Jacobian. The matrix has unit determinant. Using the diagonal of
+``L`` as the new errors preserves the normalization. At the 50 recorded
+evaluations a direct covariance solve agrees with the transformed JAX
+log likelihood to 1.03e-12 and with each score to 1.05e-14 after
+division by one plus its absolute value.
+
+At the measured start the bounded linear calculation changes the mean
+of log irradiation from -0.44717 to -0.46514 and its standard deviation
+from 0.01392 to 0.02641. Both modes place C/O on its lower bound. These
+are local sensitivity estimates. The experiment keeps the prior,
+observations and atmosphere fixed. MCEG tracks the conditional
+likelihood separately as ``wasp18b.correlated``.
+
+Nonlinear P7 transitions with the fixed covariance
+--------------------------------------------------
+
+In ``correlated_paths.json`` the three observed transitions use the
+same starting parameters, keys, fixed metric, step size and tree
+depth as ``fixed.json``. Retain the 121 measured depths. Change
+the error covariance for the entire path, including unselected
+positions. Each new position requires a full physical measurement.
+
+.. list-table:: Steps taken before stopping and mean acceptance statistic for each tree
+   :header-rows: 1
+
+   * - Start
+     - Independent steps
+     - Fixed covariance steps
+     - Independent acceptance
+     - Fixed covariance acceptance
+   * - 1
+     - 3
+     - 3
+     - 0.673
+     - 0.710
+   * - 2
+     - 7
+     - 15
+     - 0.923
+     - 0.944
+   * - 3
+     - 7
+     - 7
+     - 0.946
+     - 0.966
+
+With the fixed covariance all three paths moved and turned without
+a divergence or depth limit. All 896 local thermal modes decayed at
+the 28 measured positions. Solving the covariance system directly in
+the original units and repeating the integration and selection gave
+the same three draws. The log densities agreed to 9.10e-13 and the
+scaled scores to 1.63e-14. A change in covariance can therefore alter
+the cost even under a fixed proposal. Three transitions provide no
+measure of the change in the posterior.
+
+Paired injections at the 122-layer candidate
+--------------------------------------------
+
+In ``candidate_noise.json`` replace the injected depth in every bin
+with the new P8 prediction at the same parameters. Keep the response
+for the bounded fit fixed at the measured P8 derivative. Each draw
+uses the same white timing record and the same simultaneous noise
+as the corresponding P7 control. All 709 eligible exposures were
+fully eclipsed and outside the two training baselines. The largest
+change in the recovered noise after changing the injected signal was
+0.000392 of a supplied uncertainty. All timing fits matched exactly.
+
+.. list-table:: Percent of nominal 95 percent intervals containing the injected log irradiation
+   :header-rows: 1
+
+   * - Integrations per block
+     - P7 fixed covariance
+     - P8 independent
+     - P8 fixed covariance
+     - P8 gains
+     - P8 losses
+   * - 6
+     - 94.14
+     - 73.73
+     - 93.95
+     - 208
+     - 1
+   * - 26
+     - 88.28
+     - 62.11
+     - 88.18
+     - 267
+     - 0
+   * - 78
+     - 91.11
+     - 68.55
+     - 91.70
+     - 237
+     - 0
+
+Gains and losses count paired changes in coverage among 1024 draws
+per duration when switching to the training covariance. With 4096
+Gaussian noise vectors generated under each assumed covariance,
+the two P8 rates were 95.07 and 94.95 percent. The comparison holds
+the geometry, masks and templates fixed. The blocks share a single
+visit. The improvement persists at the corrected candidate, and the
+remaining shortfall depends on block length. These tests give a
+sensitivity estimate for the conditional experiment. They leave
+calibration for an independent observation open.
+
+Noise in the three likelihood derivatives
+-----------------------------------------
+
+At the injected P8 parameters the true spectrum is known. The
+derivative of the log likelihood with respect to each physical
+parameter is a weighted sum of the noise in the 121 bins. A large
+derivative can push an integration away from the truth even if
+the temperature and spectrum calculations are exact.
+
+For ``score_noise.json`` write ``r`` for the residual from the
+injected spectrum and ``J`` for its three response columns, both
+in units of the supplied errors. For covariance ``C`` in those units
+the score is ``s = J.T inv(C) r`` and its predicted covariance is
+``F = J.T inv(C) J``. Evaluate ``s.T inv(F) s`` before including any
+prior. With Gaussian noise of covariance ``C`` and full rank this
+has a chi square distribution with three degrees of freedom. This
+statement concerns the likelihood at the fixed truth. It requires
+no Gaussian approximation to the posterior near the C/O boundary.
+
+An independent calculation projects the whitened residual onto
+an orthonormal basis for the whitened response. Its squared length
+agrees with the first calculation within 4.27e-13. Both comparisons
+use the same timing refits as ``candidate_noise.json``.
+
+.. list-table:: Percent of joint statistics above 7.81473, the nominal 95th percentile
+   :header-rows: 1
+
+   * - Noise source
+     - Independent
+     - Fixed covariance
+   * - Gaussian control, 32768 trials for each prescription
+     - 5.05
+     - 4.92
+   * - Six integrations per block
+     - 47.46
+     - 6.74
+   * - 26 integrations per block
+     - 55.57
+     - 6.93
+   * - 78 integrations per block
+     - 48.73
+     - 3.42
+
+The largest variance along a normalized response direction was
+10.59 to 14.66 with supplied errors and 1.27 to 1.66 with the fixed
+covariance. The expected value for each direction is one. The 78
+integration case has a minimum variance of 0.48 even after the
+change. A single covariance leaves a dependence on the duration.
+
+A second check uses the two actual starting spectra of the recovery
+experiment. Their distances from the truth are 3.036 and 3.163
+with independent errors. For a distance ``d`` and Gaussian noise,
+an alternative wins when a standard normal exceeds ``d/2``.
+These alternatives should win 6.45 and 5.69 percent of the time.
+Across the refitted blocks they won 30.76 to 35.35 percent of the
+time. The fixed covariance gives distances of 0.899 and 0.939,
+predicted rates of 32.65 and 31.94 percent, and observed rates of
+30.76 to 33.69 percent. The change mainly affects how surprising
+a preference for the alternative would be. These two displacements
+were specified before examining the contrasts. Neither provides
+an independent visit or a measurement of branch probabilities.

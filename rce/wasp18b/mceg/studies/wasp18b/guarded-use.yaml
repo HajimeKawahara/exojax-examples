@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.guarded
+purpose: Local sensitivity checks using the two explicitly measured P7 controls.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: guarded_p7
+  context: fixed_scores
+  entry_point: tools/rce/guarded_controls.py:control_actions
+requirements:
+  - assessment: guarded_score
+    role: implementation
+    sha256: 6fb694bb215b0975cff3e8634397f2da72bd829a138ddd7dca61310bfca5741d

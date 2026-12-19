@@ -1,0 +1,16 @@
+schema_version: '0.1'
+id: wasp18b.full_prior
+purpose: Sufficiency of the December physical evidence for the retrieval likelihood over the original prior.
+mode: scientific
+target:
+  contract: contract.yaml
+  subject: corrected_replay
+  context: december
+  entry_point: tools/rce/likelihood.py:log_likelihood
+requirements:
+  - assessment: corrected_local
+    role: implementation
+    sha256: 15941e4ce3b51bbfee46a88aa2f72efabc4a621ff411474e2f388bbe8b84974b
+  - assessment: corrected_support
+    role: physical_support
+    sha256: 202d3e77dab5aab61a07a8876b2eb2615a08c37fc2a2bb9d26c6e8225af2a53a

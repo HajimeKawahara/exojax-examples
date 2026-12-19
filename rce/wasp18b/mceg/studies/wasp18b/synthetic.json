@@ -1,0 +1,261 @@
+{
+  "archive": {
+    "examples/_rce_chemistry.py": "4c82dd7ff4769dcfed4b2efce05730120fc74291eb008082bb08368345111480",
+    "examples/_rce_entropy.py": "7a2de199430d9098193eaadef8b63080c3b0db0224790c88321eedaf54897dbb",
+    "examples/_rce_observation.py": "f94028d230b953c415d225e7a35c81c62dc44d75c665c8854698593cad349440",
+    "examples/_rce_synthetic.py": "c152b0acd7243749df5b82ebc74059f0a28752024466dc4a33f371352eee296b",
+    "examples/rce_synthetic_retrieval.py": "3b62144fdbf42118017662e528ce6527ee1228f6b765a1c4110eea02f797a41e",
+    "results/analyze_rce_p6_nuts_2026_12_15.py": "f3be7df724581a65d24b48643814f6ba121f8a9266ab09e712cf6eb24b0718de",
+    "results/check_rce_p6_nuts_2026_12_15.py": "e7af2884ba65daaf12fdd58ed8ea97930e0edfd1fbb029bf12ce7d04eaa43c35",
+    "results/rce_p6_nuts_2026_12_15_0.jsonl": "0b4110101ec16412ab64c7029ad317237651cf1ecc93d42998117573cf2654ef",
+    "results/rce_p6_nuts_2026_12_15_1.jsonl": "5da592289619086504c127092d6840065e49d01ee449ba50b641a7b55dea4884",
+    "results/rce_p6_nuts_2026_12_15_2.jsonl": "44aa7e52a201b1259f5828ba714c94308b26a25d1395dce9e9a4c30604e953b2",
+    "results/rce_p6_nuts_2026_12_15_3.jsonl": "e91ced9fca16206e171c9ee002e79e4b8a611bc8134c5358e3428fd2d407094c",
+    "results/rce_p6_nuts_2026_12_15_controls.json": "28a00bad14175a5c9f58cb3386168af972f4f492b5d32daf73bd715197f4f466",
+    "src/exojax/atm/rce_device.py": "e4cbb3f9f2f4ebd8fe3422ded8ad80a4f99ae32b84b618f0058498b62287c29f",
+    "src/exojax/atm/rce_device_implicit.py": "37e2c3be19cae54005bcb7e93188cdbeda61666115dae8afae1397adfc2a1fdd",
+    "tools/rce/nuts.py": "460d7cc2dff76e3e8120c21453228e3a643266b4e91770578785e7a575fabe18",
+    "tools/rce/synthetic_nuts.py": "adb0b41170d31b46d31f3be37a0f74126649a1e5b4473811386fff60dcb3cfbd"
+  },
+  "chains": [
+    {
+      "acceptance": 0.9064451536248822,
+      "bfmi": 1.1245601544914556,
+      "chain": 0,
+      "counts": {
+        "ACCEPTED": 5579,
+        "DERIVATIVE_INVALID": 0,
+        "LIKELIHOOD_EXCLUDED": 0,
+        "NONFINITE_LOG_PROB": 0,
+        "PRIMAL_FAILED": 0,
+        "PRIOR_EXCLUDED": 0
+      },
+      "elapsed_seconds": 13196.23327491805,
+      "evaluations": 5579,
+      "initial": [
+        -0.09,
+        0.6749999999999999,
+        -0.06
+      ],
+      "retained_divergences": 0,
+      "saturated_trees": 0,
+      "settings": {
+        "draws": 1000,
+        "max_depth": 8,
+        "seed": 20261215,
+        "step_size": 0.4,
+        "target_accept": 0.85,
+        "warmup": 200
+      },
+      "step_size": 0.816051718543055,
+      "warmup_divergences": 3
+    },
+    {
+      "acceptance": 0.937383657323612,
+      "bfmi": 1.092805122935369,
+      "chain": 1,
+      "counts": {
+        "ACCEPTED": 6340,
+        "DERIVATIVE_INVALID": 0,
+        "LIKELIHOOD_EXCLUDED": 0,
+        "NONFINITE_LOG_PROB": 0,
+        "PRIMAL_FAILED": 0,
+        "PRIOR_EXCLUDED": 0
+      },
+      "elapsed_seconds": 15102.068654812872,
+      "evaluations": 6340,
+      "initial": [
+        0.075,
+        0.51,
+        0.06
+      ],
+      "retained_divergences": 0,
+      "saturated_trees": 0,
+      "settings": {
+        "draws": 1000,
+        "max_depth": 8,
+        "seed": 20261216,
+        "step_size": 0.4,
+        "target_accept": 0.85,
+        "warmup": 200
+      },
+      "step_size": 0.680405139930918,
+      "warmup_divergences": 4
+    },
+    {
+      "acceptance": 0.9333791349030502,
+      "bfmi": 1.100145361229838,
+      "chain": 2,
+      "counts": {
+        "ACCEPTED": 6278,
+        "DERIVATIVE_INVALID": 0,
+        "LIKELIHOOD_EXCLUDED": 0,
+        "NONFINITE_LOG_PROB": 0,
+        "PRIMAL_FAILED": 0,
+        "PRIOR_EXCLUDED": 0
+      },
+      "elapsed_seconds": 15546.633090503514,
+      "evaluations": 6278,
+      "initial": [
+        0.06,
+        0.6749999999999999,
+        -0.075
+      ],
+      "retained_divergences": 0,
+      "saturated_trees": 0,
+      "settings": {
+        "draws": 1000,
+        "max_depth": 8,
+        "seed": 20261217,
+        "step_size": 0.4,
+        "target_accept": 0.85,
+        "warmup": 200
+      },
+      "step_size": 0.7231899630711882,
+      "warmup_divergences": 4
+    },
+    {
+      "acceptance": 0.916085350832496,
+      "bfmi": 1.1773129636767352,
+      "chain": 3,
+      "counts": {
+        "ACCEPTED": 5411,
+        "DERIVATIVE_INVALID": 0,
+        "LIKELIHOOD_EXCLUDED": 0,
+        "NONFINITE_LOG_PROB": 0,
+        "PRIMAL_FAILED": 0,
+        "PRIOR_EXCLUDED": 0
+      },
+      "elapsed_seconds": 13011.9743867293,
+      "evaluations": 5411,
+      "initial": [
+        0.0,
+        0.6,
+        0.0
+      ],
+      "retained_divergences": 0,
+      "saturated_trees": 0,
+      "settings": {
+        "draws": 1000,
+        "max_depth": 8,
+        "seed": 20261218,
+        "step_size": 0.4,
+        "target_accept": 0.85,
+        "warmup": 200
+      },
+      "step_size": 0.8107594933093502,
+      "warmup_divergences": 2
+    }
+  ],
+  "evaluations": 23608,
+  "injection_seed": 20261005,
+  "injection_sha256": "ae6f649c8244277ad9d0117ba73624307ee65eed699d33e2d55a90f16cce6917",
+  "lower": [
+    -0.15,
+    0.44999999999999996,
+    -0.15
+  ],
+  "maximum_potential_error": 4.68070027181966e-13,
+  "maximum_score_error": 2.9742715605811296e-05,
+  "minimum_margin": 40543627.251414426,
+  "mixing": true,
+  "parameters": {
+    "C/O": {
+      "bulk_ess": 4163.71649559426,
+      "mean": 0.5968407509393303,
+      "mean_mcse": 4.8568535081523326e-05,
+      "offset_sd": -1.007618388266907,
+      "quantiles_025_500_975": [
+        0.5907086084318832,
+        0.5968910589526298,
+        0.6027909299094927
+      ],
+      "rank_rhat": 1.0002219332961386,
+      "sd": 0.003135362650639536,
+      "tail_ess": 3274.2168468914124,
+      "truth": 0.6
+    },
+    "log_irradiation_amplitude": {
+      "bulk_ess": 4154.160266256525,
+      "mean": -0.002469006324222393,
+      "mean_mcse": 2.4460572187877465e-05,
+      "offset_sd": -1.5657160402498815,
+      "quantiles_025_500_975": [
+        -0.0055344063186504346,
+        -0.0024818852371724515,
+        0.0006720324256199305
+      ],
+      "rank_rhat": 1.0007580579923496,
+      "sd": 0.0015769183304964738,
+      "tail_ess": 2876.8190800066527,
+      "truth": 0.0
+    },
+    "log_metal_scale": {
+      "bulk_ess": 3959.247557639821,
+      "mean": -0.003010459064465632,
+      "mean_mcse": 5.8675949960401754e-05,
+      "offset_sd": -0.8147108512984504,
+      "quantiles_025_500_975": [
+        -0.010227087474265227,
+        -0.0029519726077360253,
+        0.004185571581894554
+      ],
+      "rank_rhat": 1.0016619090457481,
+      "sd": 0.0036951257733559024,
+      "tail_ess": 2972.808486293605,
+      "truth": 0.0
+    }
+  },
+  "passed": true,
+  "prior_points": 27,
+  "recovery": true,
+  "runtime": {
+    "backend": "cpu",
+    "code_sha256": "483fe4440938c522dca83c0c42e01911614b734a3e1cc1299647ccacfce05fda",
+    "devices": [
+      "cpu"
+    ],
+    "exogibbs_code_sha256": "48c08a79d971c47aea36559d8fdf28865c5e4d9e6dc2b5b9390739a9e00f42a2",
+    "exogibbs_revision": "f0cc953d294dea2647db4c3e1911f19fd75e2f5d",
+    "exojax_revision": "b3e1dc822b4be28f9189910305ae4bb91c666349",
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "x64": true
+  },
+  "schema": "exojax.p6-nuts-checks/1",
+  "scope": "P6 synthetic RCE, 32 bins, full implicit likelihood, uniform prior",
+  "target_sha256": "53ad3d71ecf27767f0cafb83e1ad0dff9cf3d546e17c4d01aebe4d5075d8376f",
+  "thresholds": {
+    "minimum_bfmi": 0.3,
+    "minimum_ess": 400,
+    "rank_rhat": 1.01,
+    "recovery_sd": 3.0
+  },
+  "tolerances": {
+    "chemistry_epsilon": 3e-14,
+    "conservation_rtol": 3e-06,
+    "entropy_scale_J_kg_K": 10000.0,
+    "fit_ftol_xtol_gtol": 1e-08,
+    "fit_max_nfev": 100,
+    "flux_atol": 0.01,
+    "flux_rtol": 0.0,
+    "stability_atol": 1e-09
+  },
+  "upper": [
+    0.15,
+    0.75,
+    0.15
+  ],
+  "versions": {
+    "analysis_numpy": "1.26.4",
+    "arviz": "0.20.0.dev0",
+    "exogibbs": "0.0.1",
+    "exojax": "2.6.2.dev40+g0c3301a7f",
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "numpy": "1.26.0",
+    "numpyro": "0.19.0",
+    "scipy": "1.14.1"
+  },
+  "wasp18b_ready": false
+}

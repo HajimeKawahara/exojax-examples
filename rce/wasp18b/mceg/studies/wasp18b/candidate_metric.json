@@ -1,0 +1,722 @@
+{
+  "archive": {
+    "mceg/studies/wasp18b/candidate_grids.json": "a10350d0bc643acea81cf9defd75f7fd4e3b47dba12f499bc408ce485a10625a",
+    "mceg/studies/wasp18b/fixed.json": "42254754f7fc1a41d085d8b7855ba11ca67903a7596df6c7662c4646aa166c29",
+    "mceg/studies/wasp18b/fixed_noise.json": "d06f3184233956990386c38cbdbb26ad9b453099baff2e4b55a6f631af934d13",
+    "mceg/studies/wasp18b/metrics.json": "13bd6fcc0842559ecd1a8002b619aeaec6a56cc2aaa0c38747f0944530143470",
+    "results/analyze_rce_p6_reference_2026_12_15.py": "6efa2b93a7e88cf012ae631c51026d9389589fc7fc0e298f034e1f07fe398712",
+    "results/analyze_rce_p7_geometry_2026_12_15.py": "aaf4061559defe459c7aee5f75d2af45c9f8e1f74915457a0f6e50a092911272",
+    "results/check_rce_p7_linear_2026_12_15.py": "7ff812ae4a5f8d7b3295999a077f95888b3c2b13dd6e3b77432563b399da16c2",
+    "results/check_rce_p8_local_metric_2026_12_15.py": "777c9d49af1938d2f80cff9993aae15a3f4d81a940f557bd89f5e573035048db",
+    "results/compare_rce_p7_metrics_2026_12_15.py": "bc804e9cf8793a56e322f1e30aa284ef1f35682bf5d9c32a8cce3fa192e480e8",
+    "results/rce_p7_fixed_2026_12_15.jsonl": "a1cc748f39c7b827820ab66e41dcb76e9738022987f87d7d869185dda21241fb",
+    "results/rce_p7_metrics_2026_12_15_trials.json": "f8670c9314895fb9319daec6932965b300f3380e40087426f21dff0e5c18ab4a",
+    "results/rce_p8_local_metric_2026_12_15_common.jsonl": "6919bbab9f9d502e8564c923b6e9460f927aece397726d2b27e856019a6fe01f",
+    "results/rce_p8_local_metric_2026_12_15_diagonal.jsonl": "a792859366fcccdb5264b84c135a03944f7587496226797c2896d325894aaa42",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7.npz": "8bd9ed2f0bb6a348b87169fd02021e98da554e291e4b38780a688b45291b60c9",
+    "tools/rce/correlated.py": "718894fcd986f141e00b558d1a798abbd50141aed3600282b7112bbc5152ae18",
+    "tools/rce/likelihood.py": "3d853b540040b9b7d7cb4b8bd8151f6cb51decae6139da4e1d1c8678dc2a556c",
+    "tools/rce/linear_control.py": "5fd9f20e0967201c7bcc6cb2346902475cf9f4120ccb1b33b2584e07f0e90b16",
+    "tools/rce/nuts.py": "460d7cc2dff76e3e8120c21453228e3a643266b4e91770578785e7a575fabe18"
+  },
+  "physical_evaluations": 0,
+  "posterior_validated": false,
+  "schema": "exojax.candidate-linear-metric/1",
+  "scope": "One frozen 122-layer P8 tangent under two fixed error prescriptions. No physical draws.",
+  "tests": {
+    "common": {
+      "candidates": [
+        {
+          "boundary_difference_mcse": 1.3867019775325744,
+          "calls": 8998,
+          "cost": 1907.5913319585711,
+          "depth": 2,
+          "divergences": 0,
+          "limited": 2999,
+          "maximum_error_mcse": 3.4086875694745498,
+          "maximum_rhat": 1.7019120805327437,
+          "method": "covariance",
+          "minimum_ess": 4.71694322009816,
+          "moments": [
+            {
+              "difference_mcse": 1.6665892630624244,
+              "estimate": 0.17233656543362266,
+              "indices": [
+                0
+              ],
+              "mcse": 0.04466068181935988,
+              "reference": 0.09790555263243027
+            },
+            {
+              "difference_mcse": 0.8892405620453042,
+              "estimate": 1.3650200344889654,
+              "indices": [
+                0,
+                0
+              ],
+              "mcse": 0.4104851376205765,
+              "reference": 0.9999999999999999
+            },
+            {
+              "difference_mcse": -2.0175699709148467,
+              "estimate": 0.2699660737993077,
+              "indices": [
+                1
+              ],
+              "mcse": 0.013996012781934606,
+              "reference": 0.29820400890067933
+            },
+            {
+              "difference_mcse": -0.7784686467098547,
+              "estimate": -0.5346682937482495,
+              "indices": [
+                1,
+                0
+              ],
+              "mcse": 0.1887232003771531,
+              "reference": -0.38775319934789443
+            },
+            {
+              "difference_mcse": -0.12321615798159107,
+              "estimate": 0.979057012585538,
+              "indices": [
+                1,
+                1
+              ],
+              "mcse": 0.1699694890469718,
+              "reference": 1.0
+            },
+            {
+              "difference_mcse": 0.5718528395127441,
+              "estimate": -0.46000618632710627,
+              "indices": [
+                2
+              ],
+              "mcse": 0.018284043986422756,
+              "reference": -0.47046196879851804
+            },
+            {
+              "difference_mcse": 1.5494741793882432,
+              "estimate": 1.318094604172034,
+              "indices": [
+                2,
+                0
+              ],
+              "mcse": 0.3675742106645854,
+              "reference": 0.7485478557382443
+            },
+            {
+              "difference_mcse": -0.9551949875661294,
+              "estimate": -0.4343919972894607,
+              "indices": [
+                2,
+                1
+              ],
+              "mcse": 0.27015539428301755,
+              "reference": -0.17634091880637098
+            },
+            {
+              "difference_mcse": 3.4086875694745498,
+              "estimate": 2.128129815511623,
+              "indices": [
+                2,
+                2
+              ],
+              "mcse": 0.3309572357449951,
+              "reference": 1.0000000000000002
+            }
+          ],
+          "records": [
+            {
+              "acceptance": 0.9993726773750536,
+              "bfmi": 0.7545888909273131,
+              "divergences": 0,
+              "energy_error": 3.410605131648481e-13,
+              "limited": 1000,
+              "retained_cost": 3000,
+              "step_size": 0.12,
+              "steps": 3001,
+              "warmup_divergences": 0
+            },
+            {
+              "acceptance": 0.9990436882513658,
+              "bfmi": 0.6962854262696664,
+              "divergences": 0,
+              "energy_error": 3.410605131648481e-13,
+              "limited": 1000,
+              "retained_cost": 3000,
+              "step_size": 0.12,
+              "steps": 3001,
+              "warmup_divergences": 0
+            },
+            {
+              "acceptance": 0.9991267634050177,
+              "bfmi": 0.6994881695314568,
+              "divergences": 0,
+              "energy_error": 3.410605131648481e-13,
+              "limited": 999,
+              "retained_cost": 2998,
+              "step_size": 0.12,
+              "steps": 2999,
+              "warmup_divergences": 0
+            }
+          ],
+          "stable": false,
+          "step": 0.12
+        },
+        {
+          "boundary_difference_mcse": -0.7271807064260435,
+          "calls": 33228,
+          "cost": 38.51148640886481,
+          "depth": 8,
+          "divergences": 0,
+          "limited": 0,
+          "maximum_error_mcse": 2.084305149407683,
+          "maximum_rhat": 1.0028592172717428,
+          "method": "covariance",
+          "minimum_ess": 862.8075179240907,
+          "moments": [
+            {
+              "difference_mcse": -0.4065978161352793,
+              "estimate": 0.09645998238545338,
+              "indices": [
+                0
+              ],
+              "mcse": 0.0035552828608797406,
+              "reference": 0.09790555263243027
+            },
+            {
+              "difference_mcse": -0.6355246911104607,
+              "estimate": 0.9775469365004401,
+              "indices": [
+                0,
+                0
+              ],
+              "mcse": 0.035329962491822686,
+              "reference": 0.9999999999999999
+            },
+            {
+              "difference_mcse": -1.0444095025406839,
+              "estimate": 0.2966917010044502,
+              "indices": [
+                1
+              ],
+              "mcse": 0.0014480028116847076,
+              "reference": 0.29820400890067933
+            },
+            {
+              "difference_mcse": 0.6894458910487854,
+              "estimate": -0.37194113846635524,
+              "indices": [
+                1,
+                0
+              ],
+              "mcse": 0.022934447919452934,
+              "reference": -0.38775319934789443
+            },
+            {
+              "difference_mcse": -2.084305149407683,
+              "estimate": 0.9326504670630548,
+              "indices": [
+                1,
+                1
+              ],
+              "mcse": 0.03231270284779778,
+              "reference": 1.0
+            },
+            {
+              "difference_mcse": -1.4268216100952016,
+              "estimate": -0.4717358197358855,
+              "indices": [
+                2
+              ],
+              "mcse": 0.0008927892094951431,
+              "reference": -0.47046196879851804
+            },
+            {
+              "difference_mcse": -0.7469778159426367,
+              "estimate": 0.7252766327303565,
+              "indices": [
+                2,
+                0
+              ],
+              "mcse": 0.031153834171796815,
+              "reference": 0.7485478557382443
+            },
+            {
+              "difference_mcse": 1.018731791102489,
+              "estimate": -0.1561285426623108,
+              "indices": [
+                2,
+                1
+              ],
+              "mcse": 0.01984072384958754,
+              "reference": -0.17634091880637098
+            },
+            {
+              "difference_mcse": -0.5708301782919826,
+              "estimate": 0.9743119477667463,
+              "indices": [
+                2,
+                2
+              ],
+              "mcse": 0.04500121614122914,
+              "reference": 1.0000000000000002
+            }
+          ],
+          "records": [
+            {
+              "acceptance": 0.949806251943118,
+              "bfmi": 1.0085817015165628,
+              "divergences": 0,
+              "energy_error": 4.547473508864641e-13,
+              "limited": 0,
+              "retained_cost": 10966,
+              "step_size": 0.48,
+              "steps": 10967,
+              "warmup_divergences": 0
+            },
+            {
+              "acceptance": 0.951471668180019,
+              "bfmi": 0.89741608546558,
+              "divergences": 0,
+              "energy_error": 4.547473508864641e-13,
+              "limited": 0,
+              "retained_cost": 10978,
+              "step_size": 0.48,
+              "steps": 10979,
+              "warmup_divergences": 0
+            },
+            {
+              "acceptance": 0.9507615862845421,
+              "bfmi": 0.8952120693003666,
+              "divergences": 0,
+              "energy_error": 4.547473508864641e-13,
+              "limited": 0,
+              "retained_cost": 11284,
+              "step_size": 0.48,
+              "steps": 11285,
+              "warmup_divergences": 0
+            }
+          ],
+          "stable": true,
+          "step": 0.48
+        }
+      ],
+      "draws": 1000,
+      "matrices": {
+        "covariance": [
+          [
+            0.05958804706770585,
+            -0.049752534385513136,
+            0.00863034871323156
+          ],
+          [
+            -0.049752534385513136,
+            1.483020961347713,
+            -0.001490855416215322
+          ],
+          [
+            0.00863034871323156,
+            -0.001490855416215322,
+            0.0014885865987790002
+          ]
+        ]
+      },
+      "physical_evaluations": 0,
+      "reference": {
+        "box_covariance": [
+          [
+            0.021418402383028216,
+            -0.004372550985730238,
+            0.0029099670842778
+          ],
+          [
+            -0.004372550985730238,
+            0.0059370664730578025,
+            -0.0003609225559744716
+          ],
+          [
+            0.0029099670842778,
+            -0.0003609225559744716,
+            0.0007055859730810764
+          ]
+        ],
+        "box_mean": [
+          0.09790555263243027,
+          0.29820400890067933,
+          -0.47046196879851804
+        ],
+        "box_sd": [
+          0.14635027291750508,
+          0.0770523618914943,
+          0.026562868314266748
+        ],
+        "mass": 0.39670797005105385,
+        "near": 0.13738108872778498
+      },
+      "schema": "exojax.linear-metrics/1",
+      "scope": "Fixed step and metric on the bounded linear density. Shallow depth stops do not establish convergence.",
+      "seeds": [
+        20270125,
+        20270126,
+        20270127
+      ],
+      "selected": {
+        "cost": 13.942113428352998,
+        "method": "covariance",
+        "step": 0.48
+      },
+      "transferred": true,
+      "validation": true,
+      "warmup": 0
+    },
+    "diagonal": {
+      "candidates": [
+        {
+          "boundary_difference_mcse": 1.2710400078531063,
+          "calls": 9000,
+          "cost": 710.2346220897173,
+          "depth": 2,
+          "divergences": 0,
+          "limited": 3000,
+          "maximum_error_mcse": 2.5946397909280154,
+          "maximum_rhat": 1.1860111033026355,
+          "method": "covariance",
+          "minimum_ess": 12.671868872738669,
+          "moments": [
+            {
+              "difference_mcse": 2.5946397909280154,
+              "estimate": 0.21017855383252837,
+              "indices": [
+                0
+              ],
+              "mcse": 0.02119232673081307,
+              "reference": 0.15519209963441336
+            },
+            {
+              "difference_mcse": 0.6615248410048453,
+              "estimate": 1.1763051053309312,
+              "indices": [
+                0,
+                0
+              ],
+              "mcse": 0.26651320464871237,
+              "reference": 1.0
+            },
+            {
+              "difference_mcse": -2.2194650465701162,
+              "estimate": 0.26328405211197997,
+              "indices": [
+                1
+              ],
+              "mcse": 0.01235563419751049,
+              "reference": 0.2907069503415609
+            },
+            {
+              "difference_mcse": -0.7287549099704445,
+              "estimate": -0.4582390600595334,
+              "indices": [
+                1,
+                0
+              ],
+              "mcse": 0.12828852440734023,
+              "reference": -0.364748168004821
+            },
+            {
+              "difference_mcse": -0.0864233866091457,
+              "estimate": 0.9813024341003553,
+              "indices": [
+                1,
+                1
+              ],
+              "mcse": 0.21634845188612414,
+              "reference": 1.0
+            },
+            {
+              "difference_mcse": 1.7220005793636157,
+              "estimate": -0.447928478076472,
+              "indices": [
+                2
+              ],
+              "mcse": 0.0027404148099565632,
+              "reference": -0.45264747396691385
+            },
+            {
+              "difference_mcse": 0.5505659110514045,
+              "estimate": 1.0549216189104371,
+              "indices": [
+                2,
+                0
+              ],
+              "mcse": 0.251600987770627,
+              "reference": 0.9163986918570686
+            },
+            {
+              "difference_mcse": -1.040705215442923,
+              "estimate": -0.2802659408983467,
+              "indices": [
+                2,
+                1
+              ],
+              "mcse": 0.10866965838036084,
+              "reference": -0.16717286066150444
+            },
+            {
+              "difference_mcse": 0.5106552592791181,
+              "estimate": 1.1193208812723932,
+              "indices": [
+                2,
+                2
+              ],
+              "mcse": 0.2336622978109264,
+              "reference": 1.0
+            }
+          ],
+          "records": [
+            {
+              "acceptance": 0.9991095613928901,
+              "bfmi": 0.781337374667965,
+              "divergences": 0,
+              "energy_error": 4.547473508864641e-13,
+              "limited": 1000,
+              "retained_cost": 3000,
+              "step_size": 0.12,
+              "steps": 3001,
+              "warmup_divergences": 0
+            },
+            {
+              "acceptance": 0.9987910446364011,
+              "bfmi": 0.9341907490759922,
+              "divergences": 0,
+              "energy_error": 4.547473508864641e-13,
+              "limited": 1000,
+              "retained_cost": 3000,
+              "step_size": 0.12,
+              "steps": 3001,
+              "warmup_divergences": 0
+            },
+            {
+              "acceptance": 0.9987214856091825,
+              "bfmi": 0.7324995731210895,
+              "divergences": 0,
+              "energy_error": 4.547473508864641e-13,
+              "limited": 1000,
+              "retained_cost": 3000,
+              "step_size": 0.12,
+              "steps": 3001,
+              "warmup_divergences": 0
+            }
+          ],
+          "stable": false,
+          "step": 0.12
+        },
+        {
+          "boundary_difference_mcse": 0.2484695047774039,
+          "calls": 19330,
+          "cost": 18.24734785024791,
+          "depth": 8,
+          "divergences": 0,
+          "limited": 0,
+          "maximum_error_mcse": 1.1052192786556434,
+          "maximum_rhat": 1.0011901337225428,
+          "method": "covariance",
+          "minimum_ess": 1059.3320277904047,
+          "moments": [
+            {
+              "difference_mcse": 0.6937621462255728,
+              "estimate": 0.15727844422867834,
+              "indices": [
+                0
+              ],
+              "mcse": 0.0030072909074324522,
+              "reference": 0.15519209963441336
+            },
+            {
+              "difference_mcse": -0.23467849079976494,
+              "estimate": 0.9907555015127585,
+              "indices": [
+                0,
+                0
+              ],
+              "mcse": 0.03939218483865746,
+              "reference": 1.0
+            },
+            {
+              "difference_mcse": -1.0723082116874627,
+              "estimate": 0.2890118178170488,
+              "indices": [
+                1
+              ],
+              "mcse": 0.001580825835367337,
+              "reference": 0.2907069503415609
+            },
+            {
+              "difference_mcse": -0.1382651896733485,
+              "estimate": -0.36860361346666337,
+              "indices": [
+                1,
+                0
+              ],
+              "mcse": 0.0278844260869337,
+              "reference": -0.364748168004821
+            },
+            {
+              "difference_mcse": -1.1052192786556434,
+              "estimate": 0.9577668705271554,
+              "indices": [
+                1,
+                1
+              ],
+              "mcse": 0.03821244371000819,
+              "reference": 1.0
+            },
+            {
+              "difference_mcse": 0.4478610651363624,
+              "estimate": -0.4525002378043497,
+              "indices": [
+                2
+              ],
+              "mcse": 0.000328754102612814,
+              "reference": -0.45264747396691385
+            },
+            {
+              "difference_mcse": -0.08279004178657778,
+              "estimate": 0.9132226440571786,
+              "indices": [
+                2,
+                0
+              ],
+              "mcse": 0.038362679029410936,
+              "reference": 0.9163986918570686
+            },
+            {
+              "difference_mcse": -0.5354587590674632,
+              "estimate": -0.18002817778757282,
+              "indices": [
+                2,
+                1
+              ],
+              "mcse": 0.024008043399003812,
+              "reference": -0.16717286066150444
+            },
+            {
+              "difference_mcse": -0.08055285130001108,
+              "estimate": 0.9967928328863164,
+              "indices": [
+                2,
+                2
+              ],
+              "mcse": 0.03981444557113011,
+              "reference": 1.0
+            }
+          ],
+          "records": [
+            {
+              "acceptance": 0.9276279003972799,
+              "bfmi": 0.9983280297574775,
+              "divergences": 0,
+              "energy_error": 5.684341886080801e-13,
+              "limited": 0,
+              "retained_cost": 6300,
+              "step_size": 0.48,
+              "steps": 6301,
+              "warmup_divergences": 0
+            },
+            {
+              "acceptance": 0.9320312860731719,
+              "bfmi": 1.012319851778668,
+              "divergences": 0,
+              "energy_error": 1.0231815394945443e-12,
+              "limited": 0,
+              "retained_cost": 6470,
+              "step_size": 0.48,
+              "steps": 6471,
+              "warmup_divergences": 0
+            },
+            {
+              "acceptance": 0.928300585073104,
+              "bfmi": 0.9872020072392547,
+              "divergences": 0,
+              "energy_error": 5.684341886080801e-13,
+              "limited": 0,
+              "retained_cost": 6560,
+              "step_size": 0.48,
+              "steps": 6561,
+              "warmup_divergences": 0
+            }
+          ],
+          "stable": true,
+          "step": 0.48
+        }
+      ],
+      "draws": 1000,
+      "matrices": {
+        "covariance": [
+          [
+            0.05958804706770585,
+            -0.049752534385513136,
+            0.00863034871323156
+          ],
+          [
+            -0.049752534385513136,
+            1.483020961347713,
+            -0.001490855416215322
+          ],
+          [
+            0.00863034871323156,
+            -0.001490855416215322,
+            0.0014885865987790002
+          ]
+        ]
+      },
+      "physical_evaluations": 0,
+      "reference": {
+        "box_covariance": [
+          [
+            0.01681150009455657,
+            -0.003426998437664728,
+            0.001757256529772628
+          ],
+          [
+            -0.003426998437664721,
+            0.005250916436665292,
+            -0.00017915576970783898
+          ],
+          [
+            0.001757256529772628,
+            -0.00017915576970783898,
+            0.00021872324627799234
+          ]
+        ],
+        "box_mean": [
+          0.15519209963441336,
+          0.2907069503415609,
+          -0.45264747396691385
+        ],
+        "box_sd": [
+          0.1296591689567559,
+          0.07246320746879269,
+          0.014789294989214068
+        ],
+        "mass": 0.34373596051572897,
+        "near": 0.1525549156262692
+      },
+      "schema": "exojax.linear-metrics/1",
+      "scope": "Fixed step and metric on the bounded linear density. Shallow depth stops do not establish convergence.",
+      "seeds": [
+        20270125,
+        20270126,
+        20270127
+      ],
+      "selected": {
+        "cost": 13.942113428352998,
+        "method": "covariance",
+        "step": 0.48
+      },
+      "transferred": true,
+      "validation": true,
+      "warmup": 0
+    }
+  }
+}

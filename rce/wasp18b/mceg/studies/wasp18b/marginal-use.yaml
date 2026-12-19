@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: rce.marginal_control
+purpose: Controlled tests of two jointly supported equilibria with specified odds.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: paired_likelihood
+  context: coexistence
+  entry_point: tools/rce/marginal.py:marginalize
+requirements:
+  - assessment: paired_control
+    role: implementation
+    sha256: 5d89f0081ce79e3c4d11e76e8b827b6b9c1aa6f24972f0dac52f127d213fe653

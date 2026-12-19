@@ -1,0 +1,16 @@
+schema_version: '0.1'
+id: wasp18b.conditional_start
+purpose: Begin a longer conditional P7 numerical trial with complete physical replay at the same measured starts.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: conditional_comparison
+  context: equal_draws
+  entry_point: tools/rce/physical_nuts.py:trajectory
+requirements:
+  - assessment: conditional_numerics
+    role: physical_support
+    sha256: cb79c4b5c2fb3333b9925f0d58921e89f24c6d5374bf246d62dfbf842e9c6817
+  - assessment: fixed_six
+    role: implementation
+    sha256: 229dfb4af3a9d286245a5abc457be6ddd1c9e8187e09b82eeb7254ec1211245b

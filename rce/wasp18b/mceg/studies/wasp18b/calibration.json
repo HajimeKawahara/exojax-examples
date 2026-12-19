@@ -1,0 +1,96 @@
+{
+  "archive": {
+    "examples/rce_synthetic_retrieval.py": "3b62144fdbf42118017662e528ce6527ee1228f6b765a1c4110eea02f797a41e",
+    "results/_rce_p7_centered_2026_12_15.py": "d4afb413a661767105b1b719833b0be4fd8f925c9e6f8f87f32cd19ce60b0086",
+    "results/_rce_p7_cpu_2026_12_15.py": "0676306822db4ab8d0242dc659f28d6d4f9ecf7287916cb439b0278e5ebb2f76",
+    "results/_rce_p7_response_2026_12_15.py": "80c72a171e763492f948f0af74b7e9e2cea168842101ce9a32f9df855eb2fce9",
+    "results/_rce_p7_shared_2026_12_15.py": "04013650ee541bab4d42da136cc40d828853e4a0e8cab8f540b8c338a9cc3daf",
+    "results/_rce_wasp18b_p8_branch_spectra.py": "872854433a023d74f0ab417532892d5dfd3b624c0408dbae7b5bfb8bf5db3b9c",
+    "results/_rce_wasp18b_p8_host_native.py": "03465514a1ab4f7047b679723e126f2f7a1fe5308a3caf3b5bbf60610985cd7a",
+    "results/_rce_wasp18b_p8_model.py": "73440bfe1656a8178d497572a7d8e29b3a8df1aa7af1d9af0510ac0065c2de0f",
+    "results/analyze_rce_p7_calibration_2026_12_15.py": "28877c18a9c0d1fb66dd4fec359212dbc3620d83fe9319d6eabbf35d89e3ac1a",
+    "results/analyze_rce_p7_recovery_2026_12_15.py": "a4dbf7a75a49561e2460470da34332d2bf09dcf3cffaa3ebd1c23731d76edb65",
+    "results/analyze_rce_p7_shared_2026_12_15.py": "9e23e82526174742d926f0d11f0ba8980bb7cbca575a44a6f6809bf8d879e968",
+    "results/center_rce_p8_prior_2026_12_15.py": "200a9c23e10e26db83418b234bb149ec18eb09770422a779cd1c593f7a83afc2",
+    "results/check_rce_p7_gas_2026_12_15.py": "13ef592444f596a39e7a72afab5875d71dc2458cb25d835119c5c5dd7c77b95b",
+    "results/check_rce_p7_shared_2026_12_15.py": "43a040e763b7d15711c22b268ef847b51ed57087ed1d69e3e01c879fd89effde",
+    "results/check_rce_p8_chemistry_derivatives_2026_12_15.py": "a365b9e7a1bb726f0e6b4031f89ba5b0ba8fabbb2ea12acab437ed1457b3fcf7",
+    "results/check_rce_p8_prior_chemistry_2026_12_15.py": "383f4580cfe536b8ff9b5d13709fceb0e7c74da6bd6b06487e4b34b7cf920d64",
+    "results/check_rce_wasp18b_p8_preflight.py": "f0a8ba1f67d46b11fde6a8511a68d9f5874a68fb065f682e00ff732469d53904",
+    "results/diagnose_rce_wasp18b_p8_fallback.py": "82e45530ce9f9799e75f7752b56c9202a50247bb513b060b0b4a663295700c8f",
+    "results/diagnose_rce_wasp18b_p8_initialization.py": "062ca546e6d3a929a642b3781757b5bedd2eb479d89cf13ca51f97c54fbbf561",
+    "results/diagnose_rce_wasp18b_p8_visible_equilibrium_merged.py": "1c9f78fb6dab13f87c15c5d81a46bf62661bcfce44353a2fe897f72ef87b33e8",
+    "results/rce_p7_gas_2026_12_15.json": "19e09d8ab3cf9e611572425b5b857462237a68e34daccb838b10802c809f6edc",
+    "results/rce_p7_recovery_2026_12_15.jsonl": "0faf32aec5ac8de3c2cae00f572f0f000a9b8187d362fd2b9a6c9fc6672653a1",
+    "results/rce_p7_recovery_2026_12_15.log": "59440a0e3816c1556200aba4fbe72bf03a3163c8fce0e409e6fc2b8b68a93399",
+    "results/rce_p7_shared_2026_12_15.json": "838860c38bfbd8ea7196e357105a34035d0ef0a4daa009ba4b0b18d6d385a6de",
+    "results/rce_p7_shared_2026_12_15_audit.json": "bb56904faa8861db2ee6259ca3a399b83763540bb6ad3013be116df1d70f5c08",
+    "results/rce_p7_shared_2026_12_15_reference.jsonl": "02d55ad1bc2ff8d62931406de2bfdb7ef249f7e75e1c0598a2cc610d60f8883d",
+    "results/rce_wasp18b_explicit_ckd.py": "cda8eccaad8c703d6ab861f3f74ca7fe445a3177c5c3aca74fbd49c7c9f70892",
+    "results/rce_wasp18b_final8_prior_diagnostic.json": "962c6c8cb11800b2d16c24697ed55920d355a694cc5aa2cf183cbcaf43d6c46d",
+    "results/rce_wasp18b_final8_prior_plan.json": "c6835c9415f92bb0e2aed338a70bccd6bc9fbccd3653b8235fb1a2d78dd7862f",
+    "results/rce_wasp18b_p7_acceptance.json": "951e61ccd3657fab0f85a585174036c35699eaa54aaa00009a427086342f229e",
+    "results/rce_wasp18b_p8_spectral_derivatives_complete.json": "9afd89bda8503a9505a6383e1b1fdc5f29f9d7f6df33c2a1cc9dc1fb74e893ec",
+    "results/rce_wasp18b_p8_temperature_derivatives.json": "5777af410dd2f83b2d06298a9331db5e67dfe535b2c6052fa35ba03c52731084",
+    "results/recover_rce_p7_2026_12_15.py": "46fed80c2ea8e8315589ef2e0d8720f324ae4118227d5d8fc6657c051dc2ad85",
+    "results/retry_rce_p8_prior_2026_12_15.py": "776ca3b4b309b4881be046df48a6f5f610e80753bdf6d8badf9db4cd2b3671aa",
+    "tools/rce/branch.py": "bf03b0d22dd051dd88a787ddf553070eda775a1e13cfd2e1c762cc967a9b1023",
+    "tools/rce/chemistry.py": "0442cb7eb5936aa08a5fbe1743c2092805627d45be3d7e56331563c020b1782f",
+    "tools/rce/element_basis.py": "ab30f55114adcbc2a5280f9a916104290e80f85999b786b1774cd2cb6787927b",
+    "tools/rce/recovery.py": "c51245d8f3f9a01a4f90d39a3dbcf51b6275bdc71e62c209de2de391d6cdc3fd"
+  },
+  "benchmark_points": [
+    [
+      0.0,
+      0.6,
+      -0.6931471805599453
+    ],
+    [
+      -0.024,
+      0.61,
+      -0.7115678613038976
+    ],
+    [
+      0.02,
+      0.588,
+      -0.674726499815993
+    ],
+    [
+      0.016,
+      0.61,
+      -0.7161730314898858
+    ]
+  ],
+  "centered": 1.5700935711814012e-16,
+  "cold": 3.076948443221184e-14,
+  "cold_iterations": 1000,
+  "differences": [
+    {
+      "component": 4,
+      "max_scaled": 0.00016652844204867478,
+      "step": 0.001
+    },
+    {
+      "component": 0,
+      "max_scaled": 0.00023028723947804983,
+      "step": 0.0001
+    }
+  ],
+  "maximum_jacobian_relative": 0.0,
+  "maximum_mole_fraction_change": 2.211772431870429e-17,
+  "maximum_spectrum_sigma": 3.374149835714094e-14,
+  "node": 6,
+  "original_kkt": 8.79834379105242e-17,
+  "parameters": [
+    -0.010476160875398075,
+    0.6015258004732982,
+    -0.6947358498980867
+  ],
+  "pressure_bar": 0.0002641648320386093,
+  "schema": "exojax.p7-controls/1",
+  "scope": "One interrupted trial and four independently recomputed spectrum and Jacobian pairs.",
+  "temperature_K": 3771.065347937636,
+  "tolerance": 3e-14,
+  "transpose_scaled": 6.02411900270984e-08,
+  "verified": true
+}

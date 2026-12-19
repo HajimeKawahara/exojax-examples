@@ -1,0 +1,16 @@
+schema_version: '0.1'
+id: wasp18b.half_step
+purpose: Verify the half-step P7 transitions and their sixth-draw restart controls.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: step_comparison
+  context: matched_step
+  entry_point: results/check_rce_p7_half_step_2026_12_16.py:measure
+requirements:
+  - assessment: step_screen
+    role: implementation
+    sha256: d3d1853cbd9471ab1f00dd2de083c37cc94261dba5baca5be0c84d2def89f26d
+  - assessment: half_trajectories
+    role: implementation
+    sha256: 2dafba92062d79f473973e00ec64c017585a574f934a58b7b29076d4f7d60111

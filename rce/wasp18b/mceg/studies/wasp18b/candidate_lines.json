@@ -1,0 +1,1041 @@
+{
+  "archive": {
+    "examples/_rce_chemistry.py": "4c82dd7ff4769dcfed4b2efce05730120fc74291eb008082bb08368345111480",
+    "examples/_rce_observation.py": "f94028d230b953c415d225e7a35c81c62dc44d75c665c8854698593cad349440",
+    "examples/_rce_wasp18b.py": "89bb891e0fe50824790ae933ee3f8989d3afa9b3018d48b9042fe8a8a22c1836",
+    "examples/_rce_wasp18b_streaming.py": "be0795b49df81c0c92b0dfe5e69d1a75d52b53edd2c66d8c9be4d39b598f5cbd",
+    "examples/rce_wasp18b_validation.py": "b02b51e39a6602810f2e0a3b357b7a8bea444984458b0e9dc4d97abfe5c80486",
+    "mceg/studies/wasp18b/candidate.json": "fc8d13357dc18d9a45069d2423656c589643faa10b151c0f088f6bc0b789c0c7",
+    "mceg/studies/wasp18b/corrected.json": "6b72c61cccfc195c9088ba3a3e7e91292ad45d5884c87851b66411101e0513da",
+    "mceg/studies/wasp18b/quadrature.json": "e2ebc77d767d5017a89b549dda078361e1d67ed07c7468c0c997ce2612df1606",
+    "results/_rce_c482_anchor_fractional_2026_12_03.py": "52ea9f878ae25acad139fb6f07ffca81d8ba2a8aa64dc38a2d7a4651a6d4d3c8",
+    "results/_rce_c482_branch_seed_2026_11_29.py": "f2ec4cbb88a9d66818a5ecd6033e5192ae61d8719a279aaaf55a3a0668113f17",
+    "results/_rce_c482_certificate.py": "c9a8e0c3111c9eedc557118c33f1bcb07195a63f8a306655fe9f583558a58e14",
+    "results/_rce_c482_certificate_batches_2026_12_04.py": "a9ec6ab5d3ac954dae0710ef47f32d4f105868499c905da3e831835616217fdf",
+    "results/_rce_c482_conditional_2026_11_29_v2.py": "15023d02643d98f3f3d020db34b0604e606e213b4df4b15425744f58eb1ca209",
+    "results/_rce_c482_full_affine_2026_11_29.py": "8ce240b151eaf630bb8b08ec76802417fddb710ae7a7bc8704d49c0f080080ff",
+    "results/_rce_c482_lm_continuation_2026_11_28.py": "db2da86455c1c0df3741e309204cf835776407a002aedb226531a362daa34c35",
+    "results/_rce_p7_cpu_2026_12_15.py": "0676306822db4ab8d0242dc659f28d6d4f9ecf7287916cb439b0278e5ebb2f76",
+    "results/_rce_p8_branch_grid_2026_12_05.py": "d301638e17f0619e3e3e958b9ae32df9eb1ff637f87361f332d251b97297ad19",
+    "results/_rce_p8_checked_column_2026_12_15.py": "f55ab8421dcb18e6ae6b134c8100534a060c205ecf41ed2725eb5bf7b1bbac52",
+    "results/_rce_p8_corrected_checks_2026_12_06.py": "735e09f2d85bda66694ad4f222d1c959f46582e5b8c61a005860d3459c53e2f0",
+    "results/_rce_p8_corrected_model_2026_12_05_v2.py": "f55942e687076f50dffa26caee54733778c4ae69245ab92f31e2ca56699d74d7",
+    "results/_rce_p8_independent_2026_12_15.py": "723e2ec069eb96c233c08078c4cbe40af21995e5da4e4900467777d5224facdd",
+    "results/_rce_p8_joint_jvp_2026_12_04.py": "0f45b344e0050ee03dbe3aa05f2813360f37958aff1dece4740073d208ef90f6",
+    "results/_rce_p8_line_tables_2026_12_15.py": "8468595627bedc3ac293b41a37cb146d6747c38e590f00d0bb7c40c8b2b6f8f6",
+    "results/_rce_p8_thermal_spectral_2026_12_05.py": "cc37ff538253632dafdba3dde49fa45bf50365381a553a75baae4a6491b9c183",
+    "results/_rce_wasp18b_p8_affine_lm.py": "7eb1155a6a5cd6d8d4902485734391031bc133328c60132a075cfcc3d4f66771",
+    "results/_rce_wasp18b_p8_branch_spectra.py": "872854433a023d74f0ab417532892d5dfd3b624c0408dbae7b5bfb8bf5db3b9c",
+    "results/_rce_wasp18b_p8_cell_source.py": "0900640cbd16c840f993828d5fa38e4a9a3dd1e039a3a5f203c4ce501d14d70f",
+    "results/_rce_wasp18b_p8_cell_transfer.py": "99c334073be19f582bbf591e89404f2d66326ac15a14c34035fa357c916514e6",
+    "results/_rce_wasp18b_p8_convective_stability.py": "2e70a1cdc590f476112ff511a37a26bb6f1c5507ae6648a0f9e607cd7284a065",
+    "results/_rce_wasp18b_p8_lm.py": "90140a4ef50ffbe348b28da1cf81579657dc5e4eb8f572ce7aaa00aadd9a1fec",
+    "results/_rce_wasp18b_p8_local_mirror_2026_11_21.py": "ee092fc1745ced53af3a1d654b4c29d5c23df6cd4a216a9a57e19ab938d44938",
+    "results/_rce_wasp18b_p8_model.py": "73440bfe1656a8178d497572a7d8e29b3a8df1aa7af1d9af0510ac0065c2de0f",
+    "results/_rce_wasp18b_p8_ncp.py": "b81a03a609369dc960c9012b58ede9aebcab670334509ecc13f8e4c1ad1e6bd1",
+    "results/_rce_wasp18b_p8_os_certified_profile_2026_11_23.py": "7ea7526bd81c0629a1ebe8bb480862515b825af9d3c96ddca066bfc3d2709a5b",
+    "results/_rce_wasp18b_p8_os_final_profile_2026_11_18.py": "66beb06680b24571f707d2145be777a966d146256699cffc94b240c0ced93bfb",
+    "results/_rce_wasp18b_p8_os_runtime.py": "7109a8b5d72aed1d3a5cffddf7732cdef28b50457045d1b1a01b19cf27e1465d",
+    "results/_rce_wasp18b_p8_os_setup_memory_2026_11_20.py": "16ac82426223273add57b0b80474337646862be92055ada1a41daecee37d7b9b",
+    "results/analyze_rce_p8_corrected_branches_2026-12-05.py": "1438698a9e6f795e3e24ae08d1e12ebe772f381451687167ef20c2562bd5bdb7",
+    "results/analyze_rce_p8_energy_2026_12_15.py": "45ddd97d1f7763fa29a55053be15034192311eb0bf5eb517a09a37efb076e38e",
+    "results/analyze_rce_p8_instrument_2026_12_15.py": "d560cc7328d0977cf88b08061e0ead550f509861c550a7f19145995ed7bf25c2",
+    "results/analyze_rce_p8_line_tables_2026_12_15.py": "793538a12f3051099fc3e3c5037bfeaeb3351ce5e99e8b9ca86617ce48aa80ee",
+    "results/analyze_rce_p8_matched_2026_12_15.py": "a6868275541f96a6315a1e6450a3280de7696acffd7a9c29b898d8146e846830",
+    "results/analyze_rce_p8_pressure_2026_12_15.py": "44b1290bb3b0b92a3ea18c8b22f217d0ba657116259e3a333ac869d81279a00d",
+    "results/analyze_rce_wasp18b_p8_os_convergence_2026-11-23.py": "27944d0e09a1dbf5f17d1402d2ef00291c2acf9e03587287263fc1e6cc4dda6e",
+    "results/analyze_rce_wasp18b_p8_visible_grid.py": "df86fbecebc4ad1b86d4778cafa114ef09d75fda5578349a596d6f8ca098c6ce",
+    "results/audit_rce_c482_native_candidate_2026-12-04.py": "659cd215f78e44e1dc00a352371c258cde799926e4a4427df3909e65536cdc9b",
+    "results/audit_rce_p8_followup_2026-12-04.py": "74fa74cc1ccedf57436b43c2ef2ec5861248726bdac7196e2977e8aa51bc27d6",
+    "results/center_rce_p8_prior_2026_12_15.py": "200a9c23e10e26db83418b234bb149ec18eb09770422a779cd1c593f7a83afc2",
+    "results/check_rce_p8_candidate_lines_2026_12_15.py": "7defb33c971ac8887cf1cc528c7e85275a2b0341a19a3208cd7bcdc218e00c3f",
+    "results/check_rce_p8_chemistry_derivatives_2026_12_15.py": "a365b9e7a1bb726f0e6b4031f89ba5b0ba8fabbb2ea12acab437ed1457b3fcf7",
+    "results/check_rce_p8_extended_lines_2026_12_15.py": "c48f64227e0e36ce6cd691a8e1792d49d6b425e067d9f40cd0d163fdf2cee78a",
+    "results/check_rce_p8_line_gas_2026_12_15.py": "bf2d8072519c960e0b4cf613b117924ca0f67912433c861d080dea12e33ad0c9",
+    "results/check_rce_p8_prior_chemistry_2026_12_15.py": "383f4580cfe536b8ff9b5d13709fceb0e7c74da6bd6b06487e4b34b7cf920d64",
+    "results/check_rce_p8_thermal_2026_12_15.py": "25edd2c56467698f998b639bd02f064b6664d62129109f2eb185526c7d307769",
+    "results/check_rce_p8_transfer_lines_2026_12_15.py": "09199d7d2b1f4a4a5b4871fac731e4eca320b1c8dfa00d15e7dfdd8ea3c4059c",
+    "results/continue_rce_p8_corrections_2026_12_15.py": "8aaeef120d0b294cf726f5c0d2879d6506bc4b692ad5f985a1dcebfa702a3934",
+    "results/diagnose_rce_c482_affine_continuation_2026-11-29.py": "019f4f1afbd0c3e3980960344e4928dba1b3a152cd80859cc88c6b242f1322df",
+    "results/diagnose_rce_c482_anchor_resume_2026-12-03.py": "c2f76fb5fd15c691cbc46c02b18e38f0588ba5ca97908ba033e63badf078112e",
+    "results/diagnose_rce_c482_certificate_2026-12-04.py": "abff161fd8e994a47210e2461f4bbcb47eacd311cd261d194e6e1a6faf0ceb25",
+    "results/diagnose_rce_c482_full_affine_2026-11-29.py": "4279934a8084305cf627a20724dbe2f2420e24d9fef1a95f144cd70c1e9b8937",
+    "results/diagnose_rce_c482_lm_continuation_2026-11-28.py": "07b65766dea2e937f96c13d638feef3576e4239f8d6a974277590f5d1695c841",
+    "results/diagnose_rce_c482_neighbor_path_2026-12-03.py": "c0241fe81807949f781d619f8a06faa80684c626a13c44b7b9d0b5ded349a855",
+    "results/diagnose_rce_c482_transition_forward_2026-11-29.py": "3f8115ae9d51f6c7663f31f9f43aabcbaec13b42b0579fefc9d49c5f0636f673",
+    "results/diagnose_rce_p8_corrected_branch_2026-12-05_v2.py": "9ea2ec0591ee22513a1980a3b9fe98587ba7040b345a0175737ad23ca4932b99",
+    "results/diagnose_rce_p8_corrected_gradients_2026-12-06.py": "700ff55b3dc8add9569df9e3d3ca2b52acc5c1c73d886760b7594f505dea6e79",
+    "results/diagnose_rce_p8_corrected_spectra_2026-12-06.py": "a92e0720369149f3ab076f849e7ab96165ac66ba41da91dc3268bc67644a20c7",
+    "results/diagnose_rce_p8_real_gradients_2026-12-04.py": "342728dea9d14b07c3d75d36c9c26948bd78ce78b8034cab7e40a8bde025e41c",
+    "results/diagnose_rce_wasp18b_p8_accuracy_2026-12-04.py": "f2ebea040315991e6ea5b5f073b38fafdebfc72ef5e56a24e32ef7b5bbc8544b",
+    "results/diagnose_rce_wasp18b_p8_cell_source_ncp_v3.py": "6e8cea24944d1cab987c55a71607d0e5a67c1ac6251f13da5eb73b3e0315dcf0",
+    "results/diagnose_rce_wasp18b_p8_cell_source_spectra.py": "e6b783e75429960f13e27577a256c45d61f5f0458aceb0f25d85cc6adbaed6fb",
+    "results/diagnose_rce_wasp18b_p8_grid_spectra.py": "203803affe9fb13ed25ec958022f9103f0ae07255a257a9637004c4de0f59f15",
+    "results/diagnose_rce_wasp18b_p8_initialization.py": "062ca546e6d3a929a642b3781757b5bedd2eb479d89cf13ca51f97c54fbbf561",
+    "results/diagnose_rce_wasp18b_p8_os_convergence_spectra_2026-11-23.py": "14cc4bdca1622a9527257fc5624fbc3633773681875e6c0fafdaa27d6cdf03b6",
+    "results/diagnose_rce_wasp18b_p8_os_fine_equilibrium_2026-11-22.py": "9af7e081c3297a346623d459d8df3141d0cbd37975525910f65bb034d0e7d119",
+    "results/diagnose_rce_wasp18b_p8_os_pressure_equilibrium_2026-11-23.py": "abd6d7ffc1becfff8db978c061e7389cadcb71453ae1fa4efa391dc275290d84",
+    "results/diagnose_rce_wasp18b_p8_visible_equilibrium_merged.py": "1c9f78fb6dab13f87c15c5d81a46bf62661bcfce44353a2fe897f72ef87b33e8",
+    "results/extend_rce_p8_corrections_2026_12_15.py": "3eb1454a1726b07fb0aabbe6b78fbfdc85d6c240a1883969c951befc5e37a7a6",
+    "results/measure_rce_p8_common_grid_2026_12_15.py": "c6c07d34fe5f8f3914c3b5ed1962743204e5387d07f3ba312171c146b672ea15",
+    "results/measure_rce_p8_krylov_2026_12_15.py": "acf2a89a1de57a4c302018b3683b54881fe1f5313259bca7bbfe4385b5bdaa39",
+    "results/measure_rce_p8_line_tables_2026_12_15.py": "7791f16bf5df8421450f0a5f96a19dc5ec88432278bbe47053e549ee5bd3e70a",
+    "results/measure_rce_p8_matched_2026_12_15.py": "7fa2e9d41eb5f962d7c8301c85bfab960e3ffa9319753a6fcabe3c51e8468d40",
+    "results/measure_rce_p8_pressure_2026_12_15.py": "6f748bf7b7dd2fdf702f593f777e697c18e8e70a5784cd33cca0a9e128b403ff",
+    "results/measure_rce_p8_resolved_2026_12_15.py": "483f5ff5429d84951bd9725f5b7282baca24df842ff50e324e72f7efca0a1e88",
+    "results/measure_rce_p8_transition_2026_12_15.py": "ba992bcbdae12f75e7d8be1513e960e2d2a7e8163b661900bf60063fcb285043",
+    "results/measure_rce_p8_turn_2026_12_15.py": "83fdeb9a78090ce6931f50058bda23a0d76ee6105b49ac61f4f97590d730cc44",
+    "results/rce_c482_certificate_2026-12-04.json": "7dc2dddde6234ce64c06d91c981dde2379307176db988016eb2b2fd40ef193e9",
+    "results/rce_c482_certificate_2026-12-04_audit.json": "2c251a5772579aaa7b48e81c912d0a872e8b002f2b295dbfbca83f5460e7e414",
+    "results/rce_p7_candidate_2026_12_15_replayed.jsonl": "76c659f14c239b26563fdb9c23f6794322461db9eca6dd7c7bd9a30c94b8a71d",
+    "results/rce_p7_pressure_2026_12_15_122.jsonl": "e1d4bcd74d85aa5ad44ed214de489806782c8ccbbe04324743b8a854f77f6774",
+    "results/rce_p7_pressure_2026_12_15_122_audit.json": "1decc986464ddde63ce6fc68bff123eb2e8c8eed7f411cca861250bba7f9182a",
+    "results/rce_p7_pressure_2026_12_15_62.jsonl": "41000cec0e165791220ce6aec0f8316f39e8ff6cd99785222d8c09c5ecbe1833",
+    "results/rce_p7_pressure_2026_12_15_62_audit.json": "7ee88c9983ca594c11c690629b8e3854787ecab976bfa71873798ec361c8f4b8",
+    "results/rce_p8_branch_return_2026-12-04_a1.json": "dbdf97b7c772ffef02aab3480df610c179ed22996f04bb9f9daa9089e84f07f5",
+    "results/rce_p8_branch_return_2026-12-04_a1_audit.json": "b0389ffcc37244d9b7d8cb08a63e24f8f6f5eb70b094fe7dbeafedb06eff2b21",
+    "results/rce_p8_candidate_lines_2026_12_15_122.json": "dcb74a59bc11b62272b718f4e8d2c988d2711a91abef6755e4946bc87a20c3ab",
+    "results/rce_p8_candidate_lines_2026_12_15_122_00.npz": "72e343fdd4d6c55839e606fbf8fda88317f4dd00d22d3d699f773a7ef05dfab9",
+    "results/rce_p8_candidate_lines_2026_12_15_122_01.npz": "dcc7a662be27874181fc3b6293d4920e81acc8b39c70dffa3ff6aa5b8ed73b82",
+    "results/rce_p8_candidate_lines_2026_12_15_122_02.npz": "6f9d48fde6bfdfbba18d2f6b9f6c5674e4acbacc67a1ac04718d9e5f4c8ba739",
+    "results/rce_p8_candidate_lines_2026_12_15_122_03.npz": "bacd9e58fe1c02dc86bfb4c8ba12121ee4b9aa9c0d3d6d95e4b13a75187ef10f",
+    "results/rce_p8_candidate_lines_2026_12_15_122_04.npz": "a2b141a047fc16afe8936b39b8493488ee1957795cafa3bc7f787fc77cf92a93",
+    "results/rce_p8_candidate_lines_2026_12_15_122_05.npz": "072ba41b13517b060bb51eb37fa7bce086ce3c85e279935ca8a25ceab661ebee",
+    "results/rce_p8_candidate_lines_2026_12_15_122_06.npz": "b4d287ae32ef7dc5ac85019064e20975843273423e7dfae78cbac9dfc8ebfc79",
+    "results/rce_p8_candidate_lines_2026_12_15_122_07.npz": "692af28fef12d92b1d53ab3a5e1af0984bc74f4ace1b8581997c87a76f0ee70e",
+    "results/rce_p8_candidate_lines_2026_12_15_122_08.npz": "a7c164e7696c6af2a215f0774397fc5b7fe0f91ae863c2836cf238972dba7418",
+    "results/rce_p8_candidate_lines_2026_12_15_122_09.npz": "96de740a42ba2453bf94eb84f371d590dbe401332a9e586fac9e0a82f2e013df",
+    "results/rce_p8_candidate_lines_2026_12_15_122_10.npz": "5f5e2b529a1298ffdcf290149bbb45791dea121327df09880115f8f7084290fd",
+    "results/rce_p8_candidate_lines_2026_12_15_122_11.npz": "8b43aaf28876c8fa61f19e1d17ff27af0a426b8abf85e35555f724aacaa82f45",
+    "results/rce_p8_candidate_lines_2026_12_15_122_12.npz": "84a6d47a0f7a93fedfb73cb7da288cf51848b7828445162051e7fc9b67b1211b",
+    "results/rce_p8_candidate_lines_2026_12_15_122_13.npz": "32221d3678bae565b80b33e0dde77574c5d50f029ed18cca3e62f1b5d444ea1e",
+    "results/rce_p8_candidate_lines_2026_12_15_122_14.npz": "9d9c2940925afb5f69ee42b75fb0131be9305210a8ebd9295385a2eb10d5c173",
+    "results/rce_p8_candidate_lines_2026_12_15_122_15.npz": "3f678451a971a8390cb9badfd1bc4f27d6ef140a1e7b7dfed97fb66d2ab3a3ce",
+    "results/rce_p8_candidate_lines_2026_12_15_122_16.npz": "11a9cb949c37390957d35624fc30e73c8527b34a3abd39f9cd965cb1103c821d",
+    "results/rce_p8_candidate_lines_2026_12_15_122_17.npz": "3d6caaa09791c1d1028fc651249d95061c65743de9436d472f78e215c58c1bb0",
+    "results/rce_p8_candidate_lines_2026_12_15_122_18.npz": "8e7e118eacbec91b2d4e18287f6e9ef27f654fb7735b8faf9f94cc3bf897ce87",
+    "results/rce_p8_candidate_lines_2026_12_15_122_19.npz": "980abb2c51b2cf84eece1a587a5b9aaa6b2d2328faca0efa4fea0cd9f77d4a9c",
+    "results/rce_p8_candidate_lines_2026_12_15_122_20.npz": "a67e9ffea6d1373fbb2f9ceacc1599f3756bc8cf7e8617f00c2e0989f5a79c3b",
+    "results/rce_p8_candidate_lines_2026_12_15_122_21.npz": "7cf52fd98c317ee87ad62e14f56ccd49c337cc4b565a9aaaa7c3d284cf2097eb",
+    "results/rce_p8_candidate_lines_2026_12_15_122_22.npz": "e77a86af813d45856ae47e2bdcacfa11a2e8bcc075e6c7cab6ef7d543e560fb4",
+    "results/rce_p8_candidate_lines_2026_12_15_122_23.npz": "d8dce9786a8f9eb75ab25796ad4bd667af136fc14c9b74c3abbf4d6af21ac43c",
+    "results/rce_p8_candidate_lines_2026_12_15_122_24.npz": "4d8bd29baa3dda5f4a467067a195b456d46f0215026dc27c1515309ec596bf12",
+    "results/rce_p8_candidate_lines_2026_12_15_122_25.npz": "11b6d95b37f9450b7ca4339af363fca5ffdebcb1a814ac16cab4888a8306bd08",
+    "results/rce_p8_candidate_lines_2026_12_15_122_26.npz": "1ef18c25dcc83d7231b394e287c1548b8292861ead188da64dc2d04a3c91a192",
+    "results/rce_p8_candidate_lines_2026_12_15_122_27.npz": "59c47e5d74af822e2e75f4e0098abca09fcb5d227416e16bfd92248d1c73f843",
+    "results/rce_p8_candidate_lines_2026_12_15_122_28.npz": "75a25d21acf4bcafc2bc6e5d39fb424c4d88064a8596f63416a0bda36c404073",
+    "results/rce_p8_candidate_lines_2026_12_15_122_29.npz": "3681984cd53670b3322f44d2c90db3b984d6f940cafa57440b72026616225ffa",
+    "results/rce_p8_candidate_lines_2026_12_15_122_30.npz": "10ab9417469c273d86618142654be346795fe70a51afaefe627f1065d505a16a",
+    "results/rce_p8_candidate_lines_2026_12_15_122_31.npz": "db015910acd79024d894ac62d3a1b607f9b16fa8b6a1d0c4e8a1003c19ea2bd9",
+    "results/rce_p8_candidate_lines_2026_12_15_122_32.npz": "cb49db7e50b9c76c6411f09127e75df3b7a5356aa95b58648e7ef773c251cb98",
+    "results/rce_p8_candidate_lines_2026_12_15_122_33.npz": "bd3c11f32c046718189a3fc0e0536da9d3bf2c0b8da1d49941342699d6bf1539",
+    "results/rce_p8_candidate_lines_2026_12_15_122_34.npz": "9cb0cff07ef65cb3b3fbbbd2881b66de93df8ce869d63c3acad5b83f522e1cf6",
+    "results/rce_p8_candidate_lines_2026_12_15_122_35.npz": "9fd3da6a23b6a0c3b58f35a6bb2130c1e773c2c62c4e29d599c3bb807fe7c35f",
+    "results/rce_p8_candidate_lines_2026_12_15_122_36.npz": "c91d8292aaffc59f5c30b8d04c2d376b4d963e0cbf99c01e736c00599ac34f62",
+    "results/rce_p8_candidate_lines_2026_12_15_122_37.npz": "dbc43a7657f1f1ba804e1e70eb80482e2c8171ce7dd896ccf1ddee4b27eae31e",
+    "results/rce_p8_candidate_lines_2026_12_15_122_38.npz": "8ae89582f84c2d447817181ebf0b5e718c35fc906e8c09dc011d214933263fbd",
+    "results/rce_p8_candidate_lines_2026_12_15_122_39.npz": "47a1b899ff3b2c4e7060298997e8dd5ec72ff3baf83a06936858a808e3dd1139",
+    "results/rce_p8_candidate_lines_2026_12_15_122_40.npz": "885a8d8fa4d6ff0f2d79372b8bd6dd2a3c939308045f395d291b3cb65909463b",
+    "results/rce_p8_candidate_lines_2026_12_15_122_41.npz": "b5a58549a1607bb8f1014cffcaa16279bca7b0096d4b084fda7a3bc510813d3c",
+    "results/rce_p8_candidate_lines_2026_12_15_122_42.npz": "f08c0cf1f62713508fc188ebdde015ecf0858c78abfda564b4b83d900168e33d",
+    "results/rce_p8_candidate_lines_2026_12_15_122_43.npz": "269e338844547744735e785b445e014eacc0f7052e255a523bbe9a2c03d6aeec",
+    "results/rce_p8_candidate_lines_2026_12_15_122_44.npz": "13e53b5ed031ebc5c63e6fa32ff3f1b20da9faba81a9dfadf9bca141a6d1a1a1",
+    "results/rce_p8_candidate_lines_2026_12_15_122_45.npz": "5ef0ae851daba602806a7f858789ae60b2b2d8621879b21b4ab528b0f6a16b68",
+    "results/rce_p8_candidate_lines_2026_12_15_122_46.npz": "1253f1a461741a39bab197932f0ed89443ac5faad962a546000873569108b44e",
+    "results/rce_p8_candidate_lines_2026_12_15_122_47.npz": "9871ac335f3caa83f9d0ebe0649c46f410c8ef6ff81b87f2868f4fb709dea34a",
+    "results/rce_p8_candidate_lines_2026_12_15_122_48.npz": "3782ea987e269afd59a96c5c091807783d531650ec2ac7a64730699d213f12ba",
+    "results/rce_p8_candidate_lines_2026_12_15_122_49.npz": "9880daa615decc9cd1b415f97c5dee0738a411392785367487188fb7e8342a8e",
+    "results/rce_p8_candidate_lines_2026_12_15_122_50.npz": "1ce63e739a275e976bd51f3dea0bd073508f0ef41d4a42b02db7dadd13ff57f5",
+    "results/rce_p8_candidate_lines_2026_12_15_122_51.npz": "d6eb0e732af71da1db37010376e66c8ac160a978cef6f2069095ec019ed186e9",
+    "results/rce_p8_candidate_lines_2026_12_15_122_52.npz": "cd4cd501214750e66125d37b7449981728eda3cf7812496623bf393e26ba8fdf",
+    "results/rce_p8_candidate_lines_2026_12_15_122_53.npz": "ba529e8066fad80af522cb9c26fd888ff245fc9415293711bd62a0ba11039657",
+    "results/rce_p8_candidate_lines_2026_12_15_122_54.npz": "b6202f8de997f993a1774ebc1cbedcc0e976053919e25c3e5f2dc4540b2bf256",
+    "results/rce_p8_candidate_lines_2026_12_15_122_55.npz": "0a0a2cc974f11954ed821d0097cfda303a41ce515b16ed02ae11be54092961aa",
+    "results/rce_p8_candidate_lines_2026_12_15_122_56.npz": "6e7839f21408b418a8b30f0d2023beca822710ff69cd85125a7522c04a1b7873",
+    "results/rce_p8_candidate_lines_2026_12_15_122_57.npz": "3d6c2ade505b58e0d4990037e4f1db63cb3d1df4f081f2c3215d8851f7c75ddd",
+    "results/rce_p8_candidate_lines_2026_12_15_122_58.npz": "91cb7257e66dc3905d81f61c9a90ce7fd261b6f74336af410204f931f4bcd4d0",
+    "results/rce_p8_candidate_lines_2026_12_15_122_59.npz": "e160d1b0671c5ce9fb317921b0a34c5123429b6be8e62205154a335c2856b7d2",
+    "results/rce_p8_candidate_lines_2026_12_15_122_60.npz": "9d1490509f18085702fdf4582b5b26b61d5a0ab92475dafb7cf0fd32cb5612a3",
+    "results/rce_p8_candidate_lines_2026_12_15_122_61.npz": "11bbc6aee0dbc0befea4ff0c20a56f5865d1191994547b4340be684d3abceb00",
+    "results/rce_p8_candidate_lines_2026_12_15_122_62.npz": "3e164966d7d24b4dc770b2c6e7700d2378269748a11aed4b307e163987cbebe6",
+    "results/rce_p8_candidate_lines_2026_12_15_122_63.npz": "b105ff339b340635f74c2e3c6ba2df2fe4dbf66ba912f47c3f0cb1125a919d99",
+    "results/rce_p8_candidate_lines_2026_12_15_122_64.npz": "e8602578449649d86c654a7f44f369110f8d7ea81437e02776beea18fdb7f4db",
+    "results/rce_p8_candidate_lines_2026_12_15_122_65.npz": "0f1d8e0381f3e27906b44678d563ecae858a0c2a2544170732322b9c784fdd6b",
+    "results/rce_p8_candidate_lines_2026_12_15_122_66.npz": "d377b55d52fc747aea4603a39010c92005b32e432fe9e3deb1ca9cb92d624425",
+    "results/rce_p8_candidate_lines_2026_12_15_122_67.npz": "1b14e7017326a5277b01a8284ed72af31ee27e5ec51edb22d0c9bdccb14b7cb6",
+    "results/rce_p8_candidate_lines_2026_12_15_122_68.npz": "34c7184b3839f295a28e9266d40dda74ecbaabb9e850d5bd336ef63a73d1a26d",
+    "results/rce_p8_candidate_lines_2026_12_15_122_69.npz": "e79469ce2f5fe4a7dd9b592b64bbc56164c1816c3d5fd1d6fecfbc0c6abb245b",
+    "results/rce_p8_candidate_lines_2026_12_15_122_70.npz": "c9847899eb855d62749ab2a5a18a8c3693a16e729d81e03cc51a27c0eebaa6fc",
+    "results/rce_p8_candidate_lines_2026_12_15_122_71.npz": "f073e21d8f8da349174a71da73a1314055c6d2709b8a42835d9845cdeaa3dcad",
+    "results/rce_p8_candidate_lines_2026_12_15_122_72.npz": "991408fc9f4ffba7fe195858398ded00efaa07535b8f56164b0a74c1a9d81323",
+    "results/rce_p8_candidate_lines_2026_12_15_122_73.npz": "9d88092029e7c07fd128e1f6f98fa438feb3221fc5a8a714bea64b21d9045cce",
+    "results/rce_p8_candidate_lines_2026_12_15_122_74.npz": "be6508117a538dc6724dc0e64f31de7e77d2328552946f5837178948c3a78ddf",
+    "results/rce_p8_candidate_lines_2026_12_15_122_75.npz": "fb1e693afc7559ebf53a956345ad6a802e948ad0d13747fbc4f02e774123d83c",
+    "results/rce_p8_candidate_lines_2026_12_15_122_76.npz": "ef17b2d85a6df6b7a5f33739d495af1d245b05f84ac353503993d6dae6f7874f",
+    "results/rce_p8_candidate_lines_2026_12_15_122_77.npz": "613b7e8e6430723d9f667373d2ce1fc17f089de2d580ea727b662f5fc1c9fe33",
+    "results/rce_p8_candidate_lines_2026_12_15_122_78.npz": "35b2e9fd14318caf8360aa8950f7399ef467654403485a2b837e29b6df7ba611",
+    "results/rce_p8_candidate_lines_2026_12_15_122_79.npz": "69823e4dedd6f4ecf4e2c3279697957c33511be04290c60cdf453df7ad48745f",
+    "results/rce_p8_candidate_lines_2026_12_15_122_80.npz": "8bcfd67d4b7e83b6bdcc3db0536f5de5bdf0034e540d6e203c8ff603822d63b1",
+    "results/rce_p8_candidate_lines_2026_12_15_122_81.npz": "61d1e8b330ce9f205b1b6f973bf92690d2de44f5064e677bf705a5a12b8bb582",
+    "results/rce_p8_candidate_lines_2026_12_15_122_82.npz": "2b28a810aaf5cd72413d9294de3b6ef37ab78e51a0ab1afd377bae37a194adbb",
+    "results/rce_p8_candidate_lines_2026_12_15_122_83.npz": "1ef52a657b91faaddb83740e9b08651cf660498c8c8ba6e5ff85513ffdc02a8d",
+    "results/rce_p8_candidate_lines_2026_12_15_62.json": "08270ec1e6bb7f3090c399c38c55abf8dd9de5b6b17be2d7ab5ba2cbf1dbd850",
+    "results/rce_p8_candidate_lines_2026_12_15_62_00.npz": "2ce2d15fd4c768dc307138744031022242bb6ccdd46b5c92e043e584c0030201",
+    "results/rce_p8_candidate_lines_2026_12_15_62_01.npz": "f54de8c0b45ade408a2b1f553e7af1bf0f00b4d8e184c291b205a99776fa94cf",
+    "results/rce_p8_candidate_lines_2026_12_15_62_02.npz": "46ecf2387d67674eb67cbc836c40e5202438dbb38d644e261f2bf43c109fa30a",
+    "results/rce_p8_candidate_lines_2026_12_15_62_03.npz": "06908a0d62c1c817f814eed8ae687fde0760b5442a4a588d49dbeaebadaf8e94",
+    "results/rce_p8_candidate_lines_2026_12_15_62_04.npz": "356ad3a5a4bbc3d35e5a22e5ecaacc3c40303ab7d0905bc1be042c737b7fceb9",
+    "results/rce_p8_candidate_lines_2026_12_15_62_05.npz": "20113ee0d84bde55ff1e1ea0cb0d019ef7ae5a9ca1dced387d04218fdcbf364b",
+    "results/rce_p8_candidate_lines_2026_12_15_62_06.npz": "3b7eb5a3445dec361b8b0a717db536670ca8c7e646b20fe6777355ef17b70f0e",
+    "results/rce_p8_candidate_lines_2026_12_15_62_07.npz": "a8e07ed64a5fb9a3c20e6c58306fd8814c62fe383aa8ca601d49d839f88620b2",
+    "results/rce_p8_candidate_lines_2026_12_15_62_08.npz": "fc4b7ce08b1bf8cd9a720a7dbdee329e369822c2f5ee420494ab7c3b7976d0ee",
+    "results/rce_p8_candidate_lines_2026_12_15_62_09.npz": "e8940a8a7017a1a7a7d7e1a83a4cba3886265efa8a8af9462c64f2e253bea8e8",
+    "results/rce_p8_candidate_lines_2026_12_15_62_10.npz": "2135e7dea16635a4656b34f8e93be6999679414eca84bcee8f32414843059246",
+    "results/rce_p8_candidate_lines_2026_12_15_62_11.npz": "1528e83a8349b18ebb9f0ada3fc4fdd29c75a8f2ab2eab1f489e8be9d6f2e11b",
+    "results/rce_p8_candidate_lines_2026_12_15_62_12.npz": "6d4fbd58d73bd37e889ac0553044a1e6556a1dde77ada1bf533ed2730b8690b8",
+    "results/rce_p8_candidate_lines_2026_12_15_62_13.npz": "466d6c0b98f7abf8ca3c18f14b713caefb6e2da08ff43c13be4efa2973b4a41d",
+    "results/rce_p8_candidate_lines_2026_12_15_62_14.npz": "6206b29f25d33ed036887142f275de5f399619864d3115da6e1c68f129fbb691",
+    "results/rce_p8_candidate_lines_2026_12_15_62_15.npz": "049e9aa6204c49413df631cfc31c16f1c4f223c438d49aca197c1eb620f031d3",
+    "results/rce_p8_candidate_lines_2026_12_15_62_16.npz": "a32e6dd4960112fecd4511b53581dc80a4a0d36dbc9f419010ee170d14b3efdc",
+    "results/rce_p8_candidate_lines_2026_12_15_62_17.npz": "05b1e94a554aa08ee056d07191e789804f8ce0b9727e64ece71b2a44b24f98bb",
+    "results/rce_p8_candidate_lines_2026_12_15_62_18.npz": "5397b8b7c941080fd2b7dc9924bf5fbf9de016f652e81556091cd85701c22f0d",
+    "results/rce_p8_candidate_lines_2026_12_15_62_19.npz": "f22145cbfba9477f8716d3aa59e628ad620c75a216574d581cd05d09332e2f20",
+    "results/rce_p8_candidate_lines_2026_12_15_62_20.npz": "80c243954e49ef92a9ff511fe54fed485cd101fe8ff2a08e8f49dd5938ff9447",
+    "results/rce_p8_candidate_lines_2026_12_15_62_21.npz": "6fec086ef99d7eb8d4122592fbd81f8cf64f19af20a61066afeaee97dad2cba8",
+    "results/rce_p8_candidate_lines_2026_12_15_62_22.npz": "e7420f933d555384dceaa327ab57f1d35cc535c9f09cfa5623c52ab6261d6e11",
+    "results/rce_p8_candidate_lines_2026_12_15_62_23.npz": "4d1fd20014eeaf9ee358b36356ceb02475d62e5b2f6bdbdd2a3a6a0738b003e3",
+    "results/rce_p8_candidate_lines_2026_12_15_62_24.npz": "238ca7fd29b6edb150bc3ed006dfc9fddc4587c3bda8db8e9cdaad9eedb2e210",
+    "results/rce_p8_candidate_lines_2026_12_15_62_25.npz": "45330667c3f1cf4256fe9f76132f54703d3fe86724a220085a2bc3fd9dbe3f37",
+    "results/rce_p8_candidate_lines_2026_12_15_62_26.npz": "02045d61a0f6ca6e9508e4bd9be934ce331c7d0033485edf7d8d35c8ac967197",
+    "results/rce_p8_candidate_lines_2026_12_15_62_27.npz": "b44d0f5fbed6553b71c2f96b9ece2d1e25437a54a43417fd280b9fce4477fb76",
+    "results/rce_p8_candidate_lines_2026_12_15_62_28.npz": "1de4e9c3d5822dbf6e1e9909a04bcc4b30a7effd817377061d7213c01422ae42",
+    "results/rce_p8_candidate_lines_2026_12_15_62_29.npz": "b7bf6bf916feaff898814c17e0b61d3db6b6d91fa5d68b3d645f725425568a02",
+    "results/rce_p8_candidate_lines_2026_12_15_62_30.npz": "41c354bd0fbc6d78afe61fc82a1a69937c49b8023d1f7630da0e26e30a0c948c",
+    "results/rce_p8_candidate_lines_2026_12_15_62_31.npz": "4a88ec3a137a767cf35271031fcef2b45dadbebd77ba4bc46653ce40a88ec114",
+    "results/rce_p8_candidate_lines_2026_12_15_62_32.npz": "db143a2471b560d7826281254c6d20989c4e74211aa6d3c569e417841a1aacfc",
+    "results/rce_p8_candidate_lines_2026_12_15_62_33.npz": "4923d227e42dcd43f097ebae1cc1db6790acabbeea06cd3aa9fa39db654c7f33",
+    "results/rce_p8_candidate_lines_2026_12_15_62_34.npz": "02c72281e22696b8d8edce90479b9190878c3cc88f9a856134d033bd93d45bf0",
+    "results/rce_p8_candidate_lines_2026_12_15_62_35.npz": "9249a12ca7bf76b3f975b0481989438d5f693166c4423a22788503864f0b65ee",
+    "results/rce_p8_candidate_lines_2026_12_15_62_36.npz": "37b9792a21d153ef33fc911c3aa8db38f9598794c2c3798376c4e905fe767cef",
+    "results/rce_p8_candidate_lines_2026_12_15_62_37.npz": "66e37916d959e2515576a77ec1e9f73e27a07ef8c24b83456a438cc4a352a903",
+    "results/rce_p8_candidate_lines_2026_12_15_62_38.npz": "55aba6614fe95a0079c9772a910c66b9b66d4267c62785a140de011c7d14c834",
+    "results/rce_p8_candidate_lines_2026_12_15_62_39.npz": "bca840ab444bffa99051c0b51de8ffdf48f38d29a4b48239bab0b35616ee8518",
+    "results/rce_p8_candidate_lines_2026_12_15_62_40.npz": "5ab26f665277fc0c7914eb86e491641b12378727c21a661dd6d7094d26dc7098",
+    "results/rce_p8_candidate_lines_2026_12_15_62_41.npz": "9eb0c1f5739a3cff050d62ba784d6232159ee95e65c3346a0eff6356e135005e",
+    "results/rce_p8_candidate_lines_2026_12_15_62_42.npz": "313f8e2b967d8113c9964233a09514e55be24f4a43f6a674bd80407b582bdb00",
+    "results/rce_p8_candidate_lines_2026_12_15_62_43.npz": "a9161e47bb646a1d5169e23caddb526e087e13217aa92e76edb551201dae7ccc",
+    "results/rce_p8_candidate_lines_2026_12_15_62_44.npz": "4f81050f3f07dc2c7b823cecdede8a825027a4151edc2604e8320086553f090c",
+    "results/rce_p8_candidate_lines_2026_12_15_62_45.npz": "b9baedf03527e536b72db2731e772a362b06acb8aafb7c6d7e66c281d1918383",
+    "results/rce_p8_candidate_lines_2026_12_15_62_46.npz": "646fea701ba1bdef7a6a09abc3c2c744dfe5390898312b9b30a41fddf644bd54",
+    "results/rce_p8_candidate_lines_2026_12_15_62_47.npz": "67c980808a26bae71a6d2d46a2a494bd0036478fc9077cb8ec14bc83493e37ba",
+    "results/rce_p8_candidate_lines_2026_12_15_62_48.npz": "aaa693991e8f4b2766edd469ec55fe6c1b6865fc4dafa0973ca275cab08820ca",
+    "results/rce_p8_candidate_lines_2026_12_15_62_49.npz": "ff14af3a1fb4698713b884f59a36fa792d2f3788b7ea3b590211ee2714d6b5c5",
+    "results/rce_p8_candidate_lines_2026_12_15_62_50.npz": "59f12c7857ebcd0bd95a777eb365b064b8ec79cd74f6706b5c1a47618b497a72",
+    "results/rce_p8_candidate_lines_2026_12_15_62_51.npz": "1c9acd4f19e5f6bbc556ad5563d517d4b362ac034375f44776cfc5e8ecaabcf9",
+    "results/rce_p8_candidate_lines_2026_12_15_62_52.npz": "bcc64aa4ffc1103fcd59fedd098988fc1949ac3d31c1adea311fb0addcc29bed",
+    "results/rce_p8_candidate_lines_2026_12_15_62_53.npz": "f1da8d2846139c0876c42e3372927d979e22da23cc3f0382ebf55ab0bd721edb",
+    "results/rce_p8_candidate_lines_2026_12_15_62_54.npz": "77b72e243d8878a2796f0ee077995ada6ed364eb9f96dc455b1d6036c6346b45",
+    "results/rce_p8_candidate_lines_2026_12_15_62_55.npz": "e50721e5f4f72e4b13a1ee25791c6aae28944804d580ef589efe54e9e74c2890",
+    "results/rce_p8_candidate_lines_2026_12_15_62_56.npz": "8138db995b49c08c90278af0f7faac4163d7480159af89ac8bd324bee1288004",
+    "results/rce_p8_candidate_lines_2026_12_15_62_57.npz": "0bc8e8c7499c5e0a520c5dba9764c63ab7e4fe83ad1b5b906a5e6fe2cd62204f",
+    "results/rce_p8_candidate_lines_2026_12_15_62_58.npz": "7b5ec6019a84dab6800de7be992c49d84640bdd62c50e04cbaaad8a5f2af45aa",
+    "results/rce_p8_candidate_lines_2026_12_15_62_59.npz": "bedfd84e93f2fcfaca0ffda523dfe7afb57312179de75a0d67929656ddc17c11",
+    "results/rce_p8_candidate_lines_2026_12_15_62_60.npz": "f9ed008711d7f3f36680669ffa2eec3d2f2751fb66074e2575a4fcf1f24997d8",
+    "results/rce_p8_candidate_lines_2026_12_15_62_61.npz": "7292d115732c34afaee0b3b15144ae6bf778c5fcfb75a1368a62cbfa2742be38",
+    "results/rce_p8_candidate_lines_2026_12_15_62_62.npz": "ac83879d4d133257e6be06885fbbeee647227a623bc747c2ea78bd85257442ba",
+    "results/rce_p8_candidate_lines_2026_12_15_62_63.npz": "b5bd7fea1587262bcf7aec503c4d1aba0d7bd39955e005bbf156b8c0a55d035f",
+    "results/rce_p8_candidate_lines_2026_12_15_62_64.npz": "980340f68380d6073d91cc471fe94468a7e77dd38b2990482b4575931e79b1e1",
+    "results/rce_p8_candidate_lines_2026_12_15_62_65.npz": "ce7cb16e2e162b9531a25fabc234a009f73645ade728febfc139632204c130db",
+    "results/rce_p8_candidate_lines_2026_12_15_62_66.npz": "878d7ef92c08db43a922db49cacef9e5a12f5d486bc7e96146f509dbad4f2a22",
+    "results/rce_p8_candidate_lines_2026_12_15_62_67.npz": "dd694fdb9bf55e6a73904c70a301d3b29ca38af3cb3340e32ac8d14410a2df12",
+    "results/rce_p8_candidate_lines_2026_12_15_62_68.npz": "413b635d701a017d81d2cea4b28b1f7ada6342d5693a905b1ecceebb10c07f02",
+    "results/rce_p8_candidate_lines_2026_12_15_62_69.npz": "480178d29363b1b529f7e2be0d54a01b09dc1440f8068503bd326898f90fa991",
+    "results/rce_p8_candidate_lines_2026_12_15_62_70.npz": "6cc8e9e14d55c9ee76981867330dd623961e8205a261327677e1c3b00b80ee43",
+    "results/rce_p8_candidate_lines_2026_12_15_62_71.npz": "7ea3b572b1b4cb025f648fc457bfdb7f260c68242feb9d8c743831fa9061b8de",
+    "results/rce_p8_candidate_lines_2026_12_15_62_72.npz": "804a5065cfe6a615ecb53f9da8191b7f5c6f34d0285d136faeeaddd8a956c7fe",
+    "results/rce_p8_candidate_lines_2026_12_15_62_73.npz": "985745c89e054fd6353fd331729ab4e65757f60d0c56f36b4c8401ddf99a0b5e",
+    "results/rce_p8_candidate_lines_2026_12_15_62_74.npz": "fd58de40a8def868bf27b75866799391b1fb5988bedbb6cf88dbdf19ec7c63db",
+    "results/rce_p8_candidate_lines_2026_12_15_62_75.npz": "3c2eed2c3698fc9fae28f33c76807f92003d572a21452bce92822c46748f51ea",
+    "results/rce_p8_candidate_lines_2026_12_15_62_76.npz": "6cf7231ff3010fa119b2f3c7a42fb77556b80a9f1aee7e457d6f4fd3ee621b3c",
+    "results/rce_p8_candidate_lines_2026_12_15_62_77.npz": "12ca65ac9914dce97f0d60e92e1bd1d115014f6da958690fd86974df700834e4",
+    "results/rce_p8_candidate_lines_2026_12_15_62_78.npz": "8c68859ea8ee2a6bac127c06adaa4d436f1d3220fc10d2ec851ba7923abe7a90",
+    "results/rce_p8_candidate_lines_2026_12_15_62_79.npz": "cf2c2b9d8b3e8fb685c6dd42d234b91235fb0d82b2434ef4042fbc469347e058",
+    "results/rce_p8_candidate_lines_2026_12_15_62_80.npz": "2974c67cace85713a82a38b806248c027733b01c7d5e5e1622ef67014e80cd44",
+    "results/rce_p8_candidate_lines_2026_12_15_62_81.npz": "cd4d768f9e9d75abf2bd6b59444b30c9eb872f14bb9d9dc6e8ede2325f7aeca9",
+    "results/rce_p8_candidate_lines_2026_12_15_62_82.npz": "96fcaeb726817553132a0ebc020eb7a4ce999592db3bf67a7c17f9f099c0660d",
+    "results/rce_p8_candidate_lines_2026_12_15_62_83.npz": "ab61d5e6640f902ffdbdc6e2835b8881afe657be4a1b2ca1ee66fa7b0817a838",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c354.json": "4711dded2a997115fbede9df02cd75d56a1541608c89fe500163608f152780fa",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c354_audit.json": "27a221582814b5c997bea126666be8b956028e3a8f40a9209b9f303ff3892096",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c418.json": "9cb5c87789e6c59a6baa11bd5c037cdfdd392c8c0e0818a9947baa717852c4b7",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c418_audit.json": "3cf2c1aa90cc1acbf4db5ccba46fcf0274aaf8cb43e3939b13e7afca6ac66ed1",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c354.json": "a365c4433a95ff9db98e5822d0745ff89fdbebf62e2044b5c2948dc607e09d64",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c354_audit.json": "ab19e9c8bebcc6bb04acb80289c512fc437824e9abc034c19e3dad056572936f",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c418.json": "59f05f4244141607afa59c6f5c6d07877a864240075f6996678505b37c540758",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c418_audit.json": "2dc2e46bc44ed2da5692ae3cd1bfdc37dc025d6560330f93eb4e1b7c06a0f68a",
+    "results/rce_p8_corrected_checks_2026-12-06_a_gradient.json": "155f95ce8a3ccfae9c754cdd0466587914306b43fcf657e17a7c3daf4be79093",
+    "results/rce_p8_corrected_checks_2026-12-06_a_gradient_audit.json": "de962d4403a1abc21ae32bbe287e42daefa8be9ca1c1c1a22225aa465756fac5",
+    "results/rce_p8_corrected_checks_2026-12-06_a_gradient_implicit.npz": "9e0bbbe5e663a5962c1ecbd523cfdbec684daf4cf34089680df2be1e43502db6",
+    "results/rce_p8_corrected_checks_2026-12-06_a_gradient_matrix.npz": "a1601f2344d0d970edf1b519c94ad329c28f93a34716aa76a153b7e8d4f1fc9c",
+    "results/rce_p8_corrected_checks_2026-12-06_a_spectrum.json": "e3977f2427b8b90a6bcb79e8cc310912e9e89c8165818241d881cf73b18a0b0d",
+    "results/rce_p8_corrected_checks_2026-12-06_a_spectrum.npz": "d252b6be8cec7f6ca5126f4ef4c1d4ca6816aa62456b464c259bba42c9928667",
+    "results/rce_p8_corrected_checks_2026-12-06_b_gradient.json": "565f172af78bc2ea2681a01af8c105d7b115567ab30cf601d3e0d8400578be53",
+    "results/rce_p8_corrected_checks_2026-12-06_b_gradient_audit.json": "eb415333b41c54e17bf3d72ddcdb4718f1603cb9046329f025bff2c838a2f3c7",
+    "results/rce_p8_corrected_checks_2026-12-06_b_gradient_implicit.npz": "8ef9abbc47cc822ee0882545e9586eded605aaa86ec85647aff8e7d4bfcaa9fc",
+    "results/rce_p8_corrected_checks_2026-12-06_b_gradient_matrix.npz": "b36e5621d83e5ae73525a2451beddfb33509997069e27d2ffc871612c2286a56",
+    "results/rce_p8_corrected_checks_2026-12-06_b_spectrum.npz": "e49d44a0ff3ab7918b0b2c20064a9e3bd98d7f76d7c62e58d04aa3c5b691fd23",
+    "results/rce_p8_corrected_checks_2026-12-06_grid.json": "aa8ad222368bd80c485a77a5904f08b866f06f869b1b3d13e60311d0902df660",
+    "results/rce_p8_corrected_checks_2026-12-06_grid_audit.json": "0008fe261c224b646fc185a2d0209a65e9478c723c4ca14317b76aa0f7ac4488",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c450.json": "fab52229794e544e1fc5161ae1330d8f0cc581b0d7eee5c822be82345823f9e6",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c450_audit.json": "125ac9bbcd0df51a86a0fd3d4098d72a19715c266afeb22717e379c489124e44",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c482.json": "302921fdbb3e77104957fb08941b9303050598b658adbf593cada0780510a682",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c482_audit.json": "d0c89c3cc88428e05b8791591ba26195067b2c7f3369dd712ff3c1f1ab628c7d",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c482_matrix2.npz": "d56847adfefb2ed48b2d19558f63b6b6032057899b694f6ca8d6eb364d2efb94",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_analysis.json": "1fa1063377ae682c4e0d954db74de57d4d5d440fe100f58c57b0c06904cfd91b",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_b_c482.json": "3a5e9bf895921eac8a0fc5938bd8e5784664682d32c7fb8a8565e33610c9301d",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_b_c482_audit.json": "57625d55526f4aebfc6c578c6fb332d1f65191b16a3e4918ee1bb4e0d4237bab",
+    "results/rce_p8_line_gas_2026_12_15.json": "ea740aaf5c3ad2e1b9041bcfe230a0f3d2a8851b3ec7474b17b339999f3d4405",
+    "results/rce_p8_line_tables_2026_12_15_a_0.json": "faca0ace443408eee22af13f5c616a64853d620e5c4e396bb27fc78a61a5e479",
+    "results/rce_p8_line_tables_2026_12_15_a_0.log": "8efe2f4bb5739c1458d690bf30121a1aff4e20686d8411836d7977dd7cdff763",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_p7_root.json": "ebb8d3c1484d7bda4ed372570c9c68e116d538e89bfd519781de4907c282c899",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_plan.json": "1012f776f34698a9067f0af71aea9b3efc30c341d0c0c01caf6e4e6bb46439be",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_status.json": "5c6dda9d457d749d0994fa3d74cebc7c626f1bff2f8ee438f549b72898381b78",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_controls.json": "8a83dda8b175258f46ddf9b480ade32fab0dfcaac510259d96cb9d465cfd7079",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7.json": "8f19353565ad7c88291fdbe5e7fd47bea86c297c041d497abb8756fd7d021780",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7.npz": "8bd9ed2f0bb6a348b87169fd02021e98da554e291e4b38780a688b45291b60c9",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_audit.json": "9ec90a7b51fd82b33891393d8a954dd72a2a9879b0e15edb6860edfd298090da",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_audit_task.json": "2023fa51261fab4a4da35e3aed5275a02dfaa15be7374f32f752e89863eab5fc",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_audit_task.json.done.json": "a34581d3fb722dfaeba78a3c015af2666bd15dfd5c33e873e917f11103afd1f8",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_request.json": "d65740459508c54d639d3e25cbd58ee6dd8d78363e0c98f106bff81b5ea86ed7",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root.json": "b080634384754e3c9692c2253ff9ebc1f02a4c714a42992cbff7e0e769475a66",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_audit.json": "3c85cea5de69c20b09fd77c14dd1d87234493e8ce82463408470584e0290ff91",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_audit_task.json": "c0d0230d0b3bb9b94bc905089490b2b2fd3c03bafad53ce717a7aa66a689376a",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_audit_task.json.done.json": "d4ca557171d202cbb421efc3e8cfab0619408d5c5f921345951d0aa31735f3fe",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_flux.npz": "677405d765015b8aff608524c4378e855edb6bfb88c76be664cbc1fb93f06342",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_physical_batch_controls.npz": "3556b113d09866cc3eb2dfe41fc087aca9d48ce22789c527a08ef22a582a31d3",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_response.npz": "d3f23cd9a9225dd442598fa1e7b57412c3afe529ef103d7fd8310c5d87baa020",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_task.json": "a080f1ccb2068774634a951f719e25e9df83255501672500792777af630b87c6",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_task.json.done.json": "12e05e8e4a453a0f1b590d87dc5a4ccb84d2530fa7935ba2afcdd4fa885fdc6f",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_task.json": "81afad20a307ccc74fba9a127c64cb21341abb973b8e8b5e28f0084a0f8b92b1",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_task.json.done.json": "78a453f155d3c857e049df38e7644351fb72c20d387a2d2dac7ff7155b3a7d64",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_plan.json": "0a22b12a89eda87da87fe9874fe38feeb18c90830eaa1b51c4d7a482530f9616",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_status.json": "c249ab520557988a40e0141ae9043c8af080775b1714baa0349c8fb59e2137cb",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_controls.json": "d2628183b189866fc85f05cb2dafc50ecd6629d808af8fddad4d67f55d34a3bb",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7.json": "42fd5471b982a5f291db88e55f48162b977494a78f0b5223160dcba3e34cc9a4",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7.npz": "b1d71213bd20d4f968d3d5a71645a50f451031918358a5f939edfd825024f1ad",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_audit.json": "eed423c5bc09161607ab2b311201f7a7a7fe5a1e08b481eed184f8bac89175eb",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_audit_task.json": "47bfa17874c49931133b10e5f00b8c42ae8f131ab7406a00ab3b4e480b0c9d8a",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_audit_task.json.done.json": "4f955a24713379e8c9a284eaa1fa3bbc33f88beff996fb7529ae12aed20cf54a",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_request.json": "34efb9af75fb7d870ad71f345d445b4392d7f3c436ce8c73f3b20fb2d5d3dc88",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root.json": "de7552853b469844180d24063b4559a816f0488c530818e405c5ab9c65cfedba",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_audit.json": "4f4c9d61a8bb613b0519573ac24f395fb9cdceef1dab8bea69aa675ea5f098ec",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_audit_task.json": "f7076cb080e4ac0a3c3e291af603e8d074ec61a0cf80571117715cd867655ecd",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_audit_task.json.done.json": "bdddad42da0781fed2971c6cbed7c15fb163b726b4305beabbfa0e0a97315d3b",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_flux.npz": "ea64eb8253bdcb6ebe371e15f700dfafc3f859dd0b61644895bd2cd3976381fb",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_physical_batch_controls.npz": "5bc87d5814388e10ea5f69156f398febe8516ca4f0b8b9bcb9581141dfeced78",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_response.npz": "1bbf3c6db0285d97e78406fef0b598052cafec324a5550cfeaafc09f225822eb",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_task.json": "02acf36b556471abdcaeab49d93ae7a441cb7c6e906dc009233974c7d53c85bb",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_task.json.done.json": "6b94e1dc9a6f8b015827e17fdf6f74e14c15507db95e3a256d672391b4636dbf",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_task.json": "365ac261f093550424940d21d9e00779f72532cb72e5cd1ca06fc370b4721753",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_task.json.done.json": "fc58057766bb1adc243621460b90a877cd7397c995fa20edd73f3da752910426",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_plan.json": "53b194e0e424f19189b8c4a2f2a92ad27aca531f748ec993cc2cb06ae6641656",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_status.json": "2ded1a7b68cc6e6501226e53b1aec70e711bc8c292b60f606958d95d4b673a46",
+    "results/rce_p8_pressure_2026_12_15_62_secant_controls.json": "caf8871c51c85d48c29166da7508f85373f501b662dc0584eee5f95282f2db7c",
+    "results/rce_p8_pressure_2026_12_15_62_secant_p7_request.json": "34efb9af75fb7d870ad71f345d445b4392d7f3c436ce8c73f3b20fb2d5d3dc88",
+    "results/rce_p8_pressure_2026_12_15_62_secant_p7_root.json": "35a578258fe7503701b5f987553b205cd78b39a77b11390a5e18dd7d59931b6c",
+    "results/rce_p8_pressure_2026_12_15_62_secant_plan.json": "c7d44d8c5806d2459ebc5f9992f82bbbfcb227dbb5e9878526e5b8431e72425f",
+    "results/rce_p8_pressure_2026_12_15_62_secant_status.json": "29e844af8d9b6e1cf1acf69ac88817d303fdfe6e1a4bf58c622fedf18a5be26c",
+    "results/rce_p8_uv_model_2026-12-05_v2_samples1025.json": "15fca46495c5729b563988e18d1b14bb25c1cfcb6eca55c241b750c95f8b3167",
+    "results/rce_wasp18b_final8_manifest.json": "3a47729633649ebf0c21455616b6ad1aaaabf0faf855c1031edb9d5e4c027cd9",
+    "results/rce_wasp18b_final8_prior_diagnostic.json": "962c6c8cb11800b2d16c24697ed55920d355a694cc5aa2cf183cbcaf43d6c46d",
+    "results/rce_wasp18b_final8_prior_plan.json": "c6835c9415f92bb0e2aed338a70bccd6bc9fbccd3653b8235fb1a2d78dd7862f",
+    "results/rce_wasp18b_final8_spectral_audit.json": "2c32792c44f9d21ebdff659636723496853de68431d60ec37a40c5492799d7d3",
+    "results/rce_wasp18b_final8_spectrum.npz": "775dbb0b601c865b87f1a3b13f651f1eda1ab274455f04d08195416e5ec0c639",
+    "results/rce_wasp18b_p7_acceptance.json": "951e61ccd3657fab0f85a585174036c35699eaa54aaa00009a427086342f229e",
+    "results/rce_wasp18b_p8_local_mirror_2026-11-21_namespace.json": "53b53de408039fa89272aac13570d80732ef951ec14b7179d333263e97bbe4dd",
+    "results/rce_wasp18b_p8_os_fine_equilibrium_2026-11-22.json": "52b92d28c0ef8bfc3a8a56b8972c8a01ef6711c9dbf4bb46cdbf7c4b96f93a4d",
+    "results/rce_wasp18b_p8_os_fine_equilibrium_2026-11-22_analysis.json": "bcdf3b4785076a756a98f11b04641c821b25f7657579af14710fddcff9bf4398",
+    "results/rce_wasp18b_p8_os_fine_equilibrium_2026-11-22_plan.json": "520e9a5e25c40946f16667e143486f2a39b509ad4b9c5a1a90dafdd1506bd8b2",
+    "results/rce_wasp18b_p8_os_refined_finalize_2026-11-15.json": "9f5fea5e8072ebfc3c59f633c3d190b8c82fa8b1dc183186cc6617cee5915697",
+    "results/rce_wasp18b_p8_os_refined_finalize_2026-11-15_analysis.json": "f9e28196452c143b82ceb9c237899b6cde7ce761f7768971108e7c3b3f8f447f",
+    "results/rce_wasp18b_p8_spectral_derivatives_complete.json": "9afd89bda8503a9505a6383e1b1fdc5f29f9d7f6df33c2a1cc9dc1fb74e893ec",
+    "results/replay_rce_p8_line_tables_2026_12_15.py": "c14aff6bb11ad0b6f1c873e9235251d24b33c76b627eca1864c9655a70319464",
+    "results/restart_rce_p8_pressure_2026_12_15.py": "9d0fd1de2daaf1695798e7006eb272d51382d31b6603374b2e4e987f410bcc05",
+    "results/retry_rce_p8_line_tables_2026_12_15.py": "75ba790971ac451f9856086895b70a29e2344572efaba25c390fb43dfc4ee094",
+    "results/retry_rce_p8_quadrature_2026_12_15.py": "4dd01c3e660eac651f7231e59febf0f15f64f67d27fe0e9a11acd59c2d9151d2",
+    "results/run_rce_p8_transition_2026_12_15.py": "13edb5e8be3e0f46ae7934533c8027a2c16be7bd34e38616516808c1e751c6b5",
+    "results/run_rce_wasp18b_p8_convergence_queue_2026-11-23.py": "9d6b5cc35c3a689a2d30c3e0745009e60dd11f03c3bfbd1f85c3a550eeb01875",
+    "src/exojax/opacity/diffgrid/core.py": "7c1fcdf2633e8abacd1f9cc0c282430fed877942f6f0a60895bd5ef45709e82e",
+    "tools/rce/branch.py": "bf03b0d22dd051dd88a787ddf553070eda775a1e13cfd2e1c762cc967a9b1023",
+    "tools/rce/element_basis.py": "ab30f55114adcbc2a5280f9a916104290e80f85999b786b1774cd2cb6787927b",
+    "tools/rce/limiter.py": "3627b433701b3f2dca32b2e94a83cd11d6c608c184b65e925e069d075254273d",
+    "tools/rce/response.py": "05a6bc5d42e8de1d225696af712aaa29d46d1c4d25ce2de6f4fc5d796b636024",
+    "tools/rce/thermal.py": "c5f292e9081bc544a9787d26e303154be01455a79080db8d66a9ec67ce9aec1c",
+    "tools/rce/turn.py": "f7334159adc9f5785994bde8c33cf134247196c0c2402f1732321c6ad215c7bd"
+  },
+  "branches": {
+    "122": {
+      "checks": {
+        "pressure": {
+          "coarse": {
+            "local_shift_sigma": [
+              0.016349102975966576,
+              -0.014300085367212077,
+              0.004687348926101881
+            ],
+            "log_likelihood_change": -0.0027814902387465236,
+            "log_likelihood_gradient_change": [
+              -0.5762210841685842,
+              -0.13469214640763205,
+              4.5387898526463175
+            ],
+            "max_sigma": 0.007057393437989649,
+            "norm": 0.036320966078450964,
+            "passed": true,
+            "relative_jacobian": [
+              0.00328920946713213,
+              0.008859521611061493,
+              0.0003755071382824758
+            ]
+          },
+          "fine": {
+            "local_shift_sigma": [
+              0.0041951103587097765,
+              -0.004060480806453789,
+              0.0010354069029036921
+            ],
+            "log_likelihood_change": -0.00034385286235423724,
+            "log_likelihood_gradient_change": [
+              -0.14597050518090082,
+              -0.031357231350483517,
+              1.1820674797675892
+            ],
+            "max_sigma": 0.001951947362634623,
+            "norm": 0.009729598726830045,
+            "passed": true,
+            "relative_jacobian": [
+              0.0006539927563721481,
+              0.0018757760024737304,
+              5.968483638750962e-05
+            ]
+          },
+          "gradient_contracts": [
+            true,
+            true,
+            true
+          ],
+          "spectrum_contracts": true
+        },
+        "temperature": {
+          "coarse": {
+            "local_shift_sigma": [
+              -0.0016299012656999536,
+              0.00010050394368518068,
+              -0.002730484140388024
+            ],
+            "log_likelihood_change": 0.004721292557245255,
+            "log_likelihood_gradient_change": [
+              -0.04198946448622287,
+              -0.009934684954441053,
+              0.5424784421443292
+            ],
+            "max_sigma": 0.0012254213448664776,
+            "norm": 0.004230518010438722,
+            "passed": true,
+            "relative_jacobian": [
+              0.00025164145435025115,
+              0.00021705093125379786,
+              6.828739783680411e-05
+            ]
+          },
+          "fine": {
+            "local_shift_sigma": [
+              -7.332784188721254e-05,
+              2.6036411200948528e-05,
+              -9.349954273591108e-05
+            ],
+            "log_likelihood_change": 0.00039100839320129556,
+            "log_likelihood_gradient_change": [
+              -0.0006823274491440934,
+              -0.00024323256714708918,
+              0.01284116115447631
+            ],
+            "max_sigma": 4.833909323712758e-05,
+            "norm": 0.00018962877066229955,
+            "passed": true,
+            "relative_jacobian": [
+              9.648660563708179e-06,
+              2.4395934771890745e-05,
+              2.708842873575121e-06
+            ]
+          },
+          "gradient_contracts": [
+            true,
+            true,
+            true
+          ],
+          "spectrum_contracts": true
+        }
+      },
+      "chunks": 84,
+      "controls": [
+        [
+          3.4580177564101103e-15,
+          6.857673585289825e-14
+        ]
+      ],
+      "knots": {
+        "native": [
+          32,
+          16
+        ],
+        "pressure2": [
+          17,
+          16
+        ],
+        "pressure4": [
+          9,
+          16
+        ],
+        "temperature2": [
+          32,
+          9
+        ],
+        "temperature4": [
+          32,
+          5
+        ]
+      },
+      "layers": 122,
+      "maximum_scaled_seam_difference": 0.0034458907063672994,
+      "model_sha256": "a59a1c312c4789d8bd52869080a766f3bd3f54972debea1f81793c51c50466b6",
+      "native": {
+        "local_shift_sigma": [
+          4.13489855166628e-14,
+          -2.1679110918891333e-14,
+          1.6220386056199722e-14
+        ],
+        "log_likelihood_change": 3.129900812064957e-14,
+        "log_likelihood_gradient_change": [
+          -1.666222715357435e-12,
+          -4.716227408607665e-13,
+          1.1979750524915289e-11
+        ],
+        "max_sigma": 2.517336922459262e-14,
+        "norm": 8.837707552224851e-14,
+        "passed": true,
+        "relative_jacobian": [
+          4.3739763359038484e-15,
+          7.368325262133911e-15,
+          1.0224093531350962e-15
+        ]
+      },
+      "parameters": [
+        0.2562917469833497,
+        0.22381218009868153,
+        -0.44252933068166866
+      ],
+      "samples": 681951,
+      "segments": 1,
+      "widths": {
+        "R1000": {
+          "local_shift_sigma": [
+            -0.0004808987630566409,
+            0.001888412753941585,
+            0.00014121524067945318
+          ],
+          "log_likelihood_change": -0.07293003313283448,
+          "log_likelihood_gradient_change": [
+            -0.022231875304065563,
+            -0.08306965682915912,
+            -0.09741944175582518
+          ],
+          "max_sigma": 0.020369138321235707,
+          "norm": 0.061859472322399175,
+          "passed": true,
+          "relative_jacobian": [
+            0.0011096177100060503,
+            0.004797398283510016,
+            0.0002782306848019684
+          ]
+        },
+        "R1600": {
+          "local_shift_sigma": [
+            -0.003169040223912619,
+            0.005248825670209857,
+            -0.001263719620584382
+          ],
+          "log_likelihood_change": -0.25242826375228955,
+          "log_likelihood_gradient_change": [
+            -0.015383506396689395,
+            -0.21372662351382754,
+            -0.5004288853255545
+          ],
+          "max_sigma": 0.0882115112773801,
+          "norm": 0.21562594475606672,
+          "passed": true,
+          "relative_jacobian": [
+            0.0035155651961512363,
+            0.010487777284718853,
+            0.0011034381158858666
+          ]
+        },
+        "R400": {
+          "local_shift_sigma": [
+            -0.0017923360593762583,
+            -0.0035339877374783307,
+            -0.003179581953188696
+          ],
+          "log_likelihood_change": 0.15452761526258316,
+          "log_likelihood_gradient_change": [
+            0.06792568725208525,
+            0.11705802081019012,
+            0.15390272905774793
+          ],
+          "max_sigma": 0.03917080117315704,
+          "norm": 0.13589729134467404,
+          "passed": true,
+          "relative_jacobian": [
+            0.002055315955553895,
+            0.009729867012558863,
+            0.0006359891792311734
+          ]
+        },
+        "R500": {
+          "local_shift_sigma": [
+            -0.00046227410128411997,
+            -0.0020386323260458378,
+            -0.0012056797976372588
+          ],
+          "log_likelihood_change": 0.0877478519756028,
+          "log_likelihood_gradient_change": [
+            0.033763846700784805,
+            0.07236530418600484,
+            0.09331319802294757
+          ],
+          "max_sigma": 0.021494845875425817,
+          "norm": 0.07259316757845721,
+          "passed": true,
+          "relative_jacobian": [
+            0.0011578142771113185,
+            0.005412551302905268,
+            0.00034386559959046083
+          ]
+        },
+        "R700": {
+          "local_shift_sigma": [
+            -4.13489855166628e-14,
+            2.1679110918891333e-14,
+            -1.6220386056199722e-14
+          ],
+          "log_likelihood_change": -3.1299008120649584e-14,
+          "log_likelihood_gradient_change": [
+            1.666222715357435e-12,
+            4.716227408607665e-13,
+            -1.1979750524915289e-11
+          ],
+          "max_sigma": 2.517336922459262e-14,
+          "norm": 8.837707552224851e-14,
+          "passed": true,
+          "relative_jacobian": [
+            4.3739763359038484e-15,
+            7.368325262133911e-15,
+            1.0224093531350962e-15
+          ]
+        },
+        "nm1.8": {
+          "local_shift_sigma": [
+            -0.0011937739695967555,
+            0.002090073078199294,
+            -0.0006288380652355848
+          ],
+          "log_likelihood_change": -0.06181399313408222,
+          "log_likelihood_gradient_change": [
+            -0.045851999834588764,
+            -0.11211188553114315,
+            -0.03990000810080829
+          ],
+          "max_sigma": 0.029083140913199905,
+          "norm": 0.06887774414401499,
+          "passed": true,
+          "relative_jacobian": [
+            0.0015561314175575704,
+            0.007364299269411928,
+            0.0003042204201736926
+          ]
+        },
+        "nm2.0": {
+          "local_shift_sigma": [
+            -0.0017218240193051352,
+            0.00169099575543591,
+            -0.0013754901722618164
+          ],
+          "log_likelihood_change": -0.03695441383142594,
+          "log_likelihood_gradient_change": [
+            -0.032502843018758165,
+            -0.08916047776928693,
+            0.00376429645407228
+          ],
+          "max_sigma": 0.026173447116909648,
+          "norm": 0.06854198164030458,
+          "passed": true,
+          "relative_jacobian": [
+            0.0013650185919879822,
+            0.006287712424188426,
+            0.0003526407878576088
+          ]
+        }
+      }
+    },
+    "62": {
+      "checks": {
+        "pressure": {
+          "coarse": {
+            "local_shift_sigma": [
+              0.016323000695139946,
+              -0.014337938826481461,
+              0.004991854894454147
+            ],
+            "log_likelihood_change": 5.095474317071309e-05,
+            "log_likelihood_gradient_change": [
+              -0.5746912839773399,
+              -0.1305905400947016,
+              4.579038482315497
+            ],
+            "max_sigma": 0.007113704590612248,
+            "norm": 0.03667185621298022,
+            "passed": true,
+            "relative_jacobian": [
+              0.003281513391275947,
+              0.00870555986778438,
+              0.0003763975696608416
+            ]
+          },
+          "fine": {
+            "local_shift_sigma": [
+              0.004206340668856737,
+              -0.00407968590495775,
+              0.0011335011792640752
+            ],
+            "log_likelihood_change": 0.0003709169864486489,
+            "log_likelihood_gradient_change": [
+              -0.14538869928320608,
+              -0.030519058943126343,
+              1.1910963119136966
+            ],
+            "max_sigma": 0.0019601449849702183,
+            "norm": 0.009821647550246592,
+            "passed": true,
+            "relative_jacobian": [
+              0.0006462392349535867,
+              0.0018353099267657282,
+              5.972394550921584e-05
+            ]
+          },
+          "gradient_contracts": [
+            true,
+            true,
+            true
+          ],
+          "spectrum_contracts": true
+        },
+        "temperature": {
+          "coarse": {
+            "local_shift_sigma": [
+              -0.0016505130891280048,
+              0.00014698761695880672,
+              -0.002718074442037378
+            ],
+            "log_likelihood_change": 0.00481742382068023,
+            "log_likelihood_gradient_change": [
+              -0.04146779502494047,
+              -0.009771740664163975,
+              0.5399667204004928
+            ],
+            "max_sigma": 0.0012116900497476523,
+            "norm": 0.004193827139929168,
+            "passed": true,
+            "relative_jacobian": [
+              0.00024931244010866323,
+              0.00021489895855282765,
+              6.866627495143869e-05
+            ]
+          },
+          "fine": {
+            "local_shift_sigma": [
+              -7.521407881240428e-05,
+              2.813558811911424e-05,
+              -9.511093963455905e-05
+            ],
+            "log_likelihood_change": 0.00039297060219786175,
+            "log_likelihood_gradient_change": [
+              -0.0006976943531573632,
+              -0.00023574111119639696,
+              0.012963990705877393
+            ],
+            "max_sigma": 4.825815921637922e-05,
+            "norm": 0.00018968702333922036,
+            "passed": true,
+            "relative_jacobian": [
+              9.511874788272695e-06,
+              2.334963053623698e-05,
+              2.720683284952745e-06
+            ]
+          },
+          "gradient_contracts": [
+            true,
+            true,
+            true
+          ],
+          "spectrum_contracts": true
+        }
+      },
+      "chunks": 84,
+      "controls": [
+        [
+          1.0806865788728054e-15,
+          2.264574628407781e-15
+        ]
+      ],
+      "knots": {
+        "native": [
+          32,
+          16
+        ],
+        "pressure2": [
+          17,
+          16
+        ],
+        "pressure4": [
+          9,
+          16
+        ],
+        "temperature2": [
+          32,
+          9
+        ],
+        "temperature4": [
+          32,
+          5
+        ]
+      },
+      "layers": 62,
+      "maximum_scaled_seam_difference": 0.022585982933482886,
+      "model_sha256": "a59a1c312c4789d8bd52869080a766f3bd3f54972debea1f81793c51c50466b6",
+      "native": {
+        "local_shift_sigma": [
+          6.599108639126611e-16,
+          1.0069397399070368e-14,
+          1.8766740216783992e-14
+        ],
+        "log_likelihood_change": -2.84865412331378e-14,
+        "log_likelihood_gradient_change": [
+          8.260059303211165e-13,
+          2.1227464230832993e-13,
+          -8.142819751810748e-12
+        ],
+        "max_sigma": 1.6146747293419806e-14,
+        "norm": 6.27497093550439e-14,
+        "passed": true,
+        "relative_jacobian": [
+          2.6919919739895933e-15,
+          4.50410813811568e-15,
+          2.545285550392287e-16
+        ]
+      },
+      "parameters": [
+        0.2562917469833497,
+        0.22381218009868153,
+        -0.44252933068166866
+      ],
+      "samples": 681951,
+      "segments": 1,
+      "widths": {
+        "R1000": {
+          "local_shift_sigma": [
+            -0.0004850671609423285,
+            0.0018636517048901088,
+            0.0001185048625477746
+          ],
+          "log_likelihood_change": -0.07284664977328979,
+          "log_likelihood_gradient_change": [
+            -0.021993067998302696,
+            -0.08278447546103429,
+            -0.09707981367390062
+          ],
+          "max_sigma": 0.020343414903558097,
+          "norm": 0.06180205627232851,
+          "passed": true,
+          "relative_jacobian": [
+            0.0011135670326585681,
+            0.004762138315341283,
+            0.0002778038279802698
+          ]
+        },
+        "R1600": {
+          "local_shift_sigma": [
+            -0.0031951274619709848,
+            0.005211897097168703,
+            -0.0013607592191875013
+          ],
+          "log_likelihood_change": -0.25241405142617285,
+          "log_likelihood_gradient_change": [
+            -0.016369170799080734,
+            -0.21238148099967535,
+            -0.49779701514840724
+          ],
+          "max_sigma": 0.08811849648275565,
+          "norm": 0.2154243211642092,
+          "passed": true,
+          "relative_jacobian": [
+            0.003537529423636818,
+            0.010409218334240408,
+            0.0011020583121134622
+          ]
+        },
+        "R400": {
+          "local_shift_sigma": [
+            -0.001875459572158922,
+            -0.0033841292938268084,
+            -0.0032266064300134232
+          ],
+          "log_likelihood_change": 0.1542993607850538,
+          "log_likelihood_gradient_change": [
+            0.06707643233314542,
+            0.11697049303563034,
+            0.15368539405763926
+          ],
+          "max_sigma": 0.039057388194263694,
+          "norm": 0.13582314443662907,
+          "passed": true,
+          "relative_jacobian": [
+            0.0020621628791583297,
+            0.00965388289456093,
+            0.0006356887173101435
+          ]
+        },
+        "R500": {
+          "local_shift_sigma": [
+            -0.0004983709423977251,
+            -0.001968444420192338,
+            -0.0012204577096285934
+          ],
+          "log_likelihood_change": 0.08762893328925564,
+          "log_likelihood_gradient_change": [
+            0.0333162060396579,
+            0.07227530059413434,
+            0.09321018949557214
+          ],
+          "max_sigma": 0.02143271057733506,
+          "norm": 0.07254491103225769,
+          "passed": true,
+          "relative_jacobian": [
+            0.0011615873492760995,
+            0.005371050760117978,
+            0.0003436271819470806
+          ]
+        },
+        "R700": {
+          "local_shift_sigma": [
+            -6.599108639126611e-16,
+            -1.0069397399070368e-14,
+            -1.8766740216783992e-14
+          ],
+          "log_likelihood_change": 2.8486541233137786e-14,
+          "log_likelihood_gradient_change": [
+            -8.260059303211165e-13,
+            -2.1227464230832993e-13,
+            8.142819751810748e-12
+          ],
+          "max_sigma": 1.6146747293419806e-14,
+          "norm": 6.27497093550439e-14,
+          "passed": true,
+          "relative_jacobian": [
+            2.6919919739895933e-15,
+            4.50410813811568e-15,
+            2.545285550392287e-16
+          ]
+        },
+        "nm1.8": {
+          "local_shift_sigma": [
+            -0.0012446099062777688,
+            0.0021047752516980744,
+            -0.000694413784016051
+          ],
+          "log_likelihood_change": -0.061655306553861665,
+          "log_likelihood_gradient_change": [
+            -0.04551853400899164,
+            -0.1115173554404727,
+            -0.03937589927331686
+          ],
+          "max_sigma": 0.028998529780382025,
+          "norm": 0.06878266628357456,
+          "passed": true,
+          "relative_jacobian": [
+            0.0015601906719108771,
+            0.007313395128750604,
+            0.0003039422610133093
+          ]
+        },
+        "nm2.0": {
+          "local_shift_sigma": [
+            -0.0017946401997821838,
+            0.001737076863758564,
+            -0.0014572990691478376
+          ],
+          "log_likelihood_change": -0.0368358808177047,
+          "log_likelihood_gradient_change": [
+            -0.03228910669928675,
+            -0.0886360345699444,
+            0.004211360543848741
+          ],
+          "max_sigma": 0.026164511349916448,
+          "norm": 0.0684592396872177,
+          "passed": true,
+          "relative_jacobian": [
+            0.001369087121600698,
+            0.006244229888855234,
+            0.00035246360628193754
+          ]
+        }
+      }
+    }
+  },
+  "calibrated_line_spread_function": false,
+  "cell_source": true,
+  "completed_grids": [
+    "62",
+    "122"
+  ],
+  "global_convergence": false,
+  "limits": "Subsets of one archived grid. No extrapolation in resolution or parameters.",
+  "observation_fit": false,
+  "operator": {
+    "observation": {
+      "diagnostics.npz": "e836e21e81e816c8a286e3b1089eca8b5d629585434767daf7140f0cd0aed0ef",
+      "emission_candidate.ecsv": "81e71c2b367ef7bd6706e5672497ed02fdb84dddd06b7c68fa6d3fa03e8f6543",
+      "recipe.json": "fe52a6012586856b26868755c57ec28428d04c312a5ddde99cfdd4c9bf14fd15",
+      "summary.json": "be7265794437103108ed44c63dae1fdb551e8392c0feb7306685999515ac5c3e"
+    },
+    "replay": {
+      "R1000": 0.0,
+      "R1600": 0.0,
+      "R400": 0.0,
+      "R500": 0.0,
+      "R700": 0.0,
+      "nm1.8": 1.934154662584855e-13,
+      "nm2.0": 1.46504062764353e-13
+    },
+    "stellar": {
+      "path": "/home/kawahara/.database/rce_wasp18b/prepared/stellar_baseline/stellar_spectrum.npz",
+      "sha256": "49fcd0fd89411071df6afb8b9808176e8721d76701fab7f47c649eb531bccbb5",
+      "source": "examples/prepare_rce_wasp18b_stellar.py"
+    }
+  },
+  "parameter_order": [
+    "log10_metallicity",
+    "carbon_to_oxygen",
+    "log_irradiation"
+  ],
+  "schema": "exojax.candidate-line-grids/1",
+  "scope": "Corrected candidate profiles held fixed during the line and detector trials."
+}

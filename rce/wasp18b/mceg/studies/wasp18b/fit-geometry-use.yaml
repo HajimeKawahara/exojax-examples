@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.fit_geometry
+purpose: Inspect the likelihood contrast and weak parameter direction in the first five steps of one synthetic fit.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: fit_geometry
+  context: noisy_prefix
+  entry_point: results/check_rce_p8_fit_geometry_2026_12_17.py:inspect
+requirements:
+  - assessment: measured_contrast
+    role: implementation
+    sha256: 2aead09ebd876b6ce269370bbc24df2fbbc48ddbd34ba212d96b95b95dcfec37

@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.replay
+purpose: Repeat the two measured P7 pilots from saved residuals and responses in order on a CPU.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: replay_requests
+  context: saved_points
+  entry_point: results/replay_rce_requests_2026_12_19.py:replay
+requirements:
+  - assessment: requests_matched
+    role: implementation
+    sha256: ef93eba12d5249a38cb4e9483b0e75146d8d579900d696dab72e9f3952d6fbed

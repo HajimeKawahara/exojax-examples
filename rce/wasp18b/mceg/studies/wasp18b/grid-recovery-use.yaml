@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.grid_recovery
+purpose: Check synthetic fits under the interpolated P7 initialization rule.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: grid_injection
+  context: repeat_injection
+  entry_point: results/check_rce_p7_grid_recovery_2026_12_15.py:review
+requirements:
+  - assessment: grid_fits
+    role: implementation
+    sha256: e31f08a959b0feb324c14cfac720f5313173f09d59a288d25870e2d1f5155281

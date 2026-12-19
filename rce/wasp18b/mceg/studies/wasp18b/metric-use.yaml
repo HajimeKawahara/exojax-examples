@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.metric
+purpose: Test the selected settings at depth eight on the bounded tangent with held-out seeds.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: fixed_metric
+  context: metric_validation
+  entry_point: results/compare_rce_p7_metrics_2026_12_15.py:run
+requirements:
+  - assessment: fixed_depth_eight
+    role: implementation
+    sha256: dcaf685fda7dfd32809b2ea59452eae738db5522f6b37cec7e68a0ae6a5a743f

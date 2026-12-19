@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.offsets
+purpose: Recheck logit precision on the P7 pilot extension and the synthetic rounding test.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: audit_offsets
+  context: coordinate_roundtrip
+  entry_point: results/replay_rce_requests_2026_12_19.py:replay
+requirements:
+  - assessment: logit_replay
+    role: implementation
+    sha256: 7a54b0a8d5f57f1574173209c160580b98ba7ca9eda6d0c460a2b42701036ded

@@ -1,0 +1,1906 @@
+{
+  "archive": {
+    "examples/_rce_observation.py": "f94028d230b953c415d225e7a35c81c62dc44d75c665c8854698593cad349440",
+    "examples/_rce_wasp18b.py": "89bb891e0fe50824790ae933ee3f8989d3afa9b3018d48b9042fe8a8a22c1836",
+    "examples/_rce_wasp18b_scattering.py": "52fc6f622e011374546871d18084d2ff2c99cc944262f4033c407bd8f965ab89",
+    "examples/_rce_wasp18b_streaming.py": "be0795b49df81c0c92b0dfe5e69d1a75d52b53edd2c66d8c9be4d39b598f5cbd",
+    "examples/rce_wasp18b_validation.py": "b02b51e39a6602810f2e0a3b357b7a8bea444984458b0e9dc4d97abfe5c80486",
+    "mceg/studies/wasp18b/clip_classes.json": "04b837af414f86429a82b9fc140e619acd96fcbd0a38f04adbbc4328f908bbe6",
+    "mceg/studies/wasp18b/clip_stop.json": "82e6558dbb9a2b7107bbc931a2a6c49a0f843e225f68225d840f314edd80afa4",
+    "mceg/studies/wasp18b/clip_transfer.json": "456ff9e1d96486a3d2c48a95f45f01495b7ac40d6cf4a1b369aa2150d0bed0ab",
+    "mceg/studies/wasp18b/corrected.json": "6b72c61cccfc195c9088ba3a3e7e91292ad45d5884c87851b66411101e0513da",
+    "mceg/studies/wasp18b/third_stop.json": "3e66c5ab04ce51be6aa8d22c9b0d7d65239845d050085bcb3c2d431511a6685c",
+    "mceg/studies/wasp18b/threshold_a3/clip_stop.json": "95fc4cdca19f13c93fd6f1d60e0b10432b21c974260467f85b35060d2a143dc4",
+    "mceg/studies/wasp18b/threshold_a3/clip_transfer.json": "56ff50840915cf125d13fc9f84143f2905186dbd8d3d290a3eace3743ebfb6b0",
+    "results/_rce_c482_anchor_fractional_2026_12_03.py": "52ea9f878ae25acad139fb6f07ffca81d8ba2a8aa64dc38a2d7a4651a6d4d3c8",
+    "results/_rce_c482_branch_seed_2026_11_29.py": "f2ec4cbb88a9d66818a5ecd6033e5192ae61d8719a279aaaf55a3a0668113f17",
+    "results/_rce_c482_certificate.py": "c9a8e0c3111c9eedc557118c33f1bcb07195a63f8a306655fe9f583558a58e14",
+    "results/_rce_c482_certificate_batches_2026_12_04.py": "a9ec6ab5d3ac954dae0710ef47f32d4f105868499c905da3e831835616217fdf",
+    "results/_rce_c482_conditional_2026_11_29_v2.py": "15023d02643d98f3f3d020db34b0604e606e213b4df4b15425744f58eb1ca209",
+    "results/_rce_c482_full_affine_2026_11_29.py": "8ce240b151eaf630bb8b08ec76802417fddb710ae7a7bc8704d49c0f080080ff",
+    "results/_rce_c482_lm_continuation_2026_11_28.py": "db2da86455c1c0df3741e309204cf835776407a002aedb226531a362daa34c35",
+    "results/_rce_p7_cpu_2026_12_15.py": "0676306822db4ab8d0242dc659f28d6d4f9ecf7287916cb439b0278e5ebb2f76",
+    "results/_rce_p8_branch_grid_2026_12_05.py": "d301638e17f0619e3e3e958b9ae32df9eb1ff637f87361f332d251b97297ad19",
+    "results/_rce_p8_checked_column_2026_12_15.py": "f55ab8421dcb18e6ae6b134c8100534a060c205ecf41ed2725eb5bf7b1bbac52",
+    "results/_rce_p8_corrected_checks_2026_12_06.py": "735e09f2d85bda66694ad4f222d1c959f46582e5b8c61a005860d3459c53e2f0",
+    "results/_rce_p8_corrected_model_2026_12_05_v2.py": "f55942e687076f50dffa26caee54733778c4ae69245ab92f31e2ca56699d74d7",
+    "results/_rce_p8_implicit_2026_12_15.py": "835f92cdf779a7033ea6f6cd474c048e84bacf610d6ea4fad29ee9e89ceba263",
+    "results/_rce_p8_independent_2026_12_15.py": "723e2ec069eb96c233c08078c4cbe40af21995e5da4e4900467777d5224facdd",
+    "results/_rce_p8_joint_jvp_2026_12_04.py": "0f45b344e0050ee03dbe3aa05f2813360f37958aff1dece4740073d208ef90f6",
+    "results/_rce_p8_line_tables_2026_12_15.py": "8468595627bedc3ac293b41a37cb146d6747c38e590f00d0bb7c40c8b2b6f8f6",
+    "results/_rce_p8_thermal_spectral_2026_12_05.py": "cc37ff538253632dafdba3dde49fa45bf50365381a553a75baae4a6491b9c183",
+    "results/_rce_wasp18b_p8_affine_lm.py": "7eb1155a6a5cd6d8d4902485734391031bc133328c60132a075cfcc3d4f66771",
+    "results/_rce_wasp18b_p8_banded_sequential_jacobian.py": "afb78bb5cd9eaafe5ec5302f28b1b0611e06550c5aa127b128413593cb04c363",
+    "results/_rce_wasp18b_p8_branch_spectra.py": "872854433a023d74f0ab417532892d5dfd3b624c0408dbae7b5bfb8bf5db3b9c",
+    "results/_rce_wasp18b_p8_cell_source.py": "0900640cbd16c840f993828d5fa38e4a9a3dd1e039a3a5f203c4ce501d14d70f",
+    "results/_rce_wasp18b_p8_cell_transfer.py": "99c334073be19f582bbf591e89404f2d66326ac15a14c34035fa357c916514e6",
+    "results/_rce_wasp18b_p8_check.py": "4e81677c97a6a53d4948dea4c0d13597c597c4e10211ed6c45f3037871fbe945",
+    "results/_rce_wasp18b_p8_convective_stability.py": "2e70a1cdc590f476112ff511a37a26bb6f1c5507ae6648a0f9e607cd7284a065",
+    "results/_rce_wasp18b_p8_lm.py": "90140a4ef50ffbe348b28da1cf81579657dc5e4eb8f572ce7aaa00aadd9a1fec",
+    "results/_rce_wasp18b_p8_local_mirror_2026_11_21.py": "ee092fc1745ced53af3a1d654b4c29d5c23df6cd4a216a9a57e19ab938d44938",
+    "results/_rce_wasp18b_p8_matrix_lifetime_2026_11_24.py": "5bcc2e67106e985c138dc751bb27ff8d325a9b1dbbecd8ecf2c8de62aaa4f59e",
+    "results/_rce_wasp18b_p8_model.py": "73440bfe1656a8178d497572a7d8e29b3a8df1aa7af1d9af0510ac0065c2de0f",
+    "results/_rce_wasp18b_p8_ncp.py": "b81a03a609369dc960c9012b58ede9aebcab670334509ecc13f8e4c1ad1e6bd1",
+    "results/_rce_wasp18b_p8_os_certified_profile_2026_11_23.py": "7ea7526bd81c0629a1ebe8bb480862515b825af9d3c96ddca066bfc3d2709a5b",
+    "results/_rce_wasp18b_p8_os_final_profile_2026_11_18.py": "66beb06680b24571f707d2145be777a966d146256699cffc94b240c0ced93bfb",
+    "results/_rce_wasp18b_p8_os_runtime.py": "7109a8b5d72aed1d3a5cffddf7732cdef28b50457045d1b1a01b19cf27e1465d",
+    "results/_rce_wasp18b_p8_os_setup_memory_2026_11_20.py": "16ac82426223273add57b0b80474337646862be92055ada1a41daecee37d7b9b",
+    "results/_rce_wasp18b_p8_stellar_spectral_batch_2026_11_23.py": "22ab8a063ae4c1ba452e3d90597bbcc00898615cbd8e812d4fe25f2046175d3d",
+    "results/_rce_wasp18b_p8_visible_batches.py": "50f00b3c324b10deddaab6a20f3196c569adf8c90f86720409fde4f5b0a0ae9b",
+    "results/analyze_rce_p8_corrected_branches_2026-12-05.py": "1438698a9e6f795e3e24ae08d1e12ebe772f381451687167ef20c2562bd5bdb7",
+    "results/analyze_rce_p8_energy_2026_12_15.py": "45ddd97d1f7763fa29a55053be15034192311eb0bf5eb517a09a37efb076e38e",
+    "results/analyze_rce_p8_transition_2026_12_15.py": "d3c7ef21718a6092ceff56f0dbacaa7a7bf938b15dc921f3a5fcf7e23c25955c",
+    "results/analyze_rce_p8_transition_retry_2026_12_15.py": "5866d2ac254f81e12996ab08b4028c65a38d0b3fde5930f48085d9a32613f4b5",
+    "results/analyze_rce_wasp18b_p8_os_convergence_2026-11-23.py": "27944d0e09a1dbf5f17d1402d2ef00291c2acf9e03587287263fc1e6cc4dda6e",
+    "results/analyze_rce_wasp18b_p8_visible_grid.py": "df86fbecebc4ad1b86d4778cafa114ef09d75fda5578349a596d6f8ca098c6ce",
+    "results/audit_rce_c482_native_candidate_2026-12-04.py": "659cd215f78e44e1dc00a352371c258cde799926e4a4427df3909e65536cdc9b",
+    "results/audit_rce_p8_clip_2026_12_15.py": "cb3c62b145b45e7c8728f1b35476885696b5d7433f6b71d5ec5b8ab1ee71ab05",
+    "results/audit_rce_p8_followup_2026-12-04.py": "74fa74cc1ccedf57436b43c2ef2ec5861248726bdac7196e2977e8aa51bc27d6",
+    "results/check_rce_p8_thermal_2026_12_15.py": "25edd2c56467698f998b639bd02f064b6664d62129109f2eb185526c7d307769",
+    "results/check_rce_p8_third_stop_2026_12_15.py": "43e9c0e9f7f71c9964033e82fe9adf9b78000a0004f56ed67035a7bb1366be4f",
+    "results/classify_rce_p8_clip_2026_12_15.py": "9fbf5934f21262f2ff549ad67d9a6f449545b64a8eb4a7e3f7296898aacf3fd9",
+    "results/diagnose_rce_c482_affine_continuation_2026-11-29.py": "019f4f1afbd0c3e3980960344e4928dba1b3a152cd80859cc88c6b242f1322df",
+    "results/diagnose_rce_c482_anchor_resume_2026-12-03.py": "c2f76fb5fd15c691cbc46c02b18e38f0588ba5ca97908ba033e63badf078112e",
+    "results/diagnose_rce_c482_certificate_2026-12-04.py": "abff161fd8e994a47210e2461f4bbcb47eacd311cd261d194e6e1a6faf0ceb25",
+    "results/diagnose_rce_c482_full_affine_2026-11-29.py": "4279934a8084305cf627a20724dbe2f2420e24d9fef1a95f144cd70c1e9b8937",
+    "results/diagnose_rce_c482_lm_continuation_2026-11-28.py": "07b65766dea2e937f96c13d638feef3576e4239f8d6a974277590f5d1695c841",
+    "results/diagnose_rce_c482_neighbor_path_2026-12-03.py": "c0241fe81807949f781d619f8a06faa80684c626a13c44b7b9d0b5ded349a855",
+    "results/diagnose_rce_c482_transition_forward_2026-11-29.py": "3f8115ae9d51f6c7663f31f9f43aabcbaec13b42b0579fefc9d49c5f0636f673",
+    "results/diagnose_rce_p8_corrected_branch_2026-12-05_v2.py": "9ea2ec0591ee22513a1980a3b9fe98587ba7040b345a0175737ad23ca4932b99",
+    "results/diagnose_rce_p8_corrected_gradients_2026-12-06.py": "700ff55b3dc8add9569df9e3d3ca2b52acc5c1c73d886760b7594f505dea6e79",
+    "results/diagnose_rce_p8_corrected_spectra_2026-12-06.py": "a92e0720369149f3ab076f849e7ab96165ac66ba41da91dc3268bc67644a20c7",
+    "results/diagnose_rce_p8_real_gradients_2026-12-04.py": "342728dea9d14b07c3d75d36c9c26948bd78ce78b8034cab7e40a8bde025e41c",
+    "results/diagnose_rce_wasp18b_p8_accuracy_2026-12-04.py": "f2ebea040315991e6ea5b5f073b38fafdebfc72ef5e56a24e32ef7b5bbc8544b",
+    "results/diagnose_rce_wasp18b_p8_cell_source_ncp_v3.py": "6e8cea24944d1cab987c55a71607d0e5a67c1ac6251f13da5eb73b3e0315dcf0",
+    "results/diagnose_rce_wasp18b_p8_cell_source_spectra.py": "e6b783e75429960f13e27577a256c45d61f5f0458aceb0f25d85cc6adbaed6fb",
+    "results/diagnose_rce_wasp18b_p8_grid_spectra.py": "203803affe9fb13ed25ec958022f9103f0ae07255a257a9637004c4de0f59f15",
+    "results/diagnose_rce_wasp18b_p8_initialization.py": "062ca546e6d3a929a642b3781757b5bedd2eb479d89cf13ca51f97c54fbbf561",
+    "results/diagnose_rce_wasp18b_p8_os_convergence_spectra_2026-11-23.py": "14cc4bdca1622a9527257fc5624fbc3633773681875e6c0fafdaa27d6cdf03b6",
+    "results/diagnose_rce_wasp18b_p8_os_fine_equilibrium_2026-11-22.py": "9af7e081c3297a346623d459d8df3141d0cbd37975525910f65bb034d0e7d119",
+    "results/diagnose_rce_wasp18b_p8_os_pressure_equilibrium_2026-11-23.py": "abd6d7ffc1becfff8db978c061e7389cadcb71453ae1fa4efa391dc275290d84",
+    "results/diagnose_rce_wasp18b_p8_visible_equilibrium_merged.py": "1c9f78fb6dab13f87c15c5d81a46bf62661bcfce44353a2fe897f72ef87b33e8",
+    "results/locate_rce_p8_clip_2026_12_15.py": "7ea23bd1bfbb5c4f47dc70d250cd51a422f4d47bc21ef2c01e78a018d1d5250b",
+    "results/locate_rce_p8_threshold_2026_12_15.py": "405c940136f3a492203ec05b02bdbae3183f8da6fcc5237e7147c82c1dff1765",
+    "results/measure_rce_p8_clip_2026_12_15.py": "35f57c84464bcf40952194fbb61c257d7c8369d52ddd297e5528b0ce64e0f658",
+    "results/measure_rce_p8_common_grid_2026_12_15.py": "c6c07d34fe5f8f3914c3b5ed1962743204e5387d07f3ba312171c146b672ea15",
+    "results/measure_rce_p8_krylov_2026_12_15.py": "acf2a89a1de57a4c302018b3683b54881fe1f5313259bca7bbfe4385b5bdaa39",
+    "results/measure_rce_p8_line_tables_2026_12_15.py": "7791f16bf5df8421450f0a5f96a19dc5ec88432278bbe47053e549ee5bd3e70a",
+    "results/measure_rce_p8_resolved_2026_12_15.py": "483f5ff5429d84951bd9725f5b7282baca24df842ff50e324e72f7efca0a1e88",
+    "results/measure_rce_p8_reuse_2026_12_15.py": "b4785e9353d8ec4965fad9b67d83d0a4430fe8aa1cee1e3d46b19a4a5a4423e3",
+    "results/measure_rce_p8_threshold_2026_12_15.py": "1cb15983c170d743a6d9305c2db7a646abd7eee33d9f0bcbd00f8ca1f2fa25f5",
+    "results/measure_rce_p8_transition_2026_12_15.py": "ba992bcbdae12f75e7d8be1513e960e2d2a7e8163b661900bf60063fcb285043",
+    "results/rce_c482_certificate_2026-12-04.json": "7dc2dddde6234ce64c06d91c981dde2379307176db988016eb2b2fd40ef193e9",
+    "results/rce_c482_certificate_2026-12-04_audit.json": "2c251a5772579aaa7b48e81c912d0a872e8b002f2b295dbfbca83f5460e7e414",
+    "results/rce_p8_branch_return_2026-12-04_a1.json": "dbdf97b7c772ffef02aab3480df610c179ed22996f04bb9f9daa9089e84f07f5",
+    "results/rce_p8_branch_return_2026-12-04_a1_audit.json": "b0389ffcc37244d9b7d8cb08a63e24f8f6f5eb70b094fe7dbeafedb06eff2b21",
+    "results/rce_p8_clip_2026_12_15_b1.json": "3458095c698407af4b5d7838e4083c750aea600bfa80bb63e1ff3f0be8201b32",
+    "results/rce_p8_clip_2026_12_15_b1.log": "71e2322af6f7dfdd8bf16ef51dcdec29a97b7d3084df20547f3f9494dc4bc120",
+    "results/rce_p8_clip_2026_12_15_bound_b1.json": "89b035fb29dfac0d2d0c1c9e53d672a80ef1d3c6209f07f7d0e81698919505f9",
+    "results/rce_p8_clip_2026_12_15_bound_b1.log": "5d136c5ac3adfc4ddfa0e80003c03cc5fd7b0753c5936cea674998a1a5eb891c",
+    "results/rce_p8_clip_2026_12_15_classified_b1.json": "414134595134bb1142951ca5097e55dbc9d491b42972c0afcbc6d3c243d25da5",
+    "results/rce_p8_clip_2026_12_15_response.json": "aec3f89371e2ff6717ac219afce3a5dc3b685ab90ec7bca37ad72c677b56a0ac",
+    "results/rce_p8_clip_2026_12_15_response.npz": "59e4cd0661cc6e69f108390212b40823dff343ba9490692c00336382f082da78",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c354.json": "4711dded2a997115fbede9df02cd75d56a1541608c89fe500163608f152780fa",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c354_audit.json": "27a221582814b5c997bea126666be8b956028e3a8f40a9209b9f303ff3892096",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c418.json": "9cb5c87789e6c59a6baa11bd5c037cdfdd392c8c0e0818a9947baa717852c4b7",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c418_audit.json": "3cf2c1aa90cc1acbf4db5ccba46fcf0274aaf8cb43e3939b13e7afca6ac66ed1",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c354.json": "a365c4433a95ff9db98e5822d0745ff89fdbebf62e2044b5c2948dc607e09d64",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c354_audit.json": "ab19e9c8bebcc6bb04acb80289c512fc437824e9abc034c19e3dad056572936f",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c418.json": "59f05f4244141607afa59c6f5c6d07877a864240075f6996678505b37c540758",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c418_audit.json": "2dc2e46bc44ed2da5692ae3cd1bfdc37dc025d6560330f93eb4e1b7c06a0f68a",
+    "results/rce_p8_corrected_checks_2026-12-06_a_gradient.json": "155f95ce8a3ccfae9c754cdd0466587914306b43fcf657e17a7c3daf4be79093",
+    "results/rce_p8_corrected_checks_2026-12-06_a_gradient_audit.json": "de962d4403a1abc21ae32bbe287e42daefa8be9ca1c1c1a22225aa465756fac5",
+    "results/rce_p8_corrected_checks_2026-12-06_a_gradient_implicit.npz": "9e0bbbe5e663a5962c1ecbd523cfdbec684daf4cf34089680df2be1e43502db6",
+    "results/rce_p8_corrected_checks_2026-12-06_a_gradient_matrix.npz": "a1601f2344d0d970edf1b519c94ad329c28f93a34716aa76a153b7e8d4f1fc9c",
+    "results/rce_p8_corrected_checks_2026-12-06_a_spectrum.json": "e3977f2427b8b90a6bcb79e8cc310912e9e89c8165818241d881cf73b18a0b0d",
+    "results/rce_p8_corrected_checks_2026-12-06_a_spectrum.npz": "d252b6be8cec7f6ca5126f4ef4c1d4ca6816aa62456b464c259bba42c9928667",
+    "results/rce_p8_corrected_checks_2026-12-06_a_spectrum_audit.json": "a78e02b32b3e12dd00b0c58de028977a0679e900a54ae5da0bca06cb87fb495a",
+    "results/rce_p8_corrected_checks_2026-12-06_b_gradient.json": "565f172af78bc2ea2681a01af8c105d7b115567ab30cf601d3e0d8400578be53",
+    "results/rce_p8_corrected_checks_2026-12-06_b_gradient_audit.json": "eb415333b41c54e17bf3d72ddcdb4718f1603cb9046329f025bff2c838a2f3c7",
+    "results/rce_p8_corrected_checks_2026-12-06_b_gradient_implicit.npz": "8ef9abbc47cc822ee0882545e9586eded605aaa86ec85647aff8e7d4bfcaa9fc",
+    "results/rce_p8_corrected_checks_2026-12-06_b_gradient_matrix.npz": "b36e5621d83e5ae73525a2451beddfb33509997069e27d2ffc871612c2286a56",
+    "results/rce_p8_corrected_checks_2026-12-06_b_spectrum.json": "204b1d64c519efc2f3996b4a225b0a70c002f82cb13487bc7ab97772f04202fa",
+    "results/rce_p8_corrected_checks_2026-12-06_b_spectrum.npz": "e49d44a0ff3ab7918b0b2c20064a9e3bd98d7f76d7c62e58d04aa3c5b691fd23",
+    "results/rce_p8_corrected_checks_2026-12-06_b_spectrum_audit.json": "daaef2524345049263223a736ce3047749babf1abd56200907c60218c3495dcb",
+    "results/rce_p8_corrected_recovery_2026-12-05_v3_b_c482_matrix0.npz": "41f5965c90beaa44b71f15bec19cb9c86eeddbae4080a8ff7c7430f7945d39ca",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c450.json": "fab52229794e544e1fc5161ae1330d8f0cc581b0d7eee5c822be82345823f9e6",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c450_audit.json": "125ac9bbcd0df51a86a0fd3d4098d72a19715c266afeb22717e379c489124e44",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c450_matrix0.npz": "225a682bb732df311c807989763c6856f28abec12ca6f3e62304d9d6547f94da",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_analysis.json": "1fa1063377ae682c4e0d954db74de57d4d5d440fe100f58c57b0c06904cfd91b",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_b_c482.json": "3a5e9bf895921eac8a0fc5938bd8e5784664682d32c7fb8a8565e33610c9301d",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_b_c482_audit.json": "57625d55526f4aebfc6c578c6fb332d1f65191b16a3e4918ee1bb4e0d4237bab",
+    "results/rce_p8_threshold_2026_12_15_a3_positions.json": "63b8d9baff230aecbe767e12b3dcc4e578b43fb956a0b673800795d89252136d",
+    "results/rce_p8_threshold_2026_12_15_a3_transfer.json": "004c760d8a6aa7ac41e68659dcde2a9cd763112d3499f3e33a1d405239fc7377",
+    "results/rce_p8_threshold_2026_12_15_a3_transfer.npz": "d1db1e48b691b1767683baffddebd988ebc0613b6558c73b6ced461de38647e1",
+    "results/rce_p8_transition_2026_12_15_1_a_request.json": "a7fc76679052aede13ea5f0d2fbf71d4f75f2d8b214c5585d60df5030a1b1b9f",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a.json": "9845453d91bce8181ece3ad226b2c2eb104969ae383ca0ca079a88e139dd6885",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a.npz": "aa275635b3c2bd0f71f156a2ad487f557544e4ce20c5cd41828d464c472dde2f",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_audit.json": "a99ac164ed84d0cedd3f77d02f23786ce2e3152a55f62514156f523930577ddf",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_audit_task.json": "b923c1b505a6804941237eb4ae368aa12f4f8fed3d83cc5ee2a70dd5a50bb9c6",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_audit_task.json.done.json": "1c937ef079d27b306ea5dc6ccdeed08a2276d0cbfd1d313465f536057174b39c",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_request.json": "a7fc76679052aede13ea5f0d2fbf71d4f75f2d8b214c5585d60df5030a1b1b9f",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_root.json": "2d9185bc16aab50b0857674348bc0b5d5fdc0a514423616828aef728542e5102",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_root_audit.json": "1dc0ba2a8f39d5b85385bd5dbb291ebdcdf4b4c482eb7dba696b477d05471cae",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_root_audit_task.json": "c758551b92e4de582dc66380495a52cf415416719be45ef5c1f6724ef4c0bc08",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_root_audit_task.json.done.json": "e586decb891e6865eeb2a17623cf6b4b1b279204579fdc3bdfd7a7dc2a92d375",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_root_flux.npz": "46742901839d4c0dd361ad91887551a9d13727e1bcb3d50960ce6053df9198ea",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_root_jvp0.npz": "474e2e03026c44d6bdb1045cb02a5b18cb2c88c472387d3eb6ac8e9ceba0d212",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_root_jvp1.npz": "4015d0bb9aaf823f81908b8b64b9a2efff78a4d01a9fca8844012b73736ec701",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_root_jvp2.npz": "c03f7ef4ec70dc527ce1046e0f2c53509e0d70003a03604f4444991de02296f7",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_root_jvp3.npz": "1b3d78f7f27d8f9191206653064f66671b9b02309252a1f00828781c0f34ad79",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_root_matrix.npz": "64e7b3861ff844af0e223be88ba570db57745177805998ca4362434628a83c40",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_root_physical_batch_controls.npz": "f4cad454d0962c631df7495343f1a51caa9773313b08e38c51a733f93475f3b9",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_root_response.npz": "c4f45862b562bbb2b66c731f3e303927113cb71052cf5375d41eb944ab3bdd6a",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_root_task.json": "43e4caaee16ab6b48f70dcfe5a326f18dd582204bc650baa53ec37551ee27e68",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_root_task.json.done.json": "e2ea98c1ab2c8ca5770962f8ffef53270769a600a4168fb70e0dd79ba199824e",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_task.json": "193be6838558ecccfdacad9e35864ca186e5485815ed2821e6731e7cc0b91daf",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_a_task.json.done.json": "634cacf82e7aaf7f7be9364eba2eec14fa4e84da5ace9f60e719ea63e3958a60",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_controls.json": "7d82c3b7707e1e6270344ce77ab2b3a173ec5c6f9f95a6359c0e907ba827d3b1",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_plan.json": "76f308223ff1c6db380c7cd16a14b3770b4729298e238fb1f602965dd9e707e7",
+    "results/rce_p8_transition_2026_12_15_1_audit_a_status.json": "48834c2fa83282661e1740614867aac04fa778b310075a55506d8468467b1716",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b.json": "8857ca6077c4d508c8ecdcd2e1373876b58c07ae005b9f306bf6c48b5470e1cd",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b.npz": "ce8836ab7371e0420aca3731fbc487e5e72f3de5d8a45bfd688da5ade5394a63",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b_audit.json": "5f84898f6d151d4fc51f17e52454be74fdf3eb6e3a1d375424ea847a7f86d085",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b_audit_task.json": "85d66c48f912959ee259a4fff54b3b015febeaa370a5a36294c17fb52b3d1174",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b_audit_task.json.done.json": "d7e62dc0681f2c98494207dfe52d63355d8aeda7c61d9c6e6799522831ffacdc",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b_request.json": "925b76f3c690ce56f993be835cd3639b1ff747dc613ad09b564731e19b842549",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b_root.json": "7b93ad82bfa6096aef478cbc4d0b091b88093c60461909137c62ba0e87208f38",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b_root_audit.json": "2d790b6a14eb5ecdab447ae5be706fe968b2ded6f30b5ddf5027a8bcc5fc8fd6",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b_root_audit_task.json": "4ff3606bddad3de09d0882b94d4ff02b2286d493a8f1b36cc5c4b0f2a74994b9",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b_root_audit_task.json.done.json": "346b7592a9bffb2a602d01404669c8f22d3532915178f082c7a15080bd22fc8d",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b_root_flux.npz": "6f1a1c26172b396abf5c00dd7b2142b1a1ea0cad3208e9cd58aeb7161e53ee9c",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b_root_physical_batch_controls.npz": "1a67698d6fdf8daf2c41264d94ad7e42baeef1c1c3226d69c1f13085c77fa6ea",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b_root_task.json": "9813e6f027f126a532473e4df57cc336df8c84953b4bf7f508de2547df30e52d",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b_root_task.json.done.json": "47760bdcc736217fab0d8ed3e0a7147685a7f6dcb4dc9aeda521941d29a1f27a",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b_task.json": "fcbed4208ca68a06394f4946b5976366c45d40d278b0ca30684eb5f544b565f8",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b_task.json.done.json": "2654fc65d65d25a9ffdcb5672ec07aaa6426fa3a4039fe62796fe5916a26c5ca",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_controls.json": "237493ab218d0c2db810bc426b7176449d705b474d18d55abea8b9a00a76ece4",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_plan.json": "7c4d14ef14aea3f472efdae9b0044cb2aa63aa066a9c69d5815505bbff511b22",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_status.json": "46b9c67cb0bff5e889d94a4b2ca15bc7318b90740df5fa2dff77e568d88a7624",
+    "results/rce_p8_transition_2026_12_15_1_b_request.json": "925b76f3c690ce56f993be835cd3639b1ff747dc613ad09b564731e19b842549",
+    "results/rce_p8_transition_2026_12_15_1_b_root.json": "ce2cbe83a70b2f45db73f609984ff828be928a2e5c2607c3932d8d0a61ca1332",
+    "results/rce_p8_transition_2026_12_15_1_b_root_jvp0.npz": "aa7e4bbb26107bb103c6817365704d41328894d7da8f11f03e94421e55f2d5a8",
+    "results/rce_p8_transition_2026_12_15_1_b_root_jvp1.npz": "b8358873da5f3f07d78623fc5b3abb69106aa7fcac400740a1c86a5c9f71c146",
+    "results/rce_p8_transition_2026_12_15_1_b_root_jvp2.npz": "21deb45886c3de815558f091f720e4a5c4b771b555bfe51d7bdcf32a07d53f17",
+    "results/rce_p8_transition_2026_12_15_1_b_root_jvp3.npz": "10ebad30d2b1ab5f0f6ed9e7978ba268b1bba7913446531211d2673ecce40879",
+    "results/rce_p8_transition_2026_12_15_1_b_root_matrix.npz": "31cad1bca2e0a48879032e0237b1dc7012ee299efef45f61e1c43f2b1703b635",
+    "results/rce_p8_transition_2026_12_15_1_b_root_response.npz": "505aecf159b3dd72237e0e98b4f0308b066e7849dd136eab87aa1df8c9e9b6c2",
+    "results/rce_p8_transition_2026_12_15_1_b_root_task.json": "9699537290ed3da769ba3e44ed80ae7121c4cbe5dc15ad5a56e6815f5ea1f426",
+    "results/rce_p8_transition_2026_12_15_1_b_root_task.json.status.json": "d06e014d52b8fb4d91a14321aa079ba0b4a9a8fd3cf3e71289c711c5800c8654",
+    "results/rce_p8_transition_2026_12_15_1_controls.json": "7c051d826e381952145b47799aa907523ea860bc66a9f7160dcc2ce11ad001b5",
+    "results/rce_p8_transition_2026_12_15_1_plan.json": "730c60eec7e184503e5fc755c1c7c321f6cb982263d1f5a14c4eeeec0ca4a286",
+    "results/rce_p8_transition_2026_12_15_2_a.json": "f7552c3ff48485b7fb4caf2ad9bf365ef88b24d7e9f8574215be6f073b47f6f1",
+    "results/rce_p8_transition_2026_12_15_2_a.npz": "d0c5a2b8381dd2f045dddb0712b192198d1f79908a2f640cf42990dc7781090d",
+    "results/rce_p8_transition_2026_12_15_2_a_audit.json": "a37b2af50c0fae62fe8db9a6502c2ca3f458c9ed07282b910dfcc15cda923814",
+    "results/rce_p8_transition_2026_12_15_2_a_audit_task.json": "cf7cc7d82c6ebde0572fd729d6331c7da7c46ddfb726810b47beb677f7d71185",
+    "results/rce_p8_transition_2026_12_15_2_a_audit_task.json.done.json": "9c3aff4b91895e2614547c7cc5fb56e7df6fc4ff76f53f3cdf84c766c435d15f",
+    "results/rce_p8_transition_2026_12_15_2_a_request.json": "ce60c84eb04031dadd49cbbed970099171d2ead03b8b2725cabace98634da4f8",
+    "results/rce_p8_transition_2026_12_15_2_a_resolved.npz": "97bee87fce1c10a206088d76e2aa19da7662a0b138a5561506a0ce09bfddeb59",
+    "results/rce_p8_transition_2026_12_15_2_a_root.json": "06bb23f8bc61372cf701474ed29691b157e85692d765125b154511b751dd9a40",
+    "results/rce_p8_transition_2026_12_15_2_a_root_audit.json": "d552343f3fc0bcc9dd8041b64f4a0c4b463e1b15bdc67e972b29dfba34edb8bb",
+    "results/rce_p8_transition_2026_12_15_2_a_root_audit_task.json": "6993e4a4807e350d8e71acf0e74e94073a1b71ed57586135601fd675b2b3d86f",
+    "results/rce_p8_transition_2026_12_15_2_a_root_audit_task.json.done.json": "4b62e66493756b3dffa69383313fade75d736f357a62b0075169bfe54d96c98e",
+    "results/rce_p8_transition_2026_12_15_2_a_root_direct.npz": "50c3425d79a931d031dcdcbd88cdfd8493ea3639055d2fc3b3250593deaccf2d",
+    "results/rce_p8_transition_2026_12_15_2_a_root_flux.npz": "884a9e4239cd2307c3b61c105798841ed28273cbfc1b6c9ca647df20c14ae9c7",
+    "results/rce_p8_transition_2026_12_15_2_a_root_physical_batch_controls.npz": "5754f788ced5a93cfdd18cb7e742920d72ed650c51ef403454d5ac5aaa7dce52",
+    "results/rce_p8_transition_2026_12_15_2_a_root_response.npz": "78f734070f6bfc483f1d92507a27da44785f2ebd4712b72cb9750372bafc623b",
+    "results/rce_p8_transition_2026_12_15_2_a_root_task.json": "03fd7a7e20de6ca2449c8a8ab13e908c807a9ee40fe17d302b282256ce3fb5b1",
+    "results/rce_p8_transition_2026_12_15_2_a_root_task.json.done.json": "56c8de38afed5cc018f852b5c7b0eb8ae0950bb975a7fca3bd4d8c6f502ebe52",
+    "results/rce_p8_transition_2026_12_15_2_a_task.json": "3533e6777f2156bb03554d9e0798577853a3ab790b658c30c81c9eed6e287ee2",
+    "results/rce_p8_transition_2026_12_15_2_a_task.json.done.json": "6af7f4d0beb1deb0014ca3365ceba161891807bdd83e846aff9710649ee97cd5",
+    "results/rce_p8_transition_2026_12_15_2_b.json": "55588ace15109a3f7bb5c2ada61e0e4c64c4f97cf9b6e0b8c78b83775614c0c0",
+    "results/rce_p8_transition_2026_12_15_2_b.npz": "5665de1f9e0bed74fdc25b276363c7d2cb8adc9466cd6b8cf0bb4a553b83e995",
+    "results/rce_p8_transition_2026_12_15_2_b_audit.json": "91b007b41e001689cbafa6d76a341b4ff97d74c8c2920de6c3c69470eb264642",
+    "results/rce_p8_transition_2026_12_15_2_b_audit_task.json": "02cdb6624a14a48ea7f4cef38d454434849cd8f2e496d3899677ada357c31356",
+    "results/rce_p8_transition_2026_12_15_2_b_audit_task.json.done.json": "9f7b63b438a646102e049cdb08ae40d482e65ac85ba3d5b371b0f21db23ee880",
+    "results/rce_p8_transition_2026_12_15_2_b_request.json": "097a741a7d47a346604351c1f6017be8fbbc4077bc58943ad725ec1b773188c6",
+    "results/rce_p8_transition_2026_12_15_2_b_resolved.npz": "15edf8b11934fdc0e3f0498befbb649d9e2fe8dfe609a34d871fc7f1f953da61",
+    "results/rce_p8_transition_2026_12_15_2_b_root.json": "0739f9798d00cbbb41f893b0cbddd5be1db4e32b4440950630b1b721aa88458c",
+    "results/rce_p8_transition_2026_12_15_2_b_root_audit.json": "b45dfe95a610da4df17b066a8be7cb535e10be74ea5b89a3eb82d5998133e7c9",
+    "results/rce_p8_transition_2026_12_15_2_b_root_audit_task.json": "1fd5f97cf8270b11e89317bd46bcc3326c4bb5fb3cf8d098b2e9053d2621f01c",
+    "results/rce_p8_transition_2026_12_15_2_b_root_audit_task.json.done.json": "32396945a3f634c72cb7b933b98e3405024dbd4cbf803f4edf945011a3808271",
+    "results/rce_p8_transition_2026_12_15_2_b_root_direct.npz": "757f2bbde7c53b83317619d548f7271f2cf6e2f6a84e7733d746d590c3e39f39",
+    "results/rce_p8_transition_2026_12_15_2_b_root_flux.npz": "714a846cb0796b622f0e07ae57b452d7e71595cf1088dbee827dc10f89546c1b",
+    "results/rce_p8_transition_2026_12_15_2_b_root_physical_batch_controls.npz": "f70ddc2963adc5878f4ed2bbd5254eb98fffb7e8b1cb377cb29ee471203cd2c5",
+    "results/rce_p8_transition_2026_12_15_2_b_root_response.npz": "9ea825c6ad8481e39f88ece3575ab65f5a3507384b3f5ce3d9a670e57ec9697b",
+    "results/rce_p8_transition_2026_12_15_2_b_root_task.json": "306df60cff579674d8a0927438aa8220834e5756cf04a5f847f6a1031b1628c7",
+    "results/rce_p8_transition_2026_12_15_2_b_root_task.json.done.json": "4ed00b5acf7516b9b485c650b005e357f8c88caf789b2fef171a0c9a6838a83b",
+    "results/rce_p8_transition_2026_12_15_2_b_task.json": "100ead15baa67f9c2b2bde2b5d2893fbd1279b2c9b80f5bc7a8b434b5770abc8",
+    "results/rce_p8_transition_2026_12_15_2_b_task.json.done.json": "80a7b94a09d1ee7c308b8b6a8084e6181af93367662b88a581c9d136662a86a1",
+    "results/rce_p8_transition_2026_12_15_2_controls.json": "f2a73b8afad2e6c414f3ff73d06cf3d052b4b30a3a719d0d1058e97d14f0aa11",
+    "results/rce_p8_transition_2026_12_15_2_plan.json": "df4574149be9af498195532421c8800c645dd21f81a67ccd71e2e4be68e119fe",
+    "results/rce_p8_transition_2026_12_15_2_status.json": "2bb42199aca33562f07c87e417f323a83aac86b04b473c35e1712a683abd6d1c",
+    "results/rce_p8_transition_2026_12_15_3_a_request.json": "258341fca72af241f870ed99f5abfaf2809ef223b856ff811d7ea87fcb1a4c80",
+    "results/rce_p8_transition_2026_12_15_3_b_request.json": "ae81a120e983c0e9780545e80b14328f0669b4c17f37b401001de7fb24f0fbab",
+    "results/rce_p8_transition_2026_12_15_3_b_root.json": "545dd534c11ed8dcb12ab97d7f5cf585c84d4e62db0761bde7982336faad7e35",
+    "results/rce_p8_transition_2026_12_15_3_b_root_task.json": "0b0bdca8322c36c8959a5ea3fa279d3e0dabbf94a859cb6b6f4c80841f252aaf",
+    "results/rce_p8_transition_2026_12_15_3_b_root_task.json.log": "e520f784ce2c4a260eb37dda3c051c1d2a749977768a775e09f79d5effe7dba7",
+    "results/rce_p8_transition_2026_12_15_3_b_root_task.json.memory.jsonl": "f867ed7e951e18c9d950aa38be031d64cb6bc045a9667d84cb314b2c6b69d41d",
+    "results/rce_p8_transition_2026_12_15_3_b_root_task.json.resources.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/rce_p8_transition_2026_12_15_3_b_root_task.json.status.json": "58646aff6bd0abbb76865338473ae6ccdb67287a95cf7fbc19dc530ed59af19c",
+    "results/rce_p8_transition_2026_12_15_3_controls.json": "37729368567a7293d9c4624dd6918ac774e937b3d21f0be9d83cc18896bdff94",
+    "results/rce_p8_transition_2026_12_15_3_plan.json": "41a0cd8fd56847c7bda0eabd228729cc877b8d295d84e029411938a83146a795",
+    "results/rce_p8_transition_2026_12_15_3_retry_a.json": "dc5da9eb912219379493a1b935192d7aedddd640391b533ae28505d6944ef47e",
+    "results/rce_p8_transition_2026_12_15_3_retry_a.npz": "bb57146886b1700567703e8c73a2c31095bb66edbefe54303cafef62c5bb1570",
+    "results/rce_p8_transition_2026_12_15_3_retry_a_audit.json": "11726c0ce3d69f74dedcbf8ab5289679b6049dc6cd60c40bef58993903c3ec2e",
+    "results/rce_p8_transition_2026_12_15_3_retry_a_audit_task.json": "56cf940639575a4466ff7aa8a5398c9300071716ebb6461897e4ae5d5262c704",
+    "results/rce_p8_transition_2026_12_15_3_retry_a_audit_task.json.done.json": "fc83420a05d8cb565482ec706140089863b4ec32b728e900dbbf76f7c5a1ce15",
+    "results/rce_p8_transition_2026_12_15_3_retry_a_request.json": "258341fca72af241f870ed99f5abfaf2809ef223b856ff811d7ea87fcb1a4c80",
+    "results/rce_p8_transition_2026_12_15_3_retry_a_root.json": "52ae25c6106de0982c5c47c51acbd260a3c634cd21c1251a21926db7f19b51ba",
+    "results/rce_p8_transition_2026_12_15_3_retry_a_root_audit.json": "1ba920bbc2aa8152bac7882d30479af30b5f7c5dfaef2930d6253ddd518c037b",
+    "results/rce_p8_transition_2026_12_15_3_retry_a_root_audit_task.json": "e31e83ffe0558759031e1b257a3250ec6027718774892e90f6d77a19cee41065",
+    "results/rce_p8_transition_2026_12_15_3_retry_a_root_audit_task.json.done.json": "8ad474ad97ad7d9ed225da4a1cd79cc36113289ce9f2ba060a40a3c1df3c09a1",
+    "results/rce_p8_transition_2026_12_15_3_retry_a_root_direct.npz": "3e54696266dbb0d3f0d5830245f35407179b9ce78c8bb7e668ec36904a448d79",
+    "results/rce_p8_transition_2026_12_15_3_retry_a_root_flux.npz": "dd1fa06aaf134e3a4af47eddc79ea2795eb53672d876e1e219e97905026b1b2d",
+    "results/rce_p8_transition_2026_12_15_3_retry_a_root_physical_batch_controls.npz": "9580b5c467e321069b9a9fd64d1aabfa30d8a8d37bde7d97ab66b850a9ce7b96",
+    "results/rce_p8_transition_2026_12_15_3_retry_a_root_response.npz": "32856677cd0a12bd4c27b255e4819da15c8c58b88fb213a948109bd410f66199",
+    "results/rce_p8_transition_2026_12_15_3_retry_a_root_task.json": "226ebc53882331fc3fa9028a3cf4b7687bd811841948ee24b4e602abf37d8b54",
+    "results/rce_p8_transition_2026_12_15_3_retry_a_root_task.json.done.json": "bca58713906219916ff36f1fc019c01579e27238b01843e336840e2f226fb070",
+    "results/rce_p8_transition_2026_12_15_3_retry_a_task.json": "fb021ffb1c56c655bfcdd87adcfe97b96c4f23bbfe8517b8907c5f8d01bd8510",
+    "results/rce_p8_transition_2026_12_15_3_retry_a_task.json.done.json": "6e6e14e75111c1d2e0595498fc7ce23e970e3f53bc1e209cc6473f8daf98a465",
+    "results/rce_p8_transition_2026_12_15_3_retry_b.json": "03229998a93fcefee4e68fbaeedaf04da1678889b4997bd8a8055441823b45d5",
+    "results/rce_p8_transition_2026_12_15_3_retry_b.npz": "f5c0286b03658ac2d68ba29cde63507858e20f2cd70bd9662035e6e200d16e8b",
+    "results/rce_p8_transition_2026_12_15_3_retry_b_audit.json": "e402666c1738eba9f70371a78ca2b38d4c1db799d81e11328c921faeb2ae136a",
+    "results/rce_p8_transition_2026_12_15_3_retry_b_audit_task.json": "b80efb7bc2bd9ab1adc9c59ecf3caec39cfe13c94e83176b6674c38244f6eaf7",
+    "results/rce_p8_transition_2026_12_15_3_retry_b_audit_task.json.done.json": "d5456c2893e48bc2e68d0e1bd02ef61a7d2bd11f30eb92c53fa37c6a0d3891c6",
+    "results/rce_p8_transition_2026_12_15_3_retry_b_request.json": "ae81a120e983c0e9780545e80b14328f0669b4c17f37b401001de7fb24f0fbab",
+    "results/rce_p8_transition_2026_12_15_3_retry_b_root.json": "ea4a775f16d11b386e72415a4537db64f11926147c7a058eb71e3e156fed4eb1",
+    "results/rce_p8_transition_2026_12_15_3_retry_b_root_audit.json": "27fbad31cd6ef9b75f697a211d866b1e52ddfc2baa469d510aa62f7b5299775f",
+    "results/rce_p8_transition_2026_12_15_3_retry_b_root_audit_task.json": "e57a46677f0e77976b1ad531986e8dc8297ad6ecb764ed1d584af0d0e7191978",
+    "results/rce_p8_transition_2026_12_15_3_retry_b_root_audit_task.json.done.json": "31a7a6cc88b82fa39084b7bd9021a9550520cd56631ed32946de608b2ce2cb93",
+    "results/rce_p8_transition_2026_12_15_3_retry_b_root_direct.npz": "5799cf820096c9ce942bdb4829d8c755d0d51d1bbd62dc14d17e75da368fc400",
+    "results/rce_p8_transition_2026_12_15_3_retry_b_root_flux.npz": "e50412c5d11b18bfb814a17bf3a4939633913cd7507cf2fa38a2a59ff95162eb",
+    "results/rce_p8_transition_2026_12_15_3_retry_b_root_physical_batch_controls.npz": "3df5b444d51d8f0f42ef40d3215fabfcee3694f637c3fd4d90abd21ecb8ba0c2",
+    "results/rce_p8_transition_2026_12_15_3_retry_b_root_response.npz": "b988cc4214dd27c5d6a9f9aefaf7d46371bd3fa25bf32aaca22401124e1558a2",
+    "results/rce_p8_transition_2026_12_15_3_retry_b_root_task.json": "19b9a45694fc1d1af0caeac68ff20237aaf79dc040ca624b2f2ca6a8b3a82642",
+    "results/rce_p8_transition_2026_12_15_3_retry_b_root_task.json.done.json": "50546658c1f305d45c626ab695eb0c44a95948e8c4d29c9f2381e1efb9715a97",
+    "results/rce_p8_transition_2026_12_15_3_retry_b_task.json": "3397555fa7c144bd77f42c99f0d703c70f152e147ea61631538ffec8f31d3b6a",
+    "results/rce_p8_transition_2026_12_15_3_retry_b_task.json.done.json": "7b179486d94e375ecc2bff527d054e7abcc5367219c42a597c4f16bbc2ef5445",
+    "results/rce_p8_transition_2026_12_15_3_retry_controls.json": "d0a647dfaecb1c2b6f417c8041c9d6e90c4ee0729397e04979ef1b953e907c16",
+    "results/rce_p8_transition_2026_12_15_3_retry_plan.json": "02c283bbcea08a20187eb59ee0ef4d35fbc023f7cbdeb8c36099b79375e0ba9a",
+    "results/rce_p8_transition_2026_12_15_3_retry_status.json": "cd6abf41269282965b3bc510e9bc1a9184dc1d8bf8c1beb5d1ad3ae2a851d698",
+    "results/rce_p8_transition_2026_12_15_3_status.json": "785c819f1cc8eaba09a236c96d1e745e9ad68f947d8425fe00936ea24b517ec8",
+    "results/rce_p8_transition_2026_12_15_4_a_request.json": "30c2107f628c40da7e402c38d532f9612bda65e4e75439c149cf6985a301aa82",
+    "results/rce_p8_transition_2026_12_15_4_b_request.json": "4e0c0d403b1b5bbbc12e5dae7e6da7ad7568cb7668ae54fc264aa32b97b94de1",
+    "results/rce_p8_uv_model_2026-12-05_v2_samples1025.json": "15fca46495c5729b563988e18d1b14bb25c1cfcb6eca55c241b750c95f8b3167",
+    "results/rce_wasp18b_final8_prior_diagnostic.json": "962c6c8cb11800b2d16c24697ed55920d355a694cc5aa2cf183cbcaf43d6c46d",
+    "results/rce_wasp18b_final8_prior_plan.json": "c6835c9415f92bb0e2aed338a70bccd6bc9fbccd3653b8235fb1a2d78dd7862f",
+    "results/rce_wasp18b_p7_acceptance.json": "951e61ccd3657fab0f85a585174036c35699eaa54aaa00009a427086342f229e",
+    "results/rce_wasp18b_p8_local_mirror_2026-11-21_namespace.json": "53b53de408039fa89272aac13570d80732ef951ec14b7179d333263e97bbe4dd",
+    "results/rce_wasp18b_p8_matrix_lifetime_2026-11-24_controls.json": "43a59a7066b5195de7c4ed24172875f27527d96775237f1f1f4d148a5f25b8f7",
+    "results/rce_wasp18b_p8_os_fine_equilibrium_2026-11-22.json": "52b92d28c0ef8bfc3a8a56b8972c8a01ef6711c9dbf4bb46cdbf7c4b96f93a4d",
+    "results/rce_wasp18b_p8_os_fine_equilibrium_2026-11-22_analysis.json": "bcdf3b4785076a756a98f11b04641c821b25f7657579af14710fddcff9bf4398",
+    "results/rce_wasp18b_p8_os_fine_equilibrium_2026-11-22_plan.json": "520e9a5e25c40946f16667e143486f2a39b509ad4b9c5a1a90dafdd1506bd8b2",
+    "results/rce_wasp18b_p8_os_refined_finalize_2026-11-15.json": "9f5fea5e8072ebfc3c59f633c3d190b8c82fa8b1dc183186cc6617cee5915697",
+    "results/rce_wasp18b_p8_os_refined_finalize_2026-11-15_analysis.json": "f9e28196452c143b82ceb9c237899b6cde7ce761f7768971108e7c3b3f8f447f",
+    "results/rce_wasp18b_p8_spectral_derivatives_complete.json": "9afd89bda8503a9505a6383e1b1fdc5f29f9d7f6df33c2a1cc9dc1fb74e893ec",
+    "results/rce_wasp18b_p8_stellar_spectral_batch_2026-11-23_controls.json": "3085531a82393bedffb840860b5ac967407313709a474246fdaaad49f7aebdf3",
+    "results/read_rce_p8_clip_2026_12_15.py": "cfc0cca505b003e57c5ec8ad051964208af5c08a9e5d5a50c25fa1eef4fe8ec0",
+    "results/replay_rce_p8_line_tables_2026_12_15.py": "c14aff6bb11ad0b6f1c873e9235251d24b33c76b627eca1864c9655a70319464",
+    "results/replay_rce_p8_nuts_2026_12_15.py": "da8588f86ee3416b0dd3d3097dd578ef219d3e79ff5db79a757a8b01e394f118",
+    "results/resume_rce_p8_clip_2026_12_15.py": "bdc57db616d522d8b6cb01093c334e4225488f707793df97c784d6108b0ab754",
+    "results/resume_rce_p8_dense_2026_12_15.py": "745600c8bc177c36fce142f0cbaf5af89ea6bdb73efd3b90233181f097b13773",
+    "results/resume_rce_p8_third_2026_12_15.py": "12e129aa8886a6753b6cb55a7d4daa516547eb203b492d86e6085ac10c789dad",
+    "results/retry_rce_p8_line_tables_2026_12_15.py": "75ba790971ac451f9856086895b70a29e2344572efaba25c390fb43dfc4ee094",
+    "results/review_rce_p8_clip_classes_2026_12_15.py": "89656cd12a9d6e3fab96c1faa624b588d2ed17c89cbe34291570f9155316e2a7",
+    "results/review_rce_p8_third_threshold_2026_12_15.py": "6cab1f08f625866d0053321ef652e3e593474cde788dd63eb6ccf22bf8d95e42",
+    "results/run_rce_p8_transition_2026_12_15.py": "13edb5e8be3e0f46ae7934533c8027a2c16be7bd34e38616516808c1e751c6b5",
+    "results/run_rce_wasp18b_p8_convergence_queue_2026-11-23.py": "9d6b5cc35c3a689a2d30c3e0745009e60dd11f03c3bfbd1f85c3a550eeb01875",
+    "src/exojax/opacity/diffgrid/core.py": "7c1fcdf2633e8abacd1f9cc0c282430fed877942f6f0a60895bd5ef45709e82e",
+    "tools/rce/branch.py": "bf03b0d22dd051dd88a787ddf553070eda775a1e13cfd2e1c762cc967a9b1023",
+    "tools/rce/clip_margin.py": "ea000ac13907385476d3435e1acfb7ae44bd65190f568595dfa46db6d3ea2d99",
+    "tools/rce/likelihood.py": "3d853b540040b9b7d7cb4b8bd8151f6cb51decae6139da4e1d1c8678dc2a556c",
+    "tools/rce/limiter.py": "3627b433701b3f2dca32b2e94a83cd11d6c608c184b65e925e069d075254273d",
+    "tools/rce/nuts.py": "460d7cc2dff76e3e8120c21453228e3a643266b4e91770578785e7a575fabe18",
+    "tools/rce/physical_nuts.py": "a24c35c5efd3d5acf2b5784c123f2ad6ab3dabb38d83ce5490ae5bbd5f662015",
+    "tools/rce/response.py": "05a6bc5d42e8de1d225696af712aaa29d46d1c4d25ce2de6f4fc5d796b636024",
+    "tools/rce/selection.py": "90292b01854580406dfcacd688ab2ec2eb5b42c0caf66d6c9d1eb45d19efa958",
+    "tools/rce/thermal.py": "c5f292e9081bc544a9787d26e303154be01455a79080db8d66a9ec67ce9aec1c",
+    "tools/rce/verlet.py": "1dc5be3f3cabfa73fb2706d63c0ec320dfb192ff954478d35c9f61bdb990bf1f"
+  },
+  "branches": {
+    "a": {
+      "events": [
+        {
+          "acceptance": 0.0,
+          "diverging": false,
+          "energy": -1044.6541936025603,
+          "evaluations": 1,
+          "event": "initial",
+          "index": 0,
+          "potential": -1045.713151199006,
+          "step_size": 0.001,
+          "steps": 0,
+          "theta": [
+            0.4999999999999998,
+            0.2182862883383252,
+            -2.120263536200091
+          ]
+        },
+        {
+          "acceptance": 1.0,
+          "diverging": false,
+          "energy": -1044.534295753062,
+          "evaluations": 4,
+          "event": "draw",
+          "index": 1,
+          "potential": -1045.7159274794938,
+          "step_size": 0.001,
+          "steps": 3,
+          "theta": [
+            0.4997832645175193,
+            0.2183023047235673,
+            -2.1198963273518783
+          ]
+        },
+        {
+          "counts": {
+            "ACCEPTED": 4,
+            "DERIVATIVE_INVALID": 0,
+            "LIKELIHOOD_EXCLUDED": 0,
+            "NONFINITE_LOG_PROB": 0,
+            "PRIMAL_FAILED": 0,
+            "PRIOR_EXCLUDED": 0
+          },
+          "evaluations": 4,
+          "event": "complete"
+        }
+      ],
+      "injected": "ecd9bca3300c06f86a5662b8da90e511b63d6e2b297d27bb28203208558549c5",
+      "integration": [
+        {
+          "directions": [
+            -1,
+            -1
+          ],
+          "energy_errors": [
+            0.0
+          ],
+          "maximum_position_error": 0.0,
+          "retained": null,
+          "reverse_error": 0.0
+        },
+        {
+          "directions": [
+            -1,
+            -1
+          ],
+          "energy_errors": [
+            0.0,
+            -3.3360402085236274e-07
+          ],
+          "maximum_position_error": 2.220446049250313e-16,
+          "retained": null,
+          "reverse_error": 0.0
+        },
+        {
+          "directions": [
+            -1,
+            -1
+          ],
+          "energy_errors": [
+            0.0,
+            -3.3360402085236274e-07,
+            -6.323161869659089e-07
+          ],
+          "maximum_position_error": 2.220446049250313e-16,
+          "retained": null,
+          "reverse_error": 0.0
+        },
+        {
+          "directions": [
+            -1,
+            -1
+          ],
+          "energy_errors": [
+            0.0,
+            -3.3360402085236274e-07,
+            -6.323161869659089e-07,
+            -8.964755124907242e-07
+          ],
+          "maximum_position_error": 2.220446049250313e-16,
+          "retained": 2,
+          "reverse_error": 0.0
+        }
+      ],
+      "measurements": [
+        {
+          "comparisons": {
+            "candidate_diagnostic": [
+              {
+                "finite_difference": 8254.502305649272,
+                "normalized_error": 4.796495343514335e-07,
+                "passed": true,
+                "score": 8254.502325448011,
+                "step": 2e-05,
+                "weighted_relative_error": 2.978261407549744e-09
+              },
+              {
+                "finite_difference": 8254.502320101947,
+                "normalized_error": 1.2951518189811078e-07,
+                "passed": true,
+                "score": 8254.502325448011,
+                "step": 1e-05,
+                "weighted_relative_error": 8.954694766263824e-10
+              }
+            ],
+            "synthetic": [
+              {
+                "finite_difference": -0.48988074051145236,
+                "normalized_error": 2.864341942149083e-05,
+                "passed": true,
+                "score": -0.48988052713508823,
+                "step": 2e-05,
+                "weighted_relative_error": 2.978261407549744e-09
+              },
+              {
+                "finite_difference": -0.48988058048197997,
+                "normalized_error": 7.161230818956641e-06,
+                "passed": true,
+                "score": -0.48988052713508823,
+                "step": 1e-05,
+                "weighted_relative_error": 8.954694766263824e-10
+              }
+            ]
+          },
+          "derivative_receipt": "original",
+          "fresh_linear_modes": {
+            "decay_days": 674.9421316144038,
+            "dynamic_modes": 424,
+            "fastest_rate_per_s": -0.38799591331466277,
+            "lyapunov_defect": 3.1082085650032997e-09,
+            "slowest_rate_per_s": -1.7148246541358855e-08
+          },
+          "independent_flux_errors_cgs": [
+            4.011177225038409e-06,
+            3.015724360011518e-06,
+            3.731431206688285e-06,
+            5.100082489661872e-06,
+            3.601729986257851e-06
+          ],
+          "joint_iterations": null,
+          "local_mask_unchanged": true,
+          "maximum_shift_K": 1.3418630398796267,
+          "minimum_margin": 56.463151277275756,
+          "nonlinear_iterations": [
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "parameter_checks": [
+            0.07531041522782753,
+            0.03361281215208228,
+            0.013830848954704971
+          ],
+          "parameters": [
+            0.4998916438329759,
+            0.21829428615643404,
+            -2.1200810184942323
+          ],
+          "seconds": 11188.408229909837,
+          "slope": {
+            "cells": [
+              195
+            ],
+            "from_anchor": [],
+            "from_center": [
+              [],
+              [],
+              [],
+              []
+            ],
+            "matching_sides": [
+              {
+                "normalized_temperature_error": 0.000621275739061739,
+                "passed": true,
+                "relative_spectral_error": 7.405677079354449e-10,
+                "side": -1
+              },
+              {
+                "normalized_temperature_error": 0.000759333740465039,
+                "passed": true,
+                "relative_spectral_error": 2.6566986227546775e-09,
+                "side": 1
+              }
+            ],
+            "passed": true,
+            "tangent_limit": 3.1226653082226206e-05
+          },
+          "solver": "dense",
+          "switches": [],
+          "temperature_errors": [
+            0.0015783867688884544,
+            0.00044404101456253277
+          ]
+        },
+        {
+          "comparisons": {
+            "candidate_diagnostic": [
+              {
+                "finite_difference": 8267.827856949045,
+                "normalized_error": 4.473845319463524e-07,
+                "passed": true,
+                "score": 8267.827875445773,
+                "step": 2e-05,
+                "weighted_relative_error": 2.783387346673428e-09
+              },
+              {
+                "finite_difference": 8267.827874768891,
+                "normalized_error": 1.637190535450572e-08,
+                "passed": true,
+                "score": 8267.827875445773,
+                "step": 1e-05,
+                "weighted_relative_error": 5.012420481637457e-10
+              }
+            ],
+            "synthetic": [
+              {
+                "finite_difference": -0.9872676693935237,
+                "normalized_error": 2.1100507928460574e-05,
+                "passed": true,
+                "score": -0.9872674597317598,
+                "step": 2e-05,
+                "weighted_relative_error": 2.783387346673428e-09
+              },
+              {
+                "finite_difference": -0.9872675126619409,
+                "normalized_error": 5.326930793110037e-06,
+                "passed": true,
+                "score": -0.9872674597317598,
+                "step": 1e-05,
+                "weighted_relative_error": 5.012420481637457e-10
+              }
+            ]
+          },
+          "derivative_receipt": "original",
+          "direct": {
+            "accepted": [
+              {
+                "axis": 0,
+                "balance": 0.003501816691480276,
+                "correction": 0.6342257426327657,
+                "passed": true
+              },
+              {
+                "axis": 1,
+                "balance": 8.041673494411644e-05,
+                "correction": 0.01282580196777253,
+                "passed": true
+              },
+              {
+                "axis": 2,
+                "balance": 0.007112705066718386,
+                "correction": 0.20904530205724128,
+                "passed": true
+              }
+            ],
+            "normalized_errors": [
+              1.1770281168337501e-05,
+              6.595041960750041e-06,
+              5.277021423831091e-06
+            ]
+          },
+          "fresh_linear_modes": null,
+          "independent_flux_errors_cgs": [
+            4.812114639207721e-06,
+            3.7110294215381145e-06,
+            4.09706262871623e-06,
+            3.9971055230125785e-06,
+            4.204659489914775e-06
+          ],
+          "joint_iterations": 14,
+          "local_mask_unchanged": true,
+          "maximum_shift_K": 2.751792748545995,
+          "minimum_margin": 108.87094510777388,
+          "nonlinear_iterations": [
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "parameter_checks": [
+            0.04638311091552568,
+            0.07086145962776015,
+            0.014331895101226257
+          ],
+          "parameters": [
+            0.4997832645175193,
+            0.2183023047235673,
+            -2.1198963273518783
+          ],
+          "seconds": 5899.345146756619,
+          "shared_flux": {
+            "infrared": [
+              0.0,
+              1.0986833332102455e-07,
+              0.0,
+              0.0
+            ],
+            "native": [
+              6.882392991321355e-07,
+              7.252623060502024e-07,
+              2.816659051858003e-08,
+              1.2899550611673372e-06
+            ],
+            "original_eight": [
+              1.802448665604289e-06,
+              9.601745969731302e-07,
+              1.833893603409504e-06,
+              2.075714298056247e-06
+            ],
+            "ultraviolet": [
+              1.9761148821899699e-07,
+              2.0187794308375748e-07,
+              2.270818836847911e-06,
+              2.2670387484941514e-06
+            ]
+          },
+          "slope": {
+            "cells": [
+              179
+            ],
+            "from_anchor": [
+              179
+            ],
+            "from_center": [
+              [],
+              [],
+              [],
+              []
+            ],
+            "matching_sides": [
+              {
+                "normalized_temperature_error": 0.000931042850467166,
+                "passed": true,
+                "relative_spectral_error": 2.3635496868097007e-09,
+                "side": -1
+              },
+              {
+                "normalized_temperature_error": 0.0008464094684996478,
+                "passed": true,
+                "relative_spectral_error": 2.451726793379016e-09,
+                "side": 1
+              }
+            ],
+            "passed": true,
+            "tangent_limit": -5.459978679932518e-05
+          },
+          "solver": "GCR",
+          "switches": [
+            180
+          ],
+          "temperature_errors": [
+            0.0018752530829216371,
+            0.0004932634617191151
+          ]
+        },
+        {
+          "comparisons": {
+            "candidate_diagnostic": [
+              {
+                "finite_difference": 8279.954484140635,
+                "normalized_error": 5.889114808179934e-07,
+                "passed": true,
+                "score": 8279.95445975689,
+                "step": 2e-05,
+                "weighted_relative_error": 4.695348111477245e-08
+              },
+              {
+                "finite_difference": 8279.954441195869,
+                "normalized_error": 4.4828215671698144e-07,
+                "passed": true,
+                "score": 8279.95445975689,
+                "step": 1e-05,
+                "weighted_relative_error": 2.4725085207141875e-09
+              }
+            ],
+            "synthetic": [
+              {
+                "finite_difference": -1.491266332486656,
+                "normalized_error": 1.6334066833908823e-05,
+                "passed": true,
+                "score": -1.4912661290241187,
+                "step": 2e-05,
+                "weighted_relative_error": 4.695348111477245e-08
+              },
+              {
+                "finite_difference": -1.4912661776535163,
+                "normalized_error": 3.903990589628202e-06,
+                "passed": true,
+                "score": -1.4912661290241187,
+                "step": 1e-05,
+                "weighted_relative_error": 2.4725085207141875e-09
+              }
+            ]
+          },
+          "derivative_receipt": "clip_transfer",
+          "direct": {
+            "accepted": [
+              {
+                "axis": 0,
+                "balance": 0.00017260325554951022,
+                "correction": 0.03502181763619061,
+                "passed": true
+              },
+              {
+                "axis": 1,
+                "balance": 0.000690525657483334,
+                "correction": 0.041202087228671636,
+                "passed": true
+              },
+              {
+                "axis": 2,
+                "balance": 0.017532146158824726,
+                "correction": 0.39000581996726624,
+                "passed": true
+              }
+            ],
+            "normalized_errors": [
+              9.197370102513545e-06,
+              4.857917974156391e-06,
+              6.554926339880271e-06
+            ]
+          },
+          "fresh_linear_modes": null,
+          "independent_flux_errors_cgs": [
+            2.851273166015744e-06,
+            5.228546797297895e-06,
+            4.753921530209482e-06,
+            4.853325663134456e-06,
+            5.327834514901042e-06
+          ],
+          "joint_iterations": 15,
+          "local_mask_unchanged": true,
+          "maximum_shift_K": 4.238721874131443,
+          "minimum_margin": 302.8580018132925,
+          "nonlinear_iterations": [
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "parameter_checks": [
+            0.037175813584639734,
+            0.06059417761169125,
+            0.009560370164477404
+          ],
+          "parameters": [
+            0.49967486205644573,
+            0.2183103440696406,
+            -2.119709719451042
+          ],
+          "seconds": 6191.691041637212,
+          "shared_flux": {
+            "infrared": [
+              0.0,
+              3.705671139245004e-07,
+              0.0,
+              1.5941959671205277e-06
+            ],
+            "native": [
+              6.923019331522143e-07,
+              7.334308847792034e-07,
+              2.8058111360776314e-08,
+              1.2895981967912242e-06
+            ],
+            "original_eight": [
+              1.938324526096737e-06,
+              7.059049135051554e-07,
+              1.5738657646912352e-06,
+              3.2955855665843513e-06
+            ],
+            "ultraviolet": [
+              1.4082890697466205e-07,
+              1.9218424421779746e-07,
+              2.393844427891903e-06,
+              2.3881207276037926e-06
+            ]
+          },
+          "slope": {
+            "cells": [
+              194
+            ],
+            "from_anchor": [
+              179
+            ],
+            "from_center": [
+              [
+                194
+              ],
+              [],
+              [
+                194
+              ],
+              []
+            ],
+            "matching_sides": [
+              {
+                "normalized_temperature_error": 0.005459884590481434,
+                "passed": true,
+                "relative_spectral_error": 8.808688656233589e-09,
+                "side": 1
+              }
+            ],
+            "passed": true,
+            "tangent_limit": -9.920392115969704e-06
+          },
+          "solver": "GCR",
+          "switches": [
+            155,
+            180
+          ],
+          "temperature_errors": [
+            0.04869495754180563,
+            0.0005244380709470929
+          ]
+        }
+      ],
+      "physical_chords": [
+        {
+          "directional_change_sigma": 1.6592817107009107e-06,
+          "maximum_temperature_change_K": 1.3418630398796267,
+          "observation_log_likelihood_change": 1.7532213540321266,
+          "spectral_distance_sigma": 0.01020025654024799,
+          "spectral_linear_errors_sigma": [
+            6.647119855907993e-07,
+            1.0544679649942878e-06
+          ],
+          "switches": [],
+          "temperature_linear_errors_K": [
+            0.025221682540467638,
+            0.02630446760342897
+          ]
+        },
+        {
+          "directional_change_sigma": 1.2025467823514738e-06,
+          "maximum_temperature_change_K": 1.4099297086663682,
+          "observation_log_likelihood_change": 1.774403838610107,
+          "spectral_distance_sigma": 0.01032329253476207,
+          "spectral_linear_errors_sigma": [
+            6.004227632282337e-07,
+            6.022005797687312e-07
+          ],
+          "switches": [
+            {
+              "becomes_convective": false,
+              "interface": 180,
+              "left": 0.7419097256514869,
+              "right": 0.742882400134439
+            }
+          ],
+          "temperature_linear_errors_K": [
+            0.029444351223492093,
+            0.030875684593301367
+          ]
+        },
+        {
+          "directional_change_sigma": 1.2027482907227406e-06,
+          "maximum_temperature_change_K": 1.4869291255854478,
+          "observation_log_likelihood_change": 1.7930399364500538,
+          "spectral_distance_sigma": 0.010431514890243583,
+          "spectral_linear_errors_sigma": [
+            6.092577649767647e-07,
+            5.942335215301249e-07
+          ],
+          "switches": [
+            {
+              "becomes_convective": false,
+              "interface": 155,
+              "left": 0.6521381550932838,
+              "right": 0.6511777353147845
+            }
+          ],
+          "temperature_linear_errors_K": [
+            0.034767464998867625,
+            0.0417815077950659
+          ]
+        }
+      ],
+      "selection": {
+        "checks": [
+          {
+            "choices": 3,
+            "excluded_subtree": false,
+            "maximum_error": 0.0,
+            "moving": true,
+            "retained": 2
+          }
+        ],
+        "draws": 3,
+        "minimum_margin": 0.1451067390334797
+      },
+      "status": "complete",
+      "trajectory": [
+        [
+          0.4999999999999998,
+          0.2182862883383252,
+          -2.120263536200091
+        ],
+        [
+          0.4998916438329759,
+          0.21829428615643404,
+          -2.1200810184942323
+        ],
+        [
+          0.4997832645175193,
+          0.2183023047235673,
+          -2.1198963273518783
+        ],
+        [
+          0.49967486205644573,
+          0.2183103440696406,
+          -2.119709719451042
+        ]
+      ],
+      "version": "0.19.0"
+    },
+    "b": {
+      "events": [
+        {
+          "acceptance": 0.0,
+          "diverging": false,
+          "energy": -1044.6541936025603,
+          "evaluations": 1,
+          "event": "initial",
+          "index": 0,
+          "potential": -1045.713151199006,
+          "step_size": 0.001,
+          "steps": 0,
+          "theta": [
+            0.4999999999999998,
+            0.2182862883383252,
+            -2.120263536200091
+          ]
+        },
+        {
+          "acceptance": 1.0,
+          "diverging": false,
+          "energy": -1044.5342957546545,
+          "evaluations": 4,
+          "event": "draw",
+          "index": 1,
+          "potential": -1045.7159267922382,
+          "step_size": 0.001,
+          "steps": 3,
+          "theta": [
+            0.49978326452053823,
+            0.21830230472351272,
+            -2.119896328043713
+          ]
+        },
+        {
+          "counts": {
+            "ACCEPTED": 4,
+            "DERIVATIVE_INVALID": 0,
+            "LIKELIHOOD_EXCLUDED": 0,
+            "NONFINITE_LOG_PROB": 0,
+            "PRIMAL_FAILED": 0,
+            "PRIOR_EXCLUDED": 0
+          },
+          "evaluations": 4,
+          "event": "complete"
+        }
+      ],
+      "injected": "70dbd402fc6b0bf2bcf2941add11fd939dee2c5baffa0d6b08c8d12b296f97ba",
+      "integration": [
+        {
+          "directions": [
+            -1,
+            -1
+          ],
+          "energy_errors": [
+            0.0
+          ],
+          "maximum_position_error": 0.0,
+          "retained": null,
+          "reverse_error": 0.0
+        },
+        {
+          "directions": [
+            -1,
+            -1
+          ],
+          "energy_errors": [
+            0.0,
+            -3.344007382111158e-07
+          ],
+          "maximum_position_error": 2.220446049250313e-16,
+          "retained": null,
+          "reverse_error": 0.0
+        },
+        {
+          "directions": [
+            -1,
+            -1
+          ],
+          "energy_errors": [
+            0.0,
+            -3.344007382111158e-07,
+            -6.339087121887133e-07
+          ],
+          "maximum_position_error": 2.220446049250313e-16,
+          "retained": null,
+          "reverse_error": 0.0
+        },
+        {
+          "directions": [
+            -1,
+            -1
+          ],
+          "energy_errors": [
+            0.0,
+            -3.344007382111158e-07,
+            -6.339087121887133e-07,
+            -8.988226909423247e-07
+          ],
+          "maximum_position_error": 2.220446049250313e-16,
+          "retained": 2,
+          "reverse_error": 0.0
+        }
+      ],
+      "measurements": [
+        {
+          "comparisons": {
+            "candidate_diagnostic": [
+              {
+                "finite_difference": 8267.038643429492,
+                "normalized_error": 3.3207621533352677e-07,
+                "passed": true,
+                "score": 8267.038657157587,
+                "step": 2e-05,
+                "weighted_relative_error": 2.4451118862316914e-09
+              },
+              {
+                "finite_difference": 8267.03866013675,
+                "normalized_error": 7.206455597353078e-08,
+                "passed": true,
+                "score": 8267.038657157587,
+                "step": 1e-05,
+                "weighted_relative_error": 4.336809283727742e-10
+              }
+            ],
+            "synthetic": [
+              {
+                "finite_difference": -0.491475367956174,
+                "normalized_error": 2.9650602516000856e-05,
+                "passed": true,
+                "score": -0.4914751468404903,
+                "step": 2e-05,
+                "weighted_relative_error": 2.4451118862316914e-09
+              },
+              {
+                "finite_difference": -0.49147520255878646,
+                "normalized_error": 7.471568837284952e-06,
+                "passed": true,
+                "score": -0.4914751468404903,
+                "step": 1e-05,
+                "weighted_relative_error": 4.336809283727742e-10
+              }
+            ]
+          },
+          "derivative_receipt": "clip_transfer",
+          "discarded_blocks": 8,
+          "fresh_linear_modes": {
+            "decay_days": 674.9450602472539,
+            "dynamic_modes": 445,
+            "fastest_rate_per_s": -0.42123315693993474,
+            "lyapunov_defect": 3.852748363121538e-09,
+            "slowest_rate_per_s": -1.714817213394246e-08
+          },
+          "independent_flux_errors_cgs": [
+            5.872891051694751e-06,
+            4.4858461478725076e-06,
+            3.905821358785033e-06,
+            5.225228960625827e-06,
+            3.6002020351588726e-06
+          ],
+          "interrupted": {
+            "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_b_root_task.json.status.json",
+            "sha256": "d06e014d52b8fb4d91a14321aa079ba0b4a9a8fd3cf3e71289c711c5800c8654"
+          },
+          "joint_iterations": null,
+          "local_mask_unchanged": true,
+          "maximum_shift_K": 1.3815245740602222,
+          "minimum_margin": 387.8715944461874,
+          "nonlinear_iterations": [
+            4,
+            4,
+            5,
+            4,
+            5
+          ],
+          "parameter_checks": [
+            0.07826337588223838,
+            0.06668935424066459,
+            0.012929331934147168
+          ],
+          "parameters": [
+            0.4998916438329759,
+            0.21829428615643404,
+            -2.1200810184942323
+          ],
+          "prior_seconds": 9482.281610447913,
+          "replay_errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "seconds": 4164.100869316608,
+          "slope": {
+            "cells": [
+              231
+            ],
+            "from_anchor": [
+              216,
+              231
+            ],
+            "from_center": [
+              [],
+              [
+                231
+              ],
+              [],
+              [
+                231
+              ]
+            ],
+            "matching_sides": [
+              {
+                "normalized_temperature_error": 0.00014694554090503089,
+                "passed": true,
+                "relative_spectral_error": 9.97163520302362e-10,
+                "side": -1
+              }
+            ],
+            "passed": true,
+            "tangent_limit": 6.985015868011393e-06
+          },
+          "solver": "dense",
+          "switches": [
+            217
+          ],
+          "temperature_errors": [
+            0.017890637389722495,
+            0.008258126457969599
+          ]
+        },
+        {
+          "comparisons": {
+            "candidate_diagnostic": [
+              {
+                "finite_difference": 8280.401318512279,
+                "normalized_error": 1.3575149090600313e-07,
+                "passed": true,
+                "score": 8280.401324133341,
+                "step": 2e-05,
+                "weighted_relative_error": 7.416678216440805e-10
+              },
+              {
+                "finite_difference": 8280.401316970063,
+                "normalized_error": 1.7299677231476326e-07,
+                "passed": true,
+                "score": 8280.401324133341,
+                "step": 1e-05,
+                "weighted_relative_error": 1.0272253105414348e-09
+              }
+            ],
+            "synthetic": [
+              {
+                "finite_difference": -0.9904772658942748,
+                "normalized_error": 2.2390523690214014e-05,
+                "passed": true,
+                "score": -0.9904770430551578,
+                "step": 2e-05,
+                "weighted_relative_error": 7.416678216440805e-10
+              },
+              {
+                "finite_difference": -0.9904770979694026,
+                "normalized_error": 5.517696876702938e-06,
+                "passed": true,
+                "score": -0.9904770430551578,
+                "step": 1e-05,
+                "weighted_relative_error": 1.0272253105414348e-09
+              }
+            ]
+          },
+          "derivative_receipt": "original",
+          "direct": {
+            "accepted": [
+              {
+                "axis": 0,
+                "balance": 0.003768686414345504,
+                "correction": 0.05778669098437489,
+                "passed": true
+              },
+              {
+                "axis": 1,
+                "balance": 3.9331921110671935e-05,
+                "correction": 0.006781443489401207,
+                "passed": true
+              },
+              {
+                "axis": 2,
+                "balance": 0.002495083365298003,
+                "correction": 0.6142439574008361,
+                "passed": true
+              }
+            ],
+            "normalized_errors": [
+              1.4970359517028519e-05,
+              1.0987647784277992e-05,
+              5.7610826378457076e-06
+            ]
+          },
+          "fresh_linear_modes": null,
+          "independent_flux_errors_cgs": [
+            5.028559826314449e-06,
+            3.7215795600786805e-06,
+            4.256711690686643e-06,
+            5.249559762887657e-06,
+            3.2661337172612548e-06
+          ],
+          "joint_iterations": 14,
+          "local_mask_unchanged": true,
+          "maximum_shift_K": 2.771896535612086,
+          "minimum_margin": 297.7424250904005,
+          "nonlinear_iterations": [
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "parameter_checks": [
+            0.09189683790159439,
+            0.09283011109848786,
+            0.012595292272845171
+          ],
+          "parameters": [
+            0.49978326452053823,
+            0.21830230472351272,
+            -2.119896328043713
+          ],
+          "seconds": 6449.463855303824,
+          "shared_flux": {
+            "infrared": [
+              0.0,
+              1.5918371702514725e-06,
+              0.0,
+              1.4030836871150033e-05
+            ],
+            "native": [
+              1.2432428593745982e-06,
+              7.115908926858393e-07,
+              2.8060476219751138e-08,
+              1.3981715612779982e-06
+            ],
+            "original_eight": [
+              9.944260584776303e-07,
+              7.214467513427694e-07,
+              1.4135594416006398e-06,
+              2.483059815018906e-06
+            ],
+            "ultraviolet": [
+              1.974328232207701e-07,
+              1.0791504150575615e-07,
+              2.1342676557030083e-06,
+              2.131915053467864e-06
+            ]
+          },
+          "slope": {
+            "cells": [
+              230
+            ],
+            "from_anchor": [
+              216
+            ],
+            "from_center": [
+              [],
+              [],
+              [],
+              []
+            ],
+            "matching_sides": [
+              {
+                "normalized_temperature_error": 0.00036112228446733116,
+                "passed": true,
+                "relative_spectral_error": 2.13824274948826e-09,
+                "side": -1
+              },
+              {
+                "normalized_temperature_error": 0.00014047016551186833,
+                "passed": true,
+                "relative_spectral_error": 1.955666376525486e-09,
+                "side": 1
+              }
+            ],
+            "passed": true,
+            "tangent_limit": 5.1273688762800024e-05
+          },
+          "solver": "GCR",
+          "switches": [
+            217
+          ],
+          "temperature_errors": [
+            0.0001808949790927108,
+            0.0001275855501928468
+          ]
+        },
+        {
+          "comparisons": {
+            "candidate_diagnostic": [
+              {
+                "finite_difference": 8292.584278333148,
+                "normalized_error": 5.965489017144832e-07,
+                "passed": true,
+                "score": 8292.584253595505,
+                "step": 2e-05,
+                "weighted_relative_error": 3.5956434170348335e-09
+              },
+              {
+                "finite_difference": 8292.584273348582,
+                "normalized_error": 4.7634596903337277e-07,
+                "passed": true,
+                "score": 8292.584253595505,
+                "step": 1e-05,
+                "weighted_relative_error": 2.6876022816352123e-09
+              }
+            ],
+            "synthetic": [
+              {
+                "finite_difference": -1.4961133124136647,
+                "normalized_error": 1.8397729583610615e-05,
+                "passed": true,
+                "score": -1.4961130827995972,
+                "step": 2e-05,
+                "weighted_relative_error": 3.5956434170348335e-09
+              },
+              {
+                "finite_difference": -1.4961131428268073,
+                "normalized_error": 4.809654699148229e-06,
+                "passed": true,
+                "score": -1.4961130827995972,
+                "step": 1e-05,
+                "weighted_relative_error": 2.6876022816352123e-09
+              }
+            ]
+          },
+          "derivative_receipt": "original",
+          "direct": {
+            "accepted": [
+              {
+                "axis": 0,
+                "balance": 0.01775499315643611,
+                "correction": 0.2420114121821502,
+                "passed": true
+              },
+              {
+                "axis": 1,
+                "balance": 8.689819806855416e-05,
+                "correction": 0.03940373841943041,
+                "passed": true
+              },
+              {
+                "axis": 2,
+                "balance": 7.664397680002753e-05,
+                "correction": 0.003277397516703168,
+                "passed": true
+              }
+            ],
+            "normalized_errors": [
+              1.1617661350342922e-05,
+              6.080905466231963e-06,
+              5.963127172373806e-06
+            ]
+          },
+          "fresh_linear_modes": null,
+          "independent_flux_errors_cgs": [
+            5.453170160762966e-06,
+            3.868131898343563e-06,
+            5.166162736713886e-06,
+            4.151981556788087e-06,
+            5.3394760470837355e-06
+          ],
+          "joint_iterations": 15,
+          "local_mask_unchanged": true,
+          "maximum_shift_K": 4.1692785141240165,
+          "minimum_margin": 207.02370700455504,
+          "nonlinear_iterations": [
+            5,
+            5,
+            6,
+            5,
+            5
+          ],
+          "parameter_checks": [
+            0.050436983542282154,
+            0.09273897515935159,
+            0.008819563458011747
+          ],
+          "parameters": [
+            0.49967486206855805,
+            0.21831034406941924,
+            -2.119709722230551
+          ],
+          "seconds": 6241.204893615097,
+          "shared_flux": {
+            "infrared": [
+              1.4854582344493723e-06,
+              1.0796503511030097e-07,
+              6.426380734103431e-07,
+              1.5798382315542914e-06
+            ],
+            "native": [
+              1.2286391918340697e-06,
+              6.902530017931885e-07,
+              2.813220832949458e-08,
+              1.278408209233326e-06
+            ],
+            "original_eight": [
+              9.960997314980218e-07,
+              6.400013139990296e-07,
+              1.328168199134908e-06,
+              1.7332808165968362e-06
+            ],
+            "ultraviolet": [
+              1.4069987471133854e-07,
+              1.0775944720858624e-07,
+              1.95233152320027e-06,
+              2.219012038704272e-06
+            ]
+          },
+          "slope": {
+            "cells": [
+              230
+            ],
+            "from_anchor": [
+              216
+            ],
+            "from_center": [
+              [],
+              [],
+              [],
+              []
+            ],
+            "matching_sides": [
+              {
+                "normalized_temperature_error": 0.00018209186392237163,
+                "passed": true,
+                "relative_spectral_error": 1.3493179296663227e-09,
+                "side": -1
+              },
+              {
+                "normalized_temperature_error": 0.00026441612238898204,
+                "passed": true,
+                "relative_spectral_error": 4.47492492574791e-09,
+                "side": 1
+              }
+            ],
+            "passed": true,
+            "tangent_limit": -9.52123982718526e-05
+          },
+          "solver": "GCR",
+          "switches": [
+            217
+          ],
+          "temperature_errors": [
+            0.00036884624507801174,
+            0.00014714491539163162
+          ]
+        }
+      ],
+      "physical_chords": [
+        {
+          "directional_change_sigma": 1.6519894966150897e-06,
+          "maximum_temperature_change_K": 1.3815245740602222,
+          "observation_log_likelihood_change": 1.7558860634055298,
+          "spectral_distance_sigma": 0.01021684984983231,
+          "spectral_linear_errors_sigma": [
+            6.659808713162456e-07,
+            1.048250214037276e-06
+          ],
+          "switches": [
+            {
+              "becomes_convective": false,
+              "interface": 217,
+              "left": 0.7428693431052429,
+              "right": 0.7430022306122714
+            }
+          ],
+          "temperature_linear_errors_K": [
+            0.006486430270318894,
+            0.01876930904562682
+          ]
+        },
+        {
+          "directional_change_sigma": 1.2728509411909464e-06,
+          "maximum_temperature_change_K": 1.390371961551864,
+          "observation_log_likelihood_change": 1.7770862491955668,
+          "spectral_distance_sigma": 0.010339989479609065,
+          "spectral_linear_errors_sigma": [
+            6.364462344087814e-07,
+            6.36404716710643e-07
+          ],
+          "switches": [],
+          "temperature_linear_errors_K": [
+            0.006269508202142449,
+            0.006375721713513527
+          ]
+        },
+        {
+          "directional_change_sigma": 1.2891892404945603e-06,
+          "maximum_temperature_change_K": 1.3973819785119304,
+          "observation_log_likelihood_change": 1.795739086319017,
+          "spectral_distance_sigma": 0.01044830791823823,
+          "spectral_linear_errors_sigma": [
+            6.435987434962334e-07,
+            6.456043960336302e-07
+          ],
+          "switches": [],
+          "temperature_linear_errors_K": [
+            0.006717075845139031,
+            0.0068273901573771
+          ]
+        }
+      ],
+      "selection": {
+        "checks": [
+          {
+            "choices": 3,
+            "excluded_subtree": false,
+            "maximum_error": 0.0,
+            "moving": true,
+            "retained": 2
+          }
+        ],
+        "draws": 3,
+        "minimum_margin": 0.14510673884538483
+      },
+      "status": "complete",
+      "trajectory": [
+        [
+          0.4999999999999998,
+          0.2182862883383252,
+          -2.120263536200091
+        ],
+        [
+          0.4998916438329759,
+          0.21829428615643404,
+          -2.1200810184942323
+        ],
+        [
+          0.49978326452053823,
+          0.21830230472351272,
+          -2.119896328043713
+        ],
+        [
+          0.49967486206855805,
+          0.21831034406941924,
+          -2.119709722230551
+        ]
+      ],
+      "version": "0.19.0"
+    }
+  },
+  "dense_validation": [
+    {
+      "affine": [
+        {
+          "branch": "b",
+          "fixed": {
+            "calls": 4,
+            "error_K": 4.274625098332763e-11
+          },
+          "measured": {
+            "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_audit_b_b_root.json",
+            "sha256": "7b93ad82bfa6096aef478cbc4d0b091b88093c60461909137c62ba0e87208f38"
+          },
+          "secant": {
+            "calls": 4,
+            "error_K": 2.1072082745376974e-08
+          }
+        },
+        {
+          "branch": "a",
+          "fixed": {
+            "calls": 6,
+            "error_K": 4.0245140553452075e-11
+          },
+          "measured": {
+            "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_audit_a_a_root.json",
+            "sha256": "2d9185bc16aab50b0857674348bc0b5d5fdc0a514423616828aef728542e5102"
+          },
+          "secant": {
+            "calls": 5,
+            "error_K": 1.9404069462325424e-09
+          }
+        }
+      ],
+      "dense": [
+        {
+          "actions": 16,
+          "branch": "b",
+          "inputs": [
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_corrected_recovery_2026-12-05_v3_b_c482_matrix0.npz",
+              "sha256": "41f5965c90beaa44b71f15bec19cb9c86eeddbae4080a8ff7c7430f7945d39ca"
+            },
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_corrected_recovery_2026-12-06_v5_b_c482.json",
+              "sha256": "3a5e9bf895921eac8a0fc5938bd8e5784664682d32c7fb8a8565e33610c9301d"
+            }
+          ],
+          "maximum_absolute_error": 2.77197304967558e-05,
+          "maximum_balance": 0.0008507002214957335,
+          "normalized_error": 1.2809269610467723e-06,
+          "parameters": 3
+        },
+        {
+          "actions": 14,
+          "branch": "a",
+          "inputs": [
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_corrected_recovery_2026-12-06_v5_a_c450_matrix0.npz",
+              "sha256": "225a682bb732df311c807989763c6856f28abec12ca6f3e62304d9d6547f94da"
+            },
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_corrected_recovery_2026-12-06_v5_a_c450.json",
+              "sha256": "fab52229794e544e1fc5161ae1330d8f0cc581b0d7eee5c822be82345823f9e6"
+            }
+          ],
+          "maximum_absolute_error": 8.216334208555054e-07,
+          "maximum_balance": 0.003135612974042609,
+          "normalized_error": 2.7556989125830016e-07,
+          "parameters": 3
+        },
+        {
+          "actions": 13,
+          "branch": "b",
+          "inputs": [
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_audit_b_b_root.json",
+              "sha256": "7b93ad82bfa6096aef478cbc4d0b091b88093c60461909137c62ba0e87208f38"
+            },
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_audit_b_b_root_audit.json",
+              "sha256": "2d790b6a14eb5ecdab447ae5be706fe968b2ded6f30b5ddf5027a8bcc5fc8fd6"
+            },
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_b_root_matrix.npz",
+              "sha256": "31cad1bca2e0a48879032e0237b1dc7012ee299efef45f61e1c43f2b1703b635"
+            },
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_b_root_response.npz",
+              "sha256": "505aecf159b3dd72237e0e98b4f0308b066e7849dd136eab87aa1df8c9e9b6c2"
+            }
+          ],
+          "maximum_absolute_error": 4.147236268181587e-06,
+          "maximum_balance": 0.013030546415693125,
+          "normalized_error": 3.4686192870964647e-06,
+          "parameters": 3
+        },
+        {
+          "actions": 11,
+          "branch": "a",
+          "inputs": [
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_audit_a_a_root.json",
+              "sha256": "2d9185bc16aab50b0857674348bc0b5d5fdc0a514423616828aef728542e5102"
+            },
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_audit_a_a_root_audit.json",
+              "sha256": "1dc0ba2a8f39d5b85385bd5dbb291ebdcdf4b4c482eb7dba696b477d05471cae"
+            },
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_audit_a_a_root_matrix.npz",
+              "sha256": "64e7b3861ff844af0e223be88ba570db57745177805998ca4362434628a83c40"
+            },
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_audit_a_a_root_response.npz",
+              "sha256": "c4f45862b562bbb2b66c731f3e303927113cb71052cf5375d41eb944ab3bdd6a"
+            }
+          ],
+          "maximum_absolute_error": 1.0011979156843154e-05,
+          "maximum_balance": 0.08385538780252923,
+          "normalized_error": 8.404775511980245e-06,
+          "parameters": 3
+        }
+      ]
+    },
+    {
+      "affine": [
+        {
+          "branch": "b",
+          "fixed": {
+            "calls": 4,
+            "error_K": 4.274625098332763e-11
+          },
+          "measured": {
+            "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_audit_b_b_root.json",
+            "sha256": "7b93ad82bfa6096aef478cbc4d0b091b88093c60461909137c62ba0e87208f38"
+          },
+          "secant": {
+            "calls": 4,
+            "error_K": 2.1072082745376974e-08
+          }
+        },
+        {
+          "branch": "a",
+          "fixed": {
+            "calls": 6,
+            "error_K": 4.0245140553452075e-11
+          },
+          "measured": {
+            "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_audit_a_a_root.json",
+            "sha256": "2d9185bc16aab50b0857674348bc0b5d5fdc0a514423616828aef728542e5102"
+          },
+          "secant": {
+            "calls": 5,
+            "error_K": 1.9404069462325424e-09
+          }
+        }
+      ],
+      "dense": [
+        {
+          "actions": 16,
+          "branch": "b",
+          "inputs": [
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_corrected_recovery_2026-12-05_v3_b_c482_matrix0.npz",
+              "sha256": "41f5965c90beaa44b71f15bec19cb9c86eeddbae4080a8ff7c7430f7945d39ca"
+            },
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_corrected_recovery_2026-12-06_v5_b_c482.json",
+              "sha256": "3a5e9bf895921eac8a0fc5938bd8e5784664682d32c7fb8a8565e33610c9301d"
+            }
+          ],
+          "maximum_absolute_error": 2.77197304967558e-05,
+          "maximum_balance": 0.0008507002214957335,
+          "normalized_error": 1.2809269610467723e-06,
+          "parameters": 3
+        },
+        {
+          "actions": 14,
+          "branch": "a",
+          "inputs": [
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_corrected_recovery_2026-12-06_v5_a_c450_matrix0.npz",
+              "sha256": "225a682bb732df311c807989763c6856f28abec12ca6f3e62304d9d6547f94da"
+            },
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_corrected_recovery_2026-12-06_v5_a_c450.json",
+              "sha256": "fab52229794e544e1fc5161ae1330d8f0cc581b0d7eee5c822be82345823f9e6"
+            }
+          ],
+          "maximum_absolute_error": 8.216334208555054e-07,
+          "maximum_balance": 0.003135612974042609,
+          "normalized_error": 2.7556989125830016e-07,
+          "parameters": 3
+        },
+        {
+          "actions": 13,
+          "branch": "b",
+          "inputs": [
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_audit_b_b_root.json",
+              "sha256": "7b93ad82bfa6096aef478cbc4d0b091b88093c60461909137c62ba0e87208f38"
+            },
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_audit_b_b_root_audit.json",
+              "sha256": "2d790b6a14eb5ecdab447ae5be706fe968b2ded6f30b5ddf5027a8bcc5fc8fd6"
+            },
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_b_root_matrix.npz",
+              "sha256": "31cad1bca2e0a48879032e0237b1dc7012ee299efef45f61e1c43f2b1703b635"
+            },
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_b_root_response.npz",
+              "sha256": "505aecf159b3dd72237e0e98b4f0308b066e7849dd136eab87aa1df8c9e9b6c2"
+            }
+          ],
+          "maximum_absolute_error": 4.147236268181587e-06,
+          "maximum_balance": 0.013030546415693125,
+          "normalized_error": 3.4686192870964647e-06,
+          "parameters": 3
+        },
+        {
+          "actions": 11,
+          "branch": "a",
+          "inputs": [
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_audit_a_a_root.json",
+              "sha256": "2d9185bc16aab50b0857674348bc0b5d5fdc0a514423616828aef728542e5102"
+            },
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_audit_a_a_root_audit.json",
+              "sha256": "1dc0ba2a8f39d5b85385bd5dbb291ebdcdf4b4c482eb7dba696b477d05471cae"
+            },
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_audit_a_a_root_matrix.npz",
+              "sha256": "64e7b3861ff844af0e223be88ba570db57745177805998ca4362434628a83c40"
+            },
+            {
+              "path": "/home/kawahara/exojax/results/rce_p8_transition_2026_12_15_1_audit_a_a_root_response.npz",
+              "sha256": "c4f45862b562bbb2b66c731f3e303927113cb71052cf5375d41eb944ab3bdd6a"
+            }
+          ],
+          "maximum_absolute_error": 1.0011979156843154e-05,
+          "maximum_balance": 0.08385538780252923,
+          "normalized_error": 8.404775511980245e-06,
+          "parameters": 3
+        }
+      ]
+    }
+  ],
+  "hmc_ready": false,
+  "integrated": true,
+  "interrupted": {
+    "elapsed_seconds": 322.07114316150546,
+    "measured_points": 0,
+    "peak_percent": {
+      "parent": 12.74,
+      "service": 12.8
+    },
+    "request_hashes": {
+      "a": "258341fca72af241f870ed99f5abfaf2809ef223b856ff811d7ea87fcb1a4c80",
+      "b": "ae81a120e983c0e9780545e80b14328f0669b4c17f37b401001de7fb24f0fbab"
+    },
+    "reused_physical_data": false,
+    "schema": "exojax.transition-stop/1",
+    "stage": "prepare_views"
+  },
+  "model_sha256": "1e43410603f8038b768c4fbb3faa8bf3d2024fd0e3fad638598840d7cb70dc56",
+  "schema": "exojax.p8-transition/1",
+  "scope": "Two separate depth-limited transitions on synthetic data. No posterior.",
+  "settings": {
+    "draws": 1,
+    "inverse_mass": [
+      [
+        0.04,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        16.0
+      ]
+    ],
+    "max_depth": 2,
+    "seed": 20261215,
+    "step_size": 0.001,
+    "warmup": 0
+  },
+  "steps": 3
+}

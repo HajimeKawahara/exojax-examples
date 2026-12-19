@@ -1,0 +1,237 @@
+{
+  "format": "exojax.rce_mceg_review.v1",
+  "started_at": "2026-11-28T04:42:32.371067+00:00",
+  "finished_at": "2026-11-28T04:42:45.024545+00:00",
+  "command": [
+    "/tmp/rce-mceg-20261128/provider-env/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/model_contracts/test_rce.py",
+    "tests/model_contracts/test_rce_r8_evidence.py",
+    "--junitxml=mceg/evidence/rce_review/junit.xml"
+  ],
+  "cwd": "/tmp/rce-mceg-20261128/exojax",
+  "environment": {
+    "PYTHONPATH": "src",
+    "JAX_PLATFORMS": "cpu",
+    "JAX_ENABLE_X64": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1"
+  },
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "python": "3.11.10 (main, Oct  3 2024, 07:29:13) [GCC 11.2.0]",
+  "platform": "Linux-6.8.0-111-generic-x86_64-with-glibc2.35",
+  "versions": {
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "numpy": "1.26.0",
+    "scipy": "1.14.1",
+    "sympy": "1.14.0",
+    "mceg": "0.1.1",
+    "pytest": "9.2.0",
+    "pydantic": "2.14.4",
+    "PyYAML": "6.0.2"
+  },
+  "jax": {
+    "backend": "cpu",
+    "devices": [
+      "TFRT_CPU_0"
+    ],
+    "x64_enabled": true
+  },
+  "git_head": "b3e1dc822b4be28f9189910305ae4bb91c666349",
+  "working_tree_note": "The numerical source is unchanged at this head; new local records and tests are identified by the selected hashes. No ExoJAX PR was submitted.",
+  "planetlib_commit": "f61d13fe5d0c5430eced645e27f2424221fdbf82",
+  "returncode": 0,
+  "cases": [
+    {
+      "nodeid": "tests/model_contracts/test_rce.py::test_gradient_and_asymmetric_fixed_mask_residuals[mask0]",
+      "result": "passed",
+      "seconds": 1.235
+    },
+    {
+      "nodeid": "tests/model_contracts/test_rce.py::test_gradient_and_asymmetric_fixed_mask_residuals[mask1]",
+      "result": "passed",
+      "seconds": 0.026
+    },
+    {
+      "nodeid": "tests/model_contracts/test_rce.py::test_gradient_and_asymmetric_fixed_mask_residuals[mask2]",
+      "result": "passed",
+      "seconds": 0.018
+    },
+    {
+      "nodeid": "tests/model_contracts/test_rce.py::test_shared_complementarity_accepts_only_the_admissible_exact_branches",
+      "result": "passed",
+      "seconds": 0.003
+    },
+    {
+      "nodeid": "tests/model_contracts/test_rce.py::test_host_and_device_mixed_equilibrium_preserve_flux_and_signs",
+      "result": "passed",
+      "seconds": 0.659
+    },
+    {
+      "nodeid": "tests/model_contracts/test_rce.py::test_actual_entropy_adapter_uses_mass_specific_scale_and_bottom_connection[1000.0]",
+      "result": "passed",
+      "seconds": 0.201
+    },
+    {
+      "nodeid": "tests/model_contracts/test_rce.py::test_actual_entropy_adapter_uses_mass_specific_scale_and_bottom_connection[13000.0]",
+      "result": "passed",
+      "seconds": 0.034
+    },
+    {
+      "nodeid": "tests/model_contracts/test_rce.py::test_strict_branch_implicit_jvp_vjp_and_shared_tangent_equation[host]",
+      "result": "passed",
+      "seconds": 4.669
+    },
+    {
+      "nodeid": "tests/model_contracts/test_rce.py::test_strict_branch_implicit_jvp_vjp_and_shared_tangent_equation[device]",
+      "result": "passed",
+      "seconds": 2.398
+    },
+    {
+      "nodeid": "tests/model_contracts/test_rce.py::test_primal_convergence_at_a_switch_does_not_certify_a_derivative",
+      "result": "passed",
+      "seconds": 1.175
+    },
+    {
+      "nodeid": "tests/model_contracts/test_rce_r8_evidence.py::test_archived_c482_candidate_fails_shared_equilibrium_condition",
+      "result": "passed",
+      "seconds": 0.145
+    }
+  ],
+  "counts": {
+    "passed": 11,
+    "failed": 0,
+    "skipped": 0
+  },
+  "selected_files": {
+    "examples/_rce_entropy.py": "7a2de199430d9098193eaadef8b63080c3b0db0224790c88321eedaf54897dbb",
+    "mceg/evidence/rce_review/wasp18b_r8.json": "24ec4800113f6a4db24c9e425790de6825f742a8fc7d8379498210229aa50d86",
+    "mceg/imports/radiative_convective_equilibrium.lock.json": "f71716b16f2124046c60b54fb59f76a7c392dbfab992a52461bef9810f193c73",
+    "mceg/requirements.txt": "ac204e416685f42f47169e02a7ebc3e448ced3297605c9147ab2dbca90e33db7",
+    "pyproject.toml": "1343ad1836f56412889ebb4748b5e4ef20a150ec58fe4b8a04083e58672a359a",
+    "src/exojax/atm/rce.py": "97a1781bff330f999889da6ba4968f583460f71f261aa486168dfdac5f8765c2",
+    "src/exojax/atm/rce_device.py": "e4cbb3f9f2f4ebd8fe3422ded8ad80a4f99ae32b84b618f0058498b62287c29f",
+    "src/exojax/atm/rce_device_implicit.py": "37e2c3be19cae54005bcb7e93188cdbeda61666115dae8afae1397adfc2a1fdd",
+    "src/exojax/atm/rce_implicit.py": "49079de3f7c1607e066917089176235ea74228c759f462f73e0c557a0e94fc5c",
+    "tests/conftest.py": "e282c84343d4b267ae46874b1c950bfa61c9257a60fbf7336e51a0bc5babbab5",
+    "tests/model_contracts/test_rce.py": "3af9c364c6b3cf17b9cdd1e8d974e17a5c9cf707572757f52213c82420e63132",
+    "tests/model_contracts/test_rce_r8_evidence.py": "22ca42b58a331ec5375ad07381543467514455daa01ff6c93441b192d6b6e0be"
+  },
+  "native_definitions": {
+    "equations": [
+      {
+        "id": "planetlib.atmosphere.rce.complementarity",
+        "revision": "1",
+        "sha256": "bbe80e9b814b75576cab3c7f2e8f1af8571a2680d12091a057b8ecb0f4a57846"
+      },
+      {
+        "id": "planetlib.atmosphere.rce.flux_balance",
+        "revision": "1",
+        "sha256": "76e7ccdcae342bd1ab3f451d150ede16b8b1dc3911b41756b892b57f2bcad428"
+      },
+      {
+        "id": "planetlib.atmosphere.rce.net_radiative_flux",
+        "revision": "1",
+        "sha256": "46632f8fb4d6051eb4bd5bd9605d6c17a97f7b71a5232167065a64a36dd2853d"
+      },
+      {
+        "id": "planetlib.atmosphere.rce.top_convection",
+        "revision": "1",
+        "sha256": "335de36109cb6e0550d96c24f24d50dc3ecdd818f25cbaef62fcf2d945690d02"
+      },
+      {
+        "id": "planetlib.atmosphere.rce.gradient_excess",
+        "revision": "1",
+        "sha256": "d785903a0f58bf906a25fdd538532c366755396ed40513190d3c14839c864625"
+      },
+      {
+        "id": "planetlib.atmosphere.rce.entropy_excess",
+        "revision": "1",
+        "sha256": "51cd4d1fce0e1f9356b327246b3742c072aa5c664ff55ea3c0aef91934e094ea"
+      },
+      {
+        "id": "planetlib.atmosphere.rce.convective_flux_recovery",
+        "revision": "1",
+        "sha256": "a35e8d27dc3718171301ccc6d7ba7e7e556815aabebaf82192bbfa0a364bfbd6"
+      },
+      {
+        "id": "planetlib.atmosphere.rce.fixed_mask_residual",
+        "revision": "1",
+        "sha256": "1c3f727479ba13fcbd1ac6ca5dd645e2c52c019da9bc7cbf19fab168fc88a81d"
+      },
+      {
+        "id": "planetlib.atmosphere.rce.top_residual",
+        "revision": "1",
+        "sha256": "920151c9dccf940773b2a72b4f290a82b13284c051d8c2c8045d6a3bb4476380"
+      },
+      {
+        "id": "planetlib.atmosphere.rce.implicit_tangent",
+        "revision": "1",
+        "sha256": "95366f1818dad6e76555e5c3022efc2dc8ea46dae21b2a79961a47502e40faf4"
+      }
+    ],
+    "mathematical_models": [
+      {
+        "id": "exojax.rce.log_gradient",
+        "revision": "1",
+        "sha256": "226fcb4a94c3ee67919901f6c75d720a1a9562b64c7e02b12c682c622fe071a5"
+      },
+      {
+        "id": "exojax.rce.entropy_stability",
+        "revision": "1",
+        "sha256": "674acf52da6d714b3c44de017f1fa6bf6e8503dc523284501e0a260951374c37"
+      },
+      {
+        "id": "planetlib.atmosphere.rce.balance",
+        "revision": "1",
+        "sha256": "ee75f521302396af61afff7e860b489533919ecba577f6f29cba6234542d0ff8"
+      },
+      {
+        "id": "planetlib.atmosphere.rce.log_gradient",
+        "revision": "1",
+        "sha256": "79e39662adbd829a6bcf512a2eb40ce4f842efeda8824693b3e1da07ae4b8af5"
+      },
+      {
+        "id": "planetlib.atmosphere.rce.entropy",
+        "revision": "1",
+        "sha256": "c4af5d2bce6545b9cc660fdd67ce531aee9c023df9a472c252eb6e4ae0921c08"
+      },
+      {
+        "id": "planetlib.atmosphere.rce.fixed_mask",
+        "revision": "1",
+        "sha256": "d7279986e5ca36e71a10e0c5f7d8c85697bb90eb3ab0a7c318800c8bcec393cb"
+      },
+      {
+        "id": "planetlib.atmosphere.rce.implicit_sensitivity",
+        "revision": "1",
+        "sha256": "1fb1838659a6a4ffc25b27ee0799aa6e726884dd4de5e5c5f2d234ccaec9605c"
+      }
+    ]
+  },
+  "artifacts": {
+    "pytest.log": "f8cbe0cb5f91f104bb994b93db697fbfe48f4c4f0bac3b9ef49f3911ba67b5b3",
+    "junit.xml": "6e97f7053b689ec784bb07994be129622f8d04576fc9c8e7ca02e9e5d66b70ed"
+  },
+  "interpretation": "Ten finite synthetic provider comparisons plus one rejection check on an archived C482 state. The latter rechecks stored diagnostics, not radiation or a nonlinear solve. No all-input equivalence, global convergence or physical applicability is established.",
+  "mceg_installation": {
+    "url": "https://github.com/HajimeKawahara/mceg.git",
+    "vcs_info": {
+      "commit_id": "4034c9259c9c2e7d55243d69f3ab2f22c9cc7d88",
+      "requested_revision": "4034c9259c9c2e7d55243d69f3ab2f22c9cc7d88",
+      "vcs": "git"
+    }
+  }
+}

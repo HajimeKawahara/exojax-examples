@@ -1,0 +1,138 @@
+{
+  "archive": {
+    "mceg/studies/wasp18b/artifact-locations.yaml": "fae09f461b412ce95228cd5f98b6fbea4b9df8bd4ad9048995097dbae68bc7dd",
+    "mceg/studies/wasp18b/history/2026-12-15/guarded_controls.py.txt": "bf49c921580d825c49847397b501205deb93546cf3dbde8a1c46fffb54a722ac",
+    "mceg/studies/wasp18b/history/2026-12-15/implicit_controls.py.txt": "61b5092dfaaeee3a03d593020caa6a085602d5f713bb0feb80459e1b58d4454d",
+    "mceg/studies/wasp18b/history/2026-12-15/paired_nuts.py.txt": "d9dcaba8bf6fe8842931aacfe81da5e218b6e7c030bf0f110118800fa6a6b1b9",
+    "mceg/studies/wasp18b/history/2026-12-15/physical_nuts.py.txt": "a24c35c5efd3d5acf2b5784c123f2ad6ab3dabb38d83ce5490ae5bbd5f662015",
+    "mceg/studies/wasp18b/history/2026-12-15/test_guarded_controls.py.txt": "14d282ca71470e7260d059927cb2e207a9e0449c61f1d047cf7af5d1c2efd67b",
+    "mceg/studies/wasp18b/models.yaml": "0954d9c6f8451799a43e291f698b55e1421246c6736b973d8a43e5f4a78a2059",
+    "mceg/studies/wasp18b/next_request.json": "da9f60bc4ae34852a8e04ebbc8ebe0fc122ae77713182e3901cf0ce799e6f43e",
+    "mceg/studies/wasp18b/paired.json": "3d389573a0f26728621d04af8ddd95d1f51338970c7f1c46239e7992a945d28b",
+    "mceg/studies/wasp18b/requests_candidate_path.json": "bbaed9e5315b64ab44f5b8eea8a08e9ea37fb2dfccf9090803f22f763368623b",
+    "mceg/studies/wasp18b/requests_conditional.json": "5225b3cf133b8a42afdeab808538592407b07b52dd4e2ac89785b966b4d001a3",
+    "mceg/studies/wasp18b/requests_continued_turn.json": "a06161cb32a6cfcbad4e83beb987a8678fabf9d870f2af0f2924185a4a850a4d",
+    "mceg/studies/wasp18b/requests_extended.json": "f219845792b9c8dd3372db899c3120f23846aaf8105957dffc80ce7f792a959c",
+    "mceg/studies/wasp18b/requests_fixed.json": "3e853726ab9923e510286b64de01aca6cdaab57e0d6fd849f4d3923102303875",
+    "mceg/studies/wasp18b/requests_fixed_10.json": "e2872488c48228f2fd7a4dbf10913398c3a31867443558ce8e9839d342c37936",
+    "mceg/studies/wasp18b/requests_fixed_6.json": "b4d8abf66e81fed75726dc21253c5b6a5a5b2ccadcb9044161151e0c27b3fe42",
+    "mceg/studies/wasp18b/requests_fixed_8.json": "6d1002a9040143e1aa051ead7ecf803e1933a2cf4954d496fbbf38577829d1a5",
+    "mceg/studies/wasp18b/requests_turning_path.json": "a01f5a82bf0bb999cf383f4c467cdca4b93ad33e186d7791052500b180abebfc",
+    "results/rce_p7_pair_2026_12_15.jsonl": "13cbaba528dc13ed559c9e15587d34b2bcec20c3f0788d50846e35acdfca7a4d",
+    "results/replay_rce_p7_continuations_2026_12_15.py": "46eb329bf5707b6d85a2d92d8cf23a916b8e6d82190c90c7ab475bfa32e47b45",
+    "results/replay_rce_p7_logits_2026_12_16.py": "e44dfb958baba3c0cdc1e6ef7e37b3df4dc230ca319fb1b9840950bf44626a76",
+    "results/replay_rce_p8_requests_2026_12_15.py": "6ffac17637b9b2e56de5e6b1f7976812c340b1fe70993bcd60ab78f511cfa94f",
+    "results/replay_rce_requests_2026_12_19.py": "f61587a8a2716cf968177223945917482daee2cb11b443583834277d6962a66e",
+    "results/run_rce_p7_pair_2026_12_15.py": "01c28386bd0496637b78fabd7a0a5de91b3724300612b1e6656ee6e2d8f7c322",
+    "src/exojax/atm/rce_device.py": "e4cbb3f9f2f4ebd8fe3422ded8ad80a4f99ae32b84b618f0058498b62287c29f",
+    "src/exojax/atm/rce_device_implicit.py": "37e2c3be19cae54005bcb7e93188cdbeda61666115dae8afae1397adfc2a1fdd",
+    "tests/rce_study/test_guarded_controls.py": "f48cc73f2449c3c1ce51b4850e0daffd5ab9b50518a52d9caa40a865dc3f3f16",
+    "tests/rce_study/test_paired.py": "ad096056cf49e588cccf50918e0476c792fae4e99885ad3232bb76ce6a7d09c9",
+    "tools/rce/guarded_controls.py": "91c4133d646b8c7db6013a18b3d24a8533cc1d56c76f0c0b5bcb00de9087b5ea",
+    "tools/rce/implicit_controls.py": "a9614f14d9580a01db81fa2f7edea97e028cca0eb52586a06b134c6b1bca875c",
+    "tools/rce/likelihood.py": "3d853b540040b9b7d7cb4b8bd8151f6cb51decae6139da4e1d1c8678dc2a556c",
+    "tools/rce/logit_audit.py": "96dfd3abf04977b43acb2f31eb3c887e4ca4a25f4159b932fb148c254dad3853",
+    "tools/rce/marginal.py": "c582f5498090b9dac2b135d7c16de024e98b820c4b0e5912cd4e7601ecc7738d",
+    "tools/rce/nuts.py": "460d7cc2dff76e3e8120c21453228e3a643266b4e91770578785e7a575fabe18",
+    "tools/rce/paired_nuts.py": "59a0f98540e4297dd072141ee47d26b8b93587d7afdc917272dee014dfd333ac",
+    "tools/rce/physical_nuts.py": "58944562c059a6ded408802f6474a4845a6d587a9e7249bec6915148680e7306",
+    "tools/rce/pilot.py": "480a96a74b2e28b086300ab59038f6c98356b27a6a067b26af0e80053618ce0c",
+    "tools/rce/recovery.py": "c51245d8f3f9a01a4f90d39a3dbcf51b6275bdc71e62c209de2de391d6cdc3fd",
+    "tools/rce/selection.py": "90292b01854580406dfcacd688ab2ec2eb5b42c0caf66d6c9d1eb45d19efa958",
+    "tools/rce/trajectory_audit.py": "34e59edf4f4a438af8f6dcee27ea1272cb0235832fd6fa9c53ac6b4e675f5415"
+  },
+  "cases": {
+    "candidate_path": {
+      "exact_events": true,
+      "positions": 4,
+      "transitions": 1
+    },
+    "conditional": {
+      "exact_events": true,
+      "positions": 30,
+      "transitions": 9
+    },
+    "continued_turn": {
+      "exact_events": true,
+      "pending": [
+        0.10118436832483746,
+        0.2635336157301074,
+        -0.4710272438542342
+      ],
+      "positions": 23,
+      "transitions": 2
+    },
+    "extended": {
+      "exact_events": true,
+      "positions": 66,
+      "transitions": 21
+    },
+    "fixed": {
+      "exact_events": true,
+      "positions": 20,
+      "transitions": 3
+    },
+    "fixed_10": {
+      "exact_events": true,
+      "positions": 219,
+      "transitions": 30
+    },
+    "fixed_6": {
+      "exact_events": true,
+      "positions": 105,
+      "transitions": 18
+    },
+    "fixed_8": {
+      "exact_events": true,
+      "positions": 167,
+      "transitions": 24
+    },
+    "turning_path": {
+      "exact_events": true,
+      "positions": 8,
+      "transitions": 1
+    }
+  },
+  "command": "python -B results/replay_rce_requests_2026_12_19.py",
+  "continuation": {
+    "nearby_ignored": true,
+    "new_measurements": 0,
+    "raw_and_compact_match": true,
+    "status": "pending"
+  },
+  "controls": {
+    "comparison": {
+      "cases_per_solver": 8,
+      "equal_output_bytes": true,
+      "inputs": "Use the traced linear flux in test_guarded_controls with a second control at 0.725, the reference profile plus 0.125 K, value -7 and partials [-2, -1, 4, 1]. At coefficient 2 halve each temperature offset from the reference.",
+      "matched_support_checks": 12,
+      "method": "Compare the native profile and guarded score at the two synthetic equilibria and their immediate floating-point neighbors. Check parameter/profile association with temperature offsets of 0, 9e-10 and 1.1e-9 K."
+    },
+    "passed": 5,
+    "scope": "Traced opacity, response and score, parameter support, branch odds and rounded endpoints.",
+    "tests": [
+      "tests/rce_study/test_guarded_controls.py",
+      "tests/rce_study/test_paired.py"
+    ]
+  },
+  "likelihood_gradients": {
+    "backend": "cpu",
+    "equal_float64_bytes": true,
+    "matched_visits": 649,
+    "maximum_absolute_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "method": "At each saved visit evaluate the likelihood callback with jax.value_and_grad before the box transform. Compare the float64 bytes of the log likelihood and the three physical derivatives in the original and shared implementations."
+  },
+  "paired": {
+    "exact_events": true,
+    "method": "Use the seven tree batches in order with the original pair provider and compare every field of the completed trace.",
+    "positions": 7,
+    "source": "results/rce_p7_pair_2026_12_15.jsonl"
+  },
+  "schema": "exojax.rce-replay-check/1",
+  "scope": "Checks of the shared sampler and control solver on recorded inputs. Counts repeat common prefixes. No new equilibria or draws."
+}

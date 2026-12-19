@@ -1,0 +1,1473 @@
+{
+  "archive": {
+    "mceg/studies/wasp18b/fixed_8.json": "3bd5e4f75a5440b4f8192e366c1d2bf787ec12330b254b0a2b42ddc00a02e8e8",
+    "mceg/studies/wasp18b/half_step.json": "4008eb2a0b97ff8fbafe42f14908b4dd6623cdc58e3d4b645fa44a53e812ca24",
+    "mceg/studies/wasp18b/requests_fixed_8.json": "6d1002a9040143e1aa051ead7ecf803e1933a2cf4954d496fbbf38577829d1a5",
+    "results/check_rce_p7_half_step_2026_12_16.py": "7d9dc434332771ebc4153497490ba2242af1da7565ee675b35f4c63d04a330e6",
+    "results/compare_rce_p7_steps_2026_12_16.py": "396e5157928b6128d59384c3a72b387ea78d9268572d16c082e73365c259ec59",
+    "results/rce_p7_half_step_2026_12_16_1.jsonl": "5a8fbb1b8d926d115639f745c67fce1746ceed3437e3421d31a9071c0433949d",
+    "results/replay_rce_p7_logits_2026_12_16.py": "e44dfb958baba3c0cdc1e6ef7e37b3df4dc230ca319fb1b9840950bf44626a76"
+  },
+  "pairs": [
+    {
+      "full": {
+        "edges": [
+          {
+            "carbon": 0.23300851070778816,
+            "carbon_likelihood_gradient": 0.10391304859413579,
+            "carbon_logits": [
+              -3.506848825499062,
+              -3.377424265817036
+            ],
+            "change": -0.010628315938593983,
+            "cumulative": -0.010628315938593983,
+            "direction": 1,
+            "kick_change": -0.006905898591101664,
+            "source": 0,
+            "target": 1,
+            "work_error": -0.0037224173474923183
+          },
+          {
+            "carbon": 0.2336134843623361,
+            "carbon_likelihood_gradient": -0.19591038160126223,
+            "carbon_logits": [
+              -3.506848825499062,
+              -3.358636567124376
+            ],
+            "change": 0.038443830107921295,
+            "cumulative": 0.038443830107921295,
+            "direction": -1,
+            "kick_change": 0.03588513004956373,
+            "source": 0,
+            "target": 2,
+            "work_error": 0.002558700058357566
+          },
+          {
+            "carbon": 0.2502485716682991,
+            "carbon_likelihood_gradient": -0.2947684210249913,
+            "carbon_logits": [
+              -3.358636567124376,
+              -2.939218173945681
+            ],
+            "change": 0.030691248479729802,
+            "cumulative": 0.0691350785876511,
+            "direction": -1,
+            "kick_change": 0.030125061883452417,
+            "source": 2,
+            "target": 3,
+            "work_error": 0.0005661865962773849
+          },
+          {
+            "carbon": 0.24879091921054,
+            "carbon_likelihood_gradient": 0.4547820268078727,
+            "carbon_logits": [
+              -3.377424265817036,
+              -2.970189678205288
+            ],
+            "change": 0.01095929268833629,
+            "cumulative": 0.0003309767497423066,
+            "direction": 1,
+            "kick_change": 0.02331660453190471,
+            "source": 1,
+            "target": 4,
+            "work_error": -0.01235731184356842
+          },
+          {
+            "carbon": 0.2870310835813923,
+            "carbon_likelihood_gradient": 1.372488436815585,
+            "carbon_logits": [
+              -2.970189678205288,
+              -2.3504364970825993
+            ],
+            "change": -0.012769053560936924,
+            "cumulative": -0.012438076811194618,
+            "direction": 1,
+            "kick_change": 0.03793424940984015,
+            "source": 4,
+            "target": 5,
+            "work_error": -0.050703302970777075
+          },
+          {
+            "carbon": 0.34300191367917143,
+            "carbon_likelihood_gradient": 3.1820146041505213,
+            "carbon_logits": [
+              -2.3504364970825993,
+              -1.7905776730552279
+            ],
+            "change": 0.11334650717823,
+            "cumulative": 0.10090843036703538,
+            "direction": 1,
+            "kick_change": 0.19148598200548303,
+            "source": 5,
+            "target": 6,
+            "work_error": -0.07813947482725303
+          },
+          {
+            "carbon": 0.33139637128964505,
+            "carbon_likelihood_gradient": 2.5381226743489926,
+            "carbon_logits": [
+              -1.7905776730552279,
+              -1.8886684078330371
+            ],
+            "change": -0.13212336756283524,
+            "cumulative": -0.03121493719579986,
+            "direction": 1,
+            "kick_change": -0.13342968380523576,
+            "source": 6,
+            "target": 7,
+            "work_error": 0.0013063162424005181
+          }
+        ],
+        "first_proposal": [
+          0.13309420781486758,
+          0.23300851070778816,
+          -0.457669057812389
+        ],
+        "minimum_margin": 0.05379168978685217,
+        "offsets": {
+          "evaluations": 8,
+          "inverse_error_above_limit": 4.440892098500626e-16,
+          "maximum_logit_error": 1.0269562977782698e-15,
+          "minimum_logit": -3.506848825499062,
+          "minimum_offset": 0.029117987887790416,
+          "rounded_to_lower": 0
+        },
+        "selected": [
+          0.22541943045930513,
+          0.2502485716682991,
+          -0.4381121891988484
+        ],
+        "tree": {
+          "acceptance": 0.9713101797657702,
+          "depth_limited": false,
+          "directions": [
+            1,
+            -1,
+            1
+          ],
+          "maximum_energy_error": 0.10090843036709884,
+          "maximum_position_error": 4.440892098500626e-16,
+          "moved": true,
+          "phase": "draw",
+          "retained": 3,
+          "reverse_error": 1.7763568394002505e-15,
+          "step_size": 0.48,
+          "steps": 7,
+          "turned": true
+        }
+      },
+      "half": {
+        "edges": [
+          {
+            "carbon": 0.22997840200760195,
+            "carbon_likelihood_gradient": 0.004522751861783022,
+            "carbon_logits": [
+              -3.506848825499062,
+              -3.476841147915138
+            ],
+            "change": -0.0024071222668231806,
+            "cumulative": -0.0024071222668231806,
+            "direction": 1,
+            "kick_change": -0.002034692061745469,
+            "source": 0,
+            "target": 1,
+            "work_error": -0.00037243020507771174
+          },
+          {
+            "carbon": 0.23025278175873504,
+            "carbon_likelihood_gradient": -0.13217237365915538,
+            "carbon_logits": [
+              -3.506848825499062,
+              -3.4674472985688083
+            ],
+            "change": 0.00416187925179337,
+            "cumulative": 0.00416187925179337,
+            "direction": -1,
+            "kick_change": 0.0038480946287542664,
+            "source": 0,
+            "target": 2,
+            "work_error": 0.0003137846230391039
+          },
+          {
+            "carbon": 0.233577141939048,
+            "carbon_likelihood_gradient": -0.19159650513222537,
+            "carbon_logits": [
+              -3.4674472985688083,
+              -3.359755943668286
+            ],
+            "change": 0.0050096400641454495,
+            "cumulative": 0.00917151931593882,
+            "direction": -1,
+            "kick_change": 0.004721238558306363,
+            "source": 2,
+            "target": 3,
+            "work_error": 0.0002884015058390865
+          },
+          {
+            "carbon": 0.23303547363507998,
+            "carbon_likelihood_gradient": 0.09862705876219953,
+            "carbon_logits": [
+              -3.476841147915138,
+              -3.376579867815318
+            ],
+            "change": -0.0003660661278866163,
+            "cumulative": -0.0027731883947097967,
+            "direction": 1,
+            "kick_change": 0.00018575776306489758,
+            "source": 1,
+            "target": 4,
+            "work_error": -0.0005518238909515139
+          },
+          {
+            "carbon": 0.23890788191445625,
+            "carbon_likelihood_gradient": 0.23273262709277256,
+            "carbon_logits": [
+              -3.376579867815318,
+              -3.206873410856292
+            ],
+            "change": 0.0010694783600415335,
+            "cumulative": -0.0017037100346682633,
+            "direction": 1,
+            "kick_change": 0.0021005714905353544,
+            "source": 4,
+            "target": 5,
+            "work_error": -0.001031093130493821
+          },
+          {
+            "carbon": 0.24869654688066295,
+            "carbon_likelihood_gradient": 0.44008424865689455,
+            "carbon_logits": [
+              -3.206873410856292,
+              -2.972224978467672
+            ],
+            "change": 0.0009720788437253855,
+            "cumulative": -0.0007316311909428778,
+            "direction": 1,
+            "kick_change": 0.0031098981243531695,
+            "source": 5,
+            "target": 6,
+            "work_error": -0.002137819280627784
+          },
+          {
+            "carbon": 0.26392443738349375,
+            "carbon_likelihood_gradient": 0.7767530161418998,
+            "carbon_logits": [
+              -2.972224978467672,
+              -2.6839944825685906
+            ],
+            "change": -0.000952306509666307,
+            "cumulative": -0.0016839377006091848,
+            "direction": 1,
+            "kick_change": 0.0033922798498299983,
+            "source": 6,
+            "target": 7,
+            "work_error": -0.004344586359496305
+          },
+          {
+            "carbon": 0.23976379389846122,
+            "carbon_likelihood_gradient": -0.2473956804240607,
+            "carbon_logits": [
+              -3.359755943668286,
+              -3.1842225050018724
+            ],
+            "change": 0.0046077490245838015,
+            "cumulative": 0.013779268340522621,
+            "direction": -1,
+            "kick_change": 0.004392169801409412,
+            "source": 3,
+            "target": 8,
+            "work_error": 0.00021557922317438916
+          },
+          {
+            "carbon": 0.25020435111813033,
+            "carbon_likelihood_gradient": -0.28665900089442076,
+            "carbon_logits": [
+              -3.1842225050018724,
+              -2.940145156414208
+            ],
+            "change": 0.002506841829565014,
+            "cumulative": 0.016286110170087634,
+            "direction": -1,
+            "kick_change": 0.0027410452621060054,
+            "source": 8,
+            "target": 9,
+            "work_error": -0.0002342034325409914
+          },
+          {
+            "carbon": 0.26746099231507525,
+            "carbon_likelihood_gradient": -0.25083556890277486,
+            "carbon_logits": [
+              -2.940145156414208,
+              -2.6263614427343294
+            ],
+            "change": -0.003436213277897556,
+            "cumulative": 0.012849896892190078,
+            "direction": -1,
+            "kick_change": -0.000696662612055362,
+            "source": 9,
+            "target": 10,
+            "work_error": -0.002739550665842194
+          },
+          {
+            "carbon": 0.29570331532016636,
+            "carbon_likelihood_gradient": 0.07860452365703444,
+            "carbon_logits": [
+              -2.6263614427343294,
+              -2.245904556863987
+            ],
+            "change": -0.021063923987635413,
+            "cumulative": -0.008214027095445334,
+            "direction": -1,
+            "kick_change": -0.0069361110731016124,
+            "source": 10,
+            "target": 11,
+            "work_error": -0.0141278129145338
+          },
+          {
+            "carbon": 0.33889497121890955,
+            "carbon_likelihood_gradient": 1.3083047037748468,
+            "carbon_logits": [
+              -2.245904556863987,
+              -1.8244984368578354
+            ],
+            "change": -0.04715275939104862,
+            "cumulative": -0.05536678648649395,
+            "direction": -1,
+            "kick_change": -0.0012998638019061587,
+            "source": 11,
+            "target": 12,
+            "work_error": -0.04585289558914246
+          },
+          {
+            "carbon": 0.38809573754612436,
+            "carbon_likelihood_gradient": 3.8124173904202827,
+            "carbon_logits": [
+              -1.8244984368578354,
+              -1.4624313543518728
+            ],
+            "change": 0.04698860752610107,
+            "cumulative": -0.00837817896039289,
+            "direction": -1,
+            "kick_change": 0.0986192357346391,
+            "source": 12,
+            "target": 13,
+            "work_error": -0.05163062820853803
+          },
+          {
+            "carbon": 0.4031395244858409,
+            "carbon_likelihood_gradient": 4.871612304770327,
+            "carbon_logits": [
+              -1.4624313543518728,
+              -1.366786545686227
+            ],
+            "change": 0.07588489568360243,
+            "cumulative": 0.06750671672320954,
+            "direction": -1,
+            "kick_change": 0.07673833685747525,
+            "source": 13,
+            "target": 14,
+            "work_error": -0.0008534411738728154
+          },
+          {
+            "carbon": 0.3648696279678951,
+            "carbon_likelihood_gradient": 2.8080740615555904,
+            "carbon_logits": [
+              -1.366786545686227,
+              -1.6224328187807207
+            ],
+            "change": -0.11873890261040668,
+            "cumulative": -0.051232185887197135,
+            "direction": -1,
+            "kick_change": -0.14349678803589308,
+            "source": 14,
+            "target": 15,
+            "work_error": 0.024757885425486403
+          }
+        ],
+        "first_proposal": [
+          0.15052554741537438,
+          0.22997840200760195,
+          -0.4537638133751034
+        ],
+        "minimum_margin": 0.07679241776584173,
+        "offsets": {
+          "evaluations": 16,
+          "inverse_error_above_limit": 4.440892098500626e-16,
+          "maximum_logit_error": 1.5543122344752192e-15,
+          "minimum_logit": -3.506848825499062,
+          "minimum_offset": 0.029117987887790416,
+          "rounded_to_lower": 0
+        },
+        "selected": [
+          0.10733643360640732,
+          0.24869654688066295,
+          -0.46358574544316355
+        ],
+        "tree": {
+          "acceptance": 0.99192213038299,
+          "depth_limited": false,
+          "directions": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "maximum_energy_error": 0.067506716723301,
+          "maximum_position_error": 6.661338147750939e-16,
+          "moved": true,
+          "phase": "draw",
+          "retained": 6,
+          "reverse_error": 4.440892098500626e-16,
+          "step_size": 0.24,
+          "steps": 15,
+          "turned": true
+        }
+      },
+      "matched": [
+        {
+          "full": 2,
+          "half": 3,
+          "time": -0.48
+        },
+        {
+          "full": 3,
+          "half": 9,
+          "time": -0.96
+        },
+        {
+          "full": 1,
+          "half": 4,
+          "time": 0.48
+        },
+        {
+          "full": 4,
+          "half": 6,
+          "time": 0.96
+        }
+      ],
+      "start": [
+        0.167621032763422,
+        0.22911798788779042,
+        -0.4500149080990212
+      ]
+    },
+    {
+      "full": {
+        "edges": [
+          {
+            "carbon": 0.5760567261413043,
+            "carbon_likelihood_gradient": 19.358434826762636,
+            "carbon_logits": [
+              -1.6028716111777306,
+              -0.5063194575517398
+            ],
+            "change": 10.434608438067732,
+            "cumulative": 10.434608438067732,
+            "direction": -1,
+            "kick_change": 15.553462543407043,
+            "source": 0,
+            "target": 1,
+            "work_error": -5.118854105339311
+          },
+          {
+            "carbon": 0.3207797014765977,
+            "carbon_likelihood_gradient": -1.5788354352909342,
+            "carbon_logits": [
+              -1.6028716111777306,
+              -1.9850672530681228
+            ],
+            "change": -0.11963281116274785,
+            "cumulative": -0.11963281116274785,
+            "direction": 1,
+            "kick_change": -0.11938864372652261,
+            "source": 0,
+            "target": 2,
+            "work_error": -0.00024416743622523995
+          },
+          {
+            "carbon": 0.34652170757083506,
+            "carbon_likelihood_gradient": 0.023566289692647374,
+            "carbon_logits": [
+              -1.9850672530681228,
+              -1.7621465162936745
+            ],
+            "change": -0.2671163888573157,
+            "cumulative": -0.3867492000200635,
+            "direction": 1,
+            "kick_change": -0.2327708594332626,
+            "source": 2,
+            "target": 3,
+            "work_error": -0.03434552942405311
+          },
+          {
+            "carbon": 0.2024995733701516,
+            "carbon_likelihood_gradient": -0.06531066393164094,
+            "carbon_logits": [
+              -0.5063194575517398,
+              -5.989132511090936
+            ],
+            "change": 37.34084507511559,
+            "cumulative": 47.77545351318332,
+            "direction": -1,
+            "kick_change": -15.79635396102992,
+            "source": 1,
+            "target": 4,
+            "work_error": 53.13719903614551
+          },
+          {
+            "carbon": 0.20001247568100142,
+            "carbon_likelihood_gradient": -0.0001265749401882523,
+            "carbon_logits": [
+              -5.989132511090936,
+              -11.29171685276627
+            ],
+            "change": -0.17819262068368474,
+            "cumulative": 47.597260892499634,
+            "direction": -1,
+            "kick_change": -0.031544210533266795,
+            "source": 4,
+            "target": 5,
+            "work_error": -0.14664841015041796
+          },
+          {
+            "carbon": 0.200000084248921,
+            "carbon_likelihood_gradient": 3.629024091089756e-07,
+            "carbon_logits": [
+              -11.29171685276627,
+              -16.2894899908907
+            ],
+            "change": 0.39459895225902986,
+            "cumulative": 47.99185984475866,
+            "direction": -1,
+            "kick_change": 0.4005636580901102,
+            "source": 5,
+            "target": 6,
+            "work_error": -0.00596470583108033
+          },
+          {
+            "carbon": 0.20000000086515407,
+            "carbon_likelihood_gradient": 1.1042944587361635e-08,
+            "carbon_logits": [
+              -16.2894899908907,
+              -20.86811353065114
+            ],
+            "change": 0.12777777078930694,
+            "cumulative": 48.119637615547965,
+            "direction": -1,
+            "kick_change": 0.1498496361109288,
+            "source": 6,
+            "target": 7,
+            "work_error": -0.022071865321621864
+          },
+          {
+            "carbon": 0.20000000001442247,
+            "carbon_likelihood_gradient": 2.561548143252911e-10,
+            "carbon_logits": [
+              -20.86811353065114,
+              -24.962235038409656
+            ],
+            "change": -0.19989458279061867,
+            "cumulative": 47.919743032757346,
+            "direction": -1,
+            "kick_change": -0.2421612802288482,
+            "source": 7,
+            "target": 8,
+            "work_error": 0.04226669743822953
+          },
+          {
+            "carbon": 0.2000000000003954,
+            "carbon_likelihood_gradient": 5.789094718120321e-12,
+            "carbon_logits": [
+              -24.962235038409656,
+              -28.55893289804507
+            ],
+            "change": -0.4247627808821249,
+            "cumulative": 47.49498025187522,
+            "direction": -1,
+            "kick_change": -0.22041720140193127,
+            "source": 8,
+            "target": 9,
+            "work_error": -0.2043455794801936
+          },
+          {
+            "carbon": 0.2000000000000181,
+            "carbon_likelihood_gradient": 1.8498928955930851e-13,
+            "carbon_logits": [
+              -28.55893289804507,
+              -31.642602944542457
+            ],
+            "change": 0.5567524444188585,
+            "cumulative": 48.05173269629408,
+            "direction": -1,
+            "kick_change": 0.1709278977948952,
+            "source": 9,
+            "target": 10,
+            "work_error": 0.38582454662396337
+          },
+          {
+            "carbon": 0.20000000000000148,
+            "carbon_likelihood_gradient": 3.449110459409111e-14,
+            "carbon_logits": [
+              -31.642602944542457,
+              -34.15082699315711
+            ],
+            "change": -0.19183058253372778,
+            "cumulative": 47.85990211376035,
+            "direction": -1,
+            "kick_change": -0.21438633953738898,
+            "source": 10,
+            "target": 11,
+            "work_error": 0.022555757003661192
+          },
+          {
+            "carbon": 0.20000000000000018,
+            "carbon_likelihood_gradient": 2.7524798767861753e-15,
+            "carbon_logits": [
+              -34.15082699315711,
+              -36.26854847414329
+            ],
+            "change": 0.0836426723640486,
+            "cumulative": 47.9435447861244,
+            "direction": -1,
+            "kick_change": 0.12955475272810485,
+            "source": 11,
+            "target": 12,
+            "work_error": -0.04591208036405625
+          },
+          {
+            "carbon": 0.20000000000000004,
+            "carbon_likelihood_gradient": 1.4552537722374904e-16,
+            "carbon_logits": [
+              -36.26854847414329,
+              -38.09951722273672
+            ],
+            "change": 0.18101683571768848,
+            "cumulative": 48.12456162184209,
+            "direction": -1,
+            "kick_change": 0.18734396302384762,
+            "source": 12,
+            "target": 13,
+            "work_error": -0.0063271273061591415
+          },
+          {
+            "carbon": 0.2,
+            "carbon_likelihood_gradient": 6.180530214650259e-18,
+            "carbon_logits": [
+              -38.09951722273672,
+              -39.680818102316486
+            ],
+            "change": -0.14543296684916734,
+            "cumulative": 47.97912865499292,
+            "direction": -1,
+            "kick_change": -0.06356950487672991,
+            "source": 13,
+            "target": 14,
+            "work_error": -0.08186346197243743
+          },
+          {
+            "carbon": 0.2,
+            "carbon_likelihood_gradient": -9.154598530934585e-18,
+            "carbon_logits": [
+              -39.680818102316486,
+              -41.098966768135234
+            ],
+            "change": 0.10872431940655693,
+            "cumulative": 48.08785297439948,
+            "direction": -1,
+            "kick_change": -0.006671629753799959,
+            "source": 14,
+            "target": 15,
+            "work_error": 0.11539594916035689
+          },
+          {
+            "carbon": 0.2,
+            "carbon_likelihood_gradient": -6.626547333041951e-18,
+            "carbon_logits": [
+              -41.098966768135234,
+              -42.51766145022512
+            ],
+            "change": -0.09328235800410803,
+            "cumulative": 47.99457061639537,
+            "direction": -1,
+            "kick_change": -0.12549364636786955,
+            "source": 15,
+            "target": 16,
+            "work_error": 0.032211288363761525
+          },
+          {
+            "carbon": 0.2,
+            "carbon_likelihood_gradient": -1.1519615995786295e-18,
+            "carbon_logits": [
+              -42.51766145022512,
+              -43.87111178184907
+            ],
+            "change": -0.34951458508950956,
+            "cumulative": 47.64505603130586,
+            "direction": -1,
+            "kick_change": -0.2004294927953964,
+            "source": 16,
+            "target": 17,
+            "work_error": -0.14908509229411315
+          },
+          {
+            "carbon": 0.2,
+            "carbon_likelihood_gradient": 1.5500539923777552e-20,
+            "carbon_logits": [
+              -43.87111178184907,
+              -45.02155016330643
+            ],
+            "change": -0.0301159607286927,
+            "cumulative": 47.61494007057717,
+            "direction": -1,
+            "kick_change": 0.09364388529688107,
+            "source": 17,
+            "target": 18,
+            "work_error": -0.12375984602557377
+          },
+          {
+            "carbon": 0.2,
+            "carbon_likelihood_gradient": 1.6169229688906644e-19,
+            "carbon_logits": [
+              -45.02155016330643,
+              -45.81097373449699
+            ],
+            "change": 0.43827764495310595,
+            "cumulative": 48.05321771553027,
+            "direction": -1,
+            "kick_change": 0.5586034655215931,
+            "source": 18,
+            "target": 19,
+            "work_error": -0.12032582056848717
+          },
+          {
+            "carbon": 0.2,
+            "carbon_likelihood_gradient": 1.6690354896954772e-19,
+            "carbon_logits": [
+              -45.81097373449699,
+              -46.11453551468834
+            ],
+            "change": 0.33640773619136355,
+            "cumulative": 48.389625451721635,
+            "direction": -1,
+            "kick_change": 0.3386738840462098,
+            "source": 19,
+            "target": 20,
+            "work_error": -0.0022661478548462455
+          },
+          {
+            "carbon": 0.2,
+            "carbon_likelihood_gradient": 1.5655497077936346e-19,
+            "carbon_logits": [
+              -46.11453551468834,
+              -45.89047879869328
+            ],
+            "change": -0.45970307877951955,
+            "cumulative": 47.929922372942116,
+            "direction": -1,
+            "kick_change": -0.49594198732877404,
+            "source": 20,
+            "target": 21,
+            "work_error": 0.03623890854925449
+          },
+          {
+            "carbon": 0.2,
+            "carbon_likelihood_gradient": 1.0306414473036304e-19,
+            "carbon_logits": [
+              -45.89047879869328,
+              -45.18185825421689
+            ],
+            "change": -0.2936064666976862,
+            "cumulative": 47.63631590624443,
+            "direction": -1,
+            "kick_change": -0.44749336176915555,
+            "source": 21,
+            "target": 22,
+            "work_error": 0.15388689507146935
+          },
+          {
+            "carbon": 0.2,
+            "carbon_likelihood_gradient": -2.6557842821836947e-19,
+            "carbon_logits": [
+              -45.18185825421689,
+              -44.10422219546289
+            ],
+            "change": 0.09180008373012448,
+            "cumulative": 47.728115989974555,
+            "direction": -1,
+            "kick_change": -0.05897570689628685,
+            "source": 22,
+            "target": 23,
+            "work_error": 0.15077579062641133
+          }
+        ],
+        "first_proposal": [
+          -0.2077211751648116,
+          0.5760567261413043,
+          -0.47120732092359763
+        ],
+        "minimum_margin": 0.030789511145817725,
+        "offsets": {
+          "evaluations": 24,
+          "inverse_error_above_limit": 0.06278698742565325,
+          "maximum_logit_error": 1.1823875212257917e-14,
+          "minimum_logit": -46.11453551468834,
+          "minimum_offset": 9.390996754134211e-21,
+          "rounded_to_lower": 10
+        },
+        "selected": [
+          -0.05669972263004319,
+          0.3207797014765977,
+          -0.4616894898476176
+        ],
+        "tree": {
+          "acceptance": 0.08695779988169675,
+          "depth_limited": false,
+          "directions": [
+            -1,
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "maximum_energy_error": 48.3896254517216,
+          "maximum_position_error": 5.773159728050814e-15,
+          "moved": true,
+          "phase": "draw",
+          "retained": 2,
+          "reverse_error": 1.4210854715202004e-14,
+          "step_size": 0.48,
+          "steps": 23,
+          "turned": true
+        }
+      },
+      "half": {
+        "edges": [
+          {
+            "carbon": 0.44160685038251773,
+            "carbon_likelihood_gradient": 0.500957882384286,
+            "carbon_logits": [
+              -1.6028716111777306,
+              -1.143890098331685
+            ],
+            "change": -0.21156860826244905,
+            "cumulative": -0.21156860826244905,
+            "direction": -1,
+            "kick_change": -0.05241066741919643,
+            "source": 0,
+            "target": 1,
+            "work_error": -0.15915794084325263
+          },
+          {
+            "carbon": 0.33201441386791564,
+            "carbon_likelihood_gradient": -1.9999407130004396,
+            "carbon_logits": [
+              -1.6028716111777306,
+              -1.8832639960898765
+            ],
+            "change": 0.005645205639072816,
+            "cumulative": 0.005645205639072816,
+            "direction": 1,
+            "kick_change": -0.003833751651589355,
+            "source": 0,
+            "target": 2,
+            "work_error": 0.009478957290662171
+          },
+          {
+            "carbon": 0.3208515776078764,
+            "carbon_likelihood_gradient": -1.5730565813815995,
+            "carbon_logits": [
+              -1.8832639960898765,
+              -1.9843905757905385
+            ],
+            "change": -0.028516724708600477,
+            "cumulative": -0.02287151906952766,
+            "direction": 1,
+            "kick_change": -0.026059223891453015,
+            "source": 2,
+            "target": 3,
+            "work_error": -0.002457500817147462
+          },
+          {
+            "carbon": 0.5268806551536181,
+            "carbon_likelihood_gradient": 9.438281982391572,
+            "carbon_logits": [
+              -1.143890098331685,
+              -0.722327511202242
+            ],
+            "change": 0.5711327239253426,
+            "cumulative": 0.3595641156628936,
+            "direction": -1,
+            "kick_change": 0.9152608126632557,
+            "source": 1,
+            "target": 4,
+            "work_error": -0.344128088737913
+          },
+          {
+            "carbon": 0.45001783108402543,
+            "carbon_likelihood_gradient": 0.9215943169611448,
+            "carbon_logits": [
+              -0.722327511202242,
+              -1.0985171918141423
+            ],
+            "change": -0.6555032633690715,
+            "cumulative": -0.2959391477061779,
+            "direction": -1,
+            "kick_change": -0.9279254505097844,
+            "source": 4,
+            "target": 5,
+            "work_error": 0.27242218714071287
+          },
+          {
+            "carbon": 0.37684126088689535,
+            "carbon_likelihood_gradient": -1.905954417872044,
+            "carbon_logits": [
+              -1.0985171918141423,
+              -1.5378965616764377
+            ],
+            "change": 0.20888507572864165,
+            "cumulative": -0.08705407197753626,
+            "direction": -1,
+            "kick_change": 0.0428822958293181,
+            "source": 5,
+            "target": 6,
+            "work_error": 0.16600277989932355
+          },
+          {
+            "carbon": 0.34345608580086545,
+            "carbon_likelihood_gradient": -1.8381658298148158,
+            "carbon_logits": [
+              -1.5378965616764377,
+              -1.786876622064237
+            ],
+            "change": -0.006239438706752722,
+            "cumulative": -0.09329351068428898,
+            "direction": -1,
+            "kick_change": -0.007868430564975572,
+            "source": 6,
+            "target": 7,
+            "work_error": 0.0016289918582228502
+          },
+          {
+            "carbon": 0.3372982505645336,
+            "carbon_likelihood_gradient": -1.2235706573406682,
+            "carbon_logits": [
+              -1.786876622064237,
+              -1.8379134629488854
+            ],
+            "change": -0.04254647463484554,
+            "cumulative": -0.13583998531913452,
+            "direction": -1,
+            "kick_change": -0.02414141273727136,
+            "source": 7,
+            "target": 8,
+            "work_error": -0.018405061897574182
+          },
+          {
+            "carbon": 0.35029802111429986,
+            "carbon_likelihood_gradient": -0.27608176662056066,
+            "carbon_logits": [
+              -1.8379134629488854,
+              -1.7322655444961836
+            ],
+            "change": -0.011819789846575338,
+            "cumulative": -0.14765977516570986,
+            "direction": -1,
+            "kick_change": 0.010794172941137211,
+            "source": 8,
+            "target": 9,
+            "work_error": -0.02261396278771255
+          },
+          {
+            "carbon": 0.37589065305043723,
+            "carbon_likelihood_gradient": 1.1082305847236593,
+            "carbon_logits": [
+              -1.7322655444961836,
+              -1.5444407112422418
+            ],
+            "change": 0.05558195597385744,
+            "cumulative": -0.09207781919185241,
+            "direction": -1,
+            "kick_change": 0.07620540593774565,
+            "source": 9,
+            "target": 10,
+            "work_error": -0.020623449963888207
+          },
+          {
+            "carbon": 0.39913044906503353,
+            "carbon_likelihood_gradient": 2.379280008931528,
+            "carbon_logits": [
+              -1.5444407112422418,
+              -1.3917379431434556
+            ],
+            "change": 0.08630675320694693,
+            "cumulative": -0.005771065984905482,
+            "direction": -1,
+            "kick_change": 0.0929114172825768,
+            "source": 10,
+            "target": 11,
+            "work_error": -0.0066046640756298736
+          },
+          {
+            "carbon": 0.4002835778057382,
+            "carbon_likelihood_gradient": 2.123045940041318,
+            "carbon_logits": [
+              -1.3917379431434556,
+              -1.3845229412493647
+            ],
+            "change": -0.04921182860590866,
+            "cumulative": -0.054982894590814145,
+            "direction": -1,
+            "kick_change": -0.04959058341998989,
+            "source": 11,
+            "target": 12,
+            "work_error": 0.000378754814081228
+          },
+          {
+            "carbon": 0.38215981216278994,
+            "carbon_likelihood_gradient": 0.5855504665960533,
+            "carbon_logits": [
+              -1.3845229412493647,
+              -1.5017825575346084
+            ],
+            "change": -0.10037050121408997,
+            "cumulative": -0.15535339580490412,
+            "direction": -1,
+            "kick_change": -0.11545286567928825,
+            "source": 12,
+            "target": 13,
+            "work_error": 0.015082364465198284
+          },
+          {
+            "carbon": 0.3660982649795757,
+            "carbon_likelihood_gradient": -0.7739265620441184,
+            "carbon_logits": [
+              -1.5017825575346084,
+              -1.6135360007734907
+            ],
+            "change": 0.0011401117066471254,
+            "cumulative": -0.154213284098257,
+            "direction": -1,
+            "kick_change": -0.02907830281809715,
+            "source": 13,
+            "target": 14,
+            "work_error": 0.030218414524744275
+          },
+          {
+            "carbon": 0.36663508025299096,
+            "carbon_likelihood_gradient": -1.5354283137861795,
+            "carbon_logits": [
+              -1.6135360007734907,
+              -1.6096653518551354
+            ],
+            "change": 0.04747244895751565,
+            "cumulative": -0.10674083514074134,
+            "direction": -1,
+            "kick_change": 0.02153362270289424,
+            "source": 14,
+            "target": 15,
+            "work_error": 0.025938826254621405
+          }
+        ],
+        "first_proposal": [
+          -0.16108023132743954,
+          0.44160685038251773,
+          -0.4669383538884029
+        ],
+        "minimum_margin": 0.0013965972573430352,
+        "offsets": {
+          "evaluations": 16,
+          "inverse_error_above_limit": 2.220446049250313e-16,
+          "maximum_logit_error": 2.220446049250313e-15,
+          "minimum_logit": -1.9843905757905385,
+          "minimum_offset": 0.12085157760787642,
+          "rounded_to_lower": 0
+        },
+        "selected": [
+          -0.33874169357942485,
+          0.34345608580086545,
+          -0.4912479008050299
+        ],
+        "tree": {
+          "acceptance": 0.9794900798089052,
+          "depth_limited": false,
+          "directions": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "maximum_energy_error": 0.3595641156629199,
+          "maximum_position_error": 4.440892098500626e-16,
+          "moved": true,
+          "phase": "draw",
+          "retained": 7,
+          "reverse_error": 7.105427357601002e-15,
+          "step_size": 0.24,
+          "steps": 15,
+          "turned": true
+        }
+      },
+      "matched": [
+        {
+          "full": 1,
+          "half": 4,
+          "time": -0.48
+        },
+        {
+          "full": 4,
+          "half": 6,
+          "time": -0.96
+        },
+        {
+          "full": 5,
+          "half": 8,
+          "time": -1.44
+        },
+        {
+          "full": 6,
+          "half": 10,
+          "time": -1.92
+        },
+        {
+          "full": 7,
+          "half": 12,
+          "time": -2.4
+        },
+        {
+          "full": 8,
+          "half": 14,
+          "time": -2.88
+        },
+        {
+          "full": 2,
+          "half": 3,
+          "time": 0.48
+        }
+      ],
+      "start": [
+        -0.12014335923358876,
+        0.36758065016530794,
+        -0.46393980322027595
+      ]
+    },
+    {
+      "full": {
+        "edges": [
+          {
+            "carbon": 0.29469828708588486,
+            "carbon_likelihood_gradient": -0.18129348676471752,
+            "carbon_logits": [
+              -2.128286477601997,
+              -2.25757236034097
+            ],
+            "change": 0.008140973892046561,
+            "cumulative": 0.008140973892046561,
+            "direction": -1,
+            "kick_change": -0.0019046593276603565,
+            "source": 0,
+            "target": 1,
+            "work_error": 0.010045633219706918
+          },
+          {
+            "carbon": 0.3466517655072755,
+            "carbon_likelihood_gradient": 1.0190618309552018,
+            "carbon_logits": [
+              -2.128286477601997,
+              -1.7611068766805387
+            ],
+            "change": -0.001576560011383489,
+            "cumulative": -0.001576560011383489,
+            "direction": 1,
+            "kick_change": 0.037954491797920896,
+            "source": 0,
+            "target": 2,
+            "work_error": -0.039531051809304385
+          },
+          {
+            "carbon": 0.3918550556372855,
+            "carbon_likelihood_gradient": 2.685180644006243,
+            "carbon_logits": [
+              -1.7611068766805387,
+              -1.4380012606432906
+            ],
+            "change": 0.1535825931815579,
+            "cumulative": 0.15200603317017441,
+            "direction": 1,
+            "kick_change": 0.19061623055216495,
+            "source": 2,
+            "target": 3,
+            "work_error": -0.03703363737060705
+          },
+          {
+            "carbon": 0.35254912610447664,
+            "carbon_likelihood_gradient": 1.060793989873676,
+            "carbon_logits": [
+              -1.4380012606432906,
+              -1.7147461891074836
+            ],
+            "change": -0.1636259742157977,
+            "cumulative": -0.011619941045623278,
+            "direction": 1,
+            "kick_change": -0.18886723057748386,
+            "source": 3,
+            "target": 4,
+            "work_error": 0.02524125636168617
+          },
+          {
+            "carbon": 0.3134737413893961,
+            "carbon_likelihood_gradient": -0.02643907315988576,
+            "carbon_logits": [
+              -1.7147461891074836,
+              -2.0557392888599786
+            ],
+            "change": 0.0016892658152660722,
+            "cumulative": -0.009930675230357205,
+            "direction": 1,
+            "kick_change": -0.03598136167901833,
+            "source": 4,
+            "target": 5,
+            "work_error": 0.0376706274942844
+          },
+          {
+            "carbon": 0.3056330403458477,
+            "carbon_likelihood_gradient": -0.3494923232064175,
+            "carbon_logits": [
+              -2.0557392888599786,
+              -2.1361449559680663
+            ],
+            "change": 0.019015185980708244,
+            "cumulative": 0.009084510750351039,
+            "direction": 1,
+            "kick_change": 0.007029184199679089,
+            "source": 5,
+            "target": 6,
+            "work_error": 0.011986001781029154
+          },
+          {
+            "carbon": 0.33012819134203186,
+            "carbon_likelihood_gradient": -0.06013359358210648,
+            "carbon_logits": [
+              -2.1361449559680663,
+              -1.899825802584605
+            ],
+            "change": -0.014028511992505273,
+            "cumulative": -0.004944001242154234,
+            "direction": 1,
+            "kick_change": -0.007859862902186272,
+            "source": 6,
+            "target": 7,
+            "work_error": -0.0061686490903190005
+          }
+        ],
+        "first_proposal": [
+          0.03728437065467394,
+          0.29469828708588486,
+          -0.46137057422272476
+        ],
+        "minimum_margin": 0.009251726474721111,
+        "offsets": {
+          "evaluations": 8,
+          "inverse_error_above_limit": 4.440892098500626e-16,
+          "maximum_logit_error": 2.4424906541753444e-15,
+          "minimum_logit": -2.25757236034097,
+          "minimum_offset": 0.09469828708588485,
+          "rounded_to_lower": 0
+        },
+        "selected": [
+          0.0007953409068854889,
+          0.3056330403458477,
+          -0.46399065506833903
+        ],
+        "tree": {
+          "acceptance": 0.9774045430248728,
+          "depth_limited": false,
+          "directions": [
+            -1,
+            1,
+            1
+          ],
+          "maximum_energy_error": 0.1520060331700961,
+          "maximum_position_error": 4.440892098500626e-16,
+          "moved": true,
+          "phase": "draw",
+          "retained": 6,
+          "reverse_error": 3.552713678800501e-15,
+          "step_size": 0.48,
+          "steps": 7,
+          "turned": true
+        }
+      },
+      "half": {
+        "edges": [
+          {
+            "carbon": 0.29773344802240265,
+            "carbon_likelihood_gradient": -0.09039575586039304,
+            "carbon_logits": [
+              -2.128286477601997,
+              -2.2226661337442946
+            ],
+            "change": 0.0007911497611360859,
+            "cumulative": 0.0007911497611360859,
+            "direction": -1,
+            "kick_change": -0.0008902234758413378,
+            "source": 0,
+            "target": 1,
+            "work_error": 0.0016813732369774237
+          },
+          {
+            "carbon": 0.321913493508633,
+            "carbon_likelihood_gradient": 0.38942594305676753,
+            "carbon_logits": [
+              -2.128286477601997,
+              -1.9744333919140786
+            ],
+            "change": -0.0007567710498821564,
+            "cumulative": -0.0007567710498821564,
+            "direction": 1,
+            "kick_change": 0.002363059870171256,
+            "source": 0,
+            "target": 2,
+            "work_error": -0.0031198309200534124
+          },
+          {
+            "carbon": 0.3439888922234756,
+            "carbon_likelihood_gradient": 0.9338269690971805,
+            "carbon_logits": [
+              -1.9744333919140786,
+              -1.7825471931682058
+            ],
+            "change": 0.000454047151032152,
+            "cumulative": -0.0003027238988500044,
+            "direction": 1,
+            "kick_change": 0.005945274032034994,
+            "source": 2,
+            "target": 3,
+            "work_error": -0.005491226881002842
+          },
+          {
+            "carbon": 0.3686939146602771,
+            "carbon_likelihood_gradient": 1.7241128167129374,
+            "carbon_logits": [
+              -1.7825471931682058,
+              -1.59491214383848
+            ],
+            "change": 0.009332591236576634,
+            "cumulative": 0.00902986733772663,
+            "direction": 1,
+            "kick_change": 0.015576331193941959,
+            "source": 3,
+            "target": 4,
+            "work_error": -0.006243739957365324
+          },
+          {
+            "carbon": 0.3859633039616948,
+            "carbon_likelihood_gradient": 2.394239120630809,
+            "carbon_logits": [
+              -1.59491214383848,
+              -1.4764560823942137
+            ],
+            "change": 0.01899678608156506,
+            "cumulative": 0.02802665341929169,
+            "direction": 1,
+            "kick_change": 0.020975654709150953,
+            "source": 4,
+            "target": 5,
+            "work_error": -0.0019788686275858947
+          },
+          {
+            "carbon": 0.38485893098155866,
+            "carbon_likelihood_gradient": 2.2772094353584853,
+            "carbon_logits": [
+              -1.4764560823942137,
+              -1.4837681901169133
+            ],
+            "change": -0.005916653240812897,
+            "cumulative": 0.022110000178478792,
+            "direction": 1,
+            "kick_change": -0.005919432218093579,
+            "source": 5,
+            "target": 6,
+            "work_error": 2.7789772806818824e-06
+          },
+          {
+            "carbon": 0.36684649109414,
+            "carbon_likelihood_gradient": 1.4702366339982802,
+            "carbon_logits": [
+              -1.4837681901169133,
+              -1.6081437349149357
+            ],
+            "change": -0.02229166633404327,
+            "cumulative": -0.00018166615556447843,
+            "direction": 1,
+            "kick_change": -0.025002488522720846,
+            "source": 6,
+            "target": 7,
+            "work_error": 0.002710822188677575
+          }
+        ],
+        "first_proposal": [
+          -0.0027982223020656116,
+          0.29773344802240265,
+          -0.46721577366210587
+        ],
+        "minimum_margin": 0.012844915891686626,
+        "offsets": {
+          "evaluations": 8,
+          "inverse_error_above_limit": 2.220446049250313e-16,
+          "maximum_logit_error": 6.106226635438361e-16,
+          "minimum_logit": -2.2226661337442946,
+          "minimum_offset": 0.09773344802240264,
+          "rounded_to_lower": 0
+        },
+        "selected": [
+          -0.09605032994047924,
+          0.3439888922234756,
+          -0.48076264732213514
+        ],
+        "tree": {
+          "acceptance": 0.9915307180904858,
+          "depth_limited": false,
+          "directions": [
+            -1,
+            1,
+            1
+          ],
+          "maximum_energy_error": 0.028026653419146896,
+          "maximum_position_error": 3.3306690738754696e-16,
+          "moved": true,
+          "phase": "draw",
+          "retained": 3,
+          "reverse_error": 2.220446049250313e-16,
+          "step_size": 0.24,
+          "steps": 7,
+          "turned": true
+        }
+      },
+      "matched": [
+        {
+          "full": 2,
+          "half": 3,
+          "time": 0.48
+        },
+        {
+          "full": 3,
+          "half": 5,
+          "time": 0.96
+        },
+        {
+          "full": 4,
+          "half": 7,
+          "time": 1.44
+        }
+      ],
+      "start": [
+        -0.03867355221890023,
+        0.3063777719239016,
+        -0.47245305829226525
+      ]
+    }
+  ],
+  "posterior_validated": false,
+  "schema": "exojax.p7-step-comparison/1",
+  "scope": "Three paired seventh draws with fixed initial phase space points."
+}

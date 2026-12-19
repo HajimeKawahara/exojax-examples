@@ -1,0 +1,17 @@
+format: mceg-adoption-v1
+id: wasp18b.guarded.check
+scope: Two physical gradients through the native equilibrium and the guarded Gaussian likelihood.
+contract: mceg/studies/wasp18b/inference.yaml
+model: {id: wasp18b.guarded, revision: '1'}
+assessment:
+  id: guarded_score
+  sha256: 6fb694bb215b0975cff3e8634397f2da72bd829a138ddd7dca61310bfca5741d
+connections:
+  - id: squared_error
+    relations: [fit_residual, objective]
+    expected:
+      expression: "Equality(Symbol('cost'), Mul(Rational(1, 2), Pow(Symbol('s'), Integer(-2)), Pow(Add(Mul(Integer(-1), Symbol('f')), Symbol('y')), Integer(2))))"
+  - id: depth_to_score
+    relations: [fit_residual, response, score]
+    expected:
+      expression: "Equality(Symbol('score'), Mul(Pow(Symbol('s'), Integer(-2)), Add(Symbol('explicit'), Symbol('induced')), Add(Mul(Integer(-1), Symbol('f')), Symbol('y'))))"

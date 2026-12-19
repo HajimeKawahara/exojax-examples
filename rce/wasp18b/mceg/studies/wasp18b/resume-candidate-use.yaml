@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.resume_candidate
+purpose: Locate the next unmeasured request after checking wasp18b.continued_turn for the physical stream.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: resume_candidate
+  context: next_leaf
+  entry_point: results/replay_rce_requests_2026_12_19.py:replay
+requirements:
+  - assessment: pending_match
+    role: implementation
+    sha256: 6a8ac275695a34482e4f10dc7cc5d8719ca981a6a6c685489714a6509f0b231c

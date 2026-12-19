@@ -1,0 +1,249 @@
+inventory_version: '0.1'
+scope: WASP-18b P8 application. The library and the private numerical archive have separate inventories.
+source_roots: [tools/rce]
+contract_roots: [mceg/studies/wasp18b/contract.yaml, mceg/studies/wasp18b/inference.yaml]
+files:
+  tools/rce/likelihood.py:
+    sha256: 3d853b540040b9b7d7cb4b8bd8151f6cb51decae6139da4e1d1c8678dc2a556c
+    role: model
+    note: Independent normal likelihood for eclipse depth.
+  tools/rce/replay_corrected.py:
+    sha256: b27eed32bff269c65a3ebfa3d4ee7e318d907fb72c99d8d7c712118a72006dc3
+    role: support
+    note: Audits the frozen physical results, replays the likelihood and checks response pairs.
+  tools/rce/thermal.py:
+    sha256: c5f292e9081bc544a9787d26e303154be01455a79080db8d66a9ec67ce9aec1c
+    role: model
+    note: Instantaneous convection with a massless lower boundary.
+  tools/rce/limiter.py:
+    sha256: 3627b433701b3f2dca32b2e94a83cd11d6c608c184b65e925e069d075254273d
+    role: support
+    note: Locate the first change of the log-temperature minmod slope along the tested thermal direction.
+  tools/rce/nuts.py:
+    sha256: 460d7cc2dff76e3e8120c21453228e3a643266b4e91770578785e7a575fabe18
+    role: model
+    note: Uniform box transformed to logits. All trajectory evaluations must be accounted for.
+  tools/rce/synthetic_nuts.py:
+    sha256: adb0b41170d31b46d31f3be37a0f74126649a1e5b4473811386fff60dcb3cfbd
+    role: model
+    note: Independent P6 sampling control, with synthetic opacity.
+  tools/rce/branch.py:
+    sha256: bf03b0d22dd051dd88a787ddf553070eda775a1e13cfd2e1c762cc967a9b1023
+    role: model
+    note: Fixed-anchor RCE predictor and nonlinear corrector with movable convective interfaces.
+  tools/rce/physical_nuts.py:
+    sha256: 58944562c059a6ded408802f6474a4845a6d587a9e7249bec6915148680e7306
+    role: model
+    note: Stop and request a physical spectrum and response at every missing tree position.
+  tools/rce/response.py:
+    sha256: 05a6bc5d42e8de1d225696af712aaa29d46d1c4d25ce2de6f4fc5d796b636024
+    role: support
+    note: Solve the local implicit equation with fresh joint Jacobian-vector products and a fixed preconditioner.
+  tools/rce/continuation.py:
+    sha256: 1e2a7d8776e37e7987fd859391b86497da2261fbfd73ebc85c65f39f9d20f735
+    role: support
+    note: Retry shorter steps on a fixed ray. Only an explicitly returned same-branch certificate advances the path.
+  tools/rce/chemistry.py:
+    sha256: 0442cb7eb5936aa08a5fbe1743c2092805627d45be3d7e56331563c020b1782f
+    role: support
+    note: Reinitialize stalled gas rows and solve at their original temperature and pressure under unchanged guards.
+  tools/rce/element_basis.py:
+    sha256: ab30f55114adcbc2a5280f9a916104290e80f85999b786b1774cd2cb6787927b
+    role: support
+    note: Recenter gas potentials in the conserved element basis and independently verify stationarity and inventories at the returned abundances.
+  tools/rce/isentrope.py:
+    sha256: 3f457a4d9acb1b327605496e393debe8a996aa71077287c64b6bb8231d91e1c3
+    role: support
+    note: Pool unstable entropy groups before temperature correction and radiative evaluation.
+  tools/rce/verlet.py:
+    sha256: 1dc5be3f3cabfa73fb2706d63c0ec320dfb192ff954478d35c9f61bdb990bf1f
+    role: support
+    note: Independently reconstruct the fixed-key trajectory, gradients, acceptance and reverse integration from measured responses.
+  tools/rce/recovery.py:
+    sha256: c51245d8f3f9a01a4f90d39a3dbcf51b6275bdc71e62c209de2de391d6cdc3fd
+    role: model
+    note: Replay the prescribed three bounded least-squares starts for both nominal P7 injections and request missing spectra.
+  tools/rce/marginal.py:
+    sha256: c582f5498090b9dac2b135d7c16de024e98b820c4b0e5912cd4e7601ecc7738d
+    role: model
+    note: Combine complete log likelihoods only where two equilibria and their derivatives have both been validated.
+  tools/rce/turn.py:
+    sha256: f7334159adc9f5785994bde8c33cf134247196c0c2402f1732321c6ad215c7bd
+    role: support
+    note: Exchange one correction coordinate for log irradiation while retaining every nonlinear balance equation.
+  tools/rce/front.py:
+    sha256: 4eb0fd29b9680c7c63cfebc01e2d8a5dc23cf9d9da3fb4946aaf99fedf2f1458
+    role: support
+    note: Prepare a translated temperature and Jacobian for a fresh nonlinear root search between the two C482 front locations.
+  tools/rce/pilot.py:
+    sha256: 480a96a74b2e28b086300ab59038f6c98356b27a6a067b26af0e80053618ce0c
+    role: model
+    note: Three independent noisy trajectories with fixed P7 calibration and exact evaluation requests.
+  tools/rce/trajectory_audit.py:
+    sha256: 34e59edf4f4a438af8f6dcee27ea1272cb0235832fd6fa9c53ac6b4e675f5415
+    role: support
+    note: Independent NumPy momentum, energy, direction, dynamic stopping and reversibility checks.
+  tools/rce/paired_nuts.py:
+    sha256: 59a0f98540e4297dd072141ee47d26b8b93587d7afdc917272dee014dfd333ac
+    role: model
+    note: Host NUTS with two simultaneous equilibrium spectra and an explicit function of the prior log odds.
+  tools/rce/implicit_controls.py:
+    sha256: a9614f14d9580a01db81fa2f7edea97e028cca0eb52586a06b134c6b1bca875c
+    role: support
+    note: Native custom JVP and transposed response for an explicit set of inspected physical points.
+  tools/rce/guarded_controls.py:
+    sha256: 91c4133d646b8c7db6013a18b3d24a8533cc1d56c76f0c0b5bcb00de9087b5ea
+    role: model
+    note: Pointwise conditional density under the native implicit tangent and the measured spectral score.
+  tools/rce/tie_response.py:
+    sha256: 728bdf487b4642652dc95a03d4041e92aad2fd6ff3c7de1e96aeb4bc31ebbb30
+    role: support
+    note: First-order slope bounds for exact sorting ties and their propagation through a fixed active-set solve.
+  tools/rce/logit_audit.py:
+    sha256: 96dfd3abf04977b43acb2f31eb3c887e4ca4a25f4159b932fb148c254dad3853
+    role: support
+    note: Preserve the C/O offset for trajectory audits when a finite logit rounds to the lower bound.
+  tools/rce/selection.py:
+    sha256: 90292b01854580406dfcacd688ab2ec2eb5b42c0caf66d6c9d1eb45d19efa958
+    role: support
+    note: Reconstruct individual momenta from measured positions and check the chosen leaf, subtree weights and step size adaptation independently.
+  tools/rce/clip_margin.py:
+    sha256: ea000ac13907385476d3435e1acfb7ae44bd65190f568595dfa46db6d3ea2d99
+    role: support
+    note: Bound the distance of a temperature interpolation from the opacity floor using exact rational coefficients.
+  tools/rce/linear_control.py:
+    sha256: 5fd9f20e0967201c7bcc6cb2346902475cf9f4120ccb1b33b2584e07f0e90b16
+    role: model
+    note: Analytic local response for the bounded sampler control. The Jacobian is held fixed.
+  tools/rce/box_coverage.py:
+    sha256: 5ceb4c09564343ea19e74db2838d698cbf17d0a3414502c01f2229b392adf052
+    role: support
+    note: Integrate three-dimensional Gaussian box probabilities and marginal ranks for the bounded control.
+  tools/rce/seed_grid.py:
+    sha256: 562eaafb2006b4e2082c35662ae44e1f255a7018f24b867f14d6301b266596c1
+    role: model
+    note: The grid fixes the starting temperature and can affect the equilibrium reached in grid_column. Every physical flux and derivative still requires a nonlinear solve.
+  tools/rce/trajectory_prefix.py:
+    sha256: e9e6359e5b13d0d93db1a1da9374b6ac171b9e53bc87fee61b4bb074b7275ca9
+    role: support
+    note: Verify each pilot up to its own terminal draw and preserve every transition and visited point across unequal tree lengths.
+  tools/rce/line_window.py:
+    sha256: d2a00de447bb353466ef6c28e40a9191d0d422269e4a56f1d5da5828551d110f
+    role: support
+    note: Retain original opacity knots by pressure. An uncovered profile or a rounded grid boundary must use the complete tables.
+  tools/rce/correlated.py:
+    sha256: 718894fcd986f141e00b558d1a798abbd50141aed3600282b7112bbc5152ae18
+    role: model
+    note: Transform the spectrum and its complete derivative by a fixed unit determinant triangular map.
+models:
+  - id: wasp18b.correlated_p8
+    description: Conditional error sensitivity of the measured P8 depths and total responses at the candidate and its neighboring tree positions.
+    bindings:
+      - {path: tools/rce/correlated.py, symbol: decorrelate}
+      - {path: tools/rce/linear_control.py, symbol: density}
+      - {path: tools/rce/nuts.py, symbol: transformed}
+    contracts: [{path: mceg/studies/wasp18b/inference.yaml, model_id: exojax.rce.inference}]
+  - id: wasp18b.local_recovery
+    description: Known injection and independent errors at the corrected 122-layer P8 candidate. Two prescribed starting points.
+    bindings:
+      - {path: tools/rce/recovery.py, symbol: design}
+      - {path: tools/rce/branch.py, symbol: active_step}
+    contracts: [{path: mceg/studies/wasp18b/inference.yaml, model_id: exojax.rce.inference}]
+  - id: wasp18b.correlated
+    description: Conditional trial using fixed covariance from training curves. The covariance does not depend on atmospheric parameters.
+    bindings:
+      - {path: tools/rce/correlated.py, symbol: decorrelate}
+      - {path: tools/rce/likelihood.py, symbol: log_likelihood}
+      - {path: tools/rce/physical_nuts.py, symbol: trajectory}
+    contracts: [{path: mceg/studies/wasp18b/inference.yaml, model_id: exojax.rce.inference}]
+  - id: wasp18b.retrieval
+    description: Proposed corrected P8 likelihood components under the original prior. Selection remains unresolved.
+    bindings:
+      - {path: tools/rce/physical_nuts.py, symbol: trajectory}
+      - {path: tools/rce/paired_nuts.py, symbol: trajectory}
+      - {path: tools/rce/likelihood.py, symbol: log_likelihood}
+    contracts: [{path: mceg/studies/wasp18b/inference.yaml, model_id: exojax.rce.inference}]
+  - id: wasp18b.linear_p8
+    description: Local P8 linear response under two fixed error prescriptions. The independent integral uses the original physical box.
+    bindings:
+      - {path: tools/rce/linear_control.py, symbol: density}
+      - {path: tools/rce/nuts.py, symbol: run_chain}
+      - {path: tools/rce/correlated.py, symbol: decorrelate}
+    contracts: [{path: mceg/studies/wasp18b/inference.yaml, model_id: exojax.rce.inference}]
+  - id: wasp18b.linear
+    description: Linear depth response at the candidate initialization with the original box prior.
+    bindings:
+      - {path: tools/rce/linear_control.py, symbol: density}
+      - {path: tools/rce/nuts.py, symbol: run_chain}
+      - {path: tools/rce/likelihood.py, symbol: log_likelihood}
+    contracts: [{path: mceg/studies/wasp18b/inference.yaml, model_id: exojax.rce.inference}]
+  - id: wasp18b.grid_column
+    description: Measured P7 column with the 27 starting profiles and a fresh Newton derivative at each correction.
+    bindings:
+      - {path: tools/rce/seed_grid.py, symbol: predictor}
+      - {path: tools/rce/branch.py, symbol: active_step}
+      - {path: tools/rce/physical_nuts.py, symbol: trajectory}
+      - {path: tools/rce/likelihood.py, symbol: log_likelihood}
+    contracts: [{path: mceg/studies/wasp18b/inference.yaml, model_id: exojax.rce.inference}]
+  - id: wasp18b.conditional
+    description: Local P7 controls for the 121 measured depths with fixed uncertainties and reference profile.
+    bindings:
+      - {path: tools/rce/physical_nuts.py, symbol: trajectory}
+      - {path: tools/rce/nuts.py, symbol: run_chain}
+      - {path: tools/rce/likelihood.py, symbol: log_likelihood}
+    contracts: [{path: mceg/studies/wasp18b/inference.yaml, model_id: exojax.rce.inference}]
+  - id: wasp18b.guarded
+    description: Native device equilibrium and measured spectral scores at two fixed P7 controls.
+    bindings:
+      - {path: tools/rce/guarded_controls.py, symbol: control_actions}
+    contracts: [{path: mceg/studies/wasp18b/inference.yaml, model_id: exojax.rce.inference}]
+  - id: wasp18b.paired
+    description: Two-solution P7 NUTS under explicitly supplied branch odds.
+    bindings:
+      - {path: tools/rce/paired_nuts.py, symbol: trajectory}
+      - {path: tools/rce/marginal.py, symbol: marginalize}
+      - {path: tools/rce/nuts.py, symbol: run_chain}
+    contracts: [{path: mceg/studies/wasp18b/inference.yaml, model_id: exojax.rce.inference}]
+  - id: rce.branch_marginal
+    description: Two validated solutions for a common physical point and specified positive branch probabilities.
+    bindings:
+      - {path: tools/rce/marginal.py, symbol: marginalize}
+    contracts: [{path: mceg/studies/wasp18b/inference.yaml, model_id: exojax.rce.inference}]
+  - id: wasp18b.corrected
+    description: Fixed-branch P8 likelihood and its local derivatives.
+    bindings:
+      - {path: tools/rce/likelihood.py, symbol: log_likelihood}
+    contracts: [{path: mceg/studies/wasp18b/contract.yaml, model_id: exojax.wasp18b}]
+  - id: wasp18b.thermal
+    description: Nonlinear energy perturbations about A C450 and B C482.
+    bindings:
+      - {path: tools/rce/thermal.py, symbol: energy}
+      - {path: tools/rce/thermal.py, symbol: analyze}
+    contracts: [{path: mceg/studies/wasp18b/contract.yaml, model_id: exojax.wasp18b}]
+  - id: synthetic.nuts
+    description: Independent test of the guarded P6 gas equilibrium path through NUTS.
+    bindings:
+      - {path: tools/rce/nuts.py, symbol: run_chain}
+      - {path: tools/rce/synthetic_nuts.py, symbol: run}
+    contracts: [{path: mceg/studies/wasp18b/inference.yaml, model_id: exojax.rce.inference}]
+  - id: wasp18b.recovery
+    description: Three-start bounded least squares for the original P7 noiseless and noisy injections.
+    bindings:
+      - {path: tools/rce/recovery.py, symbol: fits}
+      - {path: tools/rce/branch.py, symbol: active_step}
+    contracts: [{path: mceg/studies/wasp18b/inference.yaml, model_id: exojax.rce.inference}]
+  - id: wasp18b.pilot
+    description: One adaptive transition and two draws for each of the original P7 starts.
+    bindings:
+      - {path: tools/rce/pilot.py, symbol: experiment}
+      - {path: tools/rce/pilot.py, symbol: advance}
+      - {path: tools/rce/physical_nuts.py, symbol: trajectory}
+    contracts: [{path: mceg/studies/wasp18b/inference.yaml, model_id: exojax.rce.inference}]
+  - id: wasp18b.transition
+    description: Conditional transition on synthetic 121-bin data with the corrected physical atmosphere.
+    bindings:
+      - {path: tools/rce/branch.py, symbol: correction_path}
+      - {path: tools/rce/physical_nuts.py, symbol: trajectory}
+      - {path: tools/rce/nuts.py, symbol: run_chain}
+      - {path: tools/rce/likelihood.py, symbol: log_likelihood}
+    contracts: [{path: mceg/studies/wasp18b/inference.yaml, model_id: exojax.rce.inference}]

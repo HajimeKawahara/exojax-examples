@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.grid_contrast
+purpose: Check whether the specified cold spectra can be distinguished on C354 and C418.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: measured_contrast_grids
+  context: same_grid_contrast
+  entry_point: results/retry_rce_p8_common_grid_2026_12_18.py:identify
+requirements:
+  - assessment: cold_distinction
+    role: implementation
+    sha256: 75561b8980ae5ec0c5dcf569274192c0a05161e633154342b71b9187be55ae16

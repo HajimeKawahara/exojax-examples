@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.displaced_starts
+purpose: Check the influence of temperature initialization at seven P7 pilot positions and one control.
+mode: exploration
+target:
+  contract: contract.yaml
+  subject: displaced_front
+  context: candidate_front
+  entry_point: results/check_rce_p7_displaced_starts_2026_12_16.py:review
+requirements:
+  - assessment: displacement_test
+    role: implementation
+    sha256: df20114badf7d001039fafdad9bb127e83a40fff84401473122bcd8c10820e95

@@ -1,0 +1,520 @@
+{
+  "archive": {
+    "mceg/studies/wasp18b/corrected.json": "6b72c61cccfc195c9088ba3a3e7e91292ad45d5884c87851b66411101e0513da",
+    "results/_rce_p8_checked_column_2026_12_15.py": "f55ab8421dcb18e6ae6b134c8100534a060c205ecf41ed2725eb5bf7b1bbac52",
+    "results/_rce_wasp18b_p8_cell_source.py": "0900640cbd16c840f993828d5fa38e4a9a3dd1e039a3a5f203c4ce501d14d70f",
+    "results/_rce_wasp18b_p8_convective_stability.py": "2e70a1cdc590f476112ff511a37a26bb6f1c5507ae6648a0f9e607cd7284a065",
+    "results/_rce_wasp18b_p8_local_mirror_2026_11_21.py": "ee092fc1745ced53af3a1d654b4c29d5c23df6cd4a216a9a57e19ab938d44938",
+    "results/_rce_wasp18b_p8_os_runtime.py": "7109a8b5d72aed1d3a5cffddf7732cdef28b50457045d1b1a01b19cf27e1465d",
+    "results/analyze_rce_p8_energy_2026_12_15.py": "45ddd97d1f7763fa29a55053be15034192311eb0bf5eb517a09a37efb076e38e",
+    "results/check_rce_p8_thermal_2026_12_15.py": "25edd2c56467698f998b639bd02f064b6664d62129109f2eb185526c7d307769",
+    "results/diagnose_rce_p8_limiter_2026_12_15.py": "c682c253d1d94c6f4a2fb37b02b9cc11f0dd984f09abea48f8ed780172299138",
+    "results/rce_p8_limiter_2026_12_15_a.json": "f8afb5d955438a571fa5985d57255298b47c0510dd53356b913a56b0ff8be685",
+    "results/rce_p8_limiter_2026_12_15_a_audit.json": "3fcab6589e15c752259d056aa6c9bba425bdeffed376a3425d960496e5648a8f",
+    "results/rce_p8_limiter_2026_12_15_a_audit_task.json": "d96aae3ed9a0c1c0400da0ff4873fe61b154b08281e9db63b8a5a7df03594609",
+    "results/rce_p8_limiter_2026_12_15_a_audit_task.json.done.json": "f9e4ab61160de049b568a9406f58e9ae937a1d42909ba550a3b910b212739243",
+    "results/rce_p8_limiter_2026_12_15_a_task.json": "8aaf14d87d1d89a10a6c940e79f7827fb4f82676657dff1d3122b956819b129d",
+    "results/rce_p8_limiter_2026_12_15_a_task.json.done.json": "22dd2354e3b9024148343832398d2be49317abe67a70ef43fe309cb4337e5dec",
+    "results/rce_p8_limiter_2026_12_15_b.json": "e8146a2b2f24aa00973a431cb89b81e1596d1ecb5fc119237026dcda5e307ff1",
+    "results/rce_p8_limiter_2026_12_15_b_audit.json": "c0aaa0c68120ab49299b7f585a534833d12a9034dc2694ae8d9a0596189dc614",
+    "results/rce_p8_limiter_2026_12_15_b_audit_task.json": "73bb9ac5c14a9708151ce79aee4fc5688c505c55c9f48212d99241cdec3ede84",
+    "results/rce_p8_limiter_2026_12_15_b_audit_task.json.done.json": "d8fba33e07c35b73bfb5e6779a0b20906d86d1ec59a26e4875d9ba2ccb992ae0",
+    "results/rce_p8_limiter_2026_12_15_b_task.json": "22248a79a4106f8fbd454c3900a6952f986c0b84cf8ecdcc129b76fae6184612",
+    "results/rce_p8_limiter_2026_12_15_b_task.json.done.json": "68d609121ac483a980970c447367d5ac367510e747046d3cb79cf019c7c06200",
+    "results/rce_p8_limiter_2026_12_15_controls.json": "bcf78909200f197e18a4be47877e1f11893f5f67b94c3552349df408dba38c11",
+    "results/rce_p8_limiter_2026_12_15_plan.json": "189f47785d0d2ee81b06cefed47c9b5cb3713336a07d38d75356f927073052c2",
+    "results/rce_p8_limiter_2026_12_15_status.json": "cdc82868c8c5574330e05bf5ae5eea6051783a6ad10b4c4b6fa805fc6208d5f8",
+    "results/rce_p8_thermal_2026_12_15_a.json": "e650a051079406cb5069949761a8046863e1a7b44efede9a93b41ecf4b7f7304",
+    "results/rce_p8_thermal_2026_12_15_a_audit.json": "f8dde6ce18c91215f54cceac7621fd46ba49f8b2d520d0debfe433457166e53c",
+    "results/rce_p8_thermal_2026_12_15_a_audit_task.json": "45dd828a1f4c4956d00cafcfc605acdada1a13ee90b83f09fee1715b3fa3f45d",
+    "results/rce_p8_thermal_2026_12_15_a_audit_task.json.done.json": "d752c25250ba4a64fe211101529dcf43b1b48e786ae0da490d33b5dc4429f10b",
+    "results/rce_p8_thermal_2026_12_15_a_task.json": "38db4dab961b6d4a19fc74790323e90d68c70e3f8eb5cf335c56db94570b4fb6",
+    "results/rce_p8_thermal_2026_12_15_a_task.json.done.json": "9af4a31f11a71e7361bad9ee9b1616ca803df4ab477fbc2d50812dc03d19099b",
+    "results/rce_p8_thermal_2026_12_15_b.json": "1f9548515fb2259caa384e35dd29623b2b53df1fede9d042e2b6878d0556166d",
+    "results/rce_p8_thermal_2026_12_15_b_audit.json": "036d97310f5cbb5b7e57584a3a53cd53fb624398c0d139fbeccb4eef6d4472ff",
+    "results/rce_p8_thermal_2026_12_15_b_audit_task.json": "b1309deda64d1fe80b9cd29c7cba90bc227efeaa85b41e0c9ae8b8c81398b7e5",
+    "results/rce_p8_thermal_2026_12_15_b_audit_task.json.done.json": "91d0a192061fd72ae012e49836facf16e9d453fbcf60a7410d4344ff88986ba2",
+    "results/rce_p8_thermal_2026_12_15_b_task.json": "df474428f52d08273c45a2c57c51bf662f7f121dde807591109b02d0d4c274e4",
+    "results/rce_p8_thermal_2026_12_15_b_task.json.done.json": "9d20fbf0ad5b04f0d9b1c2dd16bc0f2eb0f97ec519b859f17c0fce1c40bfe0a5",
+    "results/rce_p8_thermal_2026_12_15_controls.json": "5d6b72307c11812a8c312aad54c989d8bb6487fe25beb9b02571f3995405bc69",
+    "results/rce_p8_thermal_2026_12_15_plan.json": "08546ad9c1381834fbdf90923e10e8498f5ecb666de0bee7755dd15edf8c715e",
+    "results/rce_p8_thermal_2026_12_15_status.json": "e4b0178d8bb4171e1814600d657339b31dfddb4dd4a893afbe4b06134cb8da84",
+    "results/rce_wasp18b_p8_local_mirror_2026-11-21_namespace.json": "53b53de408039fa89272aac13570d80732ef951ec14b7179d333263e97bbe4dd",
+    "results/rce_wasp18b_p8_os_fine_equilibrium_2026-11-22.json": "52b92d28c0ef8bfc3a8a56b8972c8a01ef6711c9dbf4bb46cdbf7c4b96f93a4d",
+    "results/rce_wasp18b_p8_os_fine_equilibrium_2026-11-22_analysis.json": "bcdf3b4785076a756a98f11b04641c821b25f7657579af14710fddcff9bf4398",
+    "results/rce_wasp18b_p8_os_fine_equilibrium_2026-11-22_plan.json": "520e9a5e25c40946f16667e143486f2a39b509ad4b9c5a1a90dafdd1506bd8b2",
+    "results/rce_wasp18b_p8_os_refined_finalize_2026-11-15.json": "9f5fea5e8072ebfc3c59f633c3d190b8c82fa8b1dc183186cc6617cee5915697",
+    "results/rce_wasp18b_p8_os_refined_finalize_2026-11-15_analysis.json": "f9e28196452c143b82ceb9c237899b6cde7ce761f7768971108e7c3b3f8f447f",
+    "results/run_rce_p8_review_2026_12_15.py": "bebdc31449cbf4c56f722156cb85a02c60c6352ca5bf2ffdaee3b2dfff313513",
+    "results/run_rce_wasp18b_p8_convergence_queue_2026-11-23.py": "9d6b5cc35c3a689a2d30c3e0745009e60dd11f03c3bfbd1f85c3a550eeb01875",
+    "tools/rce/limiter.py": "3627b433701b3f2dca32b2e94a83cd11d6c608c184b65e925e069d075254273d",
+    "tools/rce/thermal.py": "c5f292e9081bc544a9787d26e303154be01455a79080db8d66a9ec67ce9aec1c"
+  },
+  "branches": {
+    "a": {
+      "anchor": "fab52229794e544e1fc5161ae1330d8f0cc581b0d7eee5c822be82345823f9e6",
+      "limiter": {
+        "all_comparisons": true,
+        "decay": true,
+        "elapsed_s": 1097.3421724401414,
+        "feasible": true,
+        "first_change": {
+          "cell": 355,
+          "expected_changes": [
+            [
+              355
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "index_base": 0,
+          "pressure_bar": 0.16772947012552017,
+          "signed_step_K": -0.0001700917174642686,
+          "steps_K": [
+            0.00021261464683033573,
+            8.50458587321343e-05,
+            4.252292936606715e-05
+          ]
+        },
+        "flux_comparisons": [
+          {
+            "mode": "mixed",
+            "passed": true,
+            "relative_flux_error": 0.0006899148248107916,
+            "step_K": 0.00021261464683033573
+          },
+          {
+            "mode": "mixed",
+            "passed": true,
+            "relative_flux_error": 9.738323423715609e-07,
+            "step_K": 8.50458587321343e-05
+          },
+          {
+            "mode": "mixed",
+            "passed": true,
+            "relative_flux_error": 1.7720945840467357e-06,
+            "step_K": 4.252292936606715e-05
+          }
+        ],
+        "local_verified": true,
+        "maximum_centered_decay": -0.9999989677299985,
+        "maximum_normalized_decay": -0.9987858306065974,
+        "measurements": 6,
+        "minimum_convective_flux_cgs": 15.111890764370841,
+        "original_mixed": [
+          {
+            "cells": [
+              27,
+              28,
+              32,
+              34,
+              42,
+              46,
+              58,
+              61,
+              294,
+              355
+            ],
+            "peak_interface": 356,
+            "relative_flux_error": 0.0067862302864651015,
+            "signed_step_K": -0.01
+          },
+          {
+            "cells": [
+              29,
+              30,
+              33,
+              40,
+              43,
+              45,
+              53,
+              59,
+              62,
+              389,
+              390,
+              422,
+              423
+            ],
+            "peak_interface": 390,
+            "relative_flux_error": 0.08421962570362139,
+            "signed_step_K": 0.01
+          },
+          {
+            "cells": [
+              28,
+              32,
+              58,
+              294,
+              355
+            ],
+            "peak_interface": 356,
+            "relative_flux_error": 0.006667654004944335,
+            "signed_step_K": -0.005
+          },
+          {
+            "cells": [
+              33,
+              59,
+              390
+            ],
+            "peak_interface": 391,
+            "relative_flux_error": 0.0047688958786995615,
+            "signed_step_K": 0.005
+          }
+        ],
+        "signed_probes": [
+          {
+            "cells": [
+              355
+            ],
+            "peak_interface": 356,
+            "relative_flux_error": 0.001379826861105419,
+            "signed_step_K": -0.00021261464683033573
+          },
+          {
+            "cells": [],
+            "peak_interface": 395,
+            "relative_flux_error": 8.401093322088338e-07,
+            "signed_step_K": 0.00021261464683033573
+          },
+          {
+            "cells": [],
+            "peak_interface": 403,
+            "relative_flux_error": 1.8577450383431304e-06,
+            "signed_step_K": -8.50458587321343e-05
+          },
+          {
+            "cells": [],
+            "peak_interface": 418,
+            "relative_flux_error": 1.8873633024169134e-06,
+            "signed_step_K": 8.50458587321343e-05
+          },
+          {
+            "cells": [],
+            "peak_interface": 405,
+            "relative_flux_error": 4.4097352608188995e-06,
+            "signed_step_K": -4.252292936606715e-05
+          },
+          {
+            "cells": [],
+            "peak_interface": 437,
+            "relative_flux_error": 3.06025133023042e-06,
+            "signed_step_K": 4.252292936606715e-05
+          }
+        ]
+      },
+      "linear": {
+        "active_connections": 26,
+        "bottom_flux_log_temperature_derivative": 14594417.567569435,
+        "decay_days": 675.0751386865759,
+        "dynamic_groups": 424,
+        "dynamic_modes": 424,
+        "entropy_tangent_residual": 7.58234144133568e-18,
+        "fastest_rate_per_s": -0.3879548020281909,
+        "layers": 450,
+        "lyapunov_defect": 3.39264741392361e-09,
+        "maximum_heat_capacity_J_kg_K": 285691.1372634454,
+        "minimum_heat_capacity_J_kg_K": 13522.705250560775,
+        "relative_cell_energy_error": 3.094313297333084e-16,
+        "relative_column_energy_error": 4.2718672163316053e-16,
+        "slowest_rate_per_s": -1.7144867898101768e-08
+      },
+      "thermal": {
+        "all_comparisons": false,
+        "decay": true,
+        "elapsed_s": 1361.4849567860365,
+        "feasible": true,
+        "flux_comparisons": [
+          {
+            "mode": "slow",
+            "passed": true,
+            "relative_flux_error": 2.3124058874464754e-07,
+            "step_K": 0.01
+          },
+          {
+            "mode": "slow",
+            "passed": true,
+            "relative_flux_error": 4.546256722627246e-07,
+            "step_K": 0.005
+          },
+          {
+            "mode": "convection",
+            "passed": true,
+            "relative_flux_error": 2.9745531496268737e-09,
+            "step_K": 0.01
+          },
+          {
+            "mode": "convection",
+            "passed": true,
+            "relative_flux_error": 3.806211613934866e-09,
+            "step_K": 0.005
+          },
+          {
+            "mode": "mixed",
+            "passed": false,
+            "relative_flux_error": 0.04224812192093954,
+            "step_K": 0.01
+          },
+          {
+            "mode": "mixed",
+            "passed": true,
+            "relative_flux_error": 0.004099517525437805,
+            "step_K": 0.005
+          }
+        ],
+        "maximum_centered_decay": -0.9988965800970452,
+        "maximum_normalized_decay": -0.9988914184229172,
+        "measurements": 12,
+        "minimum_convective_flux_cgs": 14.637918345085424
+      }
+    },
+    "b": {
+      "anchor": "3a5e9bf895921eac8a0fc5938bd8e5784664682d32c7fb8a8565e33610c9301d",
+      "limiter": {
+        "all_comparisons": true,
+        "decay": true,
+        "elapsed_s": 1086.9630913995206,
+        "feasible": true,
+        "first_change": {
+          "cell": 387,
+          "expected_changes": [
+            [
+              387
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "index_base": 0,
+          "pressure_bar": 0.16772947012552017,
+          "signed_step_K": -4.2958801575084396e-05,
+          "steps_K": [
+            5.369850196885549e-05,
+            2.1479400787542198e-05,
+            1.0739700393771099e-05
+          ]
+        },
+        "flux_comparisons": [
+          {
+            "mode": "mixed",
+            "passed": true,
+            "relative_flux_error": 0.0031362324558914427,
+            "step_K": 5.369850196885549e-05
+          },
+          {
+            "mode": "mixed",
+            "passed": true,
+            "relative_flux_error": 4.010927124210227e-06,
+            "step_K": 2.1479400787542198e-05
+          },
+          {
+            "mode": "mixed",
+            "passed": true,
+            "relative_flux_error": 2.56024647623435e-07,
+            "step_K": 1.0739700393771099e-05
+          }
+        ],
+        "local_verified": true,
+        "maximum_centered_decay": -0.9996370828228835,
+        "maximum_normalized_decay": -0.9996498038358099,
+        "measurements": 6,
+        "minimum_convective_flux_cgs": 6.6934260053334285,
+        "original_mixed": [
+          {
+            "cells": [
+              28,
+              29,
+              30,
+              33,
+              40,
+              43,
+              45,
+              48,
+              53,
+              57,
+              59,
+              62,
+              65,
+              72,
+              99,
+              326,
+              386,
+              387
+            ],
+            "peak_interface": 387,
+            "relative_flux_error": 0.03934468689741075,
+            "signed_step_K": -0.01
+          },
+          {
+            "cells": [
+              27,
+              32,
+              34,
+              42,
+              46,
+              47,
+              50,
+              56,
+              58,
+              61,
+              64,
+              73,
+              84,
+              98,
+              421,
+              422
+            ],
+            "peak_interface": 422,
+            "relative_flux_error": 0.0323433438366197,
+            "signed_step_K": 0.01
+          },
+          {
+            "cells": [
+              28,
+              29,
+              33,
+              40,
+              45,
+              59,
+              62,
+              326,
+              387
+            ],
+            "peak_interface": 388,
+            "relative_flux_error": 0.03109369600933706,
+            "signed_step_K": -0.005
+          },
+          {
+            "cells": [
+              32,
+              42,
+              46,
+              58,
+              61
+            ],
+            "peak_interface": 59,
+            "relative_flux_error": 3.8504190364634005e-05,
+            "signed_step_K": 0.005
+          }
+        ],
+        "signed_probes": [
+          {
+            "cells": [
+              387
+            ],
+            "peak_interface": 388,
+            "relative_flux_error": 0.006272219295804673,
+            "signed_step_K": -5.369850196885549e-05
+          },
+          {
+            "cells": [],
+            "peak_interface": 451,
+            "relative_flux_error": 3.5305554479556518e-06,
+            "signed_step_K": 5.369850196885549e-05
+          },
+          {
+            "cells": [],
+            "peak_interface": 422,
+            "relative_flux_error": 8.02251489644201e-06,
+            "signed_step_K": -2.1479400787542198e-05
+          },
+          {
+            "cells": [],
+            "peak_interface": 457,
+            "relative_flux_error": 1.7416999166649184e-07,
+            "signed_step_K": 2.1479400787542198e-05
+          },
+          {
+            "cells": [],
+            "peak_interface": 478,
+            "relative_flux_error": 3.365902166610842e-07,
+            "signed_step_K": -1.0739700393771099e-05
+          },
+          {
+            "cells": [],
+            "peak_interface": 477,
+            "relative_flux_error": 3.693611642229317e-07,
+            "signed_step_K": 1.0739700393771099e-05
+          }
+        ]
+      },
+      "linear": {
+        "active_connections": 38,
+        "bottom_flux_log_temperature_derivative": 14594292.03079947,
+        "decay_days": 675.0780812593509,
+        "dynamic_groups": 444,
+        "dynamic_modes": 444,
+        "entropy_tangent_residual": 6.652329136749603e-18,
+        "fastest_rate_per_s": -0.4211875357157968,
+        "layers": 482,
+        "lyapunov_defect": 3.627420321640731e-09,
+        "maximum_heat_capacity_J_kg_K": 272361.0379398826,
+        "minimum_heat_capacity_J_kg_K": 13522.693120073167,
+        "relative_cell_energy_error": 3.0943576725223435e-16,
+        "relative_column_energy_error": 4.53954962260419e-16,
+        "slowest_rate_per_s": -1.7144793165973872e-08
+      },
+      "thermal": {
+        "all_comparisons": false,
+        "decay": true,
+        "elapsed_s": 1521.9789395853877,
+        "feasible": true,
+        "flux_comparisons": [
+          {
+            "mode": "slow",
+            "passed": true,
+            "relative_flux_error": 1.8716147220196734e-07,
+            "step_K": 0.01
+          },
+          {
+            "mode": "slow",
+            "passed": true,
+            "relative_flux_error": 4.27319352324627e-07,
+            "step_K": 0.005
+          },
+          {
+            "mode": "convection",
+            "passed": true,
+            "relative_flux_error": 2.63017862798607e-09,
+            "step_K": 0.01
+          },
+          {
+            "mode": "convection",
+            "passed": true,
+            "relative_flux_error": 2.3370781390420268e-09,
+            "step_K": 0.005
+          },
+          {
+            "mode": "mixed",
+            "passed": false,
+            "relative_flux_error": 0.02547154739157951,
+            "step_K": 0.01
+          },
+          {
+            "mode": "mixed",
+            "passed": false,
+            "relative_flux_error": 0.015546823038293522,
+            "step_K": 0.005
+          }
+        ],
+        "maximum_centered_decay": -0.9936061474068582,
+        "maximum_normalized_decay": -0.9936060790957579,
+        "measurements": 12,
+        "minimum_convective_flux_cgs": 6.1964107864444316
+      }
+    }
+  },
+  "feasible_decay": true,
+  "hmc_ready": false,
+  "local_derivatives": true,
+  "model_sha256": "1e43410603f8038b768c4fbb3faa8bf3d2024fd0e3fad638598840d7cb70dc56",
+  "original_comparisons": false,
+  "perturbations": 36,
+  "schema": "exojax.p8-local-energy/1",
+  "scope": "Instantaneous convection. Initial entropy rates and finite local differences at two equilibria."
+}

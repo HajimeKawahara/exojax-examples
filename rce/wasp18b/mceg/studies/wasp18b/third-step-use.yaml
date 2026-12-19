@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.third_step
+purpose: Inspect the third step size on the three fixed seventh transitions and compare the complete energy changes.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: third_diagnostic
+  context: third_transition
+  entry_point: results/check_rce_p7_third_step_2026_12_17.py:edges
+requirements:
+  - assessment: third_turns
+    role: implementation
+    sha256: e0d94ff47117aabe18ed2dac00c0bfe141ba1947f3780104b2ba8a557c28e305

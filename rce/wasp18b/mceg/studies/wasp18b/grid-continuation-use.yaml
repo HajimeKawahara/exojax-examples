@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.grid_continuation
+purpose: Reproduce the second physical turn per stream with the bounded P7 solver.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: grid_continuation
+  context: repeated_grid_draws
+  entry_point: results/continue_rce_p7_paired_2026_12_16.py:review
+requirements:
+  - assessment: repeated_grid_turns
+    role: implementation
+    sha256: 9e25018c9b9e883cc6f1d88141815c377b304ff76deed0e85642088b323be64d

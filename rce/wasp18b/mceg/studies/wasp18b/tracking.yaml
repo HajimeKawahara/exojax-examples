@@ -1,0 +1,207 @@
+format: mceg-tracking-v1
+milestone: December corrected equilibria and pre-sampling checks
+adoption_roots: [mceg/studies/wasp18b/adoptions]
+models:
+  wasp18b.correlated_p8:
+    state: current
+    adoption: mceg/studies/wasp18b/adoptions/correlated_p8.yaml
+    adoption_sha256: 19512397ee0438b000efe576a60093ea8fb21c3fa70afb0012ee8eecb5123df9
+    model: {id: wasp18b.correlated_p8, revision: '1'}
+    outputs: [mceg/studies/wasp18b/candidate_scores.json]
+    required_connections: [observation_loglikelihood, prior_in_logits, parameter_from_logit]
+    sections:
+      physics: {relations: [flux], boundary: Native equilibrium and derivative guards are verified numerically.}
+      observation: {relations: [measurement], boundary: The triangular map supplies the preceding residual term. A separate direct covariance solve checks its full derivative.}
+      likelihood: {relations: [likelihood]}
+      prior: {relations: [density]}
+      transform: {relations: [inverse_logit, physical, derivative, pushforward]}
+  wasp18b.local_recovery:
+    state: incomplete
+    reason: All four fits converged. With one shared noise realization both C/O displacements exceed three local standard deviations.
+    next_review: Follow test_nonlocal_recovery. Retain the failed precision check and assess uncertainty on independent injections at the intended target.
+  wasp18b.correlated:
+    state: current
+    adoption: mceg/studies/wasp18b/adoptions/correlated.yaml
+    adoption_sha256: de066e58c50928957232c4a93be7d1035dbb9b1a088022a473ac641da8b38568
+    model: {id: wasp18b.correlated, revision: '1'}
+    outputs: [mceg/studies/wasp18b/fixed_noise.json, mceg/studies/wasp18b/fixed.json, mceg/studies/wasp18b/correlated_paths.json]
+    required_connections: [observation_loglikelihood, prior_in_logits, parameter_from_logit]
+    sections:
+      physics: {relations: [flux], boundary: Native equilibrium and derivative guards are verified numerically.}
+      observation: {relations: [measurement], boundary: The triangular map supplies the preceding residual term. A separate direct covariance solve checks its full derivative.}
+      likelihood: {relations: [likelihood]}
+      prior: {relations: [density]}
+      transform: {relations: [inverse_logit, physical, derivative, pushforward]}
+  wasp18b.retrieval:
+    state: incomplete
+    reason: Branch support, resolution, measurement errors and matched recovery remain open for a corrected observational run.
+    next_review: Follow the preparation requirements and retain the separate check on completed chains before interpreting a posterior.
+  wasp18b.linear_p8:
+    state: current
+    adoption: mceg/studies/wasp18b/adoptions/linear_p8.yaml
+    adoption_sha256: d363f5d58479e4bf81541db9804b023f6427373f84b74303eb8d90cdf9e2f939
+    model: {id: wasp18b.linear_p8, revision: '1'}
+    outputs: [mceg/studies/wasp18b/candidate_metric.json]
+    required_connections: [observation_loglikelihood, prior_in_logits, parameter_from_logit, linear_measurement]
+    sections:
+      physics: {relations: [linear], boundary: The input depth and Jacobian were measured once at the initial 122-layer P8 equilibrium.}
+      observation: {relations: [measurement], boundary: The same fixed triangular map applies to all measured depths and predictions.}
+      likelihood: {relations: [likelihood]}
+      prior: {relations: [density]}
+      transform: {relations: [inverse_logit, physical, derivative, pushforward]}
+  wasp18b.linear:
+    state: current
+    adoption: mceg/studies/wasp18b/adoptions/linear.yaml
+    adoption_sha256: 70f81299d6b93f4ae6647ddbca0e0f108ebe8bec569789134dde5320ffdbcd19
+    model: {id: wasp18b.linear, revision: '1'}
+    outputs: [mceg/studies/wasp18b/linear.json]
+    required_connections: [observation_loglikelihood, prior_in_logits, parameter_from_logit, linear_measurement]
+    sections:
+      physics: {relations: [linear], boundary: The input depth and Jacobian were measured once at the initial P7 equilibrium.}
+      observation: {relations: [measurement], boundary: All 121 measured depths enter the fixed linear likelihood.}
+      likelihood: {relations: [likelihood]}
+      prior: {relations: [density]}
+      transform: {relations: [inverse_logit, physical, derivative, pushforward]}
+  wasp18b.grid_column:
+    state: current
+    adoption: mceg/studies/wasp18b/adoptions/grid_column.yaml
+    adoption_sha256: 71f87f61c00cfe68b33e160d574f6c3d05745ba24d30c4e718bfc33ff024c0c2
+    model: {id: wasp18b.grid_column, revision: '1'}
+    outputs: [mceg/studies/wasp18b/bounded_paths.json]
+    required_connections: [observation_loglikelihood, prior_in_logits, parameter_from_logit]
+    sections:
+      physics: {relations: [flux], boundary: Native equilibrium and derivative guards are verified numerically.}
+      observation: {relations: [measurement], boundary: The numerical forward operator supplies the binned depth.}
+      likelihood: {relations: [likelihood]}
+      prior: {relations: [density]}
+      transform: {relations: [inverse_logit, physical, derivative, pushforward]}
+  wasp18b.conditional:
+    state: current
+    adoption: mceg/studies/wasp18b/adoptions/conditional.yaml
+    adoption_sha256: a737fce37f1821147299dd494ed8c45c1fcdb46445f602f324ae97931e6e4913
+    model: {id: wasp18b.conditional, revision: '1'}
+    outputs: [mceg/studies/wasp18b/conditional_start.json]
+    required_connections: [observation_loglikelihood, prior_in_logits, parameter_from_logit]
+    sections:
+      physics: {relations: [flux], boundary: Native equilibrium and derivative guards are verified numerically.}
+      observation: {relations: [measurement], boundary: The numerical forward operator supplies the binned depth.}
+      likelihood: {relations: [likelihood]}
+      prior: {relations: [density]}
+      transform: {relations: [inverse_logit, physical, derivative, pushforward]}
+  wasp18b.guarded:
+    state: current
+    adoption: mceg/studies/wasp18b/adoptions/guarded.yaml
+    adoption_sha256: c25576c66909b70ae494cfa7914bb94585acafc2e9254e8e7c11eb02e3a9a051
+    model: {id: wasp18b.guarded, revision: '1'}
+    outputs: [mceg/studies/wasp18b/guarded.json]
+    required_connections: [squared_error, depth_to_score]
+    sections:
+      physics: {relations: [flux, response], boundary: The device solver and the measured spectral pullback supply the induced term.}
+      observation: {relations: [fit_residual], boundary: Each equilibrium has its own synthetic datum.}
+      likelihood: {relations: [objective, score], boundary: Constants independent of parameters are omitted.}
+      prior: {not_applicable: Only the in-box local score is tested.}
+      transform: {not_applicable: These derivatives use physical coordinates.}
+  wasp18b.paired:
+    state: current
+    adoption: mceg/studies/wasp18b/adoptions/paired.yaml
+    adoption_sha256: f7dec71858e7d2f7ef5d356ceff682b357e1b1e7ed5a2c29a946b612733ed169
+    model: {id: wasp18b.paired, revision: '1'}
+    outputs: [mceg/studies/wasp18b/paired.json]
+    required_connections: [observation_loglikelihood, prior_in_logits, parameter_from_logit, branch_prior_to_mixture]
+    sections:
+      physics: {relations: [flux], boundary: Check both complete physical profiles before assigning either likelihood.}
+      observation: {relations: [measurement], boundary: Each branch supplies its own binned flux ratios.}
+      likelihood: {relations: [likelihood, mixture], boundary: Combine the component densities after summing each over all bins.}
+      prior: {relations: [density, probability], boundary: This experiment specifies synthetic odds.}
+      transform: {relations: [inverse_logit, physical, derivative, pushforward]}
+  rce.branch_marginal:
+    state: current
+    adoption: mceg/studies/wasp18b/adoptions/marginal.yaml
+    adoption_sha256: 04dd3dbec5eadfc7f2c426c2e27d6987d9e0a7d5e2d37798ea1e3c59232b2907
+    model: {id: rce.branch_marginal, revision: '1'}
+    outputs: [mceg/studies/wasp18b/marginal.json]
+    required_connections: [branch_prior_to_mixture]
+    sections:
+      physics: {not_applicable: Both input equilibria require separate validation.}
+      observation: {not_applicable: Each likelihood already includes all observed bins.}
+      likelihood: {relations: [mixture]}
+      prior: {relations: [probability], boundary: The control supplies finite log odds.}
+      transform: {not_applicable: The parameter prior and its logit transformation are outside the branch sum.}
+  wasp18b.corrected:
+    state: current
+    adoption: mceg/studies/wasp18b/adoptions/december.yaml
+    adoption_sha256: 1a1238ec75906cff25af92298e9fe7bfd7b3d3b41380a91cd677a369442772b4
+    model: {id: wasp18b.corrected, revision: '1'}
+    outputs: [mceg/studies/wasp18b/corrected.json]
+    required_connections: [depth_to_log_density]
+    sections:
+      physics: {not_applicable: The likelihood replay takes equilibrium spectra as inputs. The linked entropy contract and archived physics fingerprint identify their origin.}
+      observation: {relations: [residual], boundary: Resolved transfer and wavelength integration were evaluated numerically.}
+      likelihood: {relations: [log_density]}
+      prior: {not_applicable: Fixed parameter points only.}
+      transform: {not_applicable: Physical parameter coordinates only.}
+  wasp18b.thermal:
+    state: current
+    adoption: mceg/studies/wasp18b/adoptions/thermal.yaml
+    adoption_sha256: 05309c754c10605dea4f19f3f6fed81628bce0b0dde2518ba84c6a37682bd042
+    model: {id: wasp18b.thermal, revision: '1'}
+    outputs: [mceg/studies/wasp18b/thermal.json]
+    required_connections: [grouped_entropy]
+    sections:
+      physics: {relations: [flux_difference, capacity, tendency]}
+      observation: {not_applicable: No observation enters the entropy perturbations.}
+      likelihood: {not_applicable: This test measures energy and physical fluxes.}
+      prior: {not_applicable: All parameters are fixed.}
+      transform: {not_applicable: The rate uses physical entropy units.}
+  wasp18b.recovery:
+    state: current
+    adoption: mceg/studies/wasp18b/adoptions/recovery.yaml
+    adoption_sha256: e8f1a26cd9a3e2283b86ad2b7d6be0190fab6f8a5c666f7973c4a2b2ada17ffc
+    model: {id: wasp18b.recovery, revision: '1'}
+    outputs: [mceg/studies/wasp18b/recovery.json]
+    required_connections: [squared_error]
+    sections:
+      physics: {not_applicable: A separate physical solver supplies measured spectra and total responses.}
+      observation: {relations: [fit_residual], boundary: The measured R=700 operator supplies bin depths.}
+      likelihood: {relations: [objective], boundary: Minimize the sum of the squared residuals divided by two.}
+      prior: {not_applicable: Box bounds constrain the fit but the objective includes no prior density.}
+      transform: {not_applicable: The least-squares residual uses physical coordinates.}
+  synthetic.nuts:
+    state: current
+    adoption: mceg/studies/wasp18b/adoptions/synthetic.yaml
+    adoption_sha256: 611a179188549bb4ad24fd30d8e07f9e1c28c32c796fddf6f806b898b1f8ed97
+    model: {id: synthetic.nuts, revision: '1'}
+    outputs: [mceg/studies/wasp18b/synthetic.json, mceg/studies/wasp18b/reference.json]
+    required_connections: [observation_loglikelihood, prior_in_logits, parameter_from_logit]
+    sections:
+      physics: {relations: [flux], boundary: Native equilibrium and derivative guards are verified numerically.}
+      observation: {relations: [measurement], boundary: The numerical forward operator supplies the binned depth.}
+      likelihood: {relations: [likelihood]}
+      prior: {relations: [density]}
+      transform: {relations: [inverse_logit, physical, derivative, pushforward]}
+  wasp18b.pilot:
+    state: current
+    adoption: mceg/studies/wasp18b/adoptions/pilot.yaml
+    adoption_sha256: 4b8243588b4ec93c4c099429cb396363119ca1310025d50deb3019ea07f63fd1
+    model: {id: wasp18b.pilot, revision: '1'}
+    outputs: [mceg/studies/wasp18b/pilot.json]
+    required_connections: [observation_loglikelihood, prior_in_logits, parameter_from_logit]
+    sections:
+      physics: {relations: [flux], boundary: Native equilibrium and derivative guards are verified numerically.}
+      observation: {relations: [measurement], boundary: The numerical forward operator supplies the binned depth.}
+      likelihood: {relations: [likelihood]}
+      prior: {relations: [density]}
+      transform: {relations: [inverse_logit, physical, derivative, pushforward]}
+  wasp18b.transition:
+    state: current
+    adoption: mceg/studies/wasp18b/adoptions/transition.yaml
+    adoption_sha256: ce32968854e511860017766563ffccb9af459501b32020e65a454ea8ebbc0713
+    model: {id: wasp18b.transition, revision: '1'}
+    outputs: [mceg/studies/wasp18b/transition.json]
+    required_connections: [observation_loglikelihood, prior_in_logits, parameter_from_logit]
+    sections:
+      physics: {relations: [flux], boundary: Native equilibrium and derivative guards are verified numerically.}
+      observation: {relations: [measurement], boundary: The numerical forward operator supplies the binned depth.}
+      likelihood: {relations: [likelihood]}
+      prior: {relations: [density]}
+      transform: {relations: [inverse_logit, physical, derivative, pushforward]}

@@ -1,0 +1,59 @@
+"""Replay two coexisting physical solutions with externally specified prior odds."""
+
+import jax
+import jax.numpy as jnp
+import numpy as np
+from numpyro.util import control_flow_prims_disabled
+
+from exojax.atm.rce_device_implicit import RceLogProbDiagnostics
+from likelihood import log_likelihood
+from marginal import marginalize
+from nuts import run_chain
+from physical_nuts import NeedEvaluation
+
+
+def trajectory(evaluate, log_odds, observed, sigma, lower, upper, initial, **settings):
+    """Request the pair at an exact position or stop immediately.
+
+    The provider verifies common physics, branch membership and derivative
+    certificates before returning spectra (2, bins) and total Jacobians
+    (2, bins, parameters). The log odds of the second branch relative to
+    the first must be a differentiable scalar function of theta.
+    """
+    observed, sigma = map(np.asarray, (observed, sigma))
+    if (not callable(log_odds) or observed.ndim != 1 or not observed.size
+            or sigma.shape != observed.shape or not np.all(np.isfinite(observed))
+            or not np.all(np.isfinite(sigma) & (sigma > 0.))):
+        raise ValueError("Require explicit branch odds and positive uncertainties")
+    visits, events = [], []
+
+    def forward(theta):
+        p = np.asarray(theta)
+        if not np.all((lower < p) & (p < upper)):
+            raise ValueError("Outside the shared open box")
+        f, derivative = map(np.asarray, evaluate(p))
+        if (f.shape != (2, observed.size) or derivative.shape != (*f.shape, p.size)
+                or not np.isfinite(f).all() or not np.isfinite(derivative).all()):
+            raise ValueError("Incomplete pair of spectra or responses")
+        visits.append(p.tolist())
+        return jnp.asarray(f), jnp.asarray(derivative)
+
+    @jax.custom_vjp
+    def pair(theta):
+        return forward(theta)[0]
+
+    pair.defvjp(forward, lambda jac, cotangent: (jnp.einsum("bi,bij->j", cotangent, jac),))
+
+    def density(theta):
+        a, b = log_likelihood(pair(theta), observed, sigma)
+        ok = RceLogProbDiagnostics(0, 0, 0)
+        return marginalize((a, ok), (b, ok), log_odds(theta))
+
+    with jax.disable_jit(), control_flow_prims_disabled():
+        try:
+            run_chain(density, lower, upper, initial, report=events.append, **settings)
+        except NeedEvaluation as missing:
+            return dict(status="pending", requested=missing.theta.tolist(), visited=visits, events=events)
+    if events[-1]["evaluations"] != len(visits):
+        raise ValueError("Incomplete trajectory")
+    return dict(status="complete", visited=visits, events=events)

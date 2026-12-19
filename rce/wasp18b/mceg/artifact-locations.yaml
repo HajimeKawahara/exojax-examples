@@ -1,0 +1,14 @@
+format: mceg-artifact-locations-v1
+locations:
+- source: mceg/requirements.txt
+  sha256: ac204e416685f42f47169e02a7ebc3e448ced3297605c9147ab2dbca90e33db7
+  stored_path: mceg/evidence/requirements-4034c92.txt
+- source: tests/model_contracts/test_rce.py
+  sha256: 3af9c364c6b3cf17b9cdd1e8d974e17a5c9cf707572757f52213c82420e63132
+  stored_path: archive/2026-11-28/test_rce.py.txt
+- source: pyproject.toml
+  sha256: 1343ad1836f56412889ebb4748b5e4ef20a150ec58fe4b8a04083e58672a359a
+  stored_path: vendor/exojax/pyproject.toml
+- source: tests/unittests/atm/test_rce_device_implicit.py
+  sha256: 76f4c32f60e2e188225bfda7103f19b4b0e988f520280ccb157f4c64b26198e4
+  stored_path: vendor/exojax/tests/unittests/atm/test_rce_device_implicit.py

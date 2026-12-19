@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.pilot
+purpose: Replay three short NUTS paths on the noisy P7 control.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: pilot_trajectories
+  context: short_p7
+  entry_point: tools/rce/physical_nuts.py:trajectory
+requirements:
+  - assessment: pilot_steps
+    role: implementation
+    sha256: 4c3927ca593d0559782204e609ad23efcfbf700ec11f45a364d64e13ef36dfeb

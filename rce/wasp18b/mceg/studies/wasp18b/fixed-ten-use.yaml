@@ -1,0 +1,16 @@
+schema_version: '0.1'
+id: wasp18b.fixed_ten
+purpose: Verify 10 conditional fixed P7 draws per stream through the complete logit replay.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: logit_continuation
+  context: ten_draws
+  entry_point: results/replay_rce_requests_2026_12_19.py:replay
+requirements:
+  - assessment: fixed_ten
+    role: implementation
+    sha256: d12c43c0bb193fe28fea2f81937fe251ec56db160ff90b7c5f1d045c3f6be756
+  - assessment: offsets_ten
+    role: implementation
+    sha256: 8e5ce53b343b37ddfb2b24d25d0cffacdfe144a510dd1a3aa728eab548f4b155

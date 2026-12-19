@@ -1,0 +1,17 @@
+format: mceg-artifact-locations-v1
+locations:
+  - source: tools/rce/physical_nuts.py
+    sha256: a24c35c5efd3d5acf2b5784c123f2ad6ab3dabb38d83ce5490ae5bbd5f662015
+    stored_path: mceg/studies/wasp18b/history/2026-12-15/physical_nuts.py.txt
+  - source: tools/rce/paired_nuts.py
+    sha256: d9dcaba8bf6fe8842931aacfe81da5e218b6e7c030bf0f110118800fa6a6b1b9
+    stored_path: mceg/studies/wasp18b/history/2026-12-15/paired_nuts.py.txt
+  - source: tools/rce/implicit_controls.py
+    sha256: 61b5092dfaaeee3a03d593020caa6a085602d5f713bb0feb80459e1b58d4454d
+    stored_path: mceg/studies/wasp18b/history/2026-12-15/implicit_controls.py.txt
+  - source: tools/rce/guarded_controls.py
+    sha256: bf49c921580d825c49847397b501205deb93546cf3dbde8a1c46fffb54a722ac
+    stored_path: mceg/studies/wasp18b/history/2026-12-15/guarded_controls.py.txt
+  - source: tests/rce_study/test_guarded_controls.py
+    sha256: 14d282ca71470e7260d059927cb2e207a9e0449c61f1d047cf7af5d1c2efd67b
+    stored_path: mceg/studies/wasp18b/history/2026-12-15/test_guarded_controls.py.txt

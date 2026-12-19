@@ -1,0 +1,2711 @@
+{
+  "archive": {
+    "examples/_rce_wasp18b.py": "89bb891e0fe50824790ae933ee3f8989d3afa9b3018d48b9042fe8a8a22c1836",
+    "examples/_rce_wasp18b_branches.py": "5a06f68119bc8a91cc55202fb7597eda1a885945f36f6b3ff1bca6d83f52c397",
+    "examples/_rce_wasp18b_sensitivity.py": "1b89118ecd46fe807bbc66fa30f8eb8d1a66b0f7eb5047ddf36581a8f4b525de",
+    "examples/rce_synthetic_retrieval.py": "3b62144fdbf42118017662e528ce6527ee1228f6b765a1c4110eea02f797a41e",
+    "examples/rce_wasp18b_validation.py": "b02b51e39a6602810f2e0a3b357b7a8bea444984458b0e9dc4d97abfe5c80486",
+    "mceg/studies/wasp18b/boundary.json": "79175ed768f3fe01c80cb3d312a207200a6e3bd26f4dd3126ddb7e5ccbeda471",
+    "mceg/studies/wasp18b/candidate.json": "fc8d13357dc18d9a45069d2423656c589643faa10b151c0f088f6bc0b789c0c7",
+    "mceg/studies/wasp18b/corrected.json": "6b72c61cccfc195c9088ba3a3e7e91292ad45d5884c87851b66411101e0513da",
+    "mceg/studies/wasp18b/geometry.json": "e23c6368baefe225682517f7974fc59e5577352c271b51c8e4f4b81e0e028799",
+    "mceg/studies/wasp18b/quadrature.json": "e2ebc77d767d5017a89b549dda078361e1d67ed07c7468c0c997ce2612df1606",
+    "mceg/studies/wasp18b/recovery.json": "1bb25517f8e3ff62d168fa50ef1e4e73f60b1da236d39c1ae397afadad625e2c",
+    "results/_rce_c482_anchor_fractional_2026_12_03.py": "52ea9f878ae25acad139fb6f07ffca81d8ba2a8aa64dc38a2d7a4651a6d4d3c8",
+    "results/_rce_c482_branch_seed_2026_11_29.py": "f2ec4cbb88a9d66818a5ecd6033e5192ae61d8719a279aaaf55a3a0668113f17",
+    "results/_rce_c482_certificate.py": "c9a8e0c3111c9eedc557118c33f1bcb07195a63f8a306655fe9f583558a58e14",
+    "results/_rce_c482_certificate_batches_2026_12_04.py": "a9ec6ab5d3ac954dae0710ef47f32d4f105868499c905da3e831835616217fdf",
+    "results/_rce_c482_conditional_2026_11_29_v2.py": "15023d02643d98f3f3d020db34b0604e606e213b4df4b15425744f58eb1ca209",
+    "results/_rce_c482_full_affine_2026_11_29.py": "8ce240b151eaf630bb8b08ec76802417fddb710ae7a7bc8704d49c0f080080ff",
+    "results/_rce_c482_lm_continuation_2026_11_28.py": "db2da86455c1c0df3741e309204cf835776407a002aedb226531a362daa34c35",
+    "results/_rce_p7_centered_2026_12_15.py": "d4afb413a661767105b1b719833b0be4fd8f925c9e6f8f87f32cd19ce60b0086",
+    "results/_rce_p7_cpu_2026_12_15.py": "0676306822db4ab8d0242dc659f28d6d4f9ecf7287916cb439b0278e5ebb2f76",
+    "results/_rce_p7_energy_2026_12_15.py": "871dac522946a481466e622808c05273bc91a5a4f58e40568b346d1e73791303",
+    "results/_rce_p7_response_2026_12_15.py": "80c72a171e763492f948f0af74b7e9e2cea168842101ce9a32f9df855eb2fce9",
+    "results/_rce_p7_shared_2026_12_15.py": "04013650ee541bab4d42da136cc40d828853e4a0e8cab8f540b8c338a9cc3daf",
+    "results/_rce_p8_branch_grid_2026_12_05.py": "d301638e17f0619e3e3e958b9ae32df9eb1ff637f87361f332d251b97297ad19",
+    "results/_rce_p8_checked_column_2026_12_15.py": "f55ab8421dcb18e6ae6b134c8100534a060c205ecf41ed2725eb5bf7b1bbac52",
+    "results/_rce_p8_corrected_checks_2026_12_06.py": "735e09f2d85bda66694ad4f222d1c959f46582e5b8c61a005860d3459c53e2f0",
+    "results/_rce_p8_corrected_model_2026_12_05_v2.py": "f55942e687076f50dffa26caee54733778c4ae69245ab92f31e2ca56699d74d7",
+    "results/_rce_p8_independent_2026_12_15.py": "723e2ec069eb96c233c08078c4cbe40af21995e5da4e4900467777d5224facdd",
+    "results/_rce_p8_joint_jvp_2026_12_04.py": "0f45b344e0050ee03dbe3aa05f2813360f37958aff1dece4740073d208ef90f6",
+    "results/_rce_p8_thermal_spectral_2026_12_05.py": "cc37ff538253632dafdba3dde49fa45bf50365381a553a75baae4a6491b9c183",
+    "results/_rce_wasp18b_p8_affine_lm.py": "7eb1155a6a5cd6d8d4902485734391031bc133328c60132a075cfcc3d4f66771",
+    "results/_rce_wasp18b_p8_banded_sequential_jacobian.py": "afb78bb5cd9eaafe5ec5302f28b1b0611e06550c5aa127b128413593cb04c363",
+    "results/_rce_wasp18b_p8_branch_spectra.py": "872854433a023d74f0ab417532892d5dfd3b624c0408dbae7b5bfb8bf5db3b9c",
+    "results/_rce_wasp18b_p8_cell_source.py": "0900640cbd16c840f993828d5fa38e4a9a3dd1e039a3a5f203c4ce501d14d70f",
+    "results/_rce_wasp18b_p8_cell_transfer.py": "99c334073be19f582bbf591e89404f2d66326ac15a14c34035fa357c916514e6",
+    "results/_rce_wasp18b_p8_check.py": "4e81677c97a6a53d4948dea4c0d13597c597c4e10211ed6c45f3037871fbe945",
+    "results/_rce_wasp18b_p8_convective_stability.py": "2e70a1cdc590f476112ff511a37a26bb6f1c5507ae6648a0f9e607cd7284a065",
+    "results/_rce_wasp18b_p8_host_native.py": "03465514a1ab4f7047b679723e126f2f7a1fe5308a3caf3b5bbf60610985cd7a",
+    "results/_rce_wasp18b_p8_layer_bounded_opacity.py": "f09e54333e3acfff5bebc91e7aadf2d9cb2c93510457fb3f937e60512e5399c4",
+    "results/_rce_wasp18b_p8_lm.py": "90140a4ef50ffbe348b28da1cf81579657dc5e4eb8f572ce7aaa00aadd9a1fec",
+    "results/_rce_wasp18b_p8_local_mirror_2026_11_21.py": "ee092fc1745ced53af3a1d654b4c29d5c23df6cd4a216a9a57e19ab938d44938",
+    "results/_rce_wasp18b_p8_model.py": "73440bfe1656a8178d497572a7d8e29b3a8df1aa7af1d9af0510ac0065c2de0f",
+    "results/_rce_wasp18b_p8_ncp.py": "b81a03a609369dc960c9012b58ede9aebcab670334509ecc13f8e4c1ad1e6bd1",
+    "results/_rce_wasp18b_p8_os_certified_profile_2026_11_23.py": "7ea7526bd81c0629a1ebe8bb480862515b825af9d3c96ddca066bfc3d2709a5b",
+    "results/_rce_wasp18b_p8_os_final_profile_2026_11_18.py": "66beb06680b24571f707d2145be777a966d146256699cffc94b240c0ced93bfb",
+    "results/_rce_wasp18b_p8_os_runtime.py": "7109a8b5d72aed1d3a5cffddf7732cdef28b50457045d1b1a01b19cf27e1465d",
+    "results/_rce_wasp18b_p8_os_setup_memory_2026_11_20.py": "16ac82426223273add57b0b80474337646862be92055ada1a41daecee37d7b9b",
+    "results/analyze_rce_p7_bank_2026_12_15.py": "ca03eba701220b87ef5f126a06a1ee1f955c121ad8d1bc647f45737f66ac7867",
+    "results/analyze_rce_p7_candidate_2026_12_15.py": "421bb432d3b21195df02439d387482af08237ac709c5f757c071e8b02b06f064",
+    "results/analyze_rce_p7_geometry_2026_12_15.py": "aaf4061559defe459c7aee5f75d2af45c9f8e1f74915457a0f6e50a092911272",
+    "results/analyze_rce_p7_pilot_2026_12_15.py": "098360e82ffae0b8ee5669e7ad20a56cf0134182452b11468ecc5c624392a951",
+    "results/analyze_rce_p7_pressure_2026_12_15.py": "b8503876603ef376055a20d7174eb22f6c56d3636ec1c9740dba63361b68d7a6",
+    "results/analyze_rce_p7_recovery_2026_12_15.py": "a4dbf7a75a49561e2460470da34332d2bf09dcf3cffaa3ebd1c23731d76edb65",
+    "results/analyze_rce_p7_refresh_2026_12_15.py": "a40ed491e7cdca27606fcbb62fab4467eb5575cd37e4bf1b0d55a73d6366ad86",
+    "results/analyze_rce_p7_resumed_2026_12_15.py": "e283e1fccb2fbcc734a078c4b39774ae7f6894a36a85ba6b3653b5af70de27c6",
+    "results/analyze_rce_p7_shared_2026_12_15.py": "9e23e82526174742d926f0d11f0ba8980bb7cbca575a44a6f6809bf8d879e968",
+    "results/analyze_rce_p8_corrected_branches_2026-12-05.py": "1438698a9e6f795e3e24ae08d1e12ebe772f381451687167ef20c2562bd5bdb7",
+    "results/analyze_rce_p8_energy_2026_12_15.py": "45ddd97d1f7763fa29a55053be15034192311eb0bf5eb517a09a37efb076e38e",
+    "results/analyze_rce_p8_matched_2026_12_15.py": "a6868275541f96a6315a1e6450a3280de7696acffd7a9c29b898d8146e846830",
+    "results/analyze_rce_p8_pressure_2026_12_15.py": "44b1290bb3b0b92a3ea18c8b22f217d0ba657116259e3a333ac869d81279a00d",
+    "results/analyze_rce_p8_source_fits_2026_12_15.py": "542e19caf2a00c872fdf923f74df5273d77939fe5a9f34b4ac69287a24817445",
+    "results/analyze_rce_wasp18b_p8_os_convergence_2026-11-23.py": "27944d0e09a1dbf5f17d1402d2ef00291c2acf9e03587287263fc1e6cc4dda6e",
+    "results/analyze_rce_wasp18b_p8_repaired_seeds.py": "bbd05a342f28b22bfc2b1b160b2de3956707c148b4aab4d9353295fc34ffd254",
+    "results/analyze_rce_wasp18b_p8_visible_grid.py": "df86fbecebc4ad1b86d4778cafa114ef09d75fda5578349a596d6f8ca098c6ce",
+    "results/audit_rce_c482_native_candidate_2026-12-04.py": "659cd215f78e44e1dc00a352371c258cde799926e4a4427df3909e65536cdc9b",
+    "results/audit_rce_p8_followup_2026-12-04.py": "74fa74cc1ccedf57436b43c2ef2ec5861248726bdac7196e2977e8aa51bc27d6",
+    "results/center_rce_p8_prior_2026_12_15.py": "200a9c23e10e26db83418b234bb149ec18eb09770422a779cd1c593f7a83afc2",
+    "results/check_rce_p7_bank_2026_12_15.py": "cb9b12b9f55bf9e1f59531125e953b54dca03beb5112d1be8dbe4b2a00610b12",
+    "results/check_rce_p7_conditional_2026_12_15.py": "94cad102fcef64118c3d391c94ab44311762e938daef0b9b2c2a5380f865c1b1",
+    "results/check_rce_p7_current_2026_12_15.py": "84b661b908bb24beef79c30f84325c963e178f2f2218194820a4afdc171e16c2",
+    "results/check_rce_p7_damped_2026_12_15.py": "1e6e1974e7bbf354a00d59cbfda8b0aa7c024f6a4eca34b9761a411f3f1d1725",
+    "results/check_rce_p7_gas_2026_12_15.py": "13ef592444f596a39e7a72afab5875d71dc2458cb25d835119c5c5dd7c77b95b",
+    "results/check_rce_p7_pressure_bindings_2026_12_15.py": "4dcba43039346f5d58dc86800a0425009ad83bbd782887ce47d6a21d72812f02",
+    "results/check_rce_p7_refined_bindings_2026_12_15.py": "c527a630b7ec245f9962241935b7df33cfda4afc97f3b90f6d324d8cc6a79ace",
+    "results/check_rce_p7_refresh_2026_12_15.py": "f4982da57c7df1d109a01c033a6aa27fd989d08bcdb213ee317322a06b7bcdad",
+    "results/check_rce_p7_replay_2026_12_15.py": "03b9c937dd38f205c4b1cd60cb6e40034ce92cbd95c32f5b622fa70caf5aa58c",
+    "results/check_rce_p7_shared_2026_12_15.py": "43a040e763b7d15711c22b268ef847b51ed57087ed1d69e3e01c879fd89effde",
+    "results/check_rce_p8_chemistry_derivatives_2026_12_15.py": "a365b9e7a1bb726f0e6b4031f89ba5b0ba8fabbb2ea12acab437ed1457b3fcf7",
+    "results/check_rce_p8_prior_chemistry_2026_12_15.py": "383f4580cfe536b8ff9b5d13709fceb0e7c74da6bd6b06487e4b34b7cf920d64",
+    "results/check_rce_p8_thermal_2026_12_15.py": "25edd2c56467698f998b639bd02f064b6664d62129109f2eb185526c7d307769",
+    "results/check_rce_wasp18b_p8_derivatives.py": "acf4363c380770ebc133441e59e34a613a6063d783363818f5610f35c29c54db",
+    "results/check_rce_wasp18b_p8_preflight.py": "f0a8ba1f67d46b11fde6a8511a68d9f5874a68fb065f682e00ff732469d53904",
+    "results/check_rce_wasp18b_p8_repaired_seeds.py": "69e340d9983f780a07a544f350cdaf4e8805dcfd109fd5d0a62ecedbc578f9e1",
+    "results/continue_rce_p7_2026_12_15.py": "315ced9edaf2bbd47ddadfa6965d763986469fcbbd9cadd2f0651fb653c87c31",
+    "results/continue_rce_p8_corrections_2026_12_15.py": "8aaeef120d0b294cf726f5c0d2879d6506bc4b692ad5f985a1dcebfa702a3934",
+    "results/diagnose_rce_c482_affine_continuation_2026-11-29.py": "019f4f1afbd0c3e3980960344e4928dba1b3a152cd80859cc88c6b242f1322df",
+    "results/diagnose_rce_c482_anchor_resume_2026-12-03.py": "c2f76fb5fd15c691cbc46c02b18e38f0588ba5ca97908ba033e63badf078112e",
+    "results/diagnose_rce_c482_certificate_2026-12-04.py": "abff161fd8e994a47210e2461f4bbcb47eacd311cd261d194e6e1a6faf0ceb25",
+    "results/diagnose_rce_c482_full_affine_2026-11-29.py": "4279934a8084305cf627a20724dbe2f2420e24d9fef1a95f144cd70c1e9b8937",
+    "results/diagnose_rce_c482_lm_continuation_2026-11-28.py": "07b65766dea2e937f96c13d638feef3576e4239f8d6a974277590f5d1695c841",
+    "results/diagnose_rce_c482_neighbor_path_2026-12-03.py": "c0241fe81807949f781d619f8a06faa80684c626a13c44b7b9d0b5ded349a855",
+    "results/diagnose_rce_c482_transition_forward_2026-11-29.py": "3f8115ae9d51f6c7663f31f9f43aabcbaec13b42b0579fefc9d49c5f0636f673",
+    "results/diagnose_rce_p8_corrected_branch_2026-12-05_v2.py": "9ea2ec0591ee22513a1980a3b9fe98587ba7040b345a0175737ad23ca4932b99",
+    "results/diagnose_rce_p8_corrected_gradients_2026-12-06.py": "700ff55b3dc8add9569df9e3d3ca2b52acc5c1c73d886760b7594f505dea6e79",
+    "results/diagnose_rce_p8_corrected_spectra_2026-12-06.py": "a92e0720369149f3ab076f849e7ab96165ac66ba41da91dc3268bc67644a20c7",
+    "results/diagnose_rce_p8_real_gradients_2026-12-04.py": "342728dea9d14b07c3d75d36c9c26948bd78ce78b8034cab7e40a8bde025e41c",
+    "results/diagnose_rce_wasp18b_p8_accuracy_2026-12-04.py": "f2ebea040315991e6ea5b5f073b38fafdebfc72ef5e56a24e32ef7b5bbc8544b",
+    "results/diagnose_rce_wasp18b_p8_cell_source_ncp_v3.py": "6e8cea24944d1cab987c55a71607d0e5a67c1ac6251f13da5eb73b3e0315dcf0",
+    "results/diagnose_rce_wasp18b_p8_cell_source_spectra.py": "e6b783e75429960f13e27577a256c45d61f5f0458aceb0f25d85cc6adbaed6fb",
+    "results/diagnose_rce_wasp18b_p8_fallback.py": "82e45530ce9f9799e75f7752b56c9202a50247bb513b060b0b4a663295700c8f",
+    "results/diagnose_rce_wasp18b_p8_grid_spectra.py": "203803affe9fb13ed25ec958022f9103f0ae07255a257a9637004c4de0f59f15",
+    "results/diagnose_rce_wasp18b_p8_initialization.py": "062ca546e6d3a929a642b3781757b5bedd2eb479d89cf13ca51f97c54fbbf561",
+    "results/diagnose_rce_wasp18b_p8_os_convergence_spectra_2026-11-23.py": "14cc4bdca1622a9527257fc5624fbc3633773681875e6c0fafdaa27d6cdf03b6",
+    "results/diagnose_rce_wasp18b_p8_os_fine_equilibrium_2026-11-22.py": "9af7e081c3297a346623d459d8df3141d0cbd37975525910f65bb034d0e7d119",
+    "results/diagnose_rce_wasp18b_p8_os_pressure_equilibrium_2026-11-23.py": "abd6d7ffc1becfff8db978c061e7389cadcb71453ae1fa4efa391dc275290d84",
+    "results/diagnose_rce_wasp18b_p8_visible_equilibrium_merged.py": "1c9f78fb6dab13f87c15c5d81a46bf62661bcfce44353a2fe897f72ef87b33e8",
+    "results/extend_rce_p8_corrections_2026_12_15.py": "3eb1454a1726b07fb0aabbe6b78fbfdc85d6c240a1883969c951befc5e37a7a6",
+    "results/measure_rce_p7_bank_2026_12_15.py": "b83b1c3916ec4fba2b89ad42f0b573b2ed5c5f07bef68e8803e2dc94f212ffe5",
+    "results/measure_rce_p7_candidate_2026_12_15.py": "a3874eb88cc50aaeca73630cd4859c0987d2339cdab367515a1df9242a7ae474",
+    "results/measure_rce_p7_pressure_2026_12_15.py": "b62b7a721b1b55831cee81fbdd99c68bfa22df577de1dd40dca68a358c7ea3c2",
+    "results/measure_rce_p8_common_grid_2026_12_15.py": "c6c07d34fe5f8f3914c3b5ed1962743204e5387d07f3ba312171c146b672ea15",
+    "results/measure_rce_p8_krylov_2026_12_15.py": "acf2a89a1de57a4c302018b3683b54881fe1f5313259bca7bbfe4385b5bdaa39",
+    "results/measure_rce_p8_matched_2026_12_15.py": "7fa2e9d41eb5f962d7c8301c85bfab960e3ffa9319753a6fcabe3c51e8468d40",
+    "results/measure_rce_p8_pressure_2026_12_15.py": "6f748bf7b7dd2fdf702f593f777e697c18e8e70a5784cd33cca0a9e128b403ff",
+    "results/measure_rce_p8_transition_2026_12_15.py": "ba992bcbdae12f75e7d8be1513e960e2d2a7e8163b661900bf60063fcb285043",
+    "results/measure_rce_p8_turn_2026_12_15.py": "83fdeb9a78090ce6931f50058bda23a0d76ee6105b49ac61f4f97590d730cc44",
+    "results/rce_c482_certificate_2026-12-04.json": "7dc2dddde6234ce64c06d91c981dde2379307176db988016eb2b2fd40ef193e9",
+    "results/rce_c482_certificate_2026-12-04_audit.json": "2c251a5772579aaa7b48e81c912d0a872e8b002f2b295dbfbca83f5460e7e414",
+    "results/rce_p7_bank_2026_12_15_chemistry.json": "795a271e1388afee32abc429c82b65c0a711088a7c26fdd77ee915ce247ec39d",
+    "results/rce_p7_candidate_2026_12_15_replayed.jsonl": "76c659f14c239b26563fdb9c23f6794322461db9eca6dd7c7bd9a30c94b8a71d",
+    "results/rce_p7_gas_2026_12_15.json": "19e09d8ab3cf9e611572425b5b857462237a68e34daccb838b10802c809f6edc",
+    "results/rce_p7_pressure_2026_12_15_122.jsonl": "e1d4bcd74d85aa5ad44ed214de489806782c8ccbbe04324743b8a854f77f6774",
+    "results/rce_p7_pressure_2026_12_15_122_audit.json": "1decc986464ddde63ce6fc68bff123eb2e8c8eed7f411cca861250bba7f9182a",
+    "results/rce_p7_pressure_2026_12_15_32.jsonl": "e04729fc60adbddacf0ea3eabf2198943ba295eda039d6e326d4ab403b7a5790",
+    "results/rce_p7_pressure_2026_12_15_32_audit.json": "b1e3367396ec6c94715b037cfb5b4f7d4ec0a86d6cdc10aacf4f0232fc9a1809",
+    "results/rce_p7_pressure_2026_12_15_62.jsonl": "41000cec0e165791220ce6aec0f8316f39e8ff6cd99785222d8c09c5ecbe1833",
+    "results/rce_p7_pressure_2026_12_15_62_audit.json": "7ee88c9983ca594c11c690629b8e3854787ecab976bfa71873798ec361c8f4b8",
+    "results/rce_p7_recovery_2026_12_15.jsonl": "0faf32aec5ac8de3c2cae00f572f0f000a9b8187d362fd2b9a6c9fc6672653a1",
+    "results/rce_p7_recovery_2026_12_15.log": "59440a0e3816c1556200aba4fbe72bf03a3163c8fce0e409e6fc2b8b68a93399",
+    "results/rce_p7_recovery_2026_12_15_centered.jsonl": "17124112d889c4ef9e94f4ad7cab5c3e0f9a16aa885e1ab797be423a37e61a45",
+    "results/rce_p7_shared_2026_12_15.json": "838860c38bfbd8ea7196e357105a34035d0ef0a4daa009ba4b0b18d6d385a6de",
+    "results/rce_p7_shared_2026_12_15_audit.json": "bb56904faa8861db2ee6259ca3a399b83763540bb6ad3013be116df1d70f5c08",
+    "results/rce_p7_shared_2026_12_15_reference.jsonl": "02d55ad1bc2ff8d62931406de2bfdb7ef249f7e75e1c0598a2cc610d60f8883d",
+    "results/rce_p8_branch_return_2026-12-04_a1.json": "dbdf97b7c772ffef02aab3480df610c179ed22996f04bb9f9daa9089e84f07f5",
+    "results/rce_p8_branch_return_2026-12-04_a1_audit.json": "b0389ffcc37244d9b7d8cb08a63e24f8f6f5eb70b094fe7dbeafedb06eff2b21",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c354.json": "4711dded2a997115fbede9df02cd75d56a1541608c89fe500163608f152780fa",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c354_audit.json": "27a221582814b5c997bea126666be8b956028e3a8f40a9209b9f303ff3892096",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c418.json": "9cb5c87789e6c59a6baa11bd5c037cdfdd392c8c0e0818a9947baa717852c4b7",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c418_audit.json": "3cf2c1aa90cc1acbf4db5ccba46fcf0274aaf8cb43e3939b13e7afca6ac66ed1",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c354.json": "a365c4433a95ff9db98e5822d0745ff89fdbebf62e2044b5c2948dc607e09d64",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c354_audit.json": "ab19e9c8bebcc6bb04acb80289c512fc437824e9abc034c19e3dad056572936f",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c418.json": "59f05f4244141607afa59c6f5c6d07877a864240075f6996678505b37c540758",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c418_audit.json": "2dc2e46bc44ed2da5692ae3cd1bfdc37dc025d6560330f93eb4e1b7c06a0f68a",
+    "results/rce_p8_corrected_checks_2026-12-06_a_gradient.json": "155f95ce8a3ccfae9c754cdd0466587914306b43fcf657e17a7c3daf4be79093",
+    "results/rce_p8_corrected_checks_2026-12-06_a_gradient_audit.json": "de962d4403a1abc21ae32bbe287e42daefa8be9ca1c1c1a22225aa465756fac5",
+    "results/rce_p8_corrected_checks_2026-12-06_a_gradient_implicit.npz": "9e0bbbe5e663a5962c1ecbd523cfdbec684daf4cf34089680df2be1e43502db6",
+    "results/rce_p8_corrected_checks_2026-12-06_a_gradient_matrix.npz": "a1601f2344d0d970edf1b519c94ad329c28f93a34716aa76a153b7e8d4f1fc9c",
+    "results/rce_p8_corrected_checks_2026-12-06_a_spectrum.json": "e3977f2427b8b90a6bcb79e8cc310912e9e89c8165818241d881cf73b18a0b0d",
+    "results/rce_p8_corrected_checks_2026-12-06_grid.json": "aa8ad222368bd80c485a77a5904f08b866f06f869b1b3d13e60311d0902df660",
+    "results/rce_p8_corrected_checks_2026-12-06_grid_audit.json": "0008fe261c224b646fc185a2d0209a65e9478c723c4ca14317b76aa0f7ac4488",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c450.json": "fab52229794e544e1fc5161ae1330d8f0cc581b0d7eee5c822be82345823f9e6",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c450_audit.json": "125ac9bbcd0df51a86a0fd3d4098d72a19715c266afeb22717e379c489124e44",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c482.json": "302921fdbb3e77104957fb08941b9303050598b658adbf593cada0780510a682",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c482_audit.json": "d0c89c3cc88428e05b8791591ba26195067b2c7f3369dd712ff3c1f1ab628c7d",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c482_matrix2.npz": "d56847adfefb2ed48b2d19558f63b6b6032057899b694f6ca8d6eb364d2efb94",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_analysis.json": "1fa1063377ae682c4e0d954db74de57d4d5d440fe100f58c57b0c06904cfd91b",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_b_c482.json": "3a5e9bf895921eac8a0fc5938bd8e5784664682d32c7fb8a8565e33610c9301d",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_b_c482_audit.json": "57625d55526f4aebfc6c578c6fb332d1f65191b16a3e4918ee1bb4e0d4237bab",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_p7_root.json": "ebb8d3c1484d7bda4ed372570c9c68e116d538e89bfd519781de4907c282c899",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_plan.json": "1012f776f34698a9067f0af71aea9b3efc30c341d0c0c01caf6e4e6bb46439be",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_status.json": "5c6dda9d457d749d0994fa3d74cebc7c626f1bff2f8ee438f549b72898381b78",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_controls.json": "8a83dda8b175258f46ddf9b480ade32fab0dfcaac510259d96cb9d465cfd7079",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7.json": "8f19353565ad7c88291fdbe5e7fd47bea86c297c041d497abb8756fd7d021780",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7.npz": "8bd9ed2f0bb6a348b87169fd02021e98da554e291e4b38780a688b45291b60c9",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_audit.json": "9ec90a7b51fd82b33891393d8a954dd72a2a9879b0e15edb6860edfd298090da",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_audit_task.json": "2023fa51261fab4a4da35e3aed5275a02dfaa15be7374f32f752e89863eab5fc",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_audit_task.json.done.json": "a34581d3fb722dfaeba78a3c015af2666bd15dfd5c33e873e917f11103afd1f8",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_request.json": "d65740459508c54d639d3e25cbd58ee6dd8d78363e0c98f106bff81b5ea86ed7",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root.json": "b080634384754e3c9692c2253ff9ebc1f02a4c714a42992cbff7e0e769475a66",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_audit.json": "3c85cea5de69c20b09fd77c14dd1d87234493e8ce82463408470584e0290ff91",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_audit_task.json": "c0d0230d0b3bb9b94bc905089490b2b2fd3c03bafad53ce717a7aa66a689376a",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_audit_task.json.done.json": "d4ca557171d202cbb421efc3e8cfab0619408d5c5f921345951d0aa31735f3fe",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_flux.npz": "677405d765015b8aff608524c4378e855edb6bfb88c76be664cbc1fb93f06342",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_physical_batch_controls.npz": "3556b113d09866cc3eb2dfe41fc087aca9d48ce22789c527a08ef22a582a31d3",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_response.npz": "d3f23cd9a9225dd442598fa1e7b57412c3afe529ef103d7fd8310c5d87baa020",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_task.json": "a080f1ccb2068774634a951f719e25e9df83255501672500792777af630b87c6",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_task.json.done.json": "12e05e8e4a453a0f1b590d87dc5a4ccb84d2530fa7935ba2afcdd4fa885fdc6f",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_task.json": "81afad20a307ccc74fba9a127c64cb21341abb973b8e8b5e28f0084a0f8b92b1",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_task.json.done.json": "78a453f155d3c857e049df38e7644351fb72c20d387a2d2dac7ff7155b3a7d64",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_plan.json": "0a22b12a89eda87da87fe9874fe38feeb18c90830eaa1b51c4d7a482530f9616",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_status.json": "c249ab520557988a40e0141ae9043c8af080775b1714baa0349c8fb59e2137cb",
+    "results/rce_p8_pressure_2026_12_15_32_secant_controls.json": "4100a720add2d6597058494153d00b3f599df611d33b12f1ece831a13c2e22cd",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7.json": "e5dbb30d7c15386fb17ebab7de42e45c665e8b4e21620fbd2265459042629e77",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7.npz": "90308a3629eb32cf946101c218d3d5fa647a6289b38730f53ecd50b7ab48437e",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_audit.json": "784f2d12f42386ee9683430e762f8a7d718656206fe4f0e50c25b7ab4f8311a8",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_audit_task.json": "f25cbcb68209bff29fe75017f3b3b1fe897a838dabb01ea337ab9efb9600c877",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_audit_task.json.done.json": "083fa7db1d9126856094d3ec3c0be52b2d48e124640c305150c669e95aa00383",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_request.json": "ecef72cc1b866e35b7f204d1c71312ab10f491b0d8e39c9740ef390da55f34de",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_root.json": "1b02d61b7e6e3854002ebd6e51d341c1ea7a56647f36e5ff388666626bb46450",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_root_audit.json": "4d778990cfef946056b7b2c2c300e03be19de8cdc3ac0cfc492abf52e0ff8ff3",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_root_audit_task.json": "b8c4e7a29d792e33567a3c30bc117f25a7dfced4c6a4fc7b6c5016b32c5dccd6",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_root_audit_task.json.done.json": "6ff42eee1314ba4d6f87132bfab295b2aaa1be074b101f161873cd3719d9446c",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_root_flux.npz": "772d21965bbaea0c23322a25ac70f04c3136a63fcc45e1fb71c62d783e4f1d0d",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_root_physical_batch_controls.npz": "f969ce60a4df164c6e6b9a8d6cd69d0d71ad95daff5f6f54abe608a538aaf5b1",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_root_response.npz": "949ffb4395928ab68ddf01f5e3b8c60e93e304d44e9f54e96a8e6f8f6fce615e",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_root_task.json": "da43736db176ddcb7c6e3cf677e8f4efe720e5118fffc08c926644a3d33ced27",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_root_task.json.done.json": "e3e615a6ff711ce85b3e3df6ec79ee89ef9cef58832500349be6be35f7cd9612",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_task.json": "9f680da5195aa3f07431403aa94388154b287ea8e794b50dbd6a5911d34cbcbe",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_task.json.done.json": "51d8cce1f55c7a6fd4147fd9f0d65dc42e920d5715fdf8e5a0db9e73d8967b7d",
+    "results/rce_p8_pressure_2026_12_15_32_secant_plan.json": "7377c392c947d40193c6441c7ec987f6a2b4be2bc8a9478bbad036e966036b20",
+    "results/rce_p8_pressure_2026_12_15_32_secant_status.json": "33f3cc27d9136436e4ed25527e14e0db9bc7279a8644733d1b0ef42311fbb1c9",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_controls.json": "d2628183b189866fc85f05cb2dafc50ecd6629d808af8fddad4d67f55d34a3bb",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7.json": "42fd5471b982a5f291db88e55f48162b977494a78f0b5223160dcba3e34cc9a4",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7.npz": "b1d71213bd20d4f968d3d5a71645a50f451031918358a5f939edfd825024f1ad",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_audit.json": "eed423c5bc09161607ab2b311201f7a7a7fe5a1e08b481eed184f8bac89175eb",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_audit_task.json": "47bfa17874c49931133b10e5f00b8c42ae8f131ab7406a00ab3b4e480b0c9d8a",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_audit_task.json.done.json": "4f955a24713379e8c9a284eaa1fa3bbc33f88beff996fb7529ae12aed20cf54a",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_request.json": "34efb9af75fb7d870ad71f345d445b4392d7f3c436ce8c73f3b20fb2d5d3dc88",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root.json": "de7552853b469844180d24063b4559a816f0488c530818e405c5ab9c65cfedba",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_audit.json": "4f4c9d61a8bb613b0519573ac24f395fb9cdceef1dab8bea69aa675ea5f098ec",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_audit_task.json": "f7076cb080e4ac0a3c3e291af603e8d074ec61a0cf80571117715cd867655ecd",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_audit_task.json.done.json": "bdddad42da0781fed2971c6cbed7c15fb163b726b4305beabbfa0e0a97315d3b",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_flux.npz": "ea64eb8253bdcb6ebe371e15f700dfafc3f859dd0b61644895bd2cd3976381fb",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_physical_batch_controls.npz": "5bc87d5814388e10ea5f69156f398febe8516ca4f0b8b9bcb9581141dfeced78",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_response.npz": "1bbf3c6db0285d97e78406fef0b598052cafec324a5550cfeaafc09f225822eb",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_task.json": "02acf36b556471abdcaeab49d93ae7a441cb7c6e906dc009233974c7d53c85bb",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_task.json.done.json": "6b94e1dc9a6f8b015827e17fdf6f74e14c15507db95e3a256d672391b4636dbf",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_task.json": "365ac261f093550424940d21d9e00779f72532cb72e5cd1ca06fc370b4721753",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_task.json.done.json": "fc58057766bb1adc243621460b90a877cd7397c995fa20edd73f3da752910426",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_plan.json": "53b194e0e424f19189b8c4a2f2a92ad27aca531f748ec993cc2cb06ae6641656",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_status.json": "2ded1a7b68cc6e6501226e53b1aec70e711bc8c292b60f606958d95d4b673a46",
+    "results/rce_p8_pressure_2026_12_15_62_secant_controls.json": "caf8871c51c85d48c29166da7508f85373f501b662dc0584eee5f95282f2db7c",
+    "results/rce_p8_pressure_2026_12_15_62_secant_p7_request.json": "34efb9af75fb7d870ad71f345d445b4392d7f3c436ce8c73f3b20fb2d5d3dc88",
+    "results/rce_p8_pressure_2026_12_15_62_secant_p7_root.json": "35a578258fe7503701b5f987553b205cd78b39a77b11390a5e18dd7d59931b6c",
+    "results/rce_p8_pressure_2026_12_15_62_secant_plan.json": "c7d44d8c5806d2459ebc5f9992f82bbbfcb227dbb5e9878526e5b8431e72425f",
+    "results/rce_p8_pressure_2026_12_15_62_secant_status.json": "29e844af8d9b6e1cf1acf69ac88817d303fdfe6e1a4bf58c622fedf18a5be26c",
+    "results/rce_p8_uv_model_2026-12-05_v2_samples1025.json": "15fca46495c5729b563988e18d1b14bb25c1cfcb6eca55c241b750c95f8b3167",
+    "results/rce_wasp18b_explicit_ckd.py": "cda8eccaad8c703d6ab861f3f74ca7fe445a3177c5c3aca74fbd49c7c9f70892",
+    "results/rce_wasp18b_final8_manifest.json": "3a47729633649ebf0c21455616b6ad1aaaabf0faf855c1031edb9d5e4c027cd9",
+    "results/rce_wasp18b_final8_prior_diagnostic.json": "962c6c8cb11800b2d16c24697ed55920d355a694cc5aa2cf183cbcaf43d6c46d",
+    "results/rce_wasp18b_final8_prior_plan.json": "c6835c9415f92bb0e2aed338a70bccd6bc9fbccd3653b8235fb1a2d78dd7862f",
+    "results/rce_wasp18b_p7_acceptance.json": "951e61ccd3657fab0f85a585174036c35699eaa54aaa00009a427086342f229e",
+    "results/rce_wasp18b_p8_local_mirror_2026-11-21_namespace.json": "53b53de408039fa89272aac13570d80732ef951ec14b7179d333263e97bbe4dd",
+    "results/rce_wasp18b_p8_mask_retry_v2.json": "847687f58b91ce7477ef0a54b44cef982c4c598eddb820dd36b15751da3639ae",
+    "results/rce_wasp18b_p8_os_fine_equilibrium_2026-11-22.json": "52b92d28c0ef8bfc3a8a56b8972c8a01ef6711c9dbf4bb46cdbf7c4b96f93a4d",
+    "results/rce_wasp18b_p8_os_fine_equilibrium_2026-11-22_analysis.json": "bcdf3b4785076a756a98f11b04641c821b25f7657579af14710fddcff9bf4398",
+    "results/rce_wasp18b_p8_os_fine_equilibrium_2026-11-22_plan.json": "520e9a5e25c40946f16667e143486f2a39b509ad4b9c5a1a90dafdd1506bd8b2",
+    "results/rce_wasp18b_p8_os_refined_finalize_2026-11-15.json": "9f5fea5e8072ebfc3c59f633c3d190b8c82fa8b1dc183186cc6617cee5915697",
+    "results/rce_wasp18b_p8_os_refined_finalize_2026-11-15_analysis.json": "f9e28196452c143b82ceb9c237899b6cde7ce761f7768971108e7c3b3f8f447f",
+    "results/rce_wasp18b_p8_parameter_path_pilot.json": "85147e4f4ae1bb3d5889fec50647c42e1919827bd805b2d9b98d41b8a5b49f4a",
+    "results/rce_wasp18b_p8_prior_predictive_complete.json": "c0fd05e3548cb719f3cae79a94a7e7afb93b93cbcc1a83ae77a51d1b8dc55c79",
+    "results/rce_wasp18b_p8_prior_predictive_pilot.json": "a3e2dc6fc68c85a20162f26c450fe16a5365b0dcd696377cbcce6c1dd38ef227",
+    "results/rce_wasp18b_p8_relaxation_verification_s6.json": "7c1a336faa3cbc6a70780e9eaf9c6d44217a5da201342d6ba8da89067fe31a04",
+    "results/rce_wasp18b_p8_repaired_seed_summary.json": "445d04d2ecbeefaea84ea432cf5ae334d5d73e4e7276d2325409a317aa0cc386",
+    "results/rce_wasp18b_p8_revalidated_prior.json": "1e795dd30e08c871b6dfc904871825edf53d46d2063894e8d54375f6c9148a71",
+    "results/rce_wasp18b_p8_revalidated_switch_r1.json": "fcb9c0cf789b58dbdfdd8599ca40d64e95d60df0dc2b36ae01b8e18cbd9828c2",
+    "results/rce_wasp18b_p8_seed_overlap_summary.json": "c6988370884a44ddb562c4aafef1bb929d60065598a24a5c4879ce9ec4981ff1",
+    "results/rce_wasp18b_p8_spectral_derivatives.json": "34ece3dec5f9f0d00c25849104ca77dab5b4b4232da5ab8ca2e290eb8feef2fa",
+    "results/rce_wasp18b_p8_spectral_derivatives_complete.json": "9afd89bda8503a9505a6383e1b1fdc5f29f9d7f6df33c2a1cc9dc1fb74e893ec",
+    "results/rce_wasp18b_p8_targets_from_prior13.json": "2436cdf86d99c872b1bb3bf09a1919ad82a409310adccf052ecba6693568b405",
+    "results/rce_wasp18b_p8_temperature_derivatives.json": "5777af410dd2f83b2d06298a9331db5e67dfe535b2c6052fa35ba03c52731084",
+    "results/recover_rce_p7_2026_12_15.py": "46fed80c2ea8e8315589ef2e0d8720f324ae4118227d5d8fc6657c051dc2ad85",
+    "results/restart_rce_p8_pressure_2026_12_15.py": "9d0fd1de2daaf1695798e7006eb272d51382d31b6603374b2e4e987f410bcc05",
+    "results/resume_rce_p7_recovery_2026_12_15.py": "242b7b3e7ed0646cdb8910e85a2bf77790b00ddb4b3aad351e98fe4161f28670",
+    "results/resume_rce_wasp18b_p8_preflight.py": "7685a2f0dadc1af51a790839900ab803798020861da4ea693bd37f8fc38333d1",
+    "results/retry_rce_p8_prior_2026_12_15.py": "776ca3b4b309b4881be046df48a6f5f610e80753bdf6d8badf9db4cd2b3671aa",
+    "results/retry_rce_p8_quadrature_2026_12_15.py": "4dd01c3e660eac651f7231e59febf0f15f64f67d27fe0e9a11acd59c2d9151d2",
+    "results/run_rce_p7_pilot_2026_12_15.py": "5932aba0042714368e3e744ef55929513adb7e2faa29a22fbefa335f1604c36d",
+    "results/run_rce_p8_transition_2026_12_15.py": "13edb5e8be3e0f46ae7934533c8027a2c16be7bd34e38616516808c1e751c6b5",
+    "results/run_rce_wasp18b_p8_convergence_queue_2026-11-23.py": "9d6b5cc35c3a689a2d30c3e0745009e60dd11f03c3bfbd1f85c3a550eeb01875",
+    "src/exojax/atm/rce_device_implicit.py": "37e2c3be19cae54005bcb7e93188cdbeda61666115dae8afae1397adfc2a1fdd",
+    "tools/rce/branch.py": "bf03b0d22dd051dd88a787ddf553070eda775a1e13cfd2e1c762cc967a9b1023",
+    "tools/rce/chemistry.py": "0442cb7eb5936aa08a5fbe1743c2092805627d45be3d7e56331563c020b1782f",
+    "tools/rce/element_basis.py": "ab30f55114adcbc2a5280f9a916104290e80f85999b786b1774cd2cb6787927b",
+    "tools/rce/likelihood.py": "3d853b540040b9b7d7cb4b8bd8151f6cb51decae6139da4e1d1c8678dc2a556c",
+    "tools/rce/limiter.py": "3627b433701b3f2dca32b2e94a83cd11d6c608c184b65e925e069d075254273d",
+    "tools/rce/nuts.py": "460d7cc2dff76e3e8120c21453228e3a643266b4e91770578785e7a575fabe18",
+    "tools/rce/physical_nuts.py": "a24c35c5efd3d5acf2b5784c123f2ad6ab3dabb38d83ce5490ae5bbd5f662015",
+    "tools/rce/pilot.py": "480a96a74b2e28b086300ab59038f6c98356b27a6a067b26af0e80053618ce0c",
+    "tools/rce/recovery.py": "c51245d8f3f9a01a4f90d39a3dbcf51b6275bdc71e62c209de2de391d6cdc3fd",
+    "tools/rce/response.py": "05a6bc5d42e8de1d225696af712aaa29d46d1c4d25ce2de6f4fc5d796b636024",
+    "tools/rce/thermal.py": "c5f292e9081bc544a9787d26e303154be01455a79080db8d66a9ec67ce9aec1c",
+    "tools/rce/turn.py": "f7334159adc9f5785994bde8c33cf134247196c0c2402f1732321c6ad215c7bd"
+  },
+  "corrected": true,
+  "levels": [
+    32,
+    62,
+    122
+  ],
+  "nonlinear_retrieval": false,
+  "origin": {
+    "lower": [
+      -1.0,
+      0.2,
+      -2.302585092994046
+    ],
+    "observed": [
+      0.00045444707352722925,
+      0.0005924681044337631,
+      0.0006073891655350256,
+      0.0006184023401223835,
+      0.0005710999185859784,
+      0.0005690052761249354,
+      0.0005239232145170073,
+      0.0006034430810237048,
+      0.0005957596040134291,
+      0.000518559167525619,
+      0.0006088875807049654,
+      0.0005593367583488715,
+      0.0006538292845349094,
+      0.0006171501856057715,
+      0.0006154761196019312,
+      0.0007466649221883836,
+      0.0007656484149086615,
+      0.0007092508936681372,
+      0.000699933379761501,
+      0.0006971102484174319,
+      0.0007865531110614479,
+      0.0007435944121300752,
+      0.0007474442170143211,
+      0.0007239508430264742,
+      0.0007597648058028764,
+      0.00087513220242028,
+      0.0008325811589524406,
+      0.0007977891603353871,
+      0.0007958793867979989,
+      0.0008582913087409987,
+      0.000799333883965372,
+      0.0008864311551603672,
+      0.0009130130341572139,
+      0.0009507682591139694,
+      0.0008944276882548889,
+      0.0009217116026547228,
+      0.0009472632733600563,
+      0.0009550732562385059,
+      0.0008904271587199536,
+      0.0009690994529997259,
+      0.0009589734040966849,
+      0.0010650648759237178,
+      0.0010098822961934243,
+      0.0009711297123622126,
+      0.0009590061641431319,
+      0.0010663905514590906,
+      0.0011142408026361377,
+      0.0011157659747672356,
+      0.0011258127321699507,
+      0.0011715150707237276,
+      0.0012414451667854395,
+      0.0011685441144332997,
+      0.0012295302393381922,
+      0.0012973197130029565,
+      0.0012850746167730979,
+      0.0012374612496524274,
+      0.00127118299214709,
+      0.0013472365395871253,
+      0.0012938705232722115,
+      0.0012718781100182555,
+      0.0013187631128859215,
+      0.0013417265116499378,
+      0.001319775781363235,
+      0.0013320401588061321,
+      0.0012408598193105775,
+      0.0013625296798852854,
+      0.0013568039158711833,
+      0.001377776569341343,
+      0.0014434892479391066,
+      0.0013847130411256453,
+      0.001472333500720976,
+      0.0014599555243530649,
+      0.001541060136927205,
+      0.0016391230355737704,
+      0.0015904326105022487,
+      0.0015333730868845221,
+      0.001610275050353523,
+      0.0016742989592774566,
+      0.0016887155626774538,
+      0.0018533641477627013,
+      0.0018022607125193551,
+      0.0017495957465031775,
+      0.0017138785297786602,
+      0.0018224443401297391,
+      0.0019239197298020188,
+      0.00196057433925496,
+      0.001953884277511964,
+      0.001982506748839109,
+      0.001803133056050052,
+      0.001966283248246374,
+      0.0018650009547782204,
+      0.001949661021153631,
+      0.001859533615714426,
+      0.0019414401656429026,
+      0.0018775184552854525,
+      0.001956925523844941,
+      0.00210678105413707,
+      0.0020432717555211644,
+      0.0021293407022841245,
+      0.002125059482878014,
+      0.0020704796910520594,
+      0.0021202564645494107,
+      0.002181729805720803,
+      0.0022567034130154557,
+      0.0022059259792074045,
+      0.002626402761649172,
+      0.002510306882962824,
+      0.002392016207857628,
+      0.002548535649400664,
+      0.0026154274004385166,
+      0.002785627829775494,
+      0.0023599847224074154,
+      0.0026607678522952314,
+      0.0027546373550318545,
+      0.002691533268894769,
+      0.0027025255003286577,
+      0.0025571443184620552,
+      0.0027992304952572794,
+      0.003195115441267755,
+      0.0028368737358463597,
+      0.002459563015085089
+    ],
+    "sigma": [
+      7.769199693946747e-05,
+      5.846388831149567e-05,
+      5.735122577186897e-05,
+      5.7746317429677716e-05,
+      5.866011483311476e-05,
+      5.497830321154392e-05,
+      6.250200388348216e-05,
+      5.695384856201631e-05,
+      5.33949269988779e-05,
+      5.359866999300164e-05,
+      5.327380485401715e-05,
+      4.885664535482175e-05,
+      5.344664542334758e-05,
+      5.019803093794674e-05,
+      4.98896443050813e-05,
+      5.536134738678692e-05,
+      5.2448729571641744e-05,
+      5.076432003599492e-05,
+      4.737712866213893e-05,
+      4.446012216269156e-05,
+      4.636299415065585e-05,
+      4.323587824134979e-05,
+      4.386027619730338e-05,
+      4.547881131788056e-05,
+      4.3250307918740514e-05,
+      4.537840396804303e-05,
+      4.547552001476343e-05,
+      4.321147778396194e-05,
+      4.624058069381871e-05,
+      4.480816037844385e-05,
+      4.9918697227981315e-05,
+      4.583522473397575e-05,
+      4.052591834756411e-05,
+      4.2231020699968604e-05,
+      4.30387951075477e-05,
+      3.949657580855075e-05,
+      4.1896206139446164e-05,
+      4.125511860886573e-05,
+      4.210085278523134e-05,
+      4.265566185661153e-05,
+      4.028807113098289e-05,
+      4.51829257047016e-05,
+      4.285378888751499e-05,
+      5.087121048923749e-05,
+      4.34766841031179e-05,
+      4.619309604440198e-05,
+      4.347604978935069e-05,
+      4.1185901084441546e-05,
+      4.02973295299538e-05,
+      4.412534180328969e-05,
+      4.7733655148815236e-05,
+      4.295582667085307e-05,
+      4.515812251406553e-05,
+      4.498564424772993e-05,
+      4.4243785764561405e-05,
+      4.512524607044612e-05,
+      4.769650227571625e-05,
+      5.0339727099590775e-05,
+      4.879417403325537e-05,
+      5.335918544684065e-05,
+      4.930193704660868e-05,
+      5.301153459409233e-05,
+      5.1146916057903925e-05,
+      4.937878275035192e-05,
+      5.962730650078526e-05,
+      5.68004028647025e-05,
+      6.079969632411204e-05,
+      5.439195232439678e-05,
+      6.311761312975717e-05,
+      5.891306167600146e-05,
+      5.6560803661733604e-05,
+      6.61410708762601e-05,
+      5.855883632670926e-05,
+      6.163881102630263e-05,
+      6.137909432140977e-05,
+      6.5302392381714e-05,
+      6.468093453184013e-05,
+      6.604171110075174e-05,
+      6.643133124586392e-05,
+      7.213985204597675e-05,
+      6.915511982559518e-05,
+      6.672951239240087e-05,
+      7.440528706489196e-05,
+      7.570146692713233e-05,
+      8.227901350113858e-05,
+      7.658653203727391e-05,
+      8.004532935368421e-05,
+      8.518745474224021e-05,
+      7.820343947780725e-05,
+      8.415013996075655e-05,
+      8.613882097485106e-05,
+      8.534918868972683e-05,
+      9.032837946848418e-05,
+      0.00010053045560375469,
+      9.853483483124457e-05,
+      9.023984149174623e-05,
+      9.696488277906861e-05,
+      9.914250506893305e-05,
+      0.00010945459656369384,
+      0.00010174982412376694,
+      0.00010249834624414088,
+      0.00011041458829802286,
+      0.0001065959779124928,
+      0.00012439748019459293,
+      0.00010781414124168464,
+      0.00011476102388953077,
+      0.0001173104733733,
+      0.00011944322589835212,
+      0.00013817988916301892,
+      0.00013701633441807182,
+      0.0001400292287238059,
+      0.00013572642131941669,
+      0.00014875290395352639,
+      0.0001603386855759712,
+      0.00015699802068349337,
+      0.0001558965389297129,
+      0.00016241707032821942,
+      0.00017300469258929604,
+      0.00020375429604402163,
+      0.00020977366579862057,
+      0.00020619514554174985
+    ],
+    "start": [
+      0.2562917469833497,
+      0.22381218009868153,
+      -0.44252933068166866
+    ],
+    "upper": [
+      1.0,
+      1.2,
+      0.0
+    ]
+  },
+  "pairs": [
+    {
+      "depth_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.7839893716207,
+        "mass": 0.47469714083240633,
+        "mean": [
+          0.13830727338332027,
+          0.28974180939321537,
+          -0.4494542761122308
+        ],
+        "mode": [
+          0.1703454863438063,
+          0.2,
+          -0.44891989657029946
+        ],
+        "refinement": 1.871042277909359e-15,
+        "sd": [
+          0.11533132551433785,
+          0.0684611065130197,
+          0.013919121480686138
+        ],
+        "unbounded_mean": [
+          0.17296834082959237,
+          0.19265315741486536,
+          -0.4488761488188131
+        ]
+      },
+      "depth_shift": [
+        -0.6637837727130177,
+        0.2334488368555853,
+        -0.16412557321226284
+      ],
+      "effect": "source",
+      "first": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.6175436683329,
+        "mass": 0.32375946303934844,
+        "mean": [
+          0.21449658648295333,
+          0.27555685029706306,
+          -0.4471700002964864
+        ],
+        "mode": [
+          0.24147070787641148,
+          0.2,
+          -0.4467200869801908
+        ],
+        "refinement": 6.106226635438361e-16,
+        "sd": [
+          0.11478031888039689,
+          0.06076260343471884,
+          0.013917854305313988
+        ],
+        "unbounded_mean": [
+          0.26036542807469826,
+          0.14707425221671316,
+          -0.4464049335745718
+        ]
+      },
+      "interaction": [
+        0.1635543875053085,
+        -0.08915231918896467,
+        0.0508180608134242
+      ],
+      "layers": 32,
+      "response_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.61063150141221,
+        "mass": 0.3555624013184349,
+        "mean": [
+          0.2484194864411694,
+          0.26294061258290063,
+          -0.44457302692337225
+        ],
+        "mode": [
+          0.24002458061089077,
+          0.2,
+          -0.44675377869953686
+        ],
+        "refinement": 7.771561172376096e-16,
+        "sd": [
+          0.08375362690662218,
+          0.05008246834473316,
+          0.012421858929402414
+        ],
+        "unbounded_mean": [
+          0.23543421365394984,
+          0.1655838297544551,
+          -0.44794622220003344
+        ]
+      },
+      "response_shift": [
+        0.2955463121997799,
+        -0.20763161880838202,
+        0.186592941422199
+      ],
+      "second": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.69242015597024,
+        "mass": 0.4705708413621513,
+        "mean": [
+          0.19100299809368365,
+          0.2717084446628884,
+          -0.44615002437263684
+        ],
+        "mode": [
+          0.1814386545724349,
+          0.2,
+          -0.4486345619652544
+        ],
+        "refinement": 1.8874489059482184e-15,
+        "sd": [
+          0.08380602894566802,
+          0.05478889199648155,
+          0.012445685720208358
+        ],
+        "unbounded_mean": [
+          0.18052348380417405,
+          0.1931385283007516,
+          -0.448872296648493
+        ]
+      },
+      "total_shift": [
+        -0.2046830730079293,
+        -0.0633351011417614,
+        0.07328542902336037
+      ]
+    },
+    {
+      "depth_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.75059896450604,
+        "mass": 0.413244518359685,
+        "mean": [
+          0.250314497543118,
+          0.26721295385243216,
+          -0.44668161562064684
+        ],
+        "mode": [
+          0.2413497545097888,
+          0.2,
+          -0.4490103944882167
+        ],
+        "refinement": 8.059802189502922e-16,
+        "sd": [
+          0.08377921047912407,
+          0.052432660883498114,
+          0.012433495419022991
+        ],
+        "unbounded_mean": [
+          0.23863272893601567,
+          0.1796291635101014,
+          -0.449716198515764
+        ]
+      },
+      "depth_shift": [
+        0.7077235396499504,
+        -0.08205113567080242,
+        -0.042712893444420016
+      ],
+      "effect": "equilibrium",
+      "first": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.69242015597024,
+        "mass": 0.4705708413621513,
+        "mean": [
+          0.19100299809368365,
+          0.2717084446628884,
+          -0.44615002437263684
+        ],
+        "mode": [
+          0.1814386545724349,
+          0.2,
+          -0.4486345619652544
+        ],
+        "refinement": 1.8874489059482184e-15,
+        "sd": [
+          0.08380602894566802,
+          0.05478889199648155,
+          0.012445685720208358
+        ],
+        "unbounded_mean": [
+          0.18052348380417405,
+          0.1931385283007516,
+          -0.448872296648493
+        ]
+      },
+      "interaction": [
+        0.3604307539367467,
+        -0.09082604778641107,
+        0.12113014523447235
+      ],
+      "layers": 32,
+      "response_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.79118261793394,
+        "mass": 0.4650828386656455,
+        "mean": [
+          0.10258397537183912,
+          0.29901776398689073,
+          -0.4522278045229816
+        ],
+        "mode": [
+          0.1614716466775996,
+          0.2,
+          -0.4494408616654006
+        ],
+        "refinement": 1.3129331223997737e-15,
+        "sd": [
+          0.13616256780353625,
+          0.07580977709964724,
+          0.015045844925971422
+        ],
+        "unbounded_mean": [
+          0.16820127034208635,
+          0.18868434983044324,
+          -0.4491223726474498
+        ]
+      },
+      "response_shift": [
+        -1.0550436983378264,
+        0.4984462785952321,
+        -0.4883443377070122
+      ],
+      "second": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.7603019893946,
+        "mass": 0.3762136393136478,
+        "mean": [
+          0.19210174501860544,
+          0.28954601465379753,
+          -0.4512518480521602
+        ],
+        "mode": [
+          0.24535639453609204,
+          0.2,
+          -0.4487314959436059
+        ],
+        "refinement": 1.1657341758564144e-15,
+        "sd": [
+          0.13519712260821565,
+          0.07075598534981277,
+          0.015026332211641345
+        ],
+        "unbounded_mean": [
+          0.2695791552401227,
+          0.1592701910339887,
+          -0.44758511931791223
+        ]
+      },
+      "total_shift": [
+        0.01311059524887063,
+        0.3255690951380186,
+        -0.40992708591695987
+      ]
+    },
+    {
+      "depth_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.74872419211242,
+        "mass": 0.3757445115674456,
+        "mean": [
+          0.21812258147428393,
+          0.2802358613405354,
+          -0.44905252203511614
+        ],
+        "mode": [
+          0.24676712998894976,
+          0.2,
+          -0.44857474692505844
+        ],
+        "refinement": 7.386821300421531e-16,
+        "sd": [
+          0.11496265821755555,
+          0.06340958765822624,
+          0.013918272979932655
+        ],
+        "unbounded_mean": [
+          0.259854100405426,
+          0.1633422623758907,
+          -0.44835646354998304
+        ]
+      },
+      "depth_shift": [
+        0.03159073808732789,
+        0.07700478220126478,
+        -0.13525948018517275
+      ],
+      "effect": "combined",
+      "first": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.6175436683329,
+        "mass": 0.32375946303934844,
+        "mean": [
+          0.21449658648295333,
+          0.27555685029706306,
+          -0.4471700002964864
+        ],
+        "mode": [
+          0.24147070787641148,
+          0.2,
+          -0.4467200869801908
+        ],
+        "refinement": 6.106226635438361e-16,
+        "sd": [
+          0.11478031888039689,
+          0.06076260343471884,
+          0.013917854305313988
+        ],
+        "unbounded_mean": [
+          0.26036542807469826,
+          0.14707425221671316,
+          -0.4464049335745718
+        ]
+      },
+      "interaction": [
+        0.0028118035022046683,
+        0.009331456505665942,
+        0.0015513255611349086
+      ],
+      "layers": 32,
+      "response_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.6264832108026,
+        "mass": 0.3239719936064891,
+        "mean": [
+          0.18815301032466278,
+          0.2843000000192031,
+          -0.4493909174366704
+        ],
+        "mode": [
+          0.238287759105064,
+          0.2,
+          -0.44701821907676287
+        ],
+        "refinement": 6.38378239159465e-16,
+        "sd": [
+          0.134658368842267,
+          0.06778904835838356,
+          0.015015492900299346
+        ],
+        "unbounded_mean": [
+          0.2733517629093085,
+          0.14104098232317816,
+          -0.445358765191404
+        ]
+      },
+      "response_shift": [
+        -0.2295130072407363,
+        0.14389030798414268,
+        -0.15957324250305233
+      ],
+      "second": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.7603019893946,
+        "mass": 0.3762136393136478,
+        "mean": [
+          0.19210174501860544,
+          0.28954601465379753,
+          -0.4512518480521602
+        ],
+        "mode": [
+          0.24535639453609204,
+          0.2,
+          -0.4487314959436059
+        ],
+        "refinement": 1.1657341758564144e-15,
+        "sd": [
+          0.13519712260821565,
+          0.07075598534981277,
+          0.015026332211641345
+        ],
+        "unbounded_mean": [
+          0.2695791552401227,
+          0.1592701910339887,
+          -0.44758511931791223
+        ]
+      },
+      "total_shift": [
+        -0.19511046565120377,
+        0.2302265466910734,
+        -0.29328139712709017
+      ]
+    },
+    {
+      "depth_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.7374976766057,
+        "mass": 0.3568323396081169,
+        "mean": [
+          0.13937677967934647,
+          0.2907449409893312,
+          -0.45214791137425686
+        ],
+        "mode": [
+          0.19877491067477593,
+          0.2,
+          -0.4490982080418074
+        ],
+        "refinement": 3.885780586188048e-16,
+        "sd": [
+          0.1307438590753022,
+          0.07217578935837418,
+          0.01487502678926952
+        ],
+        "unbounded_mean": [
+          0.23090824190889828,
+          0.1509086027126044,
+          -0.4474483728416528
+        ]
+      },
+      "depth_shift": [
+        -0.13970167231625275,
+        0.03589132413455522,
+        -0.040181049137949544
+      ],
+      "effect": "source",
+      "first": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.73637736441597,
+        "mass": 0.33233913301654805,
+        "mean": [
+          0.15759467651715542,
+          0.2882062188930607,
+          -0.4515505316807174
+        ],
+        "mode": [
+          0.2153310581585504,
+          0.2,
+          -0.44858614824697945
+        ],
+        "refinement": 1.1934897514720433e-15,
+        "sd": [
+          0.1304057176679158,
+          0.07073358694577306,
+          0.01486719999491635
+        ],
+        "unbounded_mean": [
+          0.25329002679255597,
+          0.1420085394740228,
+          -0.44663720488478476
+        ]
+      },
+      "interaction": [
+        0.005603703074287238,
+        -0.002353816660142373,
+        0.0007880052837200453
+      ],
+      "layers": 62,
+      "response_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.73606248270637,
+        "mass": 0.3365318341660367,
+        "mean": [
+          0.17161326636689883,
+          0.28332161782194043,
+          -0.4506248432052629
+        ],
+        "mode": [
+          0.2169708895598087,
+          0.2,
+          -0.4484656105522532
+        ],
+        "refinement": 6.598026765440557e-16,
+        "sd": [
+          0.12085542552906334,
+          0.06672343857189793,
+          0.014440698132831284
+        ],
+        "unbounded_mean": [
+          0.24585760108430976,
+          0.14693532490461603,
+          -0.44709046947630837
+        ]
+      },
+      "response_shift": [
+        0.10749980982768255,
+        -0.06905631796765768,
+        0.06226380729195925
+      ],
+      "second": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.73575157875791,
+        "mass": 0.3608219902949204,
+        "mean": [
+          0.15412612445009022,
+          0.2856938460228263,
+          -0.45121050746665226
+        ],
+        "mode": [
+          0.20077511278472804,
+          0.2,
+          -0.4489897998600927
+        ],
+        "refinement": 6.153854557022469e-16,
+        "sd": [
+          0.12107719639871402,
+          0.06806668491282965,
+          0.014444907489977501
+        ],
+        "unbounded_mean": [
+          0.225165027310102,
+          0.1551959076824857,
+          -0.44782872711997906
+        ]
+      },
+      "total_shift": [
+        -0.02659815941428296,
+        -0.03551881049324483,
+        0.022870763437729754
+      ]
+    },
+    {
+      "depth_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.77177026810828,
+        "mass": 0.3457662865546861,
+        "mean": [
+          0.17790720203823485,
+          0.2842195205347302,
+          -0.4511346429869316
+        ],
+        "mode": [
+          0.2237536147435756,
+          0.2,
+          -0.4489521416923385
+        ],
+        "refinement": 6.661338147750939e-16,
+        "sd": [
+          0.12093939820758162,
+          0.06723492016206856,
+          0.014442291225818547
+        ],
+        "unbounded_mean": [
+          0.2509171105884154,
+          0.15010085934362405,
+          -0.44765903365299614
+        ]
+      },
+      "depth_shift": [
+        0.19641252271676496,
+        -0.02166001605608131,
+        0.005251987925382782
+      ],
+      "effect": "equilibrium",
+      "first": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.73575157875791,
+        "mass": 0.3608219902949204,
+        "mean": [
+          0.15412612445009022,
+          0.2856938460228263,
+          -0.45121050746665226
+        ],
+        "mode": [
+          0.20077511278472804,
+          0.2,
+          -0.4489897998600927
+        ],
+        "refinement": 6.153854557022469e-16,
+        "sd": [
+          0.12107719639871402,
+          0.06806668491282965,
+          0.014444907489977501
+        ],
+        "unbounded_mean": [
+          0.225165027310102,
+          0.1551959076824857,
+          -0.44782872711997906
+        ]
+      },
+      "interaction": [
+        0.011503231429806662,
+        -0.0016539366614445883,
+        0.002776298734895738
+      ],
+      "layers": 62,
+      "response_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.73499695767194,
+        "mass": 0.3571525507218564,
+        "mean": [
+          0.13249886435476554,
+          0.29286253903573983,
+          -0.4526795221784385
+        ],
+        "mode": [
+          0.19703025750157827,
+          0.2,
+          -0.44921450633194854
+        ],
+        "refinement": 7.216449660063518e-16,
+        "sd": [
+          0.13529475949711958,
+          0.0738520988641779,
+          0.015116869403211412
+        ],
+        "unbounded_mean": [
+          0.23184609611405027,
+          0.149899002406339,
+          -0.4473450684258947
+        ]
+      },
+      "response_shift": [
+        -0.17862372716415476,
+        0.10531867421035963,
+        -0.1016977583833955
+      ],
+      "second": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.77157851747756,
+        "mass": 0.3422284511061136,
+        "mean": [
+          0.15767272095395674,
+          0.2912756355620434,
+          -0.45256355432032774
+        ],
+        "mode": [
+          0.22110135414601267,
+          0.2,
+          -0.44915775121399776
+        ],
+        "refinement": 5.551115123125783e-16,
+        "sd": [
+          0.13505932088516562,
+          0.0729542470853621,
+          0.015110798198815762
+        ],
+        "unbounded_mean": [
+          0.2597507055289218,
+          0.14438246677941502,
+          -0.4470824726798848
+        ]
+      },
+      "total_shift": [
+        0.029292026982416865,
+        0.08200472149283373,
+        -0.09366947172311697
+      ]
+    },
+    {
+      "depth_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.77263969519763,
+        "mass": 0.34107691690148023,
+        "mean": [
+          0.16420540426840036,
+          0.28910794420629515,
+          -0.45204272931869954
+        ],
+        "mode": [
+          0.22253202045185203,
+          0.2,
+          -0.4490480412232478
+        ],
+        "refinement": 9.765155332506804e-16,
+        "sd": [
+          0.130525891480806,
+          0.07124905365795849,
+          0.01486997974781274
+        ],
+        "unbounded_mean": [
+          0.2583947551116864,
+          0.14521104138966917,
+          -0.44720672568753483
+        ]
+      },
+      "depth_shift": [
+        0.050693542196358764,
+        0.012748191519337959,
+        -0.033106276780458986
+      ],
+      "effect": "combined",
+      "first": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.73637736441597,
+        "mass": 0.33233913301654805,
+        "mean": [
+          0.15759467651715542,
+          0.2882062188930607,
+          -0.4515505316807174
+        ],
+        "mode": [
+          0.2153310581585504,
+          0.2,
+          -0.44858614824697945
+        ],
+        "refinement": 1.1934897514720433e-15,
+        "sd": [
+          0.1304057176679158,
+          0.07073358694577306,
+          0.01486719999491635
+        ],
+        "unbounded_mean": [
+          0.25329002679255597,
+          0.1420085394740228,
+          -0.44663720488478476
+        ]
+      },
+      "interaction": [
+        0.0007466310634055953,
+        0.0005077111758637412,
+        0.00030208072054248303
+      ],
+      "layers": 62,
+      "response_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.73453370943548,
+        "mass": 0.33335150869002794,
+        "mean": [
+          0.15096462824305523,
+          0.29033799801620763,
+          -0.4520758477768325
+        ],
+        "mode": [
+          0.21374168482718572,
+          0.2,
+          -0.44870503110431254
+        ],
+        "refinement": 9.43689570931383e-16,
+        "sd": [
+          0.13492006810991247,
+          0.07241870945598318,
+          0.015107211155479023
+        ],
+        "unbounded_mean": [
+          0.25470097369188927,
+          0.14105840000897008,
+          -0.44650572038079445
+        ]
+      },
+      "response_shift": [
+        -0.050841699218924674,
+        0.030138145330891205,
+        -0.03533389584418982
+      ],
+      "second": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.77157851747756,
+        "mass": 0.3422284511061136,
+        "mean": [
+          0.15767272095395674,
+          0.2912756355620434,
+          -0.45256355432032774
+        ],
+        "mode": [
+          0.22110135414601267,
+          0.2,
+          -0.44915775121399776
+        ],
+        "refinement": 5.551115123125783e-16,
+        "sd": [
+          0.13505932088516562,
+          0.0729542470853621,
+          0.015110798198815762
+        ],
+        "unbounded_mean": [
+          0.2597507055289218,
+          0.14438246677941502,
+          -0.4470824726798848
+        ]
+      },
+      "total_shift": [
+        0.0005984740408396849,
+        0.0433940480260929,
+        -0.06813809190410632
+      ]
+    },
+    {
+      "depth_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.74556991846018,
+        "mass": 0.32680008244226505,
+        "mean": [
+          0.1917827242160713,
+          0.2758269019456943,
+          -0.44856817292796497
+        ],
+        "mode": [
+          0.21885325521098312,
+          0.2,
+          -0.44811665155339786
+        ],
+        "refinement": 3.397254420280928e-16,
+        "sd": [
+          0.1147908418070585,
+          0.06091837350650868,
+          0.013917878450194916
+        ],
+        "unbounded_mean": [
+          0.23739896802870356,
+          0.14805185211787683,
+          -0.4478073193964355
+        ]
+      },
+      "depth_shift": [
+        -0.1978898689987984,
+        0.004444372580601932,
+        -0.10045892138307048
+      ],
+      "effect": "refine_shared",
+      "first": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.6175436683329,
+        "mass": 0.32375946303934844,
+        "mean": [
+          0.21449658648295333,
+          0.27555685029706306,
+          -0.4471700002964864
+        ],
+        "mode": [
+          0.24147070787641148,
+          0.2,
+          -0.4467200869801908
+        ],
+        "refinement": 6.106226635438361e-16,
+        "sd": [
+          0.11478031888039689,
+          0.06076260343471884,
+          0.013917854305313988
+        ],
+        "unbounded_mean": [
+          0.26036542807469826,
+          0.14707425221671316,
+          -0.4464049335745718
+        ]
+      },
+      "interaction": [
+        -0.02311644398470769,
+        0.007963760195043884,
+        -0.0162873748268067
+      ],
+      "layers": 62,
+      "response_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.62974709200982,
+        "mass": 0.3250050731720238,
+        "mean": [
+          0.18296185159598305,
+          0.2874522684418488,
+          -0.4499256737393833
+        ],
+        "mode": [
+          0.24020472644087323,
+          0.2,
+          -0.44698662863187544
+        ],
+        "refinement": 6.661338147750939e-16,
+        "sd": [
+          0.13030519010800315,
+          0.0702998552806024,
+          0.014864876241064938
+        ],
+        "unbounded_mean": [
+          0.27994006752389283,
+          0.1392947030220979,
+          -0.44494648022860933
+        ]
+      },
+      "response_shift": [
+        -0.2747399135546054,
+        0.19576873722281732,
+        -0.19799556615884056
+      ],
+      "second": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.73637736441597,
+        "mass": 0.33233913301654805,
+        "mean": [
+          0.15759467651715542,
+          0.2882062188930607,
+          -0.4515505316807174
+        ],
+        "mode": [
+          0.2153310581585504,
+          0.2,
+          -0.44858614824697945
+        ],
+        "refinement": 1.1934897514720433e-15,
+        "sd": [
+          0.1304057176679158,
+          0.07073358694577306,
+          0.01486719999491635
+        ],
+        "unbounded_mean": [
+          0.25329002679255597,
+          0.1420085394740228,
+          -0.44663720488478476
+        ]
+      },
+      "total_shift": [
+        -0.4957462265381115,
+        0.20817686999846313,
+        -0.31474186236871776
+      ]
+    },
+    {
+      "depth_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.75410677370421,
+        "mass": 0.36118550824434315,
+        "mean": [
+          0.21963014846129184,
+          0.2633487973289885,
+          -0.44588183584709074
+        ],
+        "mode": [
+          0.2111807996829047,
+          0.2,
+          -0.4480767303138569
+        ],
+        "refinement": 6.14766096248849e-16,
+        "sd": [
+          0.08375607227022853,
+          0.0503118214711371,
+          0.012422971501536624
+        ],
+        "unbounded_mean": [
+          0.2067770253442889,
+          0.16698280360100776,
+          -0.449220702492333
+        ]
+      },
+      "depth_shift": [
+        0.3415881975050667,
+        -0.1525792369452684,
+        0.021548714275393042
+      ],
+      "effect": "refine_cell",
+      "first": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.69242015597024,
+        "mass": 0.4705708413621513,
+        "mean": [
+          0.19100299809368365,
+          0.2717084446628884,
+          -0.44615002437263684
+        ],
+        "mode": [
+          0.1814386545724349,
+          0.2,
+          -0.4486345619652544
+        ],
+        "refinement": 1.8874489059482184e-15,
+        "sd": [
+          0.08380602894566802,
+          0.05478889199648155,
+          0.012445685720208358
+        ],
+        "unbounded_mean": [
+          0.18052348380417405,
+          0.1931385283007516,
+          -0.448872296648493
+        ]
+      },
+      "interaction": [
+        0.1354651644183088,
+        -0.07641154916982451,
+        0.03680142198996028
+      ],
+      "layers": 62,
+      "response_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.76130253306249,
+        "mass": 0.48138849481175483,
+        "mean": [
+          0.11414617659211157,
+          0.29823999747147556,
+          -0.4519367149243422
+        ],
+        "mode": [
+          0.1676248884098578,
+          0.2,
+          -0.4493908808910393
+        ],
+        "refinement": 1.3837759355582087e-15,
+        "sd": [
+          0.1222405169618146,
+          0.07475466258778816,
+          0.01446709421869668
+        ],
+        "unbounded_mean": [
+          0.17081987625183281,
+          0.19413083100081102,
+          -0.44923878469224154
+        ]
+      },
+      "response_shift": [
+        -0.917079862492934,
+        0.48425058149179157,
+        -0.46495554216907015
+      ],
+      "second": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.73575157875791,
+        "mass": 0.3608219902949204,
+        "mean": [
+          0.15412612445009022,
+          0.2856938460228263,
+          -0.45121050746665226
+        ],
+        "mode": [
+          0.20077511278472804,
+          0.2,
+          -0.4489897998600927
+        ],
+        "refinement": 6.153854557022469e-16,
+        "sd": [
+          0.12107719639871402,
+          0.06806668491282965,
+          0.014444907489977501
+        ],
+        "unbounded_mean": [
+          0.225165027310102,
+          0.1551959076824857,
+          -0.44782872711997906
+        ]
+      },
+      "total_shift": [
+        -0.4400265005695586,
+        0.25525979537669863,
+        -0.4066054059037168
+      ]
+    },
+    {
+      "depth_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.77145519594154,
+        "mass": 0.3378497574980185,
+        "mean": [
+          0.16868189623827176,
+          0.28567836825505133,
+          -0.4515226271744696
+        ],
+        "mode": [
+          0.21963638557950566,
+          0.2,
+          -0.44911113343708753
+        ],
+        "refinement": 6.572288421024947e-16,
+        "sd": [
+          0.13480005486977417,
+          0.06858059554757821,
+          0.01501834012937193
+        ],
+        "unbounded_mean": [
+          0.251760732767099,
+          0.14598392230779972,
+          -0.4475908029850182
+        ]
+      },
+      "depth_shift": [
+        -0.17322742029208324,
+        -0.054661755887149686,
+        -0.018020307184454402
+      ],
+      "effect": "refine_corrected",
+      "first": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.7603019893946,
+        "mass": 0.3762136393136478,
+        "mean": [
+          0.19210174501860544,
+          0.28954601465379753,
+          -0.4512518480521602
+        ],
+        "mode": [
+          0.24535639453609204,
+          0.2,
+          -0.4487314959436059
+        ],
+        "refinement": 1.1657341758564144e-15,
+        "sd": [
+          0.13519712260821565,
+          0.07075598534981277,
+          0.015026332211641345
+        ],
+        "unbounded_mean": [
+          0.2695791552401227,
+          0.1592701910339887,
+          -0.44758511931791223
+        ]
+      },
+      "interaction": [
+        -0.0035714416063549748,
+        0.0026465589635682983,
+        -0.006069726247937349
+      ],
+      "layers": 62,
+      "response_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.76686833099868,
+        "mass": 0.3766201021530915,
+        "mean": [
+          0.18157541836303287,
+          0.29495602207353594,
+          -0.4522015694749831
+        ],
+        "mode": [
+          0.24756160038629174,
+          0.2,
+          -0.4486584386717754
+        ],
+        "refinement": 9.992007221626409e-16,
+        "sd": [
+          0.13560479442127102,
+          0.07502037124814631,
+          0.01512487656655199
+        ],
+        "unbounded_mean": [
+          0.2774595363038288,
+          0.15697600646266346,
+          -0.4470530677559937
+        ]
+      },
+      "response_shift": [
+        -0.07785910271238944,
+        0.07646006755459199,
+        -0.06320380845081576
+      ],
+      "second": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.77157851747756,
+        "mass": 0.3422284511061136,
+        "mean": [
+          0.15767272095395674,
+          0.2912756355620434,
+          -0.45256355432032774
+        ],
+        "mode": [
+          0.22110135414601267,
+          0.2,
+          -0.44915775121399776
+        ],
+        "refinement": 5.551115123125783e-16,
+        "sd": [
+          0.13505932088516562,
+          0.0729542470853621,
+          0.015110798198815762
+        ],
+        "unbounded_mean": [
+          0.2597507055289218,
+          0.14438246677941502,
+          -0.4470824726798848
+        ]
+      },
+      "total_shift": [
+        -0.2546579646108276,
+        0.024444870631010602,
+        -0.0872938418832075
+      ]
+    },
+    {
+      "depth_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.7512674265064,
+        "mass": 0.34292099548399146,
+        "mean": [
+          0.14954076649927145,
+          0.2901777461782421,
+          -0.45209842471081363
+        ],
+        "mode": [
+          0.20763937494809964,
+          0.2,
+          -0.4490783023216013
+        ],
+        "refinement": 4.440892098500626e-16,
+        "sd": [
+          0.12880769975637535,
+          0.07206006178761662,
+          0.014776569160746836
+        ],
+        "unbounded_mean": [
+          0.24284848367483966,
+          0.1453501872957237,
+          -0.4472480378729061
+        ]
+      },
+      "depth_shift": [
+        -0.03218215849948326,
+        0.006924262294408017,
+        -0.008920636621392555
+      ],
+      "effect": "source",
+      "first": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.75114770065018,
+        "mass": 0.3381613883709965,
+        "mean": [
+          0.1536839631838333,
+          0.2896807446988136,
+          -0.4519666221012503
+        ],
+        "mode": [
+          0.21146236963717296,
+          0.2,
+          -0.448963144675462
+        ],
+        "refinement": 6.56623176272941e-16,
+        "sd": [
+          0.1287420383759643,
+          0.07177681293642914,
+          0.014775022810280987
+        ],
+        "unbounded_mean": [
+          0.24780147057076274,
+          0.14359627006535858,
+          -0.4470741401836845
+        ]
+      },
+      "interaction": [
+        0.00029056872393399755,
+        -6.204353340448065e-05,
+        6.776235445869402e-05
+      ],
+      "layers": 122,
+      "response_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.75088739549446,
+        "mass": 0.33905923044773156,
+        "mean": [
+          0.15657060168977188,
+          0.28879226496921134,
+          -0.4517822102200894
+        ],
+        "mode": [
+          0.21181064363932844,
+          0.2,
+          -0.4489409636822562
+        ],
+        "refinement": 6.661338147750939e-16,
+        "sd": [
+          0.12664790752411334,
+          0.07104444409924035,
+          0.014677430467020152
+        ],
+        "unbounded_mean": [
+          0.2463129978929174,
+          0.14454127707063125,
+          -0.4471663507184543
+        ]
+      },
+      "response_shift": [
+        0.022421879770994205,
+        -0.01237836695799197,
+        0.012481326325438705
+      ],
+      "second": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.75093919913678,
+        "mass": 0.3438260561464638,
+        "mean": [
+          0.1524648134150176,
+          0.28928481316154875,
+          -0.4519130116393199
+        ],
+        "mode": [
+          0.20801128276306277,
+          0.2,
+          -0.4490560041470679
+        ],
+        "refinement": 4.843537908681162e-16,
+        "sd": [
+          0.12670891611738233,
+          0.07132495466416715,
+          0.014678823408485201
+        ],
+        "unbounded_mean": [
+          0.24143386663974237,
+          0.14627688866745803,
+          -0.44733692868353947
+        ]
+      },
+      "total_shift": [
+        -0.00946971000455506,
+        -0.0055161481969884345,
+        0.003628452058504844
+      ]
+    },
+    {
+      "depth_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.76723717742792,
+        "mass": 0.3439730121043174,
+        "mean": [
+          0.15940926461682642,
+          0.28930001825488855,
+          -0.45238254822698154
+        ],
+        "mode": [
+          0.2149651934609429,
+          0.2,
+          -0.4495250541897722
+        ],
+        "refinement": 9.682937197600174e-16,
+        "sd": [
+          0.1267107991533082,
+          0.07133359726075517,
+          0.014678866410037161
+        ],
+        "unbounded_mean": [
+          0.2483545795732653,
+          0.1463302504062494,
+          -0.44780768623821704
+        ]
+      },
+      "depth_shift": [
+        0.05480633419179053,
+        0.00021318055386633617,
+        -0.03198734493871049
+      ],
+      "effect": "equilibrium",
+      "first": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.75093919913678,
+        "mass": 0.3438260561464638,
+        "mean": [
+          0.1524648134150176,
+          0.28928481316154875,
+          -0.4519130116393199
+        ],
+        "mode": [
+          0.20801128276306277,
+          0.2,
+          -0.4490560041470679
+        ],
+        "refinement": 4.843537908681162e-16,
+        "sd": [
+          0.12670891611738233,
+          0.07132495466416715,
+          0.014678823408485201
+        ],
+        "unbounded_mean": [
+          0.24143386663974237,
+          0.14627688866745803,
+          -0.44733692868353947
+        ]
+      },
+      "interaction": [
+        0.0007128705524143963,
+        -9.202912755957443e-06,
+        0.00018887995892914733
+      ],
+      "layers": 122,
+      "response_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.75128369475867,
+        "mass": 0.3435975496801448,
+        "mean": [
+          0.14815732137757603,
+          0.2906924016455562,
+          -0.4521807099148148
+        ],
+        "mode": [
+          0.2073475070440765,
+          0.2,
+          -0.4490863801485768
+        ],
+        "refinement": 6.462345413456319e-16,
+        "sd": [
+          0.12965720012606352,
+          0.07245493644280562,
+          0.014789247816548159
+        ],
+        "unbounded_mean": [
+          0.24302699770673408,
+          0.1453311615519776,
+          -0.44722113663312435
+        ]
+      },
+      "response_shift": [
+        -0.03399517705171703,
+        0.019734866858802463,
+        -0.01823703903544085
+      ],
+      "second": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.76767307841205,
+        "mass": 0.34373596051572897,
+        "mean": [
+          0.15519209963441327,
+          0.2907069503415609,
+          -0.4526474739669139
+        ],
+        "mode": [
+          0.2143917804755735,
+          0.2,
+          -0.44955264781418575
+        ],
+        "refinement": 8.07467905714184e-16,
+        "sd": [
+          0.12965916895675617,
+          0.07246320746879262,
+          0.014789294989214087
+        ],
+        "unbounded_mean": [
+          0.25003793536958113,
+          0.1453822392920749,
+          -0.44768914701773377
+        ]
+      },
+      "total_shift": [
+        0.0215240276924879,
+        0.01993884449991284,
+        -0.05003550401522219
+      ]
+    },
+    {
+      "depth_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.76752017429786,
+        "mass": 0.3430333597154507,
+        "mean": [
+          0.1565524685918702,
+          0.29018949476156874,
+          -0.45256506619632897
+        ],
+        "mode": [
+          0.21465864627499115,
+          0.2,
+          -0.44954455033780083
+        ],
+        "refinement": 6.661338147750939e-16,
+        "sd": [
+          0.12880925164210552,
+          0.07206674458418859,
+          0.014776605715370119
+        ],
+        "unbounded_mean": [
+          0.24984115059351553,
+          0.14539148132385074,
+          -0.4477156688580105
+        ]
+      },
+      "depth_shift": [
+        0.02228103146588398,
+        0.007087944448100857,
+        -0.040503767930715084
+      ],
+      "effect": "combined",
+      "first": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.75114770065018,
+        "mass": 0.3381613883709965,
+        "mean": [
+          0.1536839631838333,
+          0.2896807446988136,
+          -0.4519666221012503
+        ],
+        "mode": [
+          0.21146236963717296,
+          0.2,
+          -0.448963144675462
+        ],
+        "refinement": 6.56623176272941e-16,
+        "sd": [
+          0.1287420383759643,
+          0.07177681293642914,
+          0.014775022810280987
+        ],
+        "unbounded_mean": [
+          0.24780147057076274,
+          0.14359627006535858,
+          -0.4470741401836845
+        ]
+      },
+      "interaction": [
+        9.408446718112834e-05,
+        4.204222690610236e-05,
+        3.5514854604713764e-05
+      ],
+      "layers": 122,
+      "response_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.75121205880359,
+        "mass": 0.3388609138177741,
+        "mean": [
+          0.15231148160029195,
+          0.2901951826217497,
+          -0.45204955460462215
+        ],
+        "mode": [
+          0.21117715842471166,
+          0.2,
+          -0.4489721894306475
+        ],
+        "refinement": 6.661338147750939e-16,
+        "sd": [
+          0.12958990033971426,
+          0.07217171793344919,
+          0.014787635653204656
+        ],
+        "unbounded_mean": [
+          0.24800053732307284,
+          0.1435784728224349,
+          -0.4470471460112608
+        ]
+      },
+      "response_shift": [
+        -0.010660710369780604,
+        0.007167188147399627,
+        -0.005613020327394476
+      ],
+      "second": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.76767307841205,
+        "mass": 0.34373596051572897,
+        "mean": [
+          0.15519209963441327,
+          0.2907069503415609,
+          -0.4526474739669139
+        ],
+        "mode": [
+          0.2143917804755735,
+          0.2,
+          -0.44955264781418575
+        ],
+        "refinement": 8.07467905714184e-16,
+        "sd": [
+          0.12965916895675617,
+          0.07246320746879262,
+          0.014789294989214087
+        ],
+        "unbounded_mean": [
+          0.25003793536958113,
+          0.1453822392920749,
+          -0.44768914701773377
+        ]
+      },
+      "total_shift": [
+        0.011714405563284505,
+        0.014297174822406587,
+        -0.04608127340350485
+      ]
+    },
+    {
+      "depth_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.75238183093869,
+        "mass": 0.3361135680032763,
+        "mean": [
+          0.1534867045649903,
+          0.28859524552404625,
+          -0.4519185823641693
+        ],
+        "mode": [
+          0.21147772800083953,
+          0.2,
+          -0.44894112474932396
+        ],
+        "refinement": 2.7755575615628914e-16,
+        "sd": [
+          0.13045757190484014,
+          0.07095640853102714,
+          0.014868399191379533
+        ],
+        "unbounded_mean": [
+          0.24852859334005029,
+          0.14339588581847607,
+          -0.4470388065182186
+        ]
+      },
+      "depth_shift": [
+        -0.03150147114428106,
+        0.005499885525157915,
+        -0.024755884334492377
+      ],
+      "effect": "refine_shared",
+      "first": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.73637736441597,
+        "mass": 0.33233913301654805,
+        "mean": [
+          0.15759467651715542,
+          0.2882062188930607,
+          -0.4515505316807174
+        ],
+        "mode": [
+          0.2153310581585504,
+          0.2,
+          -0.44858614824697945
+        ],
+        "refinement": 1.1934897514720433e-15,
+        "sd": [
+          0.1304057176679158,
+          0.07073358694577306,
+          0.01486719999491635
+        ],
+        "unbounded_mean": [
+          0.25329002679255597,
+          0.1420085394740228,
+          -0.44663720488478476
+        ]
+      },
+      "interaction": [
+        0.0004254987960371909,
+        7.516198145753744e-05,
+        0.0001994312016995424
+      ],
+      "layers": 122,
+      "response_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.73553511527433,
+        "mass": 0.33437650932028934,
+        "mean": [
+          0.15773644766013434,
+          0.2892864015912776,
+          -0.4516015364013593
+        ],
+        "mode": [
+          0.21526079159054629,
+          0.2,
+          -0.44861126583078786
+        ],
+        "refinement": 4.980417255754531e-16,
+        "sd": [
+          0.12868992447553665,
+          0.07155131015803884,
+          0.014773795954123039
+        ],
+        "unbounded_mean": [
+          0.25250285448318244,
+          0.14219473779926384,
+          -0.44667532294062623
+        ]
+      },
+      "response_shift": [
+        0.0010871543480934327,
+        0.015271142675756301,
+        -0.0034306877326827556
+      ],
+      "second": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.75114770065018,
+        "mass": 0.3381613883709965,
+        "mean": [
+          0.1536839631838333,
+          0.2896807446988136,
+          -0.4519666221012503
+        ],
+        "mode": [
+          0.21146236963717296,
+          0.2,
+          -0.448963144675462
+        ],
+        "refinement": 6.56623176272941e-16,
+        "sd": [
+          0.1287420383759643,
+          0.07177681293642914,
+          0.014775022810280987
+        ],
+        "unbounded_mean": [
+          0.24780147057076274,
+          0.14359627006535858,
+          -0.4470741401836845
+        ]
+      },
+      "total_shift": [
+        -0.02998881800015044,
+        0.020846190182371754,
+        -0.02798714086547559
+      ]
+    },
+    {
+      "depth_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.75253353628374,
+        "mass": 0.34480551314611246,
+        "mean": [
+          0.16367994394620747,
+          0.28412588935330035,
+          -0.4511169749534426
+        ],
+        "mode": [
+          0.2094753868308842,
+          0.2,
+          -0.448936900058118
+        ],
+        "refinement": 8.326672684688674e-16,
+        "sd": [
+          0.12093064324898935,
+          0.06718175857061767,
+          0.014442125087353675
+        ],
+        "unbounded_mean": [
+          0.23681735131269352,
+          0.1497730137794977,
+          -0.4476352960861993
+        ]
+      },
+      "depth_shift": [
+        0.07890684439583474,
+        -0.023035596217650275,
+        0.006475120264670827
+      ],
+      "effect": "refine_cell",
+      "first": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.73575157875791,
+        "mass": 0.3608219902949204,
+        "mean": [
+          0.15412612445009022,
+          0.2856938460228263,
+          -0.45121050746665226
+        ],
+        "mode": [
+          0.20077511278472804,
+          0.2,
+          -0.4489897998600927
+        ],
+        "refinement": 6.153854557022469e-16,
+        "sd": [
+          0.12107719639871402,
+          0.06806668491282965,
+          0.014444907489977501
+        ],
+        "unbounded_mean": [
+          0.225165027310102,
+          0.1551959076824857,
+          -0.44782872711997906
+        ]
+      },
+      "interaction": [
+        0.0012378412887046573,
+        -0.0013877427024179337,
+        -0.0004556323596366513
+      ],
+      "layers": 122,
+      "response_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.73410082552367,
+        "mass": 0.35981781786146083,
+        "mean": [
+          0.14276111956607743,
+          0.2909472288763403,
+          -0.45199996258524516
+        ],
+        "mode": [
+          0.19934182217506258,
+          0.2,
+          -0.44908975977370585
+        ],
+        "refinement": 6.938893903907228e-16,
+        "sd": [
+          0.12691466857027614,
+          0.07226393411231884,
+          0.014683525095662094
+        ],
+        "unbounded_mean": [
+          0.22918162847339257,
+          0.15203580782917203,
+          -0.447554962852164
+        ]
+      },
+      "response_shift": [
+        -0.09386577507615217,
+        0.0771799428786896,
+        -0.05465283312756871
+      ],
+      "second": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.75093919913678,
+        "mass": 0.3438260561464638,
+        "mean": [
+          0.1524648134150176,
+          0.28928481316154875,
+          -0.4519130116393199
+        ],
+        "mode": [
+          0.20801128276306277,
+          0.2,
+          -0.4490560041470679
+        ],
+        "refinement": 4.843537908681162e-16,
+        "sd": [
+          0.12670891611738233,
+          0.07132495466416715,
+          0.014678823408485201
+        ],
+        "unbounded_mean": [
+          0.24143386663974237,
+          0.14627688866745803,
+          -0.44733692868353947
+        ]
+      },
+      "total_shift": [
+        -0.013721089391612765,
+        0.05275660395862138,
+        -0.048633345222534534
+      ]
+    },
+    {
+      "depth_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.76650205446991,
+        "mass": 0.3420070856984673,
+        "mean": [
+          0.14971912478762864,
+          0.2912522004500181,
+          -0.45304172352944605
+        ],
+        "mode": [
+          0.2131314726008096,
+          0.2,
+          -0.44963679486795655
+        ],
+        "refinement": 8.115497244434226e-16,
+        "sd": [
+          0.13505584165485324,
+          0.07294090770891937,
+          0.015110708545054564
+        ],
+        "unbounded_mean": [
+          0.25183814522783504,
+          0.14429997985311957,
+          -0.44755843846725063
+        ]
+      },
+      "depth_shift": [
+        -0.05888965022333152,
+        -0.00032123026364555763,
+        -0.031644205873636824
+      ],
+      "effect": "refine_corrected",
+      "first": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.77157851747756,
+        "mass": 0.3422284511061136,
+        "mean": [
+          0.15767272095395674,
+          0.2912756355620434,
+          -0.45256355432032774
+        ],
+        "mode": [
+          0.22110135414601267,
+          0.2,
+          -0.44915775121399776
+        ],
+        "refinement": 5.551115123125783e-16,
+        "sd": [
+          0.13505932088516562,
+          0.0729542470853621,
+          0.015110798198815762
+        ],
+        "unbounded_mean": [
+          0.2597507055289218,
+          0.14438246677941502,
+          -0.4470824726798848
+        ]
+      },
+      "interaction": [
+        0.0015573558693537624,
+        0.00017976602280277663,
+        0.0007849356538086431
+      ],
+      "layers": 122,
+      "response_only": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.77294869356794,
+        "mass": 0.3438341386352799,
+        "mean": [
+          0.16293536037464992,
+          0.2907172707587411,
+          -0.45218116576205936
+        ],
+        "mode": [
+          0.22214177681534114,
+          0.2,
+          -0.4490859874871466
+        ],
+        "refinement": 9.992007221626409e-16,
+        "sd": [
+          0.12966056556845967,
+          0.07246907414101988,
+          0.014789328451520528
+        ],
+        "unbounded_mean": [
+          0.25776428890882014,
+          0.14541846527004015,
+          -0.4472237226831248
+        ]
+      },
+      "response_shift": [
+        0.03896539228986465,
+        -0.007653629851720099,
+        0.02530564919451807
+      ],
+      "second": {
+        "active": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "chi_square": 98.76767307841205,
+        "mass": 0.34373596051572897,
+        "mean": [
+          0.15519209963441327,
+          0.2907069503415609,
+          -0.4526474739669139
+        ],
+        "mode": [
+          0.2143917804755735,
+          0.2,
+          -0.44955264781418575
+        ],
+        "refinement": 8.07467905714184e-16,
+        "sd": [
+          0.12965916895675617,
+          0.07246320746879262,
+          0.014789294989214087
+        ],
+        "unbounded_mean": [
+          0.25003793536958113,
+          0.1453822392920749,
+          -0.44768914701773377
+        ]
+      },
+      "total_shift": [
+        -0.01836690206411311,
+        -0.00779509409256288,
+        -0.00555362102531011
+      ]
+    }
+  ],
+  "schema": "exojax.source-fits/1",
+  "units": "Shifts of bounded tangent means in first-tangent marginal standard deviations."
+}

@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.threshold
+purpose: Check the separately qualified spectrum for resuming the single B C482 synthetic tree.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: line_limits
+  context: first_b
+  entry_point: results/audit_rce_p8_clip_2026_12_15.py:review
+requirements:
+  - assessment: threshold_effect
+    role: implementation
+    sha256: 5576d46079a5a606d3b7dbe47d50a86b9270c1bf7937714f631a5cd8310ee149

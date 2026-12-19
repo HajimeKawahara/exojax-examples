@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.cold_response
+purpose: Inspect the pressure sensitivity of the measured cold spectra and their derivatives.
+mode: exploration
+target:
+  contract: contract.yaml
+  subject: measured_grids
+  context: common_response
+  entry_point: results/retry_rce_p8_common_grid_2026_12_18.py:review
+requirements:
+  - assessment: rechecked_common
+    role: implementation
+    sha256: f68c81a5bd4d38e0ea72b12776f9d9fa91538d97d6dfd5977de5060d4468a3c3

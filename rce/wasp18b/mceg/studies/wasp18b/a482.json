@@ -1,0 +1,173 @@
+{
+  "archive": {
+    "mceg/studies/wasp18b/corrected.json": "6b72c61cccfc195c9088ba3a3e7e91292ad45d5884c87851b66411101e0513da",
+    "results/diagnose_rce_p8_a482_turn_2026_12_15.py": "0c3260784dd74e8038f98b5cb9736d1911b13788476a3df9bdf4cfcd9a6b1873",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c482.json": "be7be109c1cf7086ce9bbe2f185b6600e9e7880c50b7493a4b4a08742e3eb426",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c482_audit.json": "852b9f82cf8fcfb5ec16efb0b7d7697761618dc702f6f930f6c8209a378720a2",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c482_matrix2.npz": "d3634546f7852d2564ed8f2955b33d51211cc2ab5bd836cfa2ab1d06325ff647",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c482.json": "302921fdbb3e77104957fb08941b9303050598b658adbf593cada0780510a682",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c482_audit.json": "d0c89c3cc88428e05b8791591ba26195067b2c7f3369dd712ff3c1f1ab628c7d",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c482_matrix2.npz": "d56847adfefb2ed48b2d19558f63b6b6032057899b694f6ca8d6eb364d2efb94"
+  },
+  "equilibrium_verified": false,
+  "fold_verified": false,
+  "model_sha256": "1e43410603f8038b768c4fbb3faa8bf3d2024fd0e3fad638598840d7cb70dc56",
+  "node_index": 169,
+  "schema": "exojax.p8-a482-projection/1",
+  "scope": "Frozen projection of existing nonlinear trials only.",
+  "trajectories": [
+    {
+      "fits": [
+        {
+          "curvature_cgs_per_K2": -4.701258560253459,
+          "interior": true,
+          "largest_observed_cgs": -186.5948717417906,
+          "max_fit_error_cgs": 0.0010565019494208627,
+          "radius_K": 2.0,
+          "trial_indices": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "vertex_K": 2311.6810451496517,
+          "vertex_cgs": -186.59500966866707
+        },
+        {
+          "curvature_cgs_per_K2": -4.702033131877845,
+          "interior": true,
+          "largest_observed_cgs": -186.5948717417906,
+          "max_fit_error_cgs": 0.0012105505179249576,
+          "radius_K": 0.7,
+          "trial_indices": [
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "vertex_K": 2311.6809175659055,
+          "vertex_cgs": -186.5949876384946
+        },
+        {
+          "curvature_cgs_per_K2": -4.698340921552575,
+          "interior": true,
+          "largest_observed_cgs": -186.5948717417906,
+          "max_fit_error_cgs": 2.6554916985332966e-06,
+          "radius_K": 0.2,
+          "trial_indices": [
+            20,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "vertex_K": 2311.6805870230546,
+          "vertex_cgs": -186.5948617007665
+        }
+      ],
+      "matrix_K": 2311.800461776831,
+      "pressure_bar": 0.0001324183713855928,
+      "projected_tolerance_cgs": 0.31968587224760203,
+      "relative_elimination_error": 2.705204702367317e-10,
+      "source": "results/rce_p8_corrected_branches_2026-12-05_v2_a_c482.json"
+    },
+    {
+      "fits": [
+        {
+          "curvature_cgs_per_K2": -4.701862635575715,
+          "interior": true,
+          "largest_observed_cgs": -186.6070182746862,
+          "max_fit_error_cgs": 0.0004735088666052434,
+          "radius_K": 2.0,
+          "trial_indices": [
+            5,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "vertex_K": 2311.6811139169386,
+          "vertex_cgs": -186.60644477296495
+        },
+        {
+          "curvature_cgs_per_K2": -4.703091316112313,
+          "interior": true,
+          "largest_observed_cgs": -186.6070182746862,
+          "max_fit_error_cgs": 0.00011884521407523607,
+          "radius_K": 0.7,
+          "trial_indices": [
+            5,
+            10,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "vertex_K": 2311.6808076417765,
+          "vertex_cgs": -186.6065150531543
+        },
+        {
+          "curvature_cgs_per_K2": -4.689079543795129,
+          "interior": true,
+          "largest_observed_cgs": -186.6070182746862,
+          "max_fit_error_cgs": 1.2200691486441428e-05,
+          "radius_K": 0.2,
+          "trial_indices": [
+            14,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "vertex_K": 2311.680564910071,
+          "vertex_cgs": -186.60651169357917
+        }
+      ],
+      "matrix_K": 2311.263746304696,
+      "pressure_bar": 0.0001324183713855928,
+      "projected_tolerance_cgs": 0.3196568026621437,
+      "relative_elimination_error": 6.875505276581938e-11,
+      "source": "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c482.json"
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "archive": {
+    "examples/_rce_chemistry.py": "4c82dd7ff4769dcfed4b2efce05730120fc74291eb008082bb08368345111480",
+    "examples/_rce_entropy.py": "7a2de199430d9098193eaadef8b63080c3b0db0224790c88321eedaf54897dbb",
+    "examples/_rce_observation.py": "f94028d230b953c415d225e7a35c81c62dc44d75c665c8854698593cad349440",
+    "examples/_rce_synthetic.py": "c152b0acd7243749df5b82ebc74059f0a28752024466dc4a33f371352eee296b",
+    "examples/rce_synthetic_retrieval.py": "3b62144fdbf42118017662e528ce6527ee1228f6b765a1c4110eea02f797a41e",
+    "mceg/studies/wasp18b/synthetic.json": "38a21ef689a6603fb9ca58a9ea9a28dce2b2329ca96f236faaef25626080d77c",
+    "results/analyze_rce_p6_nuts_2026_12_15.py": "f3be7df724581a65d24b48643814f6ba121f8a9266ab09e712cf6eb24b0718de",
+    "results/analyze_rce_p6_reference_2026_12_15.py": "6efa2b93a7e88cf012ae631c51026d9389589fc7fc0e298f034e1f07fe398712",
+    "results/check_rce_p6_nuts_2026_12_15.py": "e7af2884ba65daaf12fdd58ed8ea97930e0edfd1fbb029bf12ce7d04eaa43c35",
+    "results/measure_rce_p6_reference_2026_12_15.py": "23324de8352232611983cabd6c0cccc5961c8c1ec770f1cdf7f9bf61d6adbce3",
+    "results/rce_p6_nuts_2026_12_15_0.jsonl": "0b4110101ec16412ab64c7029ad317237651cf1ecc93d42998117573cf2654ef",
+    "results/rce_p6_nuts_2026_12_15_1.jsonl": "5da592289619086504c127092d6840065e49d01ee449ba50b641a7b55dea4884",
+    "results/rce_p6_nuts_2026_12_15_2.jsonl": "44aa7e52a201b1259f5828ba714c94308b26a25d1395dce9e9a4c30604e953b2",
+    "results/rce_p6_nuts_2026_12_15_3.jsonl": "e91ced9fca16206e171c9ee002e79e4b8a611bc8134c5358e3428fd2d407094c",
+    "results/rce_p6_nuts_2026_12_15_controls.json": "28a00bad14175a5c9f58cb3386168af972f4f492b5d32daf73bd715197f4f466",
+    "results/rce_p6_reference_2026_12_15.jsonl": "99e8be5fd15cdb9e222593f71b1753685f2346e01b3c359f230997b2a82e0f26",
+    "src/exojax/atm/rce_device.py": "e4cbb3f9f2f4ebd8fe3422ded8ad80a4f99ae32b84b618f0058498b62287c29f",
+    "src/exojax/atm/rce_device_implicit.py": "37e2c3be19cae54005bcb7e93188cdbeda61666115dae8afae1397adfc2a1fdd",
+    "tools/rce/nuts.py": "460d7cc2dff76e3e8120c21453228e3a643266b4e91770578785e7a575fabe18",
+    "tools/rce/synthetic_nuts.py": "adb0b41170d31b46d31f3be37a0f74126649a1e5b4473811386fff60dcb3cfbd"
+  },
+  "global_mode_coverage_verified": false,
+  "limits": {
+    "maximum_difference_mcse": 4.0,
+    "maximum_rule_change": 0.002
+  },
+  "maximum_difference_mcse": 1.327164827323432,
+  "moments": [
+    {
+      "difference_mcse": -1.327164827323432,
+      "estimate": -0.003010459064465632,
+      "indices": [
+        0
+      ],
+      "mcse": 5.8675949960401754e-05,
+      "reference": -0.002932586407468397
+    },
+    {
+      "difference_mcse": -1.1235821131942818,
+      "estimate": 0.9663912476697677,
+      "indices": [
+        0,
+        0
+      ],
+      "mcse": 0.02991214610446626,
+      "reference": 1.0
+    },
+    {
+      "difference_mcse": -0.558739583464031,
+      "estimate": 0.5968407509393303,
+      "indices": [
+        1
+      ],
+      "mcse": 4.8568535081523326e-05,
+      "reference": 0.5968678881023912
+    },
+    {
+      "difference_mcse": -0.01817483153746164,
+      "estimate": 0.5171648790388242,
+      "indices": [
+        1,
+        0
+      ],
+      "mcse": 0.023361857300598095,
+      "reference": 0.5175894768596648
+    },
+    {
+      "difference_mcse": 0.18249989880736925,
+      "estimate": 1.0053442566418318,
+      "indices": [
+        1,
+        1
+      ],
+      "mcse": 0.029283614274619126,
+      "reference": 0.9999999999999998
+    },
+    {
+      "difference_mcse": -0.11752966000372018,
+      "estimate": -0.002469006324222393,
+      "indices": [
+        2
+      ],
+      "mcse": 2.4460572187877465e-05,
+      "reference": -0.0024661314814896553
+    },
+    {
+      "difference_mcse": 0.9749687794416529,
+      "estimate": 0.1851269267028835,
+      "indices": [
+        2,
+        0
+      ],
+      "mcse": 0.022848356638706317,
+      "reference": 0.1628504923185964
+    },
+    {
+      "difference_mcse": 1.0847305278721104,
+      "estimate": 0.7863885201168669,
+      "indices": [
+        2,
+        1
+      ],
+      "mcse": 0.026770231212345272,
+      "reference": 0.7573500330826411
+    },
+    {
+      "difference_mcse": 0.8303377568566497,
+      "estimate": 1.0253131508759603,
+      "indices": [
+        2,
+        2
+      ],
+      "mcse": 0.030485366547447507,
+      "reference": 1.0
+    }
+  ],
+  "names": [
+    "log_metal_scale",
+    "C/O",
+    "log_irradiation_amplitude"
+  ],
+  "passed": true,
+  "quadrature": {
+    "distinct_masks": 1,
+    "evaluations": 1204,
+    "levels": [
+      {
+        "covariance": [
+          [
+            1.4131550608837106e-05,
+            6.083769205171396e-06,
+            9.532600104292441e-07
+          ],
+          [
+            6.083769205171396e-06,
+            9.776529208835668e-06,
+            3.6873668418480442e-06
+          ],
+          [
+            9.532600104292441e-07,
+            3.687366841848044e-06,
+            2.4246816079142972e-06
+          ]
+        ],
+        "mean": [
+          -0.0029325864456435495,
+          0.5968678881084781,
+          -0.0024661314713323285
+        ],
+        "order": 5,
+        "scale": 1.0,
+        "sd": [
+          0.003759195473613617,
+          0.003126744186663768,
+          0.0015571389173462647
+        ]
+      },
+      {
+        "covariance": [
+          [
+            1.4131549879568522e-05,
+            6.083768904137295e-06,
+            9.532599720036965e-07
+          ],
+          [
+            6.083768904137295e-06,
+            9.776529946342803e-06,
+            3.687367220500928e-06
+          ],
+          [
+            9.532599720036966e-07,
+            3.6873672205009282e-06,
+            2.4246817961440272e-06
+          ]
+        ],
+        "maximum_covariance_change": 7.777168814575455e-08,
+        "maximum_mean_change": 5.774886071963383e-09,
+        "mean": [
+          -0.0029325864239346244,
+          0.5968678881004105,
+          -0.002466131478560893
+        ],
+        "order": 7,
+        "scale": 1.0,
+        "sd": [
+          0.0037591953766156557,
+          0.003126744304599083,
+          0.0015571389777871555
+        ]
+      },
+      {
+        "covariance": [
+          [
+            1.413154886898699e-05,
+            6.0837684635832005e-06,
+            9.532598996803512e-07
+          ],
+          [
+            6.0837684635832e-06,
+            9.776529469355947e-06,
+            3.6873670584253497e-06
+          ],
+          [
+            9.532598996803511e-07,
+            3.6873670584253497e-06,
+            2.4246816846124873e-06
+          ]
+        ],
+        "maximum_covariance_change": 7.151243934758382e-08,
+        "maximum_mean_change": 4.380253270270586e-09,
+        "mean": [
+          -0.002932586407468397,
+          0.5968678881023912,
+          -0.0024661314814896553
+        ],
+        "order": 9,
+        "scale": 1.1,
+        "sd": [
+          0.0037591952422010473,
+          0.0031267442283237604,
+          0.001557138941974186
+        ]
+      }
+    ],
+    "maximum_linear_error": 4.796051021160804e-08,
+    "minimum_margin": 96226344.52061674
+  },
+  "schema": "exojax.rce-p6-reference/1",
+  "scope": "Three means and six products standardized at the quadrature center. Local integration only."
+}

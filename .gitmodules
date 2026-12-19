@@ -1,0 +1,4 @@
+[submodule "wasp18b-provider"]
+	path = rce/wasp18b/vendor/exojax
+	url = https://github.com/HajimeKawahara/exojax.git
+	shallow = true

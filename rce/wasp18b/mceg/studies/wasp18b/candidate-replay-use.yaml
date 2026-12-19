@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.candidate_replay
+purpose: Replay the saved physical P8 trial with the compact response records.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: replay_requests
+  context: saved_points
+  entry_point: results/replay_rce_requests_2026_12_19.py:replay
+requirements:
+  - assessment: local_portable
+    role: implementation
+    sha256: be5937b049630f54c85d248d252a9b70e3e97dee012d97a6c66e8394d626bad4

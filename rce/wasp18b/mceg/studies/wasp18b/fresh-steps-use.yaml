@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.fresh_steps
+purpose: Verify the fresh P7 transitions and their energy changes at equal signed durations.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: new_momenta
+  context: fresh_steps
+  entry_point: results/check_rce_p7_fresh_steps_2026_12_17.py:review
+requirements:
+  - assessment: new_pairs
+    role: implementation
+    sha256: 9cca3d62193a191e14c7f6952dfd13d4239b074a1a4d4af835a00b008f524282

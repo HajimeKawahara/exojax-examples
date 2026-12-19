@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.grid_prior
+purpose: Repeat the P7 discrete prior checks with the same starting rule as the bounded trajectories.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: uniform_anchors
+  context: common_prior
+  entry_point: results/check_rce_p7_paired_residuals_2026_12_16.py:analyze
+requirements:
+  - assessment: uniform_prior
+    role: implementation
+    sha256: 981599cab6e1f646129060bdaa41f512874a0c848499b91f58f072a8237b320f

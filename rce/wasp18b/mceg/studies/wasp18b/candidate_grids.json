@@ -1,0 +1,1177 @@
+{
+  "all_responses_verified": true,
+  "archive": {
+    "mceg/studies/wasp18b/candidate.json": "fc8d13357dc18d9a45069d2423656c589643faa10b151c0f088f6bc0b789c0c7",
+    "mceg/studies/wasp18b/corrected.json": "6b72c61cccfc195c9088ba3a3e7e91292ad45d5884c87851b66411101e0513da",
+    "mceg/studies/wasp18b/quadrature.json": "e2ebc77d767d5017a89b549dda078361e1d67ed07c7468c0c997ce2612df1606",
+    "results/_rce_c482_anchor_fractional_2026_12_03.py": "52ea9f878ae25acad139fb6f07ffca81d8ba2a8aa64dc38a2d7a4651a6d4d3c8",
+    "results/_rce_c482_branch_seed_2026_11_29.py": "f2ec4cbb88a9d66818a5ecd6033e5192ae61d8719a279aaaf55a3a0668113f17",
+    "results/_rce_c482_certificate.py": "c9a8e0c3111c9eedc557118c33f1bcb07195a63f8a306655fe9f583558a58e14",
+    "results/_rce_c482_certificate_batches_2026_12_04.py": "a9ec6ab5d3ac954dae0710ef47f32d4f105868499c905da3e831835616217fdf",
+    "results/_rce_c482_conditional_2026_11_29_v2.py": "15023d02643d98f3f3d020db34b0604e606e213b4df4b15425744f58eb1ca209",
+    "results/_rce_c482_full_affine_2026_11_29.py": "8ce240b151eaf630bb8b08ec76802417fddb710ae7a7bc8704d49c0f080080ff",
+    "results/_rce_c482_lm_continuation_2026_11_28.py": "db2da86455c1c0df3741e309204cf835776407a002aedb226531a362daa34c35",
+    "results/_rce_p8_branch_grid_2026_12_05.py": "d301638e17f0619e3e3e958b9ae32df9eb1ff637f87361f332d251b97297ad19",
+    "results/_rce_p8_checked_column_2026_12_15.py": "f55ab8421dcb18e6ae6b134c8100534a060c205ecf41ed2725eb5bf7b1bbac52",
+    "results/_rce_p8_corrected_checks_2026_12_06.py": "735e09f2d85bda66694ad4f222d1c959f46582e5b8c61a005860d3459c53e2f0",
+    "results/_rce_p8_corrected_model_2026_12_05_v2.py": "f55942e687076f50dffa26caee54733778c4ae69245ab92f31e2ca56699d74d7",
+    "results/_rce_p8_independent_2026_12_15.py": "723e2ec069eb96c233c08078c4cbe40af21995e5da4e4900467777d5224facdd",
+    "results/_rce_p8_joint_jvp_2026_12_04.py": "0f45b344e0050ee03dbe3aa05f2813360f37958aff1dece4740073d208ef90f6",
+    "results/_rce_p8_thermal_spectral_2026_12_05.py": "cc37ff538253632dafdba3dde49fa45bf50365381a553a75baae4a6491b9c183",
+    "results/_rce_wasp18b_p8_affine_lm.py": "7eb1155a6a5cd6d8d4902485734391031bc133328c60132a075cfcc3d4f66771",
+    "results/_rce_wasp18b_p8_branch_spectra.py": "872854433a023d74f0ab417532892d5dfd3b624c0408dbae7b5bfb8bf5db3b9c",
+    "results/_rce_wasp18b_p8_cell_source.py": "0900640cbd16c840f993828d5fa38e4a9a3dd1e039a3a5f203c4ce501d14d70f",
+    "results/_rce_wasp18b_p8_cell_transfer.py": "99c334073be19f582bbf591e89404f2d66326ac15a14c34035fa357c916514e6",
+    "results/_rce_wasp18b_p8_convective_stability.py": "2e70a1cdc590f476112ff511a37a26bb6f1c5507ae6648a0f9e607cd7284a065",
+    "results/_rce_wasp18b_p8_lm.py": "90140a4ef50ffbe348b28da1cf81579657dc5e4eb8f572ce7aaa00aadd9a1fec",
+    "results/_rce_wasp18b_p8_local_mirror_2026_11_21.py": "ee092fc1745ced53af3a1d654b4c29d5c23df6cd4a216a9a57e19ab938d44938",
+    "results/_rce_wasp18b_p8_model.py": "73440bfe1656a8178d497572a7d8e29b3a8df1aa7af1d9af0510ac0065c2de0f",
+    "results/_rce_wasp18b_p8_ncp.py": "b81a03a609369dc960c9012b58ede9aebcab670334509ecc13f8e4c1ad1e6bd1",
+    "results/_rce_wasp18b_p8_os_certified_profile_2026_11_23.py": "7ea7526bd81c0629a1ebe8bb480862515b825af9d3c96ddca066bfc3d2709a5b",
+    "results/_rce_wasp18b_p8_os_final_profile_2026_11_18.py": "66beb06680b24571f707d2145be777a966d146256699cffc94b240c0ced93bfb",
+    "results/_rce_wasp18b_p8_os_runtime.py": "7109a8b5d72aed1d3a5cffddf7732cdef28b50457045d1b1a01b19cf27e1465d",
+    "results/_rce_wasp18b_p8_os_setup_memory_2026_11_20.py": "16ac82426223273add57b0b80474337646862be92055ada1a41daecee37d7b9b",
+    "results/analyze_rce_p8_corrected_branches_2026-12-05.py": "1438698a9e6f795e3e24ae08d1e12ebe772f381451687167ef20c2562bd5bdb7",
+    "results/analyze_rce_p8_energy_2026_12_15.py": "45ddd97d1f7763fa29a55053be15034192311eb0bf5eb517a09a37efb076e38e",
+    "results/analyze_rce_p8_matched_2026_12_15.py": "a6868275541f96a6315a1e6450a3280de7696acffd7a9c29b898d8146e846830",
+    "results/analyze_rce_p8_pressure_2026_12_15.py": "44b1290bb3b0b92a3ea18c8b22f217d0ba657116259e3a333ac869d81279a00d",
+    "results/analyze_rce_wasp18b_p8_os_convergence_2026-11-23.py": "27944d0e09a1dbf5f17d1402d2ef00291c2acf9e03587287263fc1e6cc4dda6e",
+    "results/analyze_rce_wasp18b_p8_visible_grid.py": "df86fbecebc4ad1b86d4778cafa114ef09d75fda5578349a596d6f8ca098c6ce",
+    "results/audit_rce_c482_native_candidate_2026-12-04.py": "659cd215f78e44e1dc00a352371c258cde799926e4a4427df3909e65536cdc9b",
+    "results/audit_rce_p8_followup_2026-12-04.py": "74fa74cc1ccedf57436b43c2ef2ec5861248726bdac7196e2977e8aa51bc27d6",
+    "results/check_rce_p8_thermal_2026_12_15.py": "25edd2c56467698f998b639bd02f064b6664d62129109f2eb185526c7d307769",
+    "results/continue_rce_p8_corrections_2026_12_15.py": "8aaeef120d0b294cf726f5c0d2879d6506bc4b692ad5f985a1dcebfa702a3934",
+    "results/diagnose_rce_c482_affine_continuation_2026-11-29.py": "019f4f1afbd0c3e3980960344e4928dba1b3a152cd80859cc88c6b242f1322df",
+    "results/diagnose_rce_c482_anchor_resume_2026-12-03.py": "c2f76fb5fd15c691cbc46c02b18e38f0588ba5ca97908ba033e63badf078112e",
+    "results/diagnose_rce_c482_certificate_2026-12-04.py": "abff161fd8e994a47210e2461f4bbcb47eacd311cd261d194e6e1a6faf0ceb25",
+    "results/diagnose_rce_c482_full_affine_2026-11-29.py": "4279934a8084305cf627a20724dbe2f2420e24d9fef1a95f144cd70c1e9b8937",
+    "results/diagnose_rce_c482_lm_continuation_2026-11-28.py": "07b65766dea2e937f96c13d638feef3576e4239f8d6a974277590f5d1695c841",
+    "results/diagnose_rce_c482_neighbor_path_2026-12-03.py": "c0241fe81807949f781d619f8a06faa80684c626a13c44b7b9d0b5ded349a855",
+    "results/diagnose_rce_c482_transition_forward_2026-11-29.py": "3f8115ae9d51f6c7663f31f9f43aabcbaec13b42b0579fefc9d49c5f0636f673",
+    "results/diagnose_rce_p8_corrected_branch_2026-12-05_v2.py": "9ea2ec0591ee22513a1980a3b9fe98587ba7040b345a0175737ad23ca4932b99",
+    "results/diagnose_rce_p8_corrected_gradients_2026-12-06.py": "700ff55b3dc8add9569df9e3d3ca2b52acc5c1c73d886760b7594f505dea6e79",
+    "results/diagnose_rce_p8_corrected_spectra_2026-12-06.py": "a92e0720369149f3ab076f849e7ab96165ac66ba41da91dc3268bc67644a20c7",
+    "results/diagnose_rce_p8_real_gradients_2026-12-04.py": "342728dea9d14b07c3d75d36c9c26948bd78ce78b8034cab7e40a8bde025e41c",
+    "results/diagnose_rce_wasp18b_p8_accuracy_2026-12-04.py": "f2ebea040315991e6ea5b5f073b38fafdebfc72ef5e56a24e32ef7b5bbc8544b",
+    "results/diagnose_rce_wasp18b_p8_cell_source_ncp_v3.py": "6e8cea24944d1cab987c55a71607d0e5a67c1ac6251f13da5eb73b3e0315dcf0",
+    "results/diagnose_rce_wasp18b_p8_cell_source_spectra.py": "e6b783e75429960f13e27577a256c45d61f5f0458aceb0f25d85cc6adbaed6fb",
+    "results/diagnose_rce_wasp18b_p8_grid_spectra.py": "203803affe9fb13ed25ec958022f9103f0ae07255a257a9637004c4de0f59f15",
+    "results/diagnose_rce_wasp18b_p8_os_convergence_spectra_2026-11-23.py": "14cc4bdca1622a9527257fc5624fbc3633773681875e6c0fafdaa27d6cdf03b6",
+    "results/diagnose_rce_wasp18b_p8_os_fine_equilibrium_2026-11-22.py": "9af7e081c3297a346623d459d8df3141d0cbd37975525910f65bb034d0e7d119",
+    "results/diagnose_rce_wasp18b_p8_os_pressure_equilibrium_2026-11-23.py": "abd6d7ffc1becfff8db978c061e7389cadcb71453ae1fa4efa391dc275290d84",
+    "results/extend_rce_p8_corrections_2026_12_15.py": "3eb1454a1726b07fb0aabbe6b78fbfdc85d6c240a1883969c951befc5e37a7a6",
+    "results/measure_rce_p8_common_grid_2026_12_15.py": "c6c07d34fe5f8f3914c3b5ed1962743204e5387d07f3ba312171c146b672ea15",
+    "results/measure_rce_p8_krylov_2026_12_15.py": "acf2a89a1de57a4c302018b3683b54881fe1f5313259bca7bbfe4385b5bdaa39",
+    "results/measure_rce_p8_matched_2026_12_15.py": "7fa2e9d41eb5f962d7c8301c85bfab960e3ffa9319753a6fcabe3c51e8468d40",
+    "results/measure_rce_p8_pressure_2026_12_15.py": "6f748bf7b7dd2fdf702f593f777e697c18e8e70a5784cd33cca0a9e128b403ff",
+    "results/measure_rce_p8_transition_2026_12_15.py": "ba992bcbdae12f75e7d8be1513e960e2d2a7e8163b661900bf60063fcb285043",
+    "results/measure_rce_p8_turn_2026_12_15.py": "83fdeb9a78090ce6931f50058bda23a0d76ee6105b49ac61f4f97590d730cc44",
+    "results/rce_c482_certificate_2026-12-04.json": "7dc2dddde6234ce64c06d91c981dde2379307176db988016eb2b2fd40ef193e9",
+    "results/rce_c482_certificate_2026-12-04_audit.json": "2c251a5772579aaa7b48e81c912d0a872e8b002f2b295dbfbca83f5460e7e414",
+    "results/rce_p7_candidate_2026_12_15_replayed.jsonl": "76c659f14c239b26563fdb9c23f6794322461db9eca6dd7c7bd9a30c94b8a71d",
+    "results/rce_p7_pressure_2026_12_15_122.jsonl": "e1d4bcd74d85aa5ad44ed214de489806782c8ccbbe04324743b8a854f77f6774",
+    "results/rce_p7_pressure_2026_12_15_122_audit.json": "1decc986464ddde63ce6fc68bff123eb2e8c8eed7f411cca861250bba7f9182a",
+    "results/rce_p7_pressure_2026_12_15_32.jsonl": "e04729fc60adbddacf0ea3eabf2198943ba295eda039d6e326d4ab403b7a5790",
+    "results/rce_p7_pressure_2026_12_15_32_audit.json": "b1e3367396ec6c94715b037cfb5b4f7d4ec0a86d6cdc10aacf4f0232fc9a1809",
+    "results/rce_p7_pressure_2026_12_15_62.jsonl": "41000cec0e165791220ce6aec0f8316f39e8ff6cd99785222d8c09c5ecbe1833",
+    "results/rce_p7_pressure_2026_12_15_62_audit.json": "7ee88c9983ca594c11c690629b8e3854787ecab976bfa71873798ec361c8f4b8",
+    "results/rce_p8_branch_return_2026-12-04_a1.json": "dbdf97b7c772ffef02aab3480df610c179ed22996f04bb9f9daa9089e84f07f5",
+    "results/rce_p8_branch_return_2026-12-04_a1_audit.json": "b0389ffcc37244d9b7d8cb08a63e24f8f6f5eb70b094fe7dbeafedb06eff2b21",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c354.json": "4711dded2a997115fbede9df02cd75d56a1541608c89fe500163608f152780fa",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c354_audit.json": "27a221582814b5c997bea126666be8b956028e3a8f40a9209b9f303ff3892096",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c418.json": "9cb5c87789e6c59a6baa11bd5c037cdfdd392c8c0e0818a9947baa717852c4b7",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c418_audit.json": "3cf2c1aa90cc1acbf4db5ccba46fcf0274aaf8cb43e3939b13e7afca6ac66ed1",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c354.json": "a365c4433a95ff9db98e5822d0745ff89fdbebf62e2044b5c2948dc607e09d64",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c354_audit.json": "ab19e9c8bebcc6bb04acb80289c512fc437824e9abc034c19e3dad056572936f",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c418.json": "59f05f4244141607afa59c6f5c6d07877a864240075f6996678505b37c540758",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c418_audit.json": "2dc2e46bc44ed2da5692ae3cd1bfdc37dc025d6560330f93eb4e1b7c06a0f68a",
+    "results/rce_p8_corrected_checks_2026-12-06_a_gradient.json": "155f95ce8a3ccfae9c754cdd0466587914306b43fcf657e17a7c3daf4be79093",
+    "results/rce_p8_corrected_checks_2026-12-06_a_gradient_audit.json": "de962d4403a1abc21ae32bbe287e42daefa8be9ca1c1c1a22225aa465756fac5",
+    "results/rce_p8_corrected_checks_2026-12-06_a_gradient_implicit.npz": "9e0bbbe5e663a5962c1ecbd523cfdbec684daf4cf34089680df2be1e43502db6",
+    "results/rce_p8_corrected_checks_2026-12-06_a_gradient_matrix.npz": "a1601f2344d0d970edf1b519c94ad329c28f93a34716aa76a153b7e8d4f1fc9c",
+    "results/rce_p8_corrected_checks_2026-12-06_a_spectrum.json": "e3977f2427b8b90a6bcb79e8cc310912e9e89c8165818241d881cf73b18a0b0d",
+    "results/rce_p8_corrected_checks_2026-12-06_grid.json": "aa8ad222368bd80c485a77a5904f08b866f06f869b1b3d13e60311d0902df660",
+    "results/rce_p8_corrected_checks_2026-12-06_grid_audit.json": "0008fe261c224b646fc185a2d0209a65e9478c723c4ca14317b76aa0f7ac4488",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c450.json": "fab52229794e544e1fc5161ae1330d8f0cc581b0d7eee5c822be82345823f9e6",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c450_audit.json": "125ac9bbcd0df51a86a0fd3d4098d72a19715c266afeb22717e379c489124e44",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c482.json": "302921fdbb3e77104957fb08941b9303050598b658adbf593cada0780510a682",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c482_audit.json": "d0c89c3cc88428e05b8791591ba26195067b2c7f3369dd712ff3c1f1ab628c7d",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c482_matrix2.npz": "d56847adfefb2ed48b2d19558f63b6b6032057899b694f6ca8d6eb364d2efb94",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_analysis.json": "1fa1063377ae682c4e0d954db74de57d4d5d440fe100f58c57b0c06904cfd91b",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_b_c482.json": "3a5e9bf895921eac8a0fc5938bd8e5784664682d32c7fb8a8565e33610c9301d",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_b_c482_audit.json": "57625d55526f4aebfc6c578c6fb332d1f65191b16a3e4918ee1bb4e0d4237bab",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_p7_root.json": "ebb8d3c1484d7bda4ed372570c9c68e116d538e89bfd519781de4907c282c899",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_plan.json": "1012f776f34698a9067f0af71aea9b3efc30c341d0c0c01caf6e4e6bb46439be",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_status.json": "5c6dda9d457d749d0994fa3d74cebc7c626f1bff2f8ee438f549b72898381b78",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_controls.json": "8a83dda8b175258f46ddf9b480ade32fab0dfcaac510259d96cb9d465cfd7079",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7.json": "8f19353565ad7c88291fdbe5e7fd47bea86c297c041d497abb8756fd7d021780",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7.npz": "8bd9ed2f0bb6a348b87169fd02021e98da554e291e4b38780a688b45291b60c9",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_audit.json": "9ec90a7b51fd82b33891393d8a954dd72a2a9879b0e15edb6860edfd298090da",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_audit_task.json": "2023fa51261fab4a4da35e3aed5275a02dfaa15be7374f32f752e89863eab5fc",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_audit_task.json.done.json": "a34581d3fb722dfaeba78a3c015af2666bd15dfd5c33e873e917f11103afd1f8",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_request.json": "d65740459508c54d639d3e25cbd58ee6dd8d78363e0c98f106bff81b5ea86ed7",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root.json": "b080634384754e3c9692c2253ff9ebc1f02a4c714a42992cbff7e0e769475a66",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_audit.json": "3c85cea5de69c20b09fd77c14dd1d87234493e8ce82463408470584e0290ff91",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_audit_task.json": "c0d0230d0b3bb9b94bc905089490b2b2fd3c03bafad53ce717a7aa66a689376a",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_audit_task.json.done.json": "d4ca557171d202cbb421efc3e8cfab0619408d5c5f921345951d0aa31735f3fe",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_flux.npz": "677405d765015b8aff608524c4378e855edb6bfb88c76be664cbc1fb93f06342",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_physical_batch_controls.npz": "3556b113d09866cc3eb2dfe41fc087aca9d48ce22789c527a08ef22a582a31d3",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_response.npz": "d3f23cd9a9225dd442598fa1e7b57412c3afe529ef103d7fd8310c5d87baa020",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_task.json": "a080f1ccb2068774634a951f719e25e9df83255501672500792777af630b87c6",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_root_task.json.done.json": "12e05e8e4a453a0f1b590d87dc5a4ccb84d2530fa7935ba2afcdd4fa885fdc6f",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_task.json": "81afad20a307ccc74fba9a127c64cb21341abb973b8e8b5e28f0084a0f8b92b1",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7_task.json.done.json": "78a453f155d3c857e049df38e7644351fb72c20d387a2d2dac7ff7155b3a7d64",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_plan.json": "0a22b12a89eda87da87fe9874fe38feeb18c90830eaa1b51c4d7a482530f9616",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_status.json": "c249ab520557988a40e0141ae9043c8af080775b1714baa0349c8fb59e2137cb",
+    "results/rce_p8_pressure_2026_12_15_32_secant_controls.json": "4100a720add2d6597058494153d00b3f599df611d33b12f1ece831a13c2e22cd",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7.json": "e5dbb30d7c15386fb17ebab7de42e45c665e8b4e21620fbd2265459042629e77",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7.npz": "90308a3629eb32cf946101c218d3d5fa647a6289b38730f53ecd50b7ab48437e",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_audit.json": "784f2d12f42386ee9683430e762f8a7d718656206fe4f0e50c25b7ab4f8311a8",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_audit_task.json": "f25cbcb68209bff29fe75017f3b3b1fe897a838dabb01ea337ab9efb9600c877",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_audit_task.json.done.json": "083fa7db1d9126856094d3ec3c0be52b2d48e124640c305150c669e95aa00383",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_request.json": "ecef72cc1b866e35b7f204d1c71312ab10f491b0d8e39c9740ef390da55f34de",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_root.json": "1b02d61b7e6e3854002ebd6e51d341c1ea7a56647f36e5ff388666626bb46450",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_root_audit.json": "4d778990cfef946056b7b2c2c300e03be19de8cdc3ac0cfc492abf52e0ff8ff3",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_root_audit_task.json": "b8c4e7a29d792e33567a3c30bc117f25a7dfced4c6a4fc7b6c5016b32c5dccd6",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_root_audit_task.json.done.json": "6ff42eee1314ba4d6f87132bfab295b2aaa1be074b101f161873cd3719d9446c",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_root_flux.npz": "772d21965bbaea0c23322a25ac70f04c3136a63fcc45e1fb71c62d783e4f1d0d",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_root_physical_batch_controls.npz": "f969ce60a4df164c6e6b9a8d6cd69d0d71ad95daff5f6f54abe608a538aaf5b1",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_root_response.npz": "949ffb4395928ab68ddf01f5e3b8c60e93e304d44e9f54e96a8e6f8f6fce615e",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_root_task.json": "da43736db176ddcb7c6e3cf677e8f4efe720e5118fffc08c926644a3d33ced27",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_root_task.json.done.json": "e3e615a6ff711ce85b3e3df6ec79ee89ef9cef58832500349be6be35f7cd9612",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_task.json": "9f680da5195aa3f07431403aa94388154b287ea8e794b50dbd6a5911d34cbcbe",
+    "results/rce_p8_pressure_2026_12_15_32_secant_p7_task.json.done.json": "51d8cce1f55c7a6fd4147fd9f0d65dc42e920d5715fdf8e5a0db9e73d8967b7d",
+    "results/rce_p8_pressure_2026_12_15_32_secant_plan.json": "7377c392c947d40193c6441c7ec987f6a2b4be2bc8a9478bbad036e966036b20",
+    "results/rce_p8_pressure_2026_12_15_32_secant_status.json": "33f3cc27d9136436e4ed25527e14e0db9bc7279a8644733d1b0ef42311fbb1c9",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_controls.json": "d2628183b189866fc85f05cb2dafc50ecd6629d808af8fddad4d67f55d34a3bb",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7.json": "42fd5471b982a5f291db88e55f48162b977494a78f0b5223160dcba3e34cc9a4",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7.npz": "b1d71213bd20d4f968d3d5a71645a50f451031918358a5f939edfd825024f1ad",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_audit.json": "eed423c5bc09161607ab2b311201f7a7a7fe5a1e08b481eed184f8bac89175eb",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_audit_task.json": "47bfa17874c49931133b10e5f00b8c42ae8f131ab7406a00ab3b4e480b0c9d8a",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_audit_task.json.done.json": "4f955a24713379e8c9a284eaa1fa3bbc33f88beff996fb7529ae12aed20cf54a",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_request.json": "34efb9af75fb7d870ad71f345d445b4392d7f3c436ce8c73f3b20fb2d5d3dc88",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root.json": "de7552853b469844180d24063b4559a816f0488c530818e405c5ab9c65cfedba",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_audit.json": "4f4c9d61a8bb613b0519573ac24f395fb9cdceef1dab8bea69aa675ea5f098ec",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_audit_task.json": "f7076cb080e4ac0a3c3e291af603e8d074ec61a0cf80571117715cd867655ecd",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_audit_task.json.done.json": "bdddad42da0781fed2971c6cbed7c15fb163b726b4305beabbfa0e0a97315d3b",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_flux.npz": "ea64eb8253bdcb6ebe371e15f700dfafc3f859dd0b61644895bd2cd3976381fb",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_physical_batch_controls.npz": "5bc87d5814388e10ea5f69156f398febe8516ca4f0b8b9bcb9581141dfeced78",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_response.npz": "1bbf3c6db0285d97e78406fef0b598052cafec324a5550cfeaafc09f225822eb",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_task.json": "02acf36b556471abdcaeab49d93ae7a441cb7c6e906dc009233974c7d53c85bb",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_root_task.json.done.json": "6b94e1dc9a6f8b015827e17fdf6f74e14c15507db95e3a256d672391b4636dbf",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_task.json": "365ac261f093550424940d21d9e00779f72532cb72e5cd1ca06fc370b4721753",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_p7_task.json.done.json": "fc58057766bb1adc243621460b90a877cd7397c995fa20edd73f3da752910426",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_plan.json": "53b194e0e424f19189b8c4a2f2a92ad27aca531f748ec993cc2cb06ae6641656",
+    "results/rce_p8_pressure_2026_12_15_62_secant_continued_status.json": "2ded1a7b68cc6e6501226e53b1aec70e711bc8c292b60f606958d95d4b673a46",
+    "results/rce_p8_pressure_2026_12_15_62_secant_controls.json": "caf8871c51c85d48c29166da7508f85373f501b662dc0584eee5f95282f2db7c",
+    "results/rce_p8_pressure_2026_12_15_62_secant_p7_request.json": "34efb9af75fb7d870ad71f345d445b4392d7f3c436ce8c73f3b20fb2d5d3dc88",
+    "results/rce_p8_pressure_2026_12_15_62_secant_p7_root.json": "35a578258fe7503701b5f987553b205cd78b39a77b11390a5e18dd7d59931b6c",
+    "results/rce_p8_pressure_2026_12_15_62_secant_plan.json": "c7d44d8c5806d2459ebc5f9992f82bbbfcb227dbb5e9878526e5b8431e72425f",
+    "results/rce_p8_pressure_2026_12_15_62_secant_status.json": "29e844af8d9b6e1cf1acf69ac88817d303fdfe6e1a4bf58c622fedf18a5be26c",
+    "results/rce_p8_uv_model_2026-12-05_v2_samples1025.json": "15fca46495c5729b563988e18d1b14bb25c1cfcb6eca55c241b750c95f8b3167",
+    "results/rce_wasp18b_final8_manifest.json": "3a47729633649ebf0c21455616b6ad1aaaabf0faf855c1031edb9d5e4c027cd9",
+    "results/rce_wasp18b_final8_prior_diagnostic.json": "962c6c8cb11800b2d16c24697ed55920d355a694cc5aa2cf183cbcaf43d6c46d",
+    "results/rce_wasp18b_p8_local_mirror_2026-11-21_namespace.json": "53b53de408039fa89272aac13570d80732ef951ec14b7179d333263e97bbe4dd",
+    "results/rce_wasp18b_p8_os_fine_equilibrium_2026-11-22.json": "52b92d28c0ef8bfc3a8a56b8972c8a01ef6711c9dbf4bb46cdbf7c4b96f93a4d",
+    "results/rce_wasp18b_p8_os_fine_equilibrium_2026-11-22_analysis.json": "bcdf3b4785076a756a98f11b04641c821b25f7657579af14710fddcff9bf4398",
+    "results/rce_wasp18b_p8_os_fine_equilibrium_2026-11-22_plan.json": "520e9a5e25c40946f16667e143486f2a39b509ad4b9c5a1a90dafdd1506bd8b2",
+    "results/rce_wasp18b_p8_os_refined_finalize_2026-11-15.json": "9f5fea5e8072ebfc3c59f633c3d190b8c82fa8b1dc183186cc6617cee5915697",
+    "results/rce_wasp18b_p8_os_refined_finalize_2026-11-15_analysis.json": "f9e28196452c143b82ceb9c237899b6cde7ce761f7768971108e7c3b3f8f447f",
+    "results/restart_rce_p8_pressure_2026_12_15.py": "9d0fd1de2daaf1695798e7006eb272d51382d31b6603374b2e4e987f410bcc05",
+    "results/retry_rce_p8_quadrature_2026_12_15.py": "4dd01c3e660eac651f7231e59febf0f15f64f67d27fe0e9a11acd59c2d9151d2",
+    "results/run_rce_p8_transition_2026_12_15.py": "13edb5e8be3e0f46ae7934533c8027a2c16be7bd34e38616516808c1e751c6b5",
+    "results/run_rce_wasp18b_p8_convergence_queue_2026-11-23.py": "9d6b5cc35c3a689a2d30c3e0745009e60dd11f03c3bfbd1f85c3a550eeb01875",
+    "tools/rce/branch.py": "bf03b0d22dd051dd88a787ddf553070eda775a1e13cfd2e1c762cc967a9b1023",
+    "tools/rce/limiter.py": "3627b433701b3f2dca32b2e94a83cd11d6c608c184b65e925e069d075254273d",
+    "tools/rce/response.py": "05a6bc5d42e8de1d225696af712aaa29d46d1c4d25ce2de6f4fc5d796b636024",
+    "tools/rce/thermal.py": "c5f292e9081bc544a9787d26e303154be01455a79080db8d66a9ec67ce9aec1c",
+    "tools/rce/turn.py": "f7334159adc9f5785994bde8c33cf134247196c0c2402f1732321c6ad215c7bd"
+  },
+  "cases": [
+    {
+      "after_equilibration": {
+        "budget": {
+          "max_sigma_less_than": 0.1,
+          "observation_bins": 121,
+          "weighted_norm_less_than": 0.3
+        },
+        "changed_interfaces": [],
+        "conditional_log_ratio": 0.3305145144407433,
+        "corrected_chi_square": 99.5821705404264,
+        "corrected_score": [
+          15.065100525686496,
+          0.789587174201591,
+          -152.72723066232749
+        ],
+        "derivative_verified": true,
+        "fixed_temperature_flux_residual_cgs": [
+          -29819651.444162898,
+          -29909216.928790465,
+          -30011344.90463201,
+          -30153912.98952562,
+          -30272589.743762523,
+          -30397123.8459535,
+          -30574797.481722668,
+          -30892703.83400545,
+          -31140714.81833067,
+          -31454269.953133836,
+          -32055007.83038488,
+          -33026496.5940051,
+          -34137417.40114954,
+          -36080658.2664524,
+          -32148366.981968045,
+          -35680149.53145449,
+          -129720167.93910292,
+          -29639223.896610174,
+          1376593.972905089,
+          2097091.5471547134,
+          -945716.8855959598,
+          -8641792.352427881,
+          -13408734.660548653,
+          -9130440.238296842,
+          -2281210.257878621,
+          180959.63704576658,
+          475835.6187029886,
+          538393.3391549075,
+          1003155.1287511068,
+          1898544.3127862357,
+          3673018.9290101947,
+          7283756.943317439,
+          0.33575029837084003
+        ],
+        "layers": 32,
+        "maximum_bin_sigma": 0.2756114633320796,
+        "maximum_temperature_response_K": [
+          155.79549087565545,
+          145.9888226857899,
+          211.76627475891746
+        ],
+        "model": "a59a1c312c4789d8bd52869080a766f3bd3f54972debea1f81793c51c50466b6",
+        "norm_sigma": 1.8102244227389732,
+        "p7_chi_square": 100.24319956930789,
+        "p7_score": [
+          -32.30375700928692,
+          -4.939938205014073,
+          164.4174812075411
+        ],
+        "parameters": [
+          0.2562917469833497,
+          0.22381218009868153,
+          -0.44252933068166866
+        ],
+        "peak_temperature_K": 48.99661705229846,
+        "pressure_convergence_verified": false,
+        "relative_J": [
+          0.26867615202976086,
+          0.559218580082961,
+          0.03817095614913361
+        ],
+        "replay_sigma": 2.606323240049065e-14,
+        "resolved_checks": [
+          {
+            "checks": [
+              {
+                "finite_difference": -50.1610305159596,
+                "normalized_error": 1.3361611812241284e-06,
+                "passed": true,
+                "score": -50.16103017416269,
+                "step": 2e-05,
+                "weighted_relative_error": 7.585497127697414e-09
+              },
+              {
+                "finite_difference": -50.16103052258496,
+                "normalized_error": 1.3620611923891029e-06,
+                "passed": true,
+                "score": -50.16103017416269,
+                "step": 1e-05,
+                "weighted_relative_error": 6.315105690473648e-09
+              }
+            ],
+            "data": "synthetic",
+            "statistics": {
+              "chi_square": 3.2769124606806495,
+              "log_likelihood": 1052.3872385777556,
+              "log_likelihood_gradient": [
+                38.676974286152465,
+                12.530313095514645,
+                -309.3636297998464
+              ]
+            }
+          },
+          {
+            "checks": [
+              {
+                "finite_difference": -24.756282146980887,
+                "normalized_error": 5.631985959756766e-07,
+                "passed": true,
+                "score": -24.756282074451377,
+                "step": 2e-05,
+                "weighted_relative_error": 7.585497127697414e-09
+              },
+              {
+                "finite_difference": -24.756282176240624,
+                "normalized_error": 7.904032651840326e-07,
+                "passed": true,
+                "score": -24.756282074451377,
+                "step": 1e-05,
+                "weighted_relative_error": 6.315105690473648e-09
+              }
+            ],
+            "data": "candidate_diagnostic",
+            "statistics": {
+              "chi_square": 99.5821705404264,
+              "log_likelihood": 1004.2346095378828,
+              "log_likelihood_gradient": [
+                15.0651005256865,
+                0.7895871742015919,
+                -152.72723066232749
+              ]
+            }
+          }
+        ],
+        "rms_temperature_K": 19.28095784707106,
+        "root_checks": {
+          "actions": 35,
+          "first_minmod_cells": [
+            24,
+            25
+          ],
+          "first_minmod_step": -0.02904178176082145,
+          "fresh_eigensystem": false,
+          "independent_flux_errors_cgs": [
+            0.0010145945707336068,
+            0.0024151031393557787,
+            0.0024333000037586316,
+            0.0033731967851053923,
+            0.0034241001267218962
+          ],
+          "minimum_margin": 34804481.05548289,
+          "parameter_jvp_checks": [
+            0.00021351069533881813,
+            0.0014748558704186436,
+            0.032488721046356556
+          ],
+          "passed": true,
+          "same_local_mask": true,
+          "temperature_difference_errors": [
+            0.00010245607353478045,
+            7.727212818744897e-05
+          ]
+        },
+        "schema": "exojax.p8-matched/1",
+        "scope": "Change of broadband radiation at the same faces and resolved cell source.",
+        "within_spectral_budget": false
+      },
+      "after_source_change": {
+        "budget": {
+          "max_sigma_less_than": 0.1,
+          "observation_bins": 121,
+          "weighted_norm_less_than": 0.3
+        },
+        "conditional_log_ratio": -0.6246910964684602,
+        "corrected_chi_square": 100.24319956930789,
+        "corrected_score": [
+          -32.30375700928692,
+          -4.939938205014073,
+          164.4174812075411
+        ],
+        "maximum_bin_sigma": 0.24066660457915448,
+        "maximum_temperature_response_K": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "norm_sigma": 1.4047581667236813,
+        "p7_chi_square": 98.99381737637097,
+        "p7_score": [
+          5.277968638271757,
+          -4.212165104516704,
+          -62.07617853928875
+        ],
+        "peak_temperature_K": 0.0,
+        "relative_J": [
+          0.2366836444208906,
+          0.4428023200467632,
+          0.01936723782229929
+        ],
+        "rms_temperature_K": 0.0,
+        "within_spectral_budget": false
+      },
+      "both_changes": {
+        "budget": {
+          "max_sigma_less_than": 0.1,
+          "observation_bins": 121,
+          "weighted_norm_less_than": 0.3
+        },
+        "conditional_log_ratio": -0.2941765820277169,
+        "corrected_chi_square": 99.5821705404264,
+        "corrected_score": [
+          15.065100525686496,
+          0.789587174201591,
+          -152.72723066232749
+        ],
+        "maximum_bin_sigma": 0.08314061904177336,
+        "maximum_temperature_response_K": [
+          155.79549087565545,
+          145.9888226857899,
+          211.76627475891746
+        ],
+        "norm_sigma": 0.5064840622131562,
+        "p7_chi_square": 98.99381737637097,
+        "p7_score": [
+          5.277968638271757,
+          -4.212165104516704,
+          -62.07617853928875
+        ],
+        "peak_temperature_K": 48.99661705229846,
+        "relative_J": [
+          0.09194564536274336,
+          0.13830395958877453,
+          0.019954011162093294
+        ],
+        "rms_temperature_K": 19.28095784707106,
+        "within_spectral_budget": false
+      },
+      "layers": 32
+    },
+    {
+      "after_equilibration": {
+        "budget": {
+          "max_sigma_less_than": 0.1,
+          "observation_bins": 121,
+          "weighted_norm_less_than": 0.3
+        },
+        "changed_interfaces": [],
+        "conditional_log_ratio": 0.02884195679400392,
+        "corrected_chi_square": 99.22687606996554,
+        "corrected_score": [
+          3.747582491602828,
+          -4.006773707489935,
+          -63.52313199440174
+        ],
+        "derivative_verified": true,
+        "fixed_temperature_flux_residual_cgs": [
+          -6730554.415093662,
+          -6820131.82988697,
+          -6870905.863625608,
+          -6926394.362919647,
+          -6986890.82026423,
+          -7047305.771142177,
+          -7104107.034981351,
+          -7156019.558570011,
+          -7213627.566510692,
+          -7284524.506929228,
+          -7377602.581694316,
+          -7497808.832736123,
+          -7653934.03782462,
+          -7815761.348513161,
+          -7956815.208466031,
+          -8081825.148077403,
+          -8219831.861521013,
+          -8381177.677473075,
+          -8574092.372904882,
+          -8814136.744085306,
+          -9095022.251142869,
+          -9402861.72454609,
+          -9718583.493709663,
+          -10031027.25269176,
+          -10328623.367018024,
+          -10703886.173354808,
+          -10595091.0570777,
+          -9722138.32208087,
+          -9304809.607563578,
+          -10411921.376873694,
+          -16150053.843562188,
+          -33675913.66106602,
+          -23134248.815957796,
+          -7746576.52922208,
+          -3445874.965781142,
+          -1590983.9181262199,
+          -903339.5545633011,
+          -624926.3245432007,
+          -537462.5073812848,
+          -654528.1760774681,
+          -1040794.5094393706,
+          -1652234.6166298483,
+          -2286603.181864349,
+          -2708008.617718438,
+          -2718421.8990106825,
+          -2241236.5258878847,
+          -1459970.7842699594,
+          -735375.4876395263,
+          -228747.30589390668,
+          76975.5617775606,
+          133346.5586542379,
+          90315.88949637319,
+          108976.81086667322,
+          149386.9846388498,
+          206345.0323704711,
+          285056.94477209926,
+          394534.17788219615,
+          548090.7087669283,
+          765026.005603669,
+          1074010.2012686552,
+          1515961.4249342605,
+          2523407.279089114,
+          0.3356282704480691
+        ],
+        "layers": 62,
+        "maximum_bin_sigma": 0.0834828382277722,
+        "maximum_temperature_response_K": [
+          90.60652389589438,
+          86.05144511237819,
+          166.39962581172404
+        ],
+        "model": "a59a1c312c4789d8bd52869080a766f3bd3f54972debea1f81793c51c50466b6",
+        "norm_sigma": 0.5438641163481672,
+        "p7_chi_square": 99.28455998355355,
+        "p7_score": [
+          -8.615460952257797,
+          -8.252405032698086,
+          29.944717087576734
+        ],
+        "parameters": [
+          0.2562917469833497,
+          0.22381218009868153,
+          -0.44252933068166866
+        ],
+        "peak_temperature_K": 48.69806951260125,
+        "pressure_convergence_verified": false,
+        "relative_J": [
+          0.0542652786996335,
+          0.08017741551548485,
+          0.002892037119667742
+        ],
+        "replay_sigma": 1.8544818071437088e-14,
+        "resolved_checks": [
+          {
+            "checks": [
+              {
+                "finite_difference": -15.288620015876417,
+                "normalized_error": 3.245411718952684e-07,
+                "passed": true,
+                "score": -15.288619989444777,
+                "step": 2e-05,
+                "weighted_relative_error": 2.08589661585689e-09
+              },
+              {
+                "finite_difference": -15.288620008530376,
+                "normalized_error": 2.3434273611214366e-07,
+                "passed": true,
+                "score": -15.288619989444777,
+                "step": 1e-05,
+                "weighted_relative_error": 1.3727100066144748e-09
+              }
+            ],
+            "data": "synthetic",
+            "statistics": {
+              "chi_square": 0.2957881770511727,
+              "log_likelihood": 1053.8778007195704,
+              "log_likelihood_gradient": [
+                11.914986737166222,
+                4.495433975041349,
+                -93.5299224589943
+              ]
+            }
+          },
+          {
+            "checks": [
+              {
+                "finite_difference": -10.003561311749865,
+                "normalized_error": 3.9546518146129295e-07,
+                "passed": true,
+                "score": -10.003561289992238,
+                "step": 2e-05,
+                "weighted_relative_error": 2.08589661585689e-09
+              },
+              {
+                "finite_difference": -10.003561308061272,
+                "normalized_error": 3.2842156812000995e-07,
+                "passed": true,
+                "score": -10.003561289992238,
+                "step": 1e-05,
+                "weighted_relative_error": 1.3727100066144748e-09
+              }
+            ],
+            "data": "candidate_diagnostic",
+            "statistics": {
+              "chi_square": 99.22687606996554,
+              "log_likelihood": 1004.4122567731132,
+              "log_likelihood_gradient": [
+                3.7475824916028317,
+                -4.006773707489935,
+                -63.52313199440175
+              ]
+            }
+          }
+        ],
+        "rms_temperature_K": 15.754596746579145,
+        "root_checks": {
+          "actions": 51,
+          "first_minmod_cells": [
+            48,
+            49
+          ],
+          "first_minmod_step": -0.03857240313851221,
+          "fresh_eigensystem": false,
+          "independent_flux_errors_cgs": [
+            0.0014185707696015015,
+            0.0038322918117046356,
+            0.0038913199678063393,
+            0.004714659313322045,
+            0.004793748375959694
+          ],
+          "minimum_margin": 34779810.14651224,
+          "parameter_jvp_checks": [
+            0.000545118434086187,
+            0.009172174503164793,
+            0.13701834584255884
+          ],
+          "passed": true,
+          "same_local_mask": true,
+          "temperature_difference_errors": [
+            4.8146471299493995e-05,
+            1.7846472747716043e-05
+          ]
+        },
+        "schema": "exojax.p8-matched/1",
+        "scope": "Change of broadband radiation at the same faces and resolved cell source.",
+        "within_spectral_budget": false
+      },
+      "after_source_change": {
+        "budget": {
+          "max_sigma_less_than": 0.1,
+          "observation_bins": 121,
+          "weighted_norm_less_than": 0.3
+        },
+        "conditional_log_ratio": -0.06892509596133323,
+        "corrected_chi_square": 99.28455998355355,
+        "corrected_score": [
+          -8.615460952257797,
+          -8.252405032698086,
+          29.944717087576734
+        ],
+        "maximum_bin_sigma": 0.05130095216686581,
+        "maximum_temperature_response_K": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "norm_sigma": 0.30717887223402,
+        "p7_chi_square": 99.14670979163088,
+        "p7_score": [
+          -1.7690672907771472,
+          -6.337597423634812,
+          -18.129576761568348
+        ],
+        "peak_temperature_K": 0.0,
+        "relative_J": [
+          0.03933759918723529,
+          0.06485222214343285,
+          0.0016392109326560705
+        ],
+        "rms_temperature_K": 0.0,
+        "within_spectral_budget": false
+      },
+      "both_changes": {
+        "budget": {
+          "max_sigma_less_than": 0.1,
+          "observation_bins": 121,
+          "weighted_norm_less_than": 0.3
+        },
+        "conditional_log_ratio": -0.04008313916732931,
+        "corrected_chi_square": 99.22687606996554,
+        "corrected_score": [
+          3.747582491602828,
+          -4.006773707489935,
+          -63.52313199440174
+        ],
+        "maximum_bin_sigma": 0.03433680510397297,
+        "maximum_temperature_response_K": [
+          90.60652389589438,
+          86.05144511237819,
+          166.39962581172404
+        ],
+        "norm_sigma": 0.25024209515961104,
+        "p7_chi_square": 99.14670979163088,
+        "p7_score": [
+          -1.7690672907771472,
+          -6.337597423634812,
+          -18.129576761568348
+        ],
+        "peak_temperature_K": 48.69806951260125,
+        "relative_J": [
+          0.017393475823878544,
+          0.01922535889210849,
+          0.0015001565156628359
+        ],
+        "rms_temperature_K": 15.754596746579145,
+        "within_spectral_budget": true
+      },
+      "layers": 62
+    },
+    {
+      "after_equilibration": {
+        "budget": {
+          "max_sigma_less_than": 0.1,
+          "observation_bins": 121,
+          "weighted_norm_less_than": 0.3
+        },
+        "changed_interfaces": [],
+        "conditional_log_ratio": -0.01200931962467422,
+        "corrected_chi_square": 99.23306645291714,
+        "corrected_score": [
+          1.5699849564620154,
+          -4.900974335262429,
+          -48.967721990898326
+        ],
+        "derivative_verified": true,
+        "fixed_temperature_flux_residual_cgs": [
+          -3057489.701720176,
+          -3146966.932398222,
+          -3172923.4952627327,
+          -3198789.746685403,
+          -3225532.9520034636,
+          -3253621.7168083894,
+          -3282694.242192299,
+          -3312058.1265107356,
+          -3341472.5434112577,
+          -3370864.5960079352,
+          -3399606.678399565,
+          -3426856.6003013644,
+          -3452842.4388164557,
+          -3478970.325933567,
+          -3506490.507680214,
+          -3536020.1488950155,
+          -3568653.646841646,
+          -3606289.0728652827,
+          -3650434.75161014,
+          -3701698.292040163,
+          -3760711.1407020683,
+          -3828300.8481449457,
+          -3904115.4690813525,
+          -3984745.377471715,
+          -4066150.094770617,
+          -4145103.6365258284,
+          -4219383.284837037,
+          -4288365.130229559,
+          -4353623.135645071,
+          -4418361.8470309125,
+          -4485811.906936875,
+          -4557385.218304602,
+          -4633524.4904066585,
+          -4714948.8755393345,
+          -4802140.384668497,
+          -4895992.84478921,
+          -4998218.070131332,
+          -5109641.499181271,
+          -5228323.116821367,
+          -5352370.668367228,
+          -5481562.363197421,
+          -5614908.896090527,
+          -5748455.320568455,
+          -5878733.5493544405,
+          -6007346.354208143,
+          -6135415.45508765,
+          -6257914.967074641,
+          -6369285.149225257,
+          -6477381.363612896,
+          -6576269.1280799005,
+          -6648040.242206419,
+          -6650034.79569469,
+          -6571839.577332249,
+          -6453883.079175152,
+          -6326701.451117494,
+          -6226660.380304834,
+          -6190962.974269241,
+          -6266036.982527057,
+          -6559581.030757191,
+          -7278220.254531345,
+          -8728521.394049026,
+          -10359626.903947484,
+          -10139897.16475363,
+          -7907167.317538347,
+          -5828959.555068222,
+          -4452882.457995725,
+          -3571448.8122554664,
+          -2979664.1816401887,
+          -2561596.4376494177,
+          -2248403.7710001646,
+          -2004147.624302959,
+          -1802570.275946018,
+          -1624799.3084662347,
+          -1463045.4488714584,
+          -1307104.6745049346,
+          -1155863.7131128649,
+          -1014861.9418448478,
+          -887062.0717843622,
+          -773654.7712274806,
+          -681059.7879528678,
+          -616660.3250691502,
+          -578040.6080364097,
+          -557092.3466247497,
+          -549169.98179123,
+          -550092.566823048,
+          -552310.9043651054,
+          -548115.7905764335,
+          -532612.4304436533,
+          -501921.21727985307,
+          -453506.32831241866,
+          -389464.24590240046,
+          -315921.72355564544,
+          -240831.7040000268,
+          -172404.1416000243,
+          -116185.12180568857,
+          -73822.08539292762,
+          -18419.764225497565,
+          31121.433040029573,
+          35030.85353849019,
+          24119.942287995364,
+          19969.19580643275,
+          20083.9806617054,
+          22672.51215966734,
+          26616.523485621146,
+          31474.452847474255,
+          37371.50747751485,
+          44480.18001391314,
+          52749.84068806717,
+          62317.44312379428,
+          73750.66971535559,
+          87502.27692721004,
+          103609.29072516522,
+          122413.25562746581,
+          144991.13465437642,
+          172287.37827475305,
+          204495.65129901847,
+          242353.86003828607,
+          288174.0294428035,
+          344066.71363924723,
+          410059.29996995325,
+          487288.9825664371,
+          874311.5909052675,
+          0.33561893552541733
+        ],
+        "layers": 122,
+        "maximum_bin_sigma": 0.034014185901031335,
+        "maximum_temperature_response_K": [
+          36.90042819965734,
+          21.107233774899896,
+          49.000627720092325
+        ],
+        "model": "a59a1c312c4789d8bd52869080a766f3bd3f54972debea1f81793c51c50466b6",
+        "norm_sigma": 0.24640303957626222,
+        "p7_chi_square": 99.2090478136678,
+        "p7_score": [
+          -4.023240644267354,
+          -6.973572880204455,
+          -4.008789414203478
+        ],
+        "parameters": [
+          0.2562917469833497,
+          0.22381218009868153,
+          -0.44252933068166866
+        ],
+        "peak_temperature_K": 48.44498155627207,
+        "pressure_convergence_verified": false,
+        "relative_J": [
+          0.012265604644249186,
+          0.016367493346639447,
+          0.0007668941163969455
+        ],
+        "replay_sigma": 1.5180018392278618e-14,
+        "resolved_checks": [
+          {
+            "checks": [
+              {
+                "finite_difference": -7.4019100132538656,
+                "normalized_error": 9.474313989356348e-08,
+                "passed": true,
+                "score": -7.401910017233982,
+                "step": 2e-05,
+                "weighted_relative_error": 1.1971924511503802e-09
+              },
+              {
+                "finite_difference": -7.40191000944808,
+                "normalized_error": 1.8533649071100654e-07,
+                "passed": true,
+                "score": -7.401910017233982,
+                "step": 1e-05,
+                "weighted_relative_error": 1.2562548318644884e-09
+              }
+            ],
+            "data": "synthetic",
+            "statistics": {
+              "chi_square": 0.06071445791242106,
+              "log_likelihood": 1053.9953375791397,
+              "log_likelihood_gradient": [
+                5.544192011599663,
+                2.086929718695462,
+                -44.96753953132605
+              ]
+            }
+          },
+          {
+            "checks": [
+              {
+                "finite_difference": -7.69525812024668,
+                "normalized_error": 1.203082499273956e-07,
+                "passed": true,
+                "score": -7.695258115016124,
+                "step": 2e-05,
+                "weighted_relative_error": 1.1971924511503802e-09
+              },
+              {
+                "finite_difference": -7.695258117157007,
+                "normalized_error": 4.924254112057733e-08,
+                "passed": true,
+                "score": -7.695258115016124,
+                "step": 1e-05,
+                "weighted_relative_error": 1.2562548318644884e-09
+              }
+            ],
+            "data": "candidate_diagnostic",
+            "statistics": {
+              "chi_square": 99.23306645291714,
+              "log_likelihood": 1004.4091615816374,
+              "log_likelihood_gradient": [
+                1.5699849564620105,
+                -4.900974335262426,
+                -48.967721990898276
+              ]
+            }
+          }
+        ],
+        "rms_temperature_K": 14.98709769102387,
+        "root_checks": {
+          "actions": 14,
+          "first_minmod_cells": [
+            76
+          ],
+          "first_minmod_step": 0.03079067337259261,
+          "fresh_eigensystem": false,
+          "independent_flux_errors_cgs": [
+            0.0008381927327718586,
+            0.0002695898147067055,
+            0.0002737338363658637,
+            7.018266478553414e-05,
+            6.653700256720185e-05
+          ],
+          "minimum_margin": 34780050.135062225,
+          "parameter_jvp_checks": [
+            0.0031430988732091456,
+            0.004987985086393023,
+            0.13825928056176306
+          ],
+          "passed": true,
+          "same_local_mask": true,
+          "temperature_difference_errors": [
+            1.2649568775313054e-05,
+            9.826783560030205e-06
+          ]
+        },
+        "schema": "exojax.p8-matched/1",
+        "scope": "Change of broadband radiation at the same faces and resolved cell source.",
+        "within_spectral_budget": true
+      },
+      "after_source_change": {
+        "budget": {
+          "max_sigma_less_than": 0.1,
+          "observation_bins": 121,
+          "weighted_norm_less_than": 0.3
+        },
+        "conditional_log_ratio": -0.01115269673182695,
+        "corrected_chi_square": 99.2090478136678,
+        "corrected_score": [
+          -4.023240644267354,
+          -6.973572880204455,
+          -4.008789414203478
+        ],
+        "maximum_bin_sigma": 0.012077725340367995,
+        "maximum_temperature_response_K": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "norm_sigma": 0.07136603614154889,
+        "p7_chi_square": 99.18674242020414,
+        "p7_score": [
+          -2.4376004014150308,
+          -6.477823050525269,
+          -15.307378554289333
+        ],
+        "peak_temperature_K": 0.0,
+        "relative_J": [
+          0.00785675531971404,
+          0.012934423985751228,
+          0.0002687017787498638
+        ],
+        "rms_temperature_K": 0.0,
+        "within_spectral_budget": true
+      },
+      "both_changes": {
+        "budget": {
+          "max_sigma_less_than": 0.1,
+          "observation_bins": 121,
+          "weighted_norm_less_than": 0.3
+        },
+        "conditional_log_ratio": -0.02316201635650117,
+        "corrected_chi_square": 99.23306645291714,
+        "corrected_score": [
+          1.5699849564620154,
+          -4.900974335262429,
+          -48.967721990898326
+        ],
+        "maximum_bin_sigma": 0.024149471796463873,
+        "maximum_temperature_response_K": [
+          36.90042819965734,
+          21.107233774899896,
+          49.000627720092325
+        ],
+        "norm_sigma": 0.18081862220002667,
+        "p7_chi_square": 99.18674242020414,
+        "p7_score": [
+          -2.4376004014150308,
+          -6.477823050525269,
+          -15.307378554289333
+        ],
+        "peak_temperature_K": 48.44498155627207,
+        "relative_J": [
+          0.004578152264130948,
+          0.004624566030942544,
+          0.0005689070494048104
+        ],
+        "rms_temperature_K": 14.98709769102387,
+        "within_spectral_budget": true
+      },
+      "layers": 122
+    }
+  ],
+  "completed_grids": [
+    32,
+    62,
+    122
+  ],
+  "hmc_ready": false,
+  "model": "a59a1c312c4789d8bd52869080a766f3bd3f54972debea1f81793c51c50466b6",
+  "parameters": [
+    0.2562917469833497,
+    0.22381218009868153,
+    -0.44252933068166866
+  ],
+  "pressure_comparisons": [
+    {
+      "budget": {
+        "max_sigma_less_than": 0.1,
+        "observation_bins": 121,
+        "weighted_norm_less_than": 0.3
+      },
+      "conditional_log_ratio": 0.17764723523043102,
+      "corrected_chi_square": 99.22687606996554,
+      "corrected_score": [
+        3.747582491602828,
+        -4.006773707489935,
+        -63.52313199440174
+      ],
+      "first": 32,
+      "first_chi_square": 99.5821705404264,
+      "first_score": [
+        15.065100525686496,
+        0.789587174201591,
+        -152.72723066232749
+      ],
+      "maximum_bin_sigma": 0.07914241748455741,
+      "maximum_temperature_response_K": [
+        41.60349859634471,
+        24.35849177043832,
+        47.51028781900936
+      ],
+      "norm_sigma": 0.5214559799973058,
+      "peak_temperature_K": 12.356999540225843,
+      "relative_J": [
+        0.02370827461659174,
+        0.07809992226338587,
+        0.018605798764736402
+      ],
+      "rms_temperature_K": 5.728559788675035,
+      "second": 62,
+      "within_spectral_budget": false
+    },
+    {
+      "budget": {
+        "max_sigma_less_than": 0.1,
+        "observation_bins": 121,
+        "weighted_norm_less_than": 0.3
+      },
+      "conditional_log_ratio": 0.1745520437546304,
+      "corrected_chi_square": 99.23306645291714,
+      "corrected_score": [
+        1.5699849564620154,
+        -4.900974335262429,
+        -48.967721990898326
+      ],
+      "first": 32,
+      "first_chi_square": 99.5821705404264,
+      "first_score": [
+        15.065100525686496,
+        0.789587174201591,
+        -152.72723066232749
+      ],
+      "maximum_bin_sigma": 0.09428939196793107,
+      "maximum_temperature_response_K": [
+        77.64393481713893,
+        50.987696491442165,
+        76.67060615243759
+      ],
+      "norm_sigma": 0.6191581855290343,
+      "peak_temperature_K": 20.986520379324247,
+      "relative_J": [
+        0.03460900749092777,
+        0.06676408391903366,
+        0.019503445880941647
+      ],
+      "rms_temperature_K": 7.366320598597861,
+      "second": 122,
+      "within_spectral_budget": false
+    },
+    {
+      "budget": {
+        "max_sigma_less_than": 0.1,
+        "observation_bins": 121,
+        "weighted_norm_less_than": 0.3
+      },
+      "conditional_log_ratio": -0.0030951914758006183,
+      "corrected_chi_square": 99.23306645291714,
+      "corrected_score": [
+        1.5699849564620154,
+        -4.900974335262429,
+        -48.967721990898326
+      ],
+      "first": 62,
+      "first_chi_square": 99.22687606996554,
+      "first_score": [
+        3.747582491602828,
+        -4.006773707489935,
+        -63.52313199440174
+      ],
+      "maximum_bin_sigma": 0.01608586803487705,
+      "maximum_temperature_response_K": [
+        23.378212411448317,
+        16.486963442187175,
+        26.63779568976247
+      ],
+      "norm_sigma": 0.10364904243444446,
+      "peak_temperature_K": 3.7988954836878293,
+      "relative_J": [
+        0.019288077120613336,
+        0.014613139829466007,
+        0.000988934210854977
+      ],
+      "rms_temperature_K": 1.3131570748249946,
+      "second": 122,
+      "within_spectral_budget": true
+    }
+  ],
+  "prior_verified": false,
+  "schema": "exojax.p8-candidate-pressure/1",
+  "scope": "One candidate input. The same endpoints, fixed line tables and 121 bins on each grid."
+}

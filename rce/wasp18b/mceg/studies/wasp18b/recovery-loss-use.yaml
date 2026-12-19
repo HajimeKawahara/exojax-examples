@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.recovery_loss
+purpose: Check the cost of imposing the injected ratio on both fitted local models against attainable nonlinear values.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: injected_loss
+  context: known_ratio
+  entry_point: results/check_rce_p8_recovery_loss_2026_12_17.py:review
+requirements:
+  - assessment: measured_loss_bound
+    role: implementation
+    sha256: cc46a62278db01ebbc7018b9f8a060d8598e251a8f87a9261d821dc310ee67f8

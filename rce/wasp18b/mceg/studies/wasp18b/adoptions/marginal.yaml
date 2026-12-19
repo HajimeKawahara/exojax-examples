@@ -1,0 +1,13 @@
+format: mceg-adoption-v1
+id: rce.branch_marginal.control
+scope: Test the log density of two coexisting, valid solutions with prescribed odds.
+contract: mceg/studies/wasp18b/inference.yaml
+model: {id: rce.branch_marginal, revision: '1'}
+assessment:
+  id: paired_control
+  sha256: 5d89f0081ce79e3c4d11e76e8b827b6b9c1aa6f24972f0dac52f127d213fe653
+connections:
+  - id: branch_prior_to_mixture
+    relations: [probability, mixture]
+    expected:
+      expression: "Equality(Symbol('ll'), log(Add(Mul(Add(Integer(1), Mul(Integer(-1), Pow(Add(exp(Symbol('odds')), Integer(1)), Integer(-1)), exp(Symbol('odds')))), exp(Symbol('oa'))), Mul(Pow(Add(exp(Symbol('odds')), Integer(1)), Integer(-1)), exp(Symbol('ob')), exp(Symbol('odds'))))))"

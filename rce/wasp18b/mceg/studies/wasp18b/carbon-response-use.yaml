@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.carbon_response
+purpose: Check the directional derivative responsible for the first local C/O error estimate.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: carbon_profile
+  context: weak_response
+  entry_point: results/measure_rce_p8_carbon_2026_12_17.py:inspect
+requirements:
+  - assessment: compensated_slope
+    role: implementation
+    sha256: ee034b1dde539ea472d19b1946d57008915265711611c8cdbfaa54f14faec484

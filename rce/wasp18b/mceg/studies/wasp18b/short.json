@@ -1,0 +1,52 @@
+{
+  "archive": {
+    "examples/_rce_chemistry.py": "4c82dd7ff4769dcfed4b2efce05730120fc74291eb008082bb08368345111480",
+    "examples/_rce_entropy.py": "7a2de199430d9098193eaadef8b63080c3b0db0224790c88321eedaf54897dbb",
+    "examples/_rce_observation.py": "f94028d230b953c415d225e7a35c81c62dc44d75c665c8854698593cad349440",
+    "examples/_rce_synthetic.py": "c152b0acd7243749df5b82ebc74059f0a28752024466dc4a33f371352eee296b",
+    "examples/rce_synthetic_retrieval.py": "3b62144fdbf42118017662e528ce6527ee1228f6b765a1c4110eea02f797a41e",
+    "mceg/studies/wasp18b/synthetic.json": "38a21ef689a6603fb9ca58a9ea9a28dce2b2329ca96f236faaef25626080d77c",
+    "results/analyze_rce_p6_nuts_2026_12_15.py": "f3be7df724581a65d24b48643814f6ba121f8a9266ab09e712cf6eb24b0718de",
+    "results/analyze_rce_p6_short_2026_12_15.py": "d88d76af2dc20b5d528d33510273793d2f08782ad8e35d3395944794310943de",
+    "results/check_rce_p6_nuts_2026_12_15.py": "e7af2884ba65daaf12fdd58ed8ea97930e0edfd1fbb029bf12ce7d04eaa43c35",
+    "results/rce_p6_nuts_2026_12_15_0.jsonl": "0b4110101ec16412ab64c7029ad317237651cf1ecc93d42998117573cf2654ef",
+    "results/rce_p6_nuts_2026_12_15_1.jsonl": "5da592289619086504c127092d6840065e49d01ee449ba50b641a7b55dea4884",
+    "results/rce_p6_nuts_2026_12_15_2.jsonl": "44aa7e52a201b1259f5828ba714c94308b26a25d1395dce9e9a4c30604e953b2",
+    "results/rce_p6_nuts_2026_12_15_3.jsonl": "e91ced9fca16206e171c9ee002e79e4b8a611bc8134c5358e3428fd2d407094c",
+    "results/rce_p6_nuts_2026_12_15_controls.json": "28a00bad14175a5c9f58cb3386168af972f4f492b5d32daf73bd715197f4f466",
+    "results/rce_p6_short_2026_12_15_2.jsonl": "908a4514b8de25f0e6713afd81c3f3d913f437abeb4978e3cd8a6e5bb5a85494",
+    "results/rce_p6_short_2026_12_15_4.jsonl": "faac59078665e4fe46d5ba51ffd11b46df25111955a1dd39a75f47cc4a58e6c4",
+    "src/exojax/atm/rce_device.py": "e4cbb3f9f2f4ebd8fe3422ded8ad80a4f99ae32b84b618f0058498b62287c29f",
+    "src/exojax/atm/rce_device_implicit.py": "37e2c3be19cae54005bcb7e93188cdbeda61666115dae8afae1397adfc2a1fdd",
+    "tools/rce/nuts.py": "460d7cc2dff76e3e8120c21453228e3a643266b4e91770578785e7a575fabe18",
+    "tools/rce/synthetic_nuts.py": "adb0b41170d31b46d31f3be37a0f74126649a1e5b4473811386fff60dcb3cfbd"
+  },
+  "changed_steps_or_divergence": [],
+  "peak_difference": 3.469446951953614e-18,
+  "requested_cpu_counts": [
+    2,
+    4
+  ],
+  "runs": [
+    {
+      "evaluations": 104,
+      "exact_prefix_from_injection": 20,
+      "initial_potential_change": 0.0,
+      "max_metric_difference": 0.0,
+      "max_prediction_sigma": 0.0,
+      "retained_divergences": 0,
+      "warmup_divergences": 2
+    },
+    {
+      "evaluations": 104,
+      "exact_prefix_from_injection": 0,
+      "initial_potential_change": -9.458744898438454e-11,
+      "max_metric_difference": 3.838075690598686e-17,
+      "max_prediction_sigma": 1.734723475976807e-12,
+      "retained_divergences": 0,
+      "warmup_divergences": 2
+    }
+  ],
+  "schema": "exojax.p6-short/1",
+  "scope": "Two CPU assignments at the same key. Only the injection and the initial state share the long run design."
+}

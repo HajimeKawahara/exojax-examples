@@ -1,0 +1,7 @@
+# CPU trajectory replay and the compact numerical tests
+-r mceg/requirements.txt
+jax[cpu]==0.6.2
+numpy==1.26.0
+numpyro==0.19.0
+scipy==1.14.1
+PyYAML==6.0.2

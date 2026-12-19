@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.linear
+purpose: Check the sampler against the known bounded linear density, with the deeper control.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: linear_sampler
+  context: bounded_tangent
+  entry_point: tools/rce/linear_control.py:density
+requirements:
+  - assessment: long_trees
+    role: implementation
+    sha256: 9b7d1026d3b535940636f90ab8e4e155c4ff459c15f687ea83258329c2e83e92

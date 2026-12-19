@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+.database/
+.cache/
+*.egg-info/
+
+# Only the curated records already tracked in these directories are public.
+/results/
+/data/
+/outputs/
+/work/
+*.npz
+*.h5
+*.hdf5
+*.zarr/
+*.log
+*.jsonl

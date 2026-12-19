@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.carbon_contrast
+purpose: Compare two fixed physical spectra under new independent Gaussian noise and under the held-out part of one visit.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: fixed_endpoints
+  context: paired_ratios
+  entry_point: results/check_rce_p8_carbon_contrast_2026_12_19.py:check
+requirements:
+  - assessment: finite_carbon_test
+    role: implementation
+    sha256: e7dc3356d4968f2933ead34d48b294a25a2bb6b0d3e2a252cedc2bfb9cf4030a

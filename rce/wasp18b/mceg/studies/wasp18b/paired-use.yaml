@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.paired
+purpose: Test physical two-column score and sampler bookkeeping with stipulated odds.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: physical_pair
+  context: two_profiles
+  entry_point: tools/rce/paired_nuts.py:trajectory
+requirements:
+  - assessment: paired_paths
+    role: implementation
+    sha256: 45fe102c9d99d33db5cb8b8979eafafd1120035d0a360fa8c61e4649c3298335

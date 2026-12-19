@@ -1,0 +1,151 @@
+{
+  "archive": {
+    "examples/_rce_observation.py": "f94028d230b953c415d225e7a35c81c62dc44d75c665c8854698593cad349440",
+    "mceg/studies/wasp18b/corrected.json": "6b72c61cccfc195c9088ba3a3e7e91292ad45d5884c87851b66411101e0513da",
+    "results/analyze_rce_p8_observation_2026_12_15.py": "b91b7dc460f8d96df88c70829ff695d1ceb57bb1c2c9f9ba88b0872a69a62e9a",
+    "results/preflight_rce_wasp18b_p8_opacity_completion.py": "3a7853e745723c8de2915428b6a4d6ba148bc86c48b2753cffa2a30c74263819",
+    "results/rce_p8_corrected_checks_2026-12-06_a_spectrum.npz": "d252b6be8cec7f6ca5126f4ef4c1d4ca6816aa62456b464c259bba42c9928667",
+    "results/rce_p8_corrected_checks_2026-12-06_b_spectrum.npz": "e49d44a0ff3ab7918b0b2c20064a9e3bd98d7f76d7c62e58d04aa3c5b691fd23",
+    "results/rce_wasp18b_final8_prior_plan.json": "c6835c9415f92bb0e2aed338a70bccd6bc9fbccd3653b8235fb1a2d78dd7862f"
+  },
+  "conditional_correlation": [
+    {
+      "average_adjacent_correlation": 0.061169880699516836,
+      "correlation_eigenvalue_range": [
+        0.4239018868439506,
+        4.9719641689454
+      ],
+      "estimator_sd_ratios": {
+        "a450": [
+          1.1543861968962943,
+          1.1632394546036984,
+          1.5224979773946063
+        ],
+        "b482": [
+          1.1562339575145038,
+          1.164019390257554,
+          1.4914629417439669
+        ]
+      },
+      "lag": 0,
+      "median_unscaled_error_ratio": 0.9400182229690819
+    },
+    {
+      "average_adjacent_correlation": 0.1151870253157166,
+      "correlation_eigenvalue_range": [
+        0.19776943398409658,
+        11.283446105728462
+      ],
+      "estimator_sd_ratios": {
+        "a450": [
+          1.153034527905679,
+          1.1542518190289817,
+          2.0421731679179542
+        ],
+        "b482": [
+          1.157024150057741,
+          1.155478225925102,
+          1.9761362571853283
+        ]
+      },
+      "lag": 5,
+      "median_unscaled_error_ratio": 0.9583425042138156
+    },
+    {
+      "average_adjacent_correlation": 0.1414577177282534,
+      "correlation_eigenvalue_range": [
+        0.11098745683360253,
+        14.684915306685337
+      ],
+      "estimator_sd_ratios": {
+        "a450": [
+          1.2108663974647562,
+          1.2113925899651756,
+          2.22831357789241
+        ],
+        "b482": [
+          1.215010678187493,
+          1.2120118407080687,
+          2.1528305419600793
+        ]
+      },
+      "lag": 10,
+      "median_unscaled_error_ratio": 0.9546487467367868
+    },
+    {
+      "average_adjacent_correlation": 0.16237604698272226,
+      "correlation_eigenvalue_range": [
+        0.06433637028641494,
+        18.260239310566924
+      ],
+      "estimator_sd_ratios": {
+        "a450": [
+          1.2612837008787061,
+          1.25825720820053,
+          2.313678628217218
+        ],
+        "b482": [
+          1.2648124802622367,
+          1.257759695147279,
+          2.237072988037291
+        ]
+      },
+      "lag": 20,
+      "median_unscaled_error_ratio": 0.9409394300444763
+    },
+    {
+      "average_adjacent_correlation": 0.2037484116411349,
+      "correlation_eigenvalue_range": [
+        0.03203959919057358,
+        25.18586141414545
+      ],
+      "estimator_sd_ratios": {
+        "a450": [
+          1.3142149021874665,
+          1.311300912122853,
+          2.5860718416782937
+        ],
+        "b482": [
+          1.3175225529233134,
+          1.308891359836968,
+          2.49681320506954
+        ]
+      },
+      "lag": 40,
+      "median_unscaled_error_ratio": 0.9419097416895472
+    }
+  ],
+  "controls": {
+    "bins": 121,
+    "integrations": 2720,
+    "maximum_absolute_beta_error": 2.3359092438113294e-13,
+    "maximum_absolute_depth_error": 1.1943571132100317e-15,
+    "maximum_relative_sigma_error": 2.1671553440683056e-13,
+    "reduction": {
+      "path": "/home/kawahara/ExoSpecDB/scripts/fit_wasp18b_emission.py",
+      "sha256": "990d5c61271c6275993465d0c59473580f48932950478a05f32ad32229c2237a"
+    }
+  },
+  "covariance_adopted": false,
+  "external": {
+    "diagnostics.npz": "e836e21e81e816c8a286e3b1089eca8b5d629585434767daf7140f0cd0aed0ef",
+    "emission_candidate.ecsv": "81e71c2b367ef7bd6706e5672497ed02fdb84dddd06b7c68fa6d3fa03e8f6543",
+    "recipe.json": "fe52a6012586856b26868755c57ec28428d04c312a5ddde99cfdd4c9bf14fd15",
+    "summary.json": "be7265794437103108ed44c63dae1fdb551e8392c0feb7306685999515ac5c3e"
+  },
+  "model_sha256": "1e43410603f8038b768c4fbb3faa8bf3d2024fd0e3fad638598840d7cb70dc56",
+  "observed_fit": false,
+  "parameter_order": [
+    "log10_metallicity",
+    "carbon_to_oxygen",
+    "log_irradiation"
+  ],
+  "parameters": [
+    0.5,
+    0.2182862883383252,
+    -2.120263536200091
+  ],
+  "posterior_estimated": false,
+  "schema": "exojax.observation-sensitivity/1",
+  "scope": "Fixed geometry, timing, masks and weights. Local diagonal least squares with the supplied bin errors."
+}

@@ -1,0 +1,285 @@
+{
+  "archive": {
+    "examples/_rce_wasp18b_branches.py": "5a06f68119bc8a91cc55202fb7597eda1a885945f36f6b3ff1bca6d83f52c397",
+    "examples/_rce_wasp18b_deferred_mask.py": "b48f0aeea0a4a5d2dfc9b89f96f77499b78310ba7945d6002c73379d413a526e",
+    "results/_rce_wasp18b_p8_branch_spectra.py": "872854433a023d74f0ab417532892d5dfd3b624c0408dbae7b5bfb8bf5db3b9c",
+    "results/_rce_wasp18b_p8_check.py": "4e81677c97a6a53d4948dea4c0d13597c597c4e10211ed6c45f3037871fbe945",
+    "results/_rce_wasp18b_p8_constrained_relaxation.py": "14a5b7242730d12ab5393b173c0467812fbf551ff184c9e4f13804276efa3957",
+    "results/_rce_wasp18b_p8_model.py": "73440bfe1656a8178d497572a7d8e29b3a8df1aa7af1d9af0510ac0065c2de0f",
+    "results/_rce_wasp18b_p8_repair_replay.py": "d4bcda1a88a84bd490e4839bf91e8e3d78be54af57aed3e51fbb9d2aaa49e27c",
+    "results/_rce_wasp18b_p8_repaired_model.py": "4484869b6ca6f5b58919b19b3b372ab67597ad081f9db468ea0f1e481f4d3a7d",
+    "results/_rce_wasp18b_p8_thermal.py": "dbadecf5ab8ee3ac7e3644b0feafd2421ef32147d243a504fb316f3c6410e33c",
+    "results/_rce_wasp18b_p8_transition_model.py": "99f04a9e1549aebdde621de8a5ed5221275abff7dd74a4b662eaccf2776f4d26",
+    "results/analyze_rce_p8_marginal_2026_12_15.py": "6187ba2eae4b447f4e478a6ff282d657b99cf5869d63e8207ba0505fc2ee1abf",
+    "results/check_rce_p8_marginal_2026_12_15.py": "2d3be8b055bede326bbe21e6a252d256b859fc1dacf747090106a21ebd19a9ae",
+    "results/check_rce_wasp18b_p8_branch_derivatives.py": "426a34c233044cfc48ccffbe86e1d4c50e4cb93b5e44e205136d9e1110f2a097",
+    "results/check_rce_wasp18b_p8_branch_spectra.py": "212f9bb5cca8b70be32d69cd14b33f72d58e22911c20632514bbe73e507faa47",
+    "results/check_rce_wasp18b_p8_repaired_branches.py": "b9b3c1b5b8cb3f7cf090285c2d1f8511032d3efc622026fe2a745bfa1137d0af",
+    "results/check_rce_wasp18b_p8_repaired_seeds.py": "69e340d9983f780a07a544f350cdaf4e8805dcfd109fd5d0a62ecedbc578f9e1",
+    "results/check_rce_wasp18b_p8_seed_overlap.py": "42f7b7f6226c350a00f0afa786c4a79f37c224f4f38936851ba79d8a224279cc",
+    "results/check_rce_wasp18b_p8_thermal_repair.py": "1577ac50e87327f0fe29bc3926cea202831044f6bb0b3b0a57fbe792a7a26377",
+    "results/check_rce_wasp18b_p8_transition_seeds.py": "81475c04355dcd0d6b72ef25fc357b63cf13b488c3d1744470c3df28fb53b18f",
+    "results/develop_pull_recovery_2026-10-21_7tajjbmq/files/examples/_rce_wasp18b_continuation.py": "2e196f7384cd82d632296d185f85574155d2d978b4cf40852ad05f85884837ff",
+    "results/diagnose_rce_wasp18b_p8_fallback.py": "82e45530ce9f9799e75f7752b56c9202a50247bb513b060b0b4a663295700c8f",
+    "results/diagnose_rce_wasp18b_p8_initialization.py": "062ca546e6d3a929a642b3781757b5bedd2eb479d89cf13ca51f97c54fbbf561",
+    "results/diagnose_rce_wasp18b_p8_merit.py": "6502e97b027d07d1a6187c9ff1c5d8c0e96196cb0ae16006400308cb29928652",
+    "results/diagnose_rce_wasp18b_p8_relaxation.py": "0aecbb6bc253d2be3d1c2fec10397cfcd629f9f9090054a04f66d508b0d2c7f5",
+    "results/rce_p8_marginal_2026_12_15.json": "7ef3c7877c1496d7cbce4df9de6f18e92bf87880a1681e995f22721287350d9b",
+    "results/rce_p8_marginal_2026_12_15.jsonl": "9c87dc2b5715cb6edbba85158947b121c63a9fb36e79e650176cd64e5e7fa32e",
+    "results/rce_wasp18b_final8_prior.py": "7d69ee8e6ab8ba7cfde57cdb3fce78b568a873722f879d4c715904d23dcb30b0",
+    "results/rce_wasp18b_final8_prior_diagnostic.json": "962c6c8cb11800b2d16c24697ed55920d355a694cc5aa2cf183cbcaf43d6c46d",
+    "results/rce_wasp18b_p7_acceptance.json": "951e61ccd3657fab0f85a585174036c35699eaa54aaa00009a427086342f229e",
+    "results/rce_wasp18b_p8_branch_derivatives.json": "b793ca9504e1e7f5a841ebb49834749d060cb34b302c1869d97fd195b43f094c",
+    "results/rce_wasp18b_p8_branch_spectra.json": "ca8cf4de02bcebc6e949e69f96ac7712444b34a41a5d3992cf00f65e47736965",
+    "results/rce_wasp18b_p8_mask_retry_v2.json": "847687f58b91ce7477ef0a54b44cef982c4c598eddb820dd36b15751da3639ae",
+    "results/rce_wasp18b_p8_parameter_path_pilot.json": "85147e4f4ae1bb3d5889fec50647c42e1919827bd805b2d9b98d41b8a5b49f4a",
+    "results/rce_wasp18b_p8_prior_interior12.json": "b4fb14ed34719bdc47c6476b6f846d14676c57fd4b2a272824238673f9a48ac4",
+    "results/rce_wasp18b_p8_prior_interior_00_03.json": "5a0ba85120e7c3c3562c8aadf1a736bb639c68115f9264f2a371fad374bf715f",
+    "results/rce_wasp18b_p8_prior_interior_04_11.json": "39c26a19ef98e4bd315c4c45811dd6b6b16be7f77ea51951b079c26adfd627af",
+    "results/rce_wasp18b_p8_prior_interior_11.json": "519e17453a033664da0225f0a2dbce9d2702cf81b343b605436665dcd95c9699",
+    "results/rce_wasp18b_p8_relaxation_verification_s6.json": "7c1a336faa3cbc6a70780e9eaf9c6d44217a5da201342d6ba8da89067fe31a04",
+    "results/rce_wasp18b_p8_repaired_metal_branches.json": "83e32f565a6594866aa3f80f6d7286c6ebb1f55158ffe8248562bd1eb5c93a09",
+    "results/rce_wasp18b_p8_repaired_metal_r1.json": "30addb8bada47a8329074908f503245b97acd21c2d77165f0c64a56563293ac6",
+    "results/rce_wasp18b_p8_repaired_metal_r2.json": "57e18a70b471444c689a3ac8d3bbf5df6b4bfaccb2b1d82184143db7a5e54f4f",
+    "results/rce_wasp18b_p8_seed_overlap_summary.json": "c6988370884a44ddb562c4aafef1bb929d60065598a24a5c4879ce9ec4981ff1",
+    "results/rce_wasp18b_p8_switch_co.json": "ecae7ecb16fd5ef1c7e1150fdef5a2c9807344470486877b3ff623f2ceb9e75a",
+    "results/rce_wasp18b_p8_switch_irradiation.json": "2d65e23a7b4700e3ae9a5c7041f9a389690469cac1d3db2eb68efa0770d2ba2c",
+    "results/rce_wasp18b_p8_switch_irradiation_r2.json": "1ea89caa68f6628142121a9240d12cdcfb61088b7f2eb9ce0ae387415d7fbcf5",
+    "results/rce_wasp18b_p8_switch_metal.json": "7ab7ff9b081b425504f3a65c96261614140ba899d05edefdaca86ed4b545e1fc",
+    "results/rce_wasp18b_p8_switch_metal_r2.json": "9d71ba2b0592f1186d74efe2ddab4690a81326086f9c2922217e29a8e33ce3cd",
+    "results/rce_wasp18b_p8_switch_metal_r3.json": "aa4e185b9a7eb76b5009124377aa3e0c53c5c8edd64c9bf97ca95a0be857208e",
+    "results/rce_wasp18b_p8_targets_from_prior13.json": "2436cdf86d99c872b1bb3bf09a1919ad82a409310adccf052ecba6693568b405",
+    "results/rce_wasp18b_p8_thermal_metal_lower_seed10.json": "cd0b28933fab8e85f2e2a55c5e0f0695a028e9aedbf2018c38ba6aa8b8c3edfa",
+    "results/rce_wasp18b_p8_transition_metal_r1.json": "bd6d02c1f3663265e77a5b300b073e5e8fbb2947575150ce0aba7ee5e9c07dd4",
+    "results/resume_rce_wasp18b_p8_seed_overlap.py": "3e383ad87325c0dea4de60e38aa3465cc95b63462ea7ad4826fbc2457e391d94",
+    "src/exojax/atm/rce_device.py": "e4cbb3f9f2f4ebd8fe3422ded8ad80a4f99ae32b84b618f0058498b62287c29f",
+    "src/exojax/atm/rce_device_implicit.py": "37e2c3be19cae54005bcb7e93188cdbeda61666115dae8afae1397adfc2a1fdd",
+    "tests/rce_study/test_marginal.py": "6e1f00eaa5dcd3b950668c62c0bcb7a4ceec341c9d96440698ee1e7d87393b44",
+    "tools/rce/likelihood.py": "3d853b540040b9b7d7cb4b8bd8151f6cb51decae6139da4e1d1c8678dc2a556c",
+    "tools/rce/marginal.py": "c582f5498090b9dac2b135d7c16de024e98b820c4b0e5912cd4e7601ecc7738d",
+    "tools/rce/nuts.py": "460d7cc2dff76e3e8120c21453228e3a643266b4e91770578785e7a575fabe18"
+  },
+  "arviz": "0.20.0.dev0",
+  "chains": [
+    {
+      "energy_bfmi": 0.9071255291934618,
+      "evaluations": 3453,
+      "maximum_potential_error": 3.339017951020651e-11,
+      "retained_divergences": 0,
+      "saturated": 0,
+      "warmup_divergences": 0
+    },
+    {
+      "energy_bfmi": 0.8076614687676043,
+      "evaluations": 3487,
+      "maximum_potential_error": 3.3622660211563016e-11,
+      "retained_divergences": 0,
+      "saturated": 0,
+      "warmup_divergences": 0
+    },
+    {
+      "energy_bfmi": 0.9957517159747412,
+      "evaluations": 3003,
+      "maximum_potential_error": 3.461586572939268e-11,
+      "retained_divergences": 0,
+      "saturated": 0,
+      "warmup_divergences": 0
+    },
+    {
+      "energy_bfmi": 0.7176763041914066,
+      "evaluations": 3217,
+      "maximum_potential_error": 3.166022999323559e-11,
+      "retained_divergences": 0,
+      "saturated": 0,
+      "warmup_divergences": 0
+    }
+  ],
+  "ess": [
+    1281.8807205782957,
+    1167.424121060046
+  ],
+  "estimates": [
+    0.16809222752430472,
+    0.19708409886455464,
+    0.65975
+  ],
+  "passed": true,
+  "physical_score_checks": [
+    {
+      "data": "symmetric_injection",
+      "expected": -0.297994238032622,
+      "log_odds_gradient": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "measured": -0.29799424623888626,
+      "normalized_error": 1.2644531136992577e-06,
+      "passed": true,
+      "step": 0.0001,
+      "test_log_odds": -2.1972245773362196
+    },
+    {
+      "data": "symmetric_injection",
+      "expected": -0.297994238032622,
+      "log_odds_gradient": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "measured": -0.2979942246383871,
+      "normalized_error": 2.063835800717968e-06,
+      "passed": true,
+      "step": 5e-05,
+      "test_log_odds": -2.1972245773362196
+    },
+    {
+      "data": "symmetric_injection",
+      "expected": -0.005383278829771544,
+      "log_odds_gradient": [
+        0.2,
+        -0.7,
+        1.1
+      ],
+      "measured": -0.005383327561503393,
+      "normalized_error": 9.694160003403805e-06,
+      "passed": true,
+      "step": 0.0001,
+      "test_log_odds": 0.0
+    },
+    {
+      "data": "symmetric_injection",
+      "expected": -0.005383278829771544,
+      "log_odds_gradient": [
+        0.2,
+        -0.7,
+        1.1
+      ],
+      "measured": -0.0053833059610042255,
+      "normalized_error": 5.3971919471518225e-06,
+      "passed": true,
+      "step": 5e-05,
+      "test_log_odds": 0.0
+    },
+    {
+      "data": "symmetric_injection",
+      "expected": 0.28722768037307944,
+      "log_odds_gradient": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "measured": 0.28722757747345895,
+      "normalized_error": 1.5987788649978918e-05,
+      "passed": true,
+      "step": 0.0001,
+      "test_log_odds": 2.1972245773362196
+    },
+    {
+      "data": "symmetric_injection",
+      "expected": 0.28722768037307944,
+      "log_odds_gradient": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "measured": 0.2872276058951684,
+      "normalized_error": 1.1571831805084706e-05,
+      "passed": true,
+      "step": 5e-05,
+      "test_log_odds": 2.1972245773362196
+    },
+    {
+      "data": "archived_score",
+      "expected": 2246.4022211779916,
+      "log_odds_gradient": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "measured": 2246.4020302959398,
+      "normalized_error": 1.6986906038653516e-05,
+      "passed": true,
+      "step": 0.0001,
+      "test_log_odds": -2.1972245773362196
+    },
+    {
+      "data": "archived_score",
+      "expected": 2246.4022211779916,
+      "log_odds_gradient": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "measured": 2246.4020492589043,
+      "normalized_error": 1.5299360805025868e-05,
+      "passed": true,
+      "step": 5e-05,
+      "test_log_odds": -2.1972245773362196
+    },
+    {
+      "data": "archived_score",
+      "expected": 2246.146913501747,
+      "log_odds_gradient": [
+        0.2,
+        -0.7,
+        1.1
+      ],
+      "measured": 2246.146722618505,
+      "normalized_error": 1.6988941910114914e-05,
+      "passed": true,
+      "step": 0.0001,
+      "test_log_odds": 0.0
+    },
+    {
+      "data": "archived_score",
+      "expected": 2246.146913501747,
+      "log_odds_gradient": [
+        0.2,
+        -0.7,
+        1.1
+      ],
+      "measured": 2246.1467415814695,
+      "normalized_error": 1.5301204947477664e-05,
+      "passed": true,
+      "step": 5e-05,
+      "test_log_odds": 0.0
+    },
+    {
+      "data": "archived_score",
+      "expected": 2246.399101093498,
+      "log_odds_gradient": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "measured": 2246.3989102197957,
+      "normalized_error": 1.698618657470116e-05,
+      "passed": true,
+      "step": 0.0001,
+      "test_log_odds": 2.1972245773362196
+    },
+    {
+      "data": "archived_score",
+      "expected": 2246.399101093498,
+      "log_odds_gradient": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "measured": 2246.39892918276,
+      "normalized_error": 1.5298638998239204e-05,
+      "passed": true,
+      "step": 5e-05,
+      "test_log_odds": 2.1972245773362196
+    }
+  ],
+  "quadrature": [
+    0.1630349812253479,
+    0.19386075327629593,
+    0.6570669904256846
+  ],
+  "rank_rhat": 1.0025280871437414,
+  "schema": "exojax.rce-two-roots/1",
+  "scope": "The odds are explicit test inputs. No branch prior or planetary posterior is estimated."
+}

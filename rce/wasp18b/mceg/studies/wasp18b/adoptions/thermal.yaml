@@ -1,0 +1,13 @@
+format: mceg-adoption-v1
+id: wasp18b.thermal.check
+scope: Local projected energy response on the two corrected pressure grids.
+contract: mceg/studies/wasp18b/contract.yaml
+model: {id: wasp18b.thermal, revision: '1'}
+assessment:
+  id: local_stability
+  sha256: 58daa1e35f55d35d44a41d63baa53c240cd1863d5454ffbbde9c0611cfabb7ce
+connections:
+  - id: grouped_entropy
+    relations: [flux_difference, capacity, tendency]
+    expected:
+      expression: "Equality(Symbol('r'), Mul(Rational(1, 10000), Pow(Symbol('w'), Integer(-1)), Add(Symbol('b'), Mul(Integer(-1), Symbol('t')))))"

@@ -1,0 +1,21 @@
+format: mceg-adoption-v1
+id: wasp18b.conditional.check
+scope: Two sets of three conditional P7 streams with six draws each under the measured eclipse depths and fixed independent errors. Check complete histories, discrete prior controls and synthetic recovery.
+contract: mceg/studies/wasp18b/inference.yaml
+model: {id: wasp18b.conditional, revision: '1'}
+assessment:
+  id: conditional_numerics
+  sha256: cb79c4b5c2fb3333b9925f0d58921e89f24c6d5374bf246d62dfbf842e9c6817
+connections:
+  - id: observation_loglikelihood
+    relations: [measurement, likelihood]
+    expected:
+      expression: "Equality(Symbol('l'), Add(Mul(Integer(-1), Rational(1, 2), log(Mul(Integer(2), pi, Pow(Symbol('s'), Integer(2))))), Mul(Integer(-1), Rational(1, 2), Pow(Symbol('s'), Integer(-2)), Pow(Add(Mul(Integer(-1), Symbol('f')), Symbol('y')), Integer(2)))))"
+  - id: prior_in_logits
+    relations: [inverse_logit, density, derivative, pushforward]
+    expected:
+      expression: "Equality(Symbol('q'), Mul(Pow(Add(exp(Symbol('v')), Integer(1)), Integer(-2)), exp(Symbol('v'))))"
+  - id: parameter_from_logit
+    relations: [inverse_logit, physical]
+    expected:
+      expression: "Equality(Symbol('p'), Add(Symbol('a'), Mul(Pow(Add(Integer(1), exp(Mul(Integer(-1), Symbol('v')))), Integer(-1)), Add(Mul(Integer(-1), Symbol('a')), Symbol('b')))))"

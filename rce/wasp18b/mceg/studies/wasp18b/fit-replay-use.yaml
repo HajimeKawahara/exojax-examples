@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.fit_replay
+purpose: Verify all four recorded local fit histories without loading physical tables.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: independent_fit
+  context: stored_injection
+  entry_point: results/replay_rce_p8_local_fits_2026_12_17.py:inspect
+requirements:
+  - assessment: independent_fit_steps
+    role: implementation
+    sha256: 4e0fc319fd267dedc2a4511c705ac1532338136a0aca50c78534882b13baf1be

@@ -1,0 +1,254 @@
+{
+  "archive": {
+    "mceg/studies/wasp18b/corrected.json": "6b72c61cccfc195c9088ba3a3e7e91292ad45d5884c87851b66411101e0513da",
+    "results/_rce_p8_checked_column_2026_12_15.py": "f55ab8421dcb18e6ae6b134c8100534a060c205ecf41ed2725eb5bf7b1bbac52",
+    "results/analyze_rce_p8_scales_2026_12_15.py": "04d3618b096a0623981be9459c824644ed28032183aad606ea502887272150f7",
+    "results/rce_p8_corrected_checks_2026-12-06_a_spectrum.json": "e3977f2427b8b90a6bcb79e8cc310912e9e89c8165818241d881cf73b18a0b0d",
+    "results/rce_p8_corrected_checks_2026-12-06_a_spectrum.npz": "d252b6be8cec7f6ca5126f4ef4c1d4ca6816aa62456b464c259bba42c9928667",
+    "results/rce_p8_corrected_checks_2026-12-06_a_spectrum_audit.json": "a78e02b32b3e12dd00b0c58de028977a0679e900a54ae5da0bca06cb87fb495a",
+    "results/rce_p8_corrected_checks_2026-12-06_b_spectrum.json": "204b1d64c519efc2f3996b4a225b0a70c002f82cb13487bc7ab97772f04202fa",
+    "results/rce_p8_corrected_checks_2026-12-06_b_spectrum.npz": "e49d44a0ff3ab7918b0b2c20064a9e3bd98d7f76d7c62e58d04aa3c5b691fd23",
+    "results/rce_p8_corrected_checks_2026-12-06_b_spectrum_audit.json": "daaef2524345049263223a736ce3047749babf1abd56200907c60218c3495dcb",
+    "results/rce_p8_corrected_checks_2026-12-06_grid.json": "aa8ad222368bd80c485a77a5904f08b866f06f869b1b3d13e60311d0902df660",
+    "results/rce_p8_corrected_checks_2026-12-06_grid_audit.json": "0008fe261c224b646fc185a2d0209a65e9478c723c4ca14317b76aa0f7ac4488",
+    "results/rce_p8_transition_2026_12_15_1_a_request.json": "a7fc76679052aede13ea5f0d2fbf71d4f75f2d8b214c5585d60df5030a1b1b9f",
+    "results/rce_p8_transition_2026_12_15_1_b_request.json": "925b76f3c690ce56f993be835cd3639b1ff747dc613ad09b564731e19b842549",
+    "results/replay_rce_p8_nuts_2026_12_15.py": "da8588f86ee3416b0dd3d3097dd578ef219d3e79ff5db79a757a8b01e394f118",
+    "tools/rce/likelihood.py": "3d853b540040b9b7d7cb4b8bd8151f6cb51decae6139da4e1d1c8678dc2a556c",
+    "tools/rce/nuts.py": "460d7cc2dff76e3e8120c21453228e3a643266b4e91770578785e7a575fabe18",
+    "tools/rce/physical_nuts.py": "a24c35c5efd3d5acf2b5784c123f2ad6ab3dabb38d83ce5490ae5bbd5f662015"
+  },
+  "branch_weights_inferred": false,
+  "candidate_pairs": [
+    {
+      "candidate_log_ratio": -0.6510299769252015,
+      "data_chi_square": [
+        32197.72726159637,
+        32199.02932155022
+      ],
+      "expected_log_ratio_under_first": -1.2863541059207971e-05,
+      "first": "a354",
+      "largest_bin": 0.0010217590561543012,
+      "matched_grid": true,
+      "normalized_distance": 0.005072187113900269,
+      "residual_projection": -0.651017113382954,
+      "second": "b354"
+    },
+    {
+      "candidate_log_ratio": -0.5816781527246349,
+      "data_chi_square": [
+        32197.689754504365,
+        32198.853110809814
+      ],
+      "expected_log_ratio_under_first": -1.2367787819604946e-05,
+      "first": "a418",
+      "largest_bin": 0.0011296812527855696,
+      "matched_grid": true,
+      "normalized_distance": 0.0049734872714434376,
+      "residual_projection": -0.5816657849362741,
+      "second": "b418"
+    },
+    {
+      "candidate_log_ratio": -0.6093251517813769,
+      "data_chi_square": [
+        32197.68322175054,
+        32198.901872054106
+      ],
+      "expected_log_ratio_under_first": -1.3623094867147015e-05,
+      "first": "a450",
+      "largest_bin": 0.0011882262534362307,
+      "matched_grid": false,
+      "normalized_distance": 0.005219788284432045,
+      "residual_projection": -0.6093115286858458,
+      "second": "b482"
+    }
+  ],
+  "grid": [
+    {
+      "candidate_log_ratio": 0.018753546002699295,
+      "data_chi_square": [
+        32197.72726159637,
+        32197.689754504365
+      ],
+      "expected_log_ratio_under_first": -1.1870759905498333e-08,
+      "first": "a354",
+      "largest_bin": 3.6488152787887336e-05,
+      "matched_grid": false,
+      "normalized_distance": 0.0001540828342515696,
+      "residual_projection": 0.018753557873685673,
+      "second": "a418"
+    },
+    {
+      "candidate_log_ratio": 0.022019922915205825,
+      "data_chi_square": [
+        32197.72726159637,
+        32197.68322175054
+      ],
+      "expected_log_ratio_under_first": -1.7533131061807284e-08,
+      "first": "a354",
+      "largest_bin": 4.6111949268853776e-05,
+      "matched_grid": false,
+      "normalized_distance": 0.00018725987857417446,
+      "residual_projection": 0.022019940446484934,
+      "second": "a450"
+    },
+    {
+      "candidate_log_ratio": 0.08810537020326592,
+      "data_chi_square": [
+        32199.02932155022,
+        32198.853110809814
+      ],
+      "expected_log_ratio_under_first": -2.220783408811986e-07,
+      "first": "b354",
+      "largest_bin": 0.0001065135503922672,
+      "matched_grid": false,
+      "normalized_distance": 0.0006664508097094618,
+      "residual_projection": 0.08810559228118633,
+      "second": "b418"
+    },
+    {
+      "candidate_log_ratio": 0.06372474805903039,
+      "data_chi_square": [
+        32199.02932155022,
+        32198.901872054106
+      ],
+      "expected_log_ratio_under_first": -2.0621627793947457e-07,
+      "first": "b354",
+      "largest_bin": 0.00015625609893426675,
+      "matched_grid": false,
+      "normalized_distance": 0.0006422091216098921,
+      "residual_projection": 0.06372495427293218,
+      "second": "b482"
+    },
+    {
+      "candidate_log_ratio": 0.00326637691250653,
+      "data_chi_square": [
+        32197.689754504365,
+        32197.68322175054
+      ],
+      "expected_log_ratio_under_first": -5.76304617719612e-10,
+      "first": "a418",
+      "largest_bin": 9.623796480966438e-06,
+      "matched_grid": false,
+      "normalized_distance": 3.395009919630904e-05,
+      "residual_projection": 0.0032663774867327214,
+      "second": "a450"
+    },
+    {
+      "candidate_log_ratio": -0.02438062214423553,
+      "data_chi_square": [
+        32198.853110809814,
+        32198.901872054106
+      ],
+      "expected_log_ratio_under_first": -2.3696729677750097e-08,
+      "first": "b418",
+      "largest_bin": 4.9742548541999556e-05,
+      "matched_grid": false,
+      "normalized_distance": 0.00021770038896497222,
+      "residual_projection": -0.02438059844946154,
+      "second": "b482"
+    }
+  ],
+  "injection": {
+    "a450": {
+      "first_local_length": 0.010209959792661465,
+      "first_request": [
+        -0.0001083561670240929,
+        7.99781810884026e-06,
+        0.0001825177058587535
+      ],
+      "largest_probe_linear_error": 2.084988431562748e-07,
+      "largest_probe_temperature_K": 0.542997660661058,
+      "local_parameter_scales": [
+        0.4318674373419293,
+        0.0812837270246028,
+        0.01814458513744337
+      ],
+      "normalized_probe_distances": [
+        0.00023025992032692352,
+        0.00023030696188698684,
+        0.000115135836788088,
+        0.00011514760131241626,
+        0.001089540574306769,
+        0.001089536251633192,
+        0.000544769906882977,
+        0.0005447687258512259,
+        0.005595925381298453,
+        0.005596311461506221,
+        0.0027980110129430013,
+        0.0027981075279298264,
+        0.0012569718633489715,
+        0.0012569868894024075,
+        0.0006284878109869598,
+        0.0006284915650683283
+      ],
+      "predicted_first_distance": 0.010199631996597814,
+      "predicted_maximum_K": 1.316641357339159,
+      "relative_to_prior": [
+        24.603818101669756,
+        1.7292511479246309,
+        0.13194426727918165
+      ],
+      "spectral_singular_values": [
+        9.395139898990616,
+        0.8839721757801686,
+        0.029950794189900824
+      ]
+    },
+    "b482": {
+      "first_local_length": 0.010226537415799021,
+      "first_request": [
+        -0.0001083561670240929,
+        7.99781810884026e-06,
+        0.0001825177058587535
+      ],
+      "largest_probe_linear_error": 2.1244322946647867e-07,
+      "largest_probe_temperature_K": 0.526286974813047,
+      "local_parameter_scales": [
+        0.4298806636752714,
+        0.0814281935542417,
+        0.01816463760786455
+      ],
+      "normalized_probe_distances": [
+        0.00023250235053848294,
+        0.0002325530616810727,
+        0.00011625751431157443,
+        0.00011627019168160361,
+        0.0010892184799345306,
+        0.0010892123543049684,
+        0.000544608470855844,
+        0.0005446069513460137,
+        0.0056018463556467375,
+        0.005602239915840934,
+        0.002800972375985845,
+        0.0028010707724795943,
+        0.0012559606145122195,
+        0.0012559761396903867,
+        0.0006279822480193115,
+        0.0006279861292533264
+      ],
+      "predicted_first_distance": 0.010216226378413682,
+      "predicted_maximum_K": 1.3827483504487463,
+      "relative_to_prior": [
+        24.629857820242254,
+        1.7405298229088146,
+        0.12999144849094976
+      ],
+      "spectral_singular_values": [
+        9.405093408034377,
+        0.8921252499841953,
+        0.029428511492614277
+      ]
+    }
+  },
+  "model_sha256": "1e43410603f8038b768c4fbb3faa8bf3d2024fd0e3fad638598840d7cb70dc56",
+  "observed_fit": false,
+  "parameters": [
+    0.5,
+    0.2182862883383252,
+    -2.120263536200091
+  ],
+  "posterior_widths_estimated": false,
+  "schema": "exojax.rce-likelihood-scales/1",
+  "scope": "Pointwise Gaussian likelihood ratios. The curvature refers only to the noiseless injection."
+}

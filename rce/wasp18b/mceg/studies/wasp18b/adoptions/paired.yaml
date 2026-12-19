@@ -1,0 +1,25 @@
+format: mceg-adoption-v1
+id: wasp18b.paired.check
+scope: Two transitions with a synthetic P7 signal and a specified position-dependent test prior over two stationary columns.
+contract: mceg/studies/wasp18b/inference.yaml
+model: {id: wasp18b.paired, revision: '1'}
+assessment:
+  id: paired_paths
+  sha256: 45fe102c9d99d33db5cb8b8979eafafd1120035d0a360fa8c61e4649c3298335
+connections:
+  - id: observation_loglikelihood
+    relations: [measurement, likelihood]
+    expected:
+      expression: "Equality(Symbol('l'), Add(Mul(Integer(-1), Rational(1, 2), log(Mul(Integer(2), pi, Pow(Symbol('s'), Integer(2))))), Mul(Integer(-1), Rational(1, 2), Pow(Symbol('s'), Integer(-2)), Pow(Add(Mul(Integer(-1), Symbol('f')), Symbol('y')), Integer(2)))))"
+  - id: prior_in_logits
+    relations: [inverse_logit, density, derivative, pushforward]
+    expected:
+      expression: "Equality(Symbol('q'), Mul(Pow(Add(exp(Symbol('v')), Integer(1)), Integer(-2)), exp(Symbol('v'))))"
+  - id: parameter_from_logit
+    relations: [inverse_logit, physical]
+    expected:
+      expression: "Equality(Symbol('p'), Add(Symbol('a'), Mul(Pow(Add(Integer(1), exp(Mul(Integer(-1), Symbol('v')))), Integer(-1)), Add(Mul(Integer(-1), Symbol('a')), Symbol('b')))))"
+  - id: branch_prior_to_mixture
+    relations: [probability, mixture]
+    expected:
+      expression: "Equality(Symbol('ll'), log(Add(Mul(Add(Integer(1), Mul(Integer(-1), Pow(Add(exp(Symbol('odds')), Integer(1)), Integer(-1)), exp(Symbol('odds')))), exp(Symbol('oa'))), Mul(Pow(Add(exp(Symbol('odds')), Integer(1)), Integer(-1)), exp(Symbol('ob')), exp(Symbol('odds'))))))"

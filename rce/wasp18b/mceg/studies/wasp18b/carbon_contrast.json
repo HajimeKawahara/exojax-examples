@@ -1,0 +1,199 @@
+{
+  "archive": {
+    "mceg/studies/wasp18b/candidate_noise.json": "cbb6cb75b63b4ff5bc2e221d306b6b348429b6fb06062c3444159b49e375ce6f",
+    "mceg/studies/wasp18b/fit_replay.json": "d69852587270f1a95c5a7a04695d94cc0daeabc42ba14a3533f5572262db6e09",
+    "mceg/studies/wasp18b/fixed_noise.json": "d06f3184233956990386c38cbdbb26ad9b453099baff2e4b55a6f631af934d13",
+    "mceg/studies/wasp18b/recovery_loss.json": "d5e59585ca01f11efdc75f7a961c1103cab6768adf7272cbbd218e6c577a7dac",
+    "results/check_rce_p8_carbon_contrast_2026_12_19.py": "23a13e4fa75b9bf4875db13400f391d8d531feb618ecb5a7845d51ac66ea925a",
+    "results/rce_p8_candidate_noise_2026_12_15.npz": "8117aabf1ed4b784b71529ea1f0a216af28eacbce83fa3027334d5a996bd0fae",
+    "results/replay_rce_p8_local_fits_2026_12_17.py": "6e992503fa82f98421244843bd12c8125454837889d7affecd50101362b46edf"
+  },
+  "calibration_adopted": false,
+  "cases": [
+    {
+      "common": {
+        "distance": 2.101499373988127,
+        "error": 0.1466867845536141,
+        "gaussian": [
+          {
+            "both": 8968,
+            "covered": 31101,
+            "mistakes": 4831,
+            "n": 32768
+          },
+          {
+            "both": 8943,
+            "covered": 31183,
+            "mistakes": 4796,
+            "n": 32768
+          }
+        ],
+        "minimum_both": 0.2739628460026873,
+        "totality": {
+          "26": {
+            "both": 284,
+            "covered": 972,
+            "mistakes": 161,
+            "n": 1024
+          },
+          "6": {
+            "both": 273,
+            "covered": 975,
+            "mistakes": 137,
+            "n": 1024
+          },
+          "78": {
+            "both": 296,
+            "covered": 989,
+            "mistakes": 131,
+            "n": 1024
+          }
+        }
+      },
+      "diagonal": {
+        "distance": 2.3386119872354967,
+        "error": 0.12114018460238246,
+        "gaussian": [
+          {
+            "both": 6286,
+            "covered": 31092,
+            "mistakes": 4034,
+            "n": 32768
+          },
+          {
+            "both": 6379,
+            "covered": 31170,
+            "mistakes": 3948,
+            "n": 32768
+          }
+        ],
+        "minimum_both": 0.19391687996975504,
+        "totality": {
+          "26": {
+            "both": 169,
+            "covered": 854,
+            "mistakes": 250,
+            "n": 1024
+          },
+          "6": {
+            "both": 181,
+            "covered": 870,
+            "mistakes": 225,
+            "n": 1024
+          },
+          "78": {
+            "both": 192,
+            "covered": 894,
+            "mistakes": 217,
+            "n": 1024
+          }
+        }
+      },
+      "endpoint": [
+        -0.07344381138348303,
+        0.49408191328101536,
+        -0.47224746941017576
+      ],
+      "separation": 0.2702697331823338
+    },
+    {
+      "common": {
+        "distance": 2.1018052621886465,
+        "error": 0.1466516559345752,
+        "gaussian": [
+          {
+            "both": 8964,
+            "covered": 31101,
+            "mistakes": 4829,
+            "n": 32768
+          },
+          {
+            "both": 8941,
+            "covered": 31183,
+            "mistakes": 4795,
+            "n": 32768
+          }
+        ],
+        "minimum_both": 0.27385290447928445,
+        "totality": {
+          "26": {
+            "both": 284,
+            "covered": 972,
+            "mistakes": 161,
+            "n": 1024
+          },
+          "6": {
+            "both": 273,
+            "covered": 975,
+            "mistakes": 137,
+            "n": 1024
+          },
+          "78": {
+            "both": 296,
+            "covered": 989,
+            "mistakes": 131,
+            "n": 1024
+          }
+        }
+      },
+      "diagonal": {
+        "distance": 2.3389031786509316,
+        "error": 0.12111086747951566,
+        "gaussian": [
+          {
+            "both": 6283,
+            "covered": 31091,
+            "mistakes": 4034,
+            "n": 32768
+          },
+          {
+            "both": 6377,
+            "covered": 31171,
+            "mistakes": 3946,
+            "n": 32768
+          }
+        ],
+        "minimum_both": 0.19382556717195643,
+        "totality": {
+          "26": {
+            "both": 169,
+            "covered": 854,
+            "mistakes": 250,
+            "n": 1024
+          },
+          "6": {
+            "both": 181,
+            "covered": 870,
+            "mistakes": 225,
+            "n": 1024
+          },
+          "78": {
+            "both": 192,
+            "covered": 894,
+            "mistakes": 217,
+            "n": 1024
+          }
+        }
+      },
+      "endpoint": [
+        -0.07357432188163597,
+        0.49411401897103807,
+        -0.4722587053074132
+      ],
+      "separation": 0.27030183887235654
+    }
+  ],
+  "new_fits": 0,
+  "schema": "exojax.p8-carbon-contrast/1",
+  "seed": [
+    20261219,
+    122,
+    1
+  ],
+  "truth": [
+    0.2562917469833497,
+    0.22381218009868153,
+    -0.44252933068166866
+  ],
+  "visits": 1
+}

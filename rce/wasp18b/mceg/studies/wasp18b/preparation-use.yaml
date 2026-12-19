@@ -1,0 +1,25 @@
+schema_version: '0.1'
+id: wasp18b.preparation
+purpose: Start full physical NUTS on the candidate data after synthesis and validation of the target.
+mode: scientific
+target:
+  contract: inference.yaml
+  subject: retrieval
+  context: candidate
+  entry_point: tools/rce/physical_nuts.py:trajectory
+requirements:
+  - assessment: error_replay
+    role: implementation
+    sha256: 846a76cc879f6574122d1becae80452c87de77cb6863aa203d93d323aff3a5c6
+  - assessment: error_model
+    role: physical_support
+    sha256: 05f604a23c07b9fc9306a9010a123742c2c14a6833d44fb8cd3c3a4ac1c461bb
+  - assessment: resolution
+    role: physical_support
+    sha256: b8cfe6c5cd87b582069ae783517d86f914191f08974933f882ece4c6e83bc271
+  - assessment: branch_support
+    role: physical_support
+    sha256: 84e314e8bcda9e53d6a61b6ae292795693795f214b0840c170515977a7ec25ba
+  - assessment: p8_recovery
+    role: implementation
+    sha256: bb9c847650f782befbc098afe32e6d444cb05fb639227b695a535821e013a066

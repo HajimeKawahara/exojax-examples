@@ -1,0 +1,16 @@
+schema_version: '0.1'
+id: synthetic.nuts
+purpose: Recovered moments for one synthetic P6 injection.
+mode: scientific
+target:
+  contract: inference.yaml
+  subject: synthetic
+  context: noisy_control
+  entry_point: tools/rce/synthetic_nuts.py:run
+requirements:
+  - assessment: synthetic_control
+    role: implementation
+    sha256: 7fa896e6701a2dde090d32f677d0c81801ea3bcdaea5d97dccc79cae5d20cd2d
+  - assessment: p6_recovery
+    role: implementation
+    sha256: 5ce687e2c3de439487f2e08853ee5aae0f004182e6f25d0bfccf538a418caa4a

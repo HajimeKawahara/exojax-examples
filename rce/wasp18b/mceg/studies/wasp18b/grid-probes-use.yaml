@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.grid_probes
+purpose: Verify all fifteen bounded P7 interior trials and their original results.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: bounded_initialization
+  context: bounded_probe_set
+  entry_point: results/check_rce_p7_bounded_2026_12_15.py:probes
+requirements:
+  - assessment: bounded_match
+    role: implementation
+    sha256: 7f452807d070d88aaa49038dcd777db704c87cf44cc8bb44f88d50a35c1c0f28

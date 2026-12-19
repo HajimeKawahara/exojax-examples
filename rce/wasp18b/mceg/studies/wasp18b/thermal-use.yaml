@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.local_energy
+purpose: Examine projected energy and within-regime flux derivatives at the A and B anchors.
+mode: exploration
+target:
+  contract: contract.yaml
+  subject: projected_energy
+  context: entropy_dynamics
+  entry_point: tools/rce/thermal.py:analyze
+requirements:
+  - assessment: local_stability
+    role: implementation
+    sha256: 58daa1e35f55d35d44a41d63baa53c240cd1863d5454ffbbde9c0611cfabb7ce

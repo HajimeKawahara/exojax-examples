@@ -1,0 +1,16 @@
+schema_version: '0.1'
+id: wasp18b.replay_extensions
+purpose: Verify the two extensions and their pilot prefixes by replaying each saved position.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: replay_continuations
+  context: saved_points
+  entry_point: results/replay_rce_requests_2026_12_19.py:replay
+requirements:
+  - assessment: extended_portable
+    role: implementation
+    sha256: ffd38df847784c5bd49192a6f5d331da0b8f27d55d30f8ea88a9bb07fb73d335
+  - assessment: fixed_6_portable
+    role: implementation
+    sha256: ea4ffc29b7f71a8843855b8e2154c424766a1e2c8f9547936f5527f4a5dc9369

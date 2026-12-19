@@ -1,0 +1,234 @@
+{
+  "archive": {
+    "results/replay_rce_p7_continuations_2026_12_15.py": "46eb329bf5707b6d85a2d92d8cf23a916b8e6d82190c90c7ab475bfa32e47b45",
+    "results/replay_rce_p7_logits_2026_12_16.py": "e44dfb958baba3c0cdc1e6ef7e37b3df4dc230ca319fb1b9840950bf44626a76",
+    "results/replay_rce_p8_requests_2026_12_15.py": "6ffac17637b9b2e56de5e6b1f7976812c340b1fe70993bcd60ab78f511cfa94f",
+    "src/exojax/atm/rce_device.py": "e4cbb3f9f2f4ebd8fe3422ded8ad80a4f99ae32b84b618f0058498b62287c29f",
+    "src/exojax/atm/rce_device_implicit.py": "37e2c3be19cae54005bcb7e93188cdbeda61666115dae8afae1397adfc2a1fdd",
+    "tests/rce_study/test_logit_audit.py": "7f6865e14cd9e3cb3179707e41361e3249dae58ff2daae7e42b3f589cdb1c8b4",
+    "tools/rce/likelihood.py": "3d853b540040b9b7d7cb4b8bd8151f6cb51decae6139da4e1d1c8678dc2a556c",
+    "tools/rce/logit_audit.py": "96dfd3abf04977b43acb2f31eb3c887e4ca4a25f4159b932fb148c254dad3853",
+    "tools/rce/nuts.py": "460d7cc2dff76e3e8120c21453228e3a643266b4e91770578785e7a575fabe18",
+    "tools/rce/physical_nuts.py": "a24c35c5efd3d5acf2b5784c123f2ad6ab3dabb38d83ce5490ae5bbd5f662015",
+    "tools/rce/pilot.py": "480a96a74b2e28b086300ab59038f6c98356b27a6a067b26af0e80053618ce0c",
+    "tools/rce/recovery.py": "c51245d8f3f9a01a4f90d39a3dbcf51b6275bdc71e62c209de2de391d6cdc3fd",
+    "tools/rce/selection.py": "90292b01854580406dfcacd688ab2ec2eb5b42c0caf66d6c9d1eb45d19efa958",
+    "tools/rce/trajectory_audit.py": "34e59edf4f4a438af8f6dcee27ea1272cb0235832fd6fa9c53ac6b4e675f5415"
+  },
+  "kernel_sha256": "745f80d81c8ac28c3d7f1a48ba1a1123a59045e3958c1f2303e49c0d4c8db680",
+  "logits": [
+    [
+      0.0,
+      -1.1102230246251565e-16,
+      0.0
+    ],
+    [
+      0.10776167458410081,
+      -41.92831550146678,
+      -0.010939362744954469
+    ]
+  ],
+  "measurements": [
+    {
+      "derivative": [
+        [
+          0.0,
+          0.1,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "point": [
+        0.0,
+        0.7,
+        -1.151292546497023
+      ],
+      "prediction": [
+        0.06999999999999999,
+        0.0
+      ]
+    },
+    {
+      "derivative": [
+        [
+          0.0,
+          0.1,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "point": [
+        0.05382875648269714,
+        0.2,
+        -1.1575896870949403
+      ],
+      "prediction": [
+        0.020000000000000004,
+        0.05382875648269714
+      ]
+    }
+  ],
+  "plan": {
+    "draws": 1,
+    "inverse_mass": [
+      [
+        0.05,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1400.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.001
+      ]
+    ],
+    "lower": [
+      -1.0,
+      0.2,
+      -2.302585092994046
+    ],
+    "max_depth": 8,
+    "observed": [
+      0.0,
+      0.0
+    ],
+    "seeds": [
+      46
+    ],
+    "sigma": [
+      1.0,
+      1.0
+    ],
+    "starts": [
+      [
+        0.0,
+        0.7,
+        -1.151292546497023
+      ]
+    ],
+    "step_size": 0.48,
+    "target_accept": 0.85,
+    "upper": [
+      1.0,
+      1.2,
+      0.0
+    ],
+    "warmup": 0
+  },
+  "previous_error": "Nonfinite proposal weight",
+  "run": {
+    "events": [
+      {
+        "acceptance": 0.0,
+        "diverging": false,
+        "energy": 6.4605812584750915,
+        "evaluations": 1,
+        "event": "initial",
+        "index": 0,
+        "potential": 5.999210149769018,
+        "step_size": 0.48,
+        "steps": 0,
+        "theta": [
+          0.0,
+          0.7,
+          -1.151292546497023
+        ]
+      },
+      {
+        "acceptance": 9.370877591103837e-27,
+        "diverging": false,
+        "energy": 9.451413341582322,
+        "evaluations": 2,
+        "event": "draw",
+        "index": 1,
+        "potential": 5.999210149769018,
+        "step_size": 0.48,
+        "steps": 1,
+        "theta": [
+          0.0,
+          0.7,
+          -1.151292546497023
+        ]
+      },
+      {
+        "counts": {
+          "ACCEPTED": 2,
+          "DERIVATIVE_INVALID": 0,
+          "LIKELIHOOD_EXCLUDED": 0,
+          "NONFINITE_LOG_PROB": 0,
+          "PRIMAL_FAILED": 0,
+          "PRIOR_EXCLUDED": 0
+        },
+        "evaluations": 2,
+        "event": "complete"
+      }
+    ],
+    "status": "complete",
+    "visited": [
+      [
+        0.0,
+        0.7,
+        -1.151292546497023
+      ],
+      [
+        0.05382875648269714,
+        0.2,
+        -1.1575896870949403
+      ]
+    ]
+  },
+  "schema": "exojax.p7-rounded-proposal/1",
+  "scope": "Two synthetic bins with an affine response. This is a coordinate round-trip test.",
+  "selection": {
+    "checks": [
+      {
+        "choices": 1,
+        "excluded_subtree": false,
+        "maximum_error": 0.0,
+        "moving": false,
+        "retained": 0
+      }
+    ],
+    "draws": 1,
+    "minimum_margin": 0.24236983571648496
+  },
+  "summary": {
+    "evaluations": 2,
+    "inverse_error_above_limit": 1.1102230246251565e-16,
+    "maximum_logit_error": 0.0,
+    "minimum_logit": -41.92831550146678,
+    "minimum_offset": 6.176805728414056e-19,
+    "rounded_to_lower": 1
+  },
+  "trees": [
+    {
+      "acceptance": 9.370877591103837e-27,
+      "depth_limited": false,
+      "directions": [
+        -1
+      ],
+      "maximum_energy_error": 59.93219075930513,
+      "maximum_position_error": 0.0,
+      "moved": false,
+      "phase": "draw",
+      "retained": 0,
+      "reverse_error": 7.105427357601002e-15,
+      "step_size": 0.48,
+      "steps": 1,
+      "turned": true
+    }
+  ]
+}

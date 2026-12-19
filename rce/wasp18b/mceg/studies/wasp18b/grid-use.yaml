@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.grid
+purpose: Check numerical moves from the three fixed P7 starts using a single bounded correction policy.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: bounded_initialization
+  context: bounded_trajectories
+  entry_point: results/check_rce_p7_bounded_2026_12_15.py:experiment
+requirements:
+  - assessment: grid_paths
+    role: implementation
+    sha256: e51d3ef99c58d99751e6cbf3b962a8c3a465d61805a520c9b51f9a982cb9a5a4

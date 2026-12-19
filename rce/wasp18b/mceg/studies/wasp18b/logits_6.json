@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "mceg/studies/wasp18b/fixed_6.json": "69d3e45fb34c067e44a936ecb7bc127d33832e59f09dc22a8b15a6bdf8db8407",
+    "mceg/studies/wasp18b/requests_fixed_6.json": "b4d8abf66e81fed75726dc21253c5b6a5a5b2ccadcb9044161151e0c27b3fe42",
+    "results/replay_rce_p7_continuations_2026_12_15.py": "46eb329bf5707b6d85a2d92d8cf23a916b8e6d82190c90c7ab475bfa32e47b45",
+    "results/replay_rce_p7_logits_2026_12_16.py": "e44dfb958baba3c0cdc1e6ef7e37b3df4dc230ca319fb1b9840950bf44626a76",
+    "results/replay_rce_p8_requests_2026_12_15.py": "6ffac17637b9b2e56de5e6b1f7976812c340b1fe70993bcd60ab78f511cfa94f",
+    "src/exojax/atm/rce_device.py": "e4cbb3f9f2f4ebd8fe3422ded8ad80a4f99ae32b84b618f0058498b62287c29f",
+    "src/exojax/atm/rce_device_implicit.py": "37e2c3be19cae54005bcb7e93188cdbeda61666115dae8afae1397adfc2a1fdd",
+    "tools/rce/likelihood.py": "3d853b540040b9b7d7cb4b8bd8151f6cb51decae6139da4e1d1c8678dc2a556c",
+    "tools/rce/logit_audit.py": "96dfd3abf04977b43acb2f31eb3c887e4ca4a25f4159b932fb148c254dad3853",
+    "tools/rce/nuts.py": "460d7cc2dff76e3e8120c21453228e3a643266b4e91770578785e7a575fabe18",
+    "tools/rce/physical_nuts.py": "a24c35c5efd3d5acf2b5784c123f2ad6ab3dabb38d83ce5490ae5bbd5f662015",
+    "tools/rce/pilot.py": "480a96a74b2e28b086300ab59038f6c98356b27a6a067b26af0e80053618ce0c",
+    "tools/rce/recovery.py": "c51245d8f3f9a01a4f90d39a3dbcf51b6275bdc71e62c209de2de391d6cdc3fd",
+    "tools/rce/selection.py": "90292b01854580406dfcacd688ab2ec2eb5b42c0caf66d6c9d1eb45d19efa958",
+    "tools/rce/trajectory_audit.py": "34e59edf4f4a438af8f6dcee27ea1272cb0235832fd6fa9c53ac6b4e675f5415"
+  },
+  "case": "fixed_6",
+  "exact_events": true,
+  "positions": 105,
+  "schema": "exojax.p7-logit-audit/1",
+  "scope": "P7 physical replay at the recorded positions only.",
+  "streams": [
+    {
+      "evaluations": 35,
+      "inverse_error_above_limit": 2.6645352591003757e-15,
+      "maximum_logit_error": 2.220446049250313e-15,
+      "minimum_logit": -5.576535161995242,
+      "minimum_margin": 0.008942208931363826,
+      "minimum_offset": 0.0037713823488848067,
+      "reverse_error": 1.4210854715202004e-14,
+      "rounded_to_lower": 0,
+      "transitions": 6
+    },
+    {
+      "evaluations": 37,
+      "inverse_error_above_limit": 4.440892098500626e-16,
+      "maximum_logit_error": 2.6645352591003757e-15,
+      "minimum_logit": -3.6623155001539507,
+      "minimum_margin": 0.004329417647218836,
+      "minimum_offset": 0.025030392794307257,
+      "reverse_error": 1.4210854715202004e-14,
+      "rounded_to_lower": 0,
+      "transitions": 6
+    },
+    {
+      "evaluations": 33,
+      "inverse_error_above_limit": 1.7763568394002505e-15,
+      "maximum_logit_error": 5.329070518200751e-15,
+      "minimum_logit": -5.322421335886672,
+      "minimum_margin": 0.009387367396590796,
+      "minimum_offset": 0.004857213381206874,
+      "reverse_error": 7.105427357601002e-15,
+      "rounded_to_lower": 0,
+      "transitions": 6
+    }
+  ],
+  "transitions": 18
+}

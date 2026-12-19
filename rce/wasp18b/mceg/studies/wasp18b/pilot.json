@@ -1,0 +1,3164 @@
+{
+  "archive": {
+    "examples/_rce_wasp18b.py": "89bb891e0fe50824790ae933ee3f8989d3afa9b3018d48b9042fe8a8a22c1836",
+    "examples/rce_synthetic_retrieval.py": "3b62144fdbf42118017662e528ce6527ee1228f6b765a1c4110eea02f797a41e",
+    "results/_rce_p7_centered_2026_12_15.py": "d4afb413a661767105b1b719833b0be4fd8f925c9e6f8f87f32cd19ce60b0086",
+    "results/_rce_p7_cpu_2026_12_15.py": "0676306822db4ab8d0242dc659f28d6d4f9ecf7287916cb439b0278e5ebb2f76",
+    "results/_rce_p7_energy_2026_12_15.py": "871dac522946a481466e622808c05273bc91a5a4f58e40568b346d1e73791303",
+    "results/_rce_p7_response_2026_12_15.py": "80c72a171e763492f948f0af74b7e9e2cea168842101ce9a32f9df855eb2fce9",
+    "results/_rce_p7_shared_2026_12_15.py": "04013650ee541bab4d42da136cc40d828853e4a0e8cab8f540b8c338a9cc3daf",
+    "results/_rce_wasp18b_p8_branch_spectra.py": "872854433a023d74f0ab417532892d5dfd3b624c0408dbae7b5bfb8bf5db3b9c",
+    "results/_rce_wasp18b_p8_convective_stability.py": "2e70a1cdc590f476112ff511a37a26bb6f1c5507ae6648a0f9e607cd7284a065",
+    "results/_rce_wasp18b_p8_host_native.py": "03465514a1ab4f7047b679723e126f2f7a1fe5308a3caf3b5bbf60610985cd7a",
+    "results/_rce_wasp18b_p8_model.py": "73440bfe1656a8178d497572a7d8e29b3a8df1aa7af1d9af0510ac0065c2de0f",
+    "results/analyze_rce_p7_pilot_2026_12_15.py": "098360e82ffae0b8ee5669e7ad20a56cf0134182452b11468ecc5c624392a951",
+    "results/analyze_rce_p7_recovery_2026_12_15.py": "a4dbf7a75a49561e2460470da34332d2bf09dcf3cffaa3ebd1c23731d76edb65",
+    "results/analyze_rce_p7_selection_2026_12_15.py": "17099847eceae3571bdcec7c12d1a317e53a0fc43577fd1dea086346dd5b60de",
+    "results/analyze_rce_p7_shared_2026_12_15.py": "9e23e82526174742d926f0d11f0ba8980bb7cbca575a44a6f6809bf8d879e968",
+    "results/center_rce_p8_prior_2026_12_15.py": "200a9c23e10e26db83418b234bb149ec18eb09770422a779cd1c593f7a83afc2",
+    "results/check_rce_p7_gas_2026_12_15.py": "13ef592444f596a39e7a72afab5875d71dc2458cb25d835119c5c5dd7c77b95b",
+    "results/check_rce_p7_shared_2026_12_15.py": "43a040e763b7d15711c22b268ef847b51ed57087ed1d69e3e01c879fd89effde",
+    "results/check_rce_p8_chemistry_derivatives_2026_12_15.py": "a365b9e7a1bb726f0e6b4031f89ba5b0ba8fabbb2ea12acab437ed1457b3fcf7",
+    "results/check_rce_p8_prior_chemistry_2026_12_15.py": "383f4580cfe536b8ff9b5d13709fceb0e7c74da6bd6b06487e4b34b7cf920d64",
+    "results/check_rce_wasp18b_p8_preflight.py": "f0a8ba1f67d46b11fde6a8511a68d9f5874a68fb065f682e00ff732469d53904",
+    "results/continue_rce_p7_2026_12_15.py": "315ced9edaf2bbd47ddadfa6965d763986469fcbbd9cadd2f0651fb653c87c31",
+    "results/diagnose_rce_wasp18b_p8_fallback.py": "82e45530ce9f9799e75f7752b56c9202a50247bb513b060b0b4a663295700c8f",
+    "results/diagnose_rce_wasp18b_p8_initialization.py": "062ca546e6d3a929a642b3781757b5bedd2eb479d89cf13ca51f97c54fbbf561",
+    "results/diagnose_rce_wasp18b_p8_visible_equilibrium_merged.py": "1c9f78fb6dab13f87c15c5d81a46bf62661bcfce44353a2fe897f72ef87b33e8",
+    "results/rce_p7_gas_2026_12_15.json": "19e09d8ab3cf9e611572425b5b857462237a68e34daccb838b10802c809f6edc",
+    "results/rce_p7_pilot_2026_12_15.jsonl": "d5016ace144b998f75dd6e1800f50755c5eb635ff3ee4ddd76a038965bca6163",
+    "results/rce_p7_pilot_2026_12_15_part2.jsonl": "663232f32e4578d1e32d58a2610d4ec9a5ebb5f3d30eaf50bf687fb4afaad4f9",
+    "results/rce_p7_pilot_2026_12_15_part3.jsonl": "0b471b0adf001fdebb84089947b69144fc05f10e422be1e3485ea372bb0ad746",
+    "results/rce_p7_recovery_2026_12_15.jsonl": "0faf32aec5ac8de3c2cae00f572f0f000a9b8187d362fd2b9a6c9fc6672653a1",
+    "results/rce_p7_recovery_2026_12_15.log": "59440a0e3816c1556200aba4fbe72bf03a3163c8fce0e409e6fc2b8b68a93399",
+    "results/rce_p7_shared_2026_12_15.json": "838860c38bfbd8ea7196e357105a34035d0ef0a4daa009ba4b0b18d6d385a6de",
+    "results/rce_p7_shared_2026_12_15_audit.json": "bb56904faa8861db2ee6259ca3a399b83763540bb6ad3013be116df1d70f5c08",
+    "results/rce_p7_shared_2026_12_15_reference.jsonl": "02d55ad1bc2ff8d62931406de2bfdb7ef249f7e75e1c0598a2cc610d60f8883d",
+    "results/rce_wasp18b_explicit_ckd.py": "cda8eccaad8c703d6ab861f3f74ca7fe445a3177c5c3aca74fbd49c7c9f70892",
+    "results/rce_wasp18b_final8_manifest.json": "3a47729633649ebf0c21455616b6ad1aaaabf0faf855c1031edb9d5e4c027cd9",
+    "results/rce_wasp18b_final8_prior_diagnostic.json": "962c6c8cb11800b2d16c24697ed55920d355a694cc5aa2cf183cbcaf43d6c46d",
+    "results/rce_wasp18b_final8_prior_plan.json": "c6835c9415f92bb0e2aed338a70bccd6bc9fbccd3653b8235fb1a2d78dd7862f",
+    "results/rce_wasp18b_p7_acceptance.json": "951e61ccd3657fab0f85a585174036c35699eaa54aaa00009a427086342f229e",
+    "results/rce_wasp18b_p8_spectral_derivatives_complete.json": "9afd89bda8503a9505a6383e1b1fdc5f29f9d7f6df33c2a1cc9dc1fb74e893ec",
+    "results/rce_wasp18b_p8_temperature_derivatives.json": "5777af410dd2f83b2d06298a9331db5e67dfe535b2c6052fa35ba03c52731084",
+    "results/recover_rce_p7_2026_12_15.py": "46fed80c2ea8e8315589ef2e0d8720f324ae4118227d5d8fc6657c051dc2ad85",
+    "results/retry_rce_p8_prior_2026_12_15.py": "776ca3b4b309b4881be046df48a6f5f610e80753bdf6d8badf9db4cd2b3671aa",
+    "results/run_rce_p7_pilot_2026_12_15.py": "5932aba0042714368e3e744ef55929513adb7e2faa29a22fbefa335f1604c36d",
+    "src/exojax/atm/rce_device_implicit.py": "37e2c3be19cae54005bcb7e93188cdbeda61666115dae8afae1397adfc2a1fdd",
+    "tools/rce/branch.py": "bf03b0d22dd051dd88a787ddf553070eda775a1e13cfd2e1c762cc967a9b1023",
+    "tools/rce/chemistry.py": "0442cb7eb5936aa08a5fbe1743c2092805627d45be3d7e56331563c020b1782f",
+    "tools/rce/element_basis.py": "ab30f55114adcbc2a5280f9a916104290e80f85999b786b1774cd2cb6787927b",
+    "tools/rce/likelihood.py": "3d853b540040b9b7d7cb4b8bd8151f6cb51decae6139da4e1d1c8678dc2a556c",
+    "tools/rce/nuts.py": "460d7cc2dff76e3e8120c21453228e3a643266b4e91770578785e7a575fabe18",
+    "tools/rce/physical_nuts.py": "a24c35c5efd3d5acf2b5784c123f2ad6ab3dabb38d83ce5490ae5bbd5f662015",
+    "tools/rce/pilot.py": "480a96a74b2e28b086300ab59038f6c98356b27a6a067b26af0e80053618ce0c",
+    "tools/rce/recovery.py": "c51245d8f3f9a01a4f90d39a3dbcf51b6275bdc71e62c209de2de391d6cdc3fd",
+    "tools/rce/selection.py": "90292b01854580406dfcacd688ab2ec2eb5b42c0caf66d6c9d1eb45d19efa958",
+    "tools/rce/trajectory_audit.py": "34e59edf4f4a438af8f6dcee27ea1272cb0235832fd6fa9c53ac6b4e675f5415"
+  },
+  "calls": 90,
+  "depth_limited_draws": 0,
+  "final_segment_s": 14476.07762581855,
+  "hmc_ready": false,
+  "independent_states": 90,
+  "kernel_sha256": "745f80d81c8ac28c3d7f1a48ba1a1123a59045e3958c1f2303e49c0d4c8db680",
+  "linear_energy": {
+    "maximum_norm_rate_per_s": -2.3145298500309456e-08,
+    "modes": 2880,
+    "scope": "Linearized energy at each measured state with instantaneous isentropic adjustment.",
+    "slowest_per_s": -2.3190966131511094e-08,
+    "states": 90,
+    "unstable": 0
+  },
+  "maximum_balance": 0.0007097536727087572,
+  "maximum_defect": 1.7179590797085073e-07,
+  "maximum_position_error": 5.995204332975845e-15,
+  "maximum_reverse_error": 2.842170943040401e-14,
+  "minimum_margin": 34312655.549123,
+  "moving_draws": 6,
+  "numerical_replay_passed": true,
+  "numpyro_version": "0.19.0",
+  "observed_fit": false,
+  "schema": "exojax.rce-p7-pilot/1",
+  "scope": "Short noisy synthetic integrations from three starts. No posterior or mixing estimate.",
+  "selection": [
+    {
+      "checks": [
+        {
+          "choices": 15,
+          "excluded_subtree": false,
+          "maximum_error": 1.1368683772161603e-13,
+          "moving": true,
+          "retained": 13
+        },
+        {
+          "choices": 7,
+          "excluded_subtree": false,
+          "maximum_error": 3.1796787425264483e-13,
+          "moving": true,
+          "retained": 21
+        },
+        {
+          "choices": 7,
+          "excluded_subtree": false,
+          "maximum_error": 4.0778491694482e-13,
+          "moving": true,
+          "retained": 26
+        }
+      ],
+      "draws": 29,
+      "minimum_margin": 0.0227742949116283
+    },
+    {
+      "checks": [
+        {
+          "choices": 15,
+          "excluded_subtree": false,
+          "maximum_error": 0.0,
+          "moving": true,
+          "retained": 15
+        },
+        {
+          "choices": 7,
+          "excluded_subtree": false,
+          "maximum_error": 2.9531932455029164e-14,
+          "moving": true,
+          "retained": 17
+        },
+        {
+          "choices": 7,
+          "excluded_subtree": false,
+          "maximum_error": 0.0,
+          "moving": true,
+          "retained": 29
+        }
+      ],
+      "draws": 29,
+      "minimum_margin": 0.01365032221653345
+    },
+    {
+      "checks": [
+        {
+          "choices": 15,
+          "excluded_subtree": false,
+          "maximum_error": 7.549516567451064e-15,
+          "moving": true,
+          "retained": 12
+        },
+        {
+          "choices": 7,
+          "excluded_subtree": false,
+          "maximum_error": 1.7608137170554983e-13,
+          "moving": true,
+          "retained": 22
+        },
+        {
+          "choices": 7,
+          "excluded_subtree": false,
+          "maximum_error": 2.55351295663786e-14,
+          "moving": true,
+          "retained": 26
+        }
+      ],
+      "draws": 29,
+      "minimum_margin": 0.005879511651593616
+    }
+  ],
+  "settings": {
+    "draws": 2,
+    "inverse_mass": [
+      [
+        0.18585750969587994,
+        -0.05841556404600298,
+        0.018476672015545623
+      ],
+      [
+        -0.05841556404600294,
+        0.0611795158474266,
+        -0.004495086284212617
+      ],
+      [
+        0.018476672015545627,
+        -0.004495086284212622,
+        0.002034859114119653
+      ]
+    ],
+    "lower": [
+      -1.0,
+      0.2,
+      -2.302585092994046
+    ],
+    "max_depth": 4,
+    "observed": [
+      0.0003893884951051051,
+      0.00043699725247659964,
+      0.00034353677099116487,
+      0.0004801752041058133,
+      0.00032960781838109487,
+      0.0004134323599762091,
+      0.0004838133578874535,
+      0.0004977013994437553,
+      0.0004399756149725236,
+      0.0005029013001222851,
+      0.000367537587135556,
+      0.0003529174696142288,
+      0.0003175898607298295,
+      0.0004515490014988016,
+      0.0005287312620829183,
+      0.0004939215839996103,
+      0.0005122011226240898,
+      0.0004575015388269824,
+      0.0005291939405845833,
+      0.00048121239677219763,
+      0.0004800378063009916,
+      0.0005868284892115411,
+      0.0005993495071220022,
+      0.000565806198222629,
+      0.0005784124568561935,
+      0.000667579069409919,
+      0.0006369957827360993,
+      0.0006655940099581734,
+      0.0006626435799834168,
+      0.0007112070007468172,
+      0.0006809149942537452,
+      0.0006153860500148785,
+      0.0007551760245344211,
+      0.0006709128930086638,
+      0.0006418279315676943,
+      0.0006738367317275073,
+      0.0007350539242297892,
+      0.0007340084048079867,
+      0.0007834402319714571,
+      0.0007010019493022396,
+      0.0007212289290218714,
+      0.0008518585080519491,
+      0.0007402230299873936,
+      0.0007190840213948914,
+      0.0008433924808177693,
+      0.0007955094965337814,
+      0.0008501576955279569,
+      0.0008974188246556979,
+      0.0008899963123062557,
+      0.0009365030618856267,
+      0.0009848552728759224,
+      0.0009644257723754104,
+      0.0010397092050425652,
+      0.0009918687821024769,
+      0.00105379338772401,
+      0.0010569990370732742,
+      0.0009654033401082073,
+      0.0010065495552362541,
+      0.001029658362206925,
+      0.0009610900133470049,
+      0.0010065443219686298,
+      0.0010793330597122456,
+      0.001100630347388838,
+      0.001006108078745076,
+      0.00111806214827929,
+      0.0009969046201113937,
+      0.0010660151872253696,
+      0.001040412364153846,
+      0.001145955163971802,
+      0.0011013227761102317,
+      0.0011016189360854784,
+      0.0010827792869284297,
+      0.0012544803922450785,
+      0.0012187589459159425,
+      0.0013695105165710422,
+      0.0013994856734907972,
+      0.0014635909098985878,
+      0.0014143594339016859,
+      0.001580081441216906,
+      0.00152710202001631,
+      0.0014246946925549604,
+      0.0014879034330583748,
+      0.0014664477067974444,
+      0.0015896213100033488,
+      0.0015219100597987614,
+      0.001710646303887019,
+      0.0016218243613811479,
+      0.0017769736652949125,
+      0.0017174887405053553,
+      0.0016192505055793727,
+      0.0016267331755430929,
+      0.0016941998985799355,
+      0.0016293268832600182,
+      0.0017844897748145652,
+      0.0017703593059090349,
+      0.0017780383677158112,
+      0.0016991229656748575,
+      0.0017029841084252584,
+      0.0017988949538475744,
+      0.0020185328800923366,
+      0.0017162123615950672,
+      0.001754278654262667,
+      0.0019180463872507042,
+      0.0019323301715152442,
+      0.002001675644609209,
+      0.002169041197689918,
+      0.0022100543183480757,
+      0.002220588338786255,
+      0.0023032698691852586,
+      0.002343990498296475,
+      0.002351496677140276,
+      0.0023263660886904355,
+      0.002465854201372357,
+      0.0024046914815657816,
+      0.0026137689148678376,
+      0.002183533233555608,
+      0.0021444463267915378,
+      0.0025727166120601648,
+      0.002608304232891355,
+      0.0023754221706354826,
+      0.0027731128318357607
+    ],
+    "seeds": [
+      20261215,
+      20261216,
+      20261217
+    ],
+    "sigma": [
+      7.769199693946747e-05,
+      5.846388831149567e-05,
+      5.735122577186897e-05,
+      5.7746317429677716e-05,
+      5.866011483311476e-05,
+      5.497830321154392e-05,
+      6.250200388348216e-05,
+      5.695384856201631e-05,
+      5.33949269988779e-05,
+      5.359866999300164e-05,
+      5.327380485401715e-05,
+      4.885664535482175e-05,
+      5.344664542334758e-05,
+      5.019803093794674e-05,
+      4.98896443050813e-05,
+      5.536134738678692e-05,
+      5.2448729571641744e-05,
+      5.076432003599492e-05,
+      4.737712866213893e-05,
+      4.446012216269156e-05,
+      4.636299415065585e-05,
+      4.323587824134979e-05,
+      4.386027619730338e-05,
+      4.547881131788056e-05,
+      4.3250307918740514e-05,
+      4.537840396804303e-05,
+      4.547552001476343e-05,
+      4.321147778396194e-05,
+      4.624058069381871e-05,
+      4.480816037844385e-05,
+      4.9918697227981315e-05,
+      4.583522473397575e-05,
+      4.052591834756411e-05,
+      4.2231020699968604e-05,
+      4.30387951075477e-05,
+      3.949657580855075e-05,
+      4.1896206139446164e-05,
+      4.125511860886573e-05,
+      4.210085278523134e-05,
+      4.265566185661153e-05,
+      4.028807113098289e-05,
+      4.51829257047016e-05,
+      4.285378888751499e-05,
+      5.087121048923749e-05,
+      4.34766841031179e-05,
+      4.619309604440198e-05,
+      4.347604978935069e-05,
+      4.1185901084441546e-05,
+      4.02973295299538e-05,
+      4.412534180328969e-05,
+      4.7733655148815236e-05,
+      4.295582667085307e-05,
+      4.515812251406553e-05,
+      4.498564424772993e-05,
+      4.4243785764561405e-05,
+      4.512524607044612e-05,
+      4.769650227571625e-05,
+      5.0339727099590775e-05,
+      4.879417403325537e-05,
+      5.335918544684065e-05,
+      4.930193704660868e-05,
+      5.301153459409233e-05,
+      5.1146916057903925e-05,
+      4.937878275035192e-05,
+      5.962730650078526e-05,
+      5.68004028647025e-05,
+      6.079969632411204e-05,
+      5.439195232439678e-05,
+      6.311761312975717e-05,
+      5.891306167600146e-05,
+      5.6560803661733604e-05,
+      6.61410708762601e-05,
+      5.855883632670926e-05,
+      6.163881102630263e-05,
+      6.137909432140977e-05,
+      6.5302392381714e-05,
+      6.468093453184013e-05,
+      6.604171110075174e-05,
+      6.643133124586392e-05,
+      7.213985204597675e-05,
+      6.915511982559518e-05,
+      6.672951239240087e-05,
+      7.440528706489196e-05,
+      7.570146692713233e-05,
+      8.227901350113858e-05,
+      7.658653203727391e-05,
+      8.004532935368421e-05,
+      8.518745474224021e-05,
+      7.820343947780725e-05,
+      8.415013996075655e-05,
+      8.613882097485106e-05,
+      8.534918868972683e-05,
+      9.032837946848418e-05,
+      0.00010053045560375469,
+      9.853483483124457e-05,
+      9.023984149174623e-05,
+      9.696488277906861e-05,
+      9.914250506893305e-05,
+      0.00010945459656369384,
+      0.00010174982412376694,
+      0.00010249834624414088,
+      0.00011041458829802286,
+      0.0001065959779124928,
+      0.00012439748019459293,
+      0.00010781414124168464,
+      0.00011476102388953077,
+      0.0001173104733733,
+      0.00011944322589835212,
+      0.00013817988916301892,
+      0.00013701633441807182,
+      0.0001400292287238059,
+      0.00013572642131941669,
+      0.00014875290395352639,
+      0.0001603386855759712,
+      0.00015699802068349337,
+      0.0001558965389297129,
+      0.00016241707032821942,
+      0.00017300469258929604,
+      0.00020375429604402163,
+      0.00020977366579862057,
+      0.00020619514554174985
+    ],
+    "starts": [
+      [
+        -0.024,
+        0.61,
+        -0.7115678613038976
+      ],
+      [
+        0.02,
+        0.588,
+        -0.674726499815993
+      ],
+      [
+        0.016,
+        0.61,
+        -0.7161730314898858
+      ]
+    ],
+    "step_size": 0.04,
+    "target_accept": 0.85,
+    "upper": [
+      1.0,
+      1.2,
+      0.0
+    ],
+    "warmup": 1
+  },
+  "states": [
+    {
+      "active": [],
+      "balance": 6.611662684008479e-06,
+      "defect": 8.050942477665818e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 60215332.98084263,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198182.96671431063,
+        "maximum_norm_rate_per_s": -4.498338569807779e-08,
+        "minimum_heat_capacity_J_kg_K": 16025.473266911968,
+        "modes": 32,
+        "relative_cell_energy_error": 2.4345213097945606e-16,
+        "relative_column_energy_error": 2.4345213097945606e-16,
+        "slowest_per_s": -4.5062632476671126e-08,
+        "unstable": 0
+      },
+      "flux_error": 9.148934623226523e-07,
+      "iterations": 8,
+      "margin": 35628491.021204464,
+      "parameters": [
+        -0.024000000000000132,
+        0.6100000000000001,
+        -0.7115678613038976
+      ]
+    },
+    {
+      "active": [],
+      "balance": 6.51444133836776e-06,
+      "defect": 1.1102171444881303e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 55193862.61910759,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 192501.51308814442,
+        "maximum_norm_rate_per_s": -3.9669492390450346e-08,
+        "minimum_heat_capacity_J_kg_K": 16158.072655014892,
+        "modes": 32,
+        "relative_cell_energy_error": 2.512698832005758e-16,
+        "relative_column_energy_error": 3.219395378507377e-16,
+        "slowest_per_s": -3.974910326054909e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.549909939058125e-06,
+      "iterations": 8,
+      "margin": 35559529.458835244,
+      "parameters": [
+        0.020000000000000018,
+        0.588,
+        -0.6747264998159932
+      ]
+    },
+    {
+      "active": [],
+      "balance": 5.6804128689691424e-06,
+      "defect": 1.1834952083907105e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 56538421.126079604,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198360.92894263114,
+        "maximum_norm_rate_per_s": -4.2340032368224066e-08,
+        "minimum_heat_capacity_J_kg_K": 15969.05820007106,
+        "modes": 32,
+        "relative_cell_energy_error": 2.4885127725555627e-16,
+        "relative_column_energy_error": 3.2661730139791764e-16,
+        "slowest_per_s": -4.2412540017796496e-08,
+        "unstable": 0
+      },
+      "flux_error": 4.5675988076254725e-06,
+      "iterations": 8,
+      "margin": 35506927.945074946,
+      "parameters": [
+        0.016000000000000014,
+        0.6100000000000001,
+        -0.7161730314898858
+      ]
+    },
+    {
+      "active": [],
+      "balance": 5.060675903223455e-06,
+      "defect": 8.701341059808294e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 60415758.34989169,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198152.52212947613,
+        "maximum_norm_rate_per_s": -4.5146390450637606e-08,
+        "minimum_heat_capacity_J_kg_K": 16027.296912646774,
+        "modes": 32,
+        "relative_cell_energy_error": 2.4312228111380226e-16,
+        "relative_column_energy_error": 1.8993928212015802e-16,
+        "slowest_per_s": -4.522596274319142e-08,
+        "unstable": 0
+      },
+      "flux_error": 8.291681297123432e-07,
+      "iterations": 8,
+      "margin": 35634004.870710604,
+      "parameters": [
+        -0.02578164620330703,
+        0.6107924070298875,
+        -0.7113296228576549
+      ]
+    },
+    {
+      "active": [],
+      "balance": 4.79510345030576e-06,
+      "defect": 1.0328508784332838e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 54468600.60585108,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 192448.6428341481,
+        "maximum_norm_rate_per_s": -3.9049913141732876e-08,
+        "minimum_heat_capacity_J_kg_K": 16158.507602756257,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2599281545871425e-16,
+        "relative_column_energy_error": 1.9194217980038498e-16,
+        "slowest_per_s": -3.9128482456914036e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.0307412594556808e-06,
+      "iterations": 8,
+      "margin": 35539307.309165426,
+      "parameters": [
+        0.02658842623104296,
+        0.5842191450655797,
+        -0.6741234963489553
+      ]
+    },
+    {
+      "active": [],
+      "balance": 9.023890015669167e-06,
+      "defect": 9.878847048737287e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 56214490.99873299,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198348.19181934552,
+        "maximum_norm_rate_per_s": -4.206253538906425e-08,
+        "minimum_heat_capacity_J_kg_K": 15968.017900297913,
+        "modes": 32,
+        "relative_cell_energy_error": 1.247151498201287e-16,
+        "relative_column_energy_error": 2.8060908709528956e-16,
+        "slowest_per_s": -4.2134636802109836e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.3026583474129438e-06,
+      "iterations": 8,
+      "margin": 35497677.84868663,
+      "parameters": [
+        0.019121208780590315,
+        0.6088433105039289,
+        -0.7159926950098368
+      ]
+    },
+    {
+      "active": [],
+      "balance": 4.760484443977475e-06,
+      "defect": 8.047246344852644e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 60648051.671501905,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198122.57946687134,
+        "maximum_norm_rate_per_s": -4.5337456745163594e-08,
+        "minimum_heat_capacity_J_kg_K": 16029.199442377789,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2137134089631546e-16,
+        "relative_column_energy_error": 2.2188198257607672e-16,
+        "slowest_per_s": -4.5417396691007e-08,
+        "unstable": 0
+      },
+      "flux_error": 3.5484408726915717e-06,
+      "iterations": 8,
+      "margin": 35640254.5830425,
+      "parameters": [
+        -0.02782588604874059,
+        0.6117408208084293,
+        -0.7110944767782501
+      ]
+    },
+    {
+      "active": [],
+      "balance": 7.729802746325731e-06,
+      "defect": 1.2260644764456032e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 55952859.83003159,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 192572.15938427302,
+        "maximum_norm_rate_per_s": -4.0321720906531796e-08,
+        "minimum_heat_capacity_J_kg_K": 16157.478829057729,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2499944489697798e-16,
+        "relative_column_energy_error": 2.1874902856971147e-16,
+        "slowest_per_s": -4.0402301940260345e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.3554817996919155e-06,
+      "iterations": 8,
+      "margin": 35580052.01584752,
+      "parameters": [
+        0.013198842636906294,
+        0.5919523709624239,
+        -0.6753792411696848
+      ]
+    },
+    {
+      "active": [],
+      "balance": 9.986790246330202e-06,
+      "defect": 1.1871317601627677e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 55928308.25418924,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198334.43450661414,
+        "maximum_norm_rate_per_s": -4.181741513505732e-08,
+        "minimum_heat_capacity_J_kg_K": 15967.157116637585,
+        "modes": 32,
+        "relative_cell_energy_error": 1.249732607598537e-16,
+        "relative_column_energy_error": 1.0154077436738112e-16,
+        "slowest_per_s": -4.188916112677779e-08,
+        "unstable": 0
+      },
+      "flux_error": 8.610804798081517e-07,
+      "iterations": 8,
+      "margin": 35489439.008957036,
+      "parameters": [
+        0.021900058359414665,
+        0.6078388074897503,
+        -0.7158093732158652
+      ]
+    },
+    {
+      "active": [],
+      "balance": 6.053072866052389e-06,
+      "defect": 1.399310576068677e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 60912377.52878817,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198093.58153277583,
+        "maximum_norm_rate_per_s": -4.555679658919593e-08,
+        "minimum_heat_capacity_J_kg_K": 16031.179333462938,
+        "modes": 32,
+        "relative_cell_energy_error": 2.423145550395537e-16,
+        "relative_column_energy_error": 4.089058116292469e-16,
+        "slowest_per_s": -4.5637146648027e-08,
+        "unstable": 0
+      },
+      "flux_error": 3.648645360954106e-06,
+      "iterations": 8,
+      "margin": 35647226.81328953,
+      "parameters": [
+        -0.030131475764803906,
+        0.612845010181992,
+        -0.7108629524693348
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.00012116793368477374,
+      "defect": 1.0152511018243022e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 56748113.95026182,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 192661.6962423714,
+        "maximum_norm_rate_per_s": -4.100897952672911e-08,
+        "minimum_heat_capacity_J_kg_K": 16156.744770718571,
+        "modes": 32,
+        "relative_cell_energy_error": 3.725697324294887e-16,
+        "relative_column_energy_error": 3.0271290759895956e-16,
+        "slowest_per_s": -4.10905711897175e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.667445758357644e-06,
+      "iterations": 7,
+      "margin": 35600899.72903292,
+      "parameters": [
+        0.0061677765320879985,
+        0.5960787160688337,
+        -0.6760833281830136
+      ]
+    },
+    {
+      "active": [],
+      "balance": 3.3383112167939544e-06,
+      "defect": 8.56806832501732e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 55679970.77232961,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198319.1482618342,
+        "maximum_norm_rate_per_s": -4.160465287120008e-08,
+        "minimum_heat_capacity_J_kg_K": 15966.477293473896,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2519867036244652e-16,
+        "relative_column_energy_error": 1.095488365671407e-16,
+        "slowest_per_s": -4.1676094057463693e-08,
+        "unstable": 0
+      },
+      "flux_error": 9.142386261373758e-07,
+      "iterations": 8,
+      "margin": 35482245.63473471,
+      "parameters": [
+        0.024330565078505284,
+        0.6069871780462425,
+        -0.7156235884459161
+      ]
+    },
+    {
+      "active": [],
+      "balance": 1.1376963811926544e-05,
+      "defect": 8.041858515668854e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 60046608.05730426,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198213.50767587344,
+        "maximum_norm_rate_per_s": -4.4848239250644195e-08,
+        "minimum_heat_capacity_J_kg_K": 16023.730110965891,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2186560918447414e-16,
+        "relative_column_energy_error": 2.437312183689483e-16,
+        "slowest_per_s": -4.49272027912237e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.2235395843163133e-06,
+      "iterations": 8,
+      "margin": 35623724.24407056,
+      "parameters": [
+        -0.02248181901727686,
+        0.609363699612492,
+        -0.7118086587045314
+      ]
+    },
+    {
+      "active": [],
+      "balance": 5.8895384427160025e-06,
+      "defect": 1.0379791582987292e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 53776633.64445081,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 192412.76017811502,
+        "maximum_norm_rate_per_s": -3.8462213750791405e-08,
+        "minimum_heat_capacity_J_kg_K": 16158.769954821613,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2635159664717402e-16,
+        "relative_column_energy_error": 3.000850420370383e-16,
+        "slowest_per_s": -3.853988687611654e-08,
+        "unstable": 0
+      },
+      "flux_error": 9.715731721371412e-07,
+      "iterations": 8,
+      "margin": 35519419.84359972,
+      "parameters": [
+        0.03296035072058867,
+        0.5806115652257572,
+        -0.673570461304372
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.00035202283470425755,
+      "defect": 1.0020701059645628e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 56899975.833710514,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198373.21117977015,
+        "maximum_norm_rate_per_s": -4.264991730158606e-08,
+        "minimum_heat_capacity_J_kg_K": 15970.276311989099,
+        "modes": 32,
+        "relative_cell_energy_error": 1.241062151849133e-16,
+        "relative_column_energy_error": 1.4434619363792164e-16,
+        "slowest_per_s": -4.2722882135379556e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.080334186553955e-06,
+      "iterations": 7,
+      "margin": 35517151.345462106,
+      "parameters": [
+        0.012543189004983635,
+        0.6113080582737468,
+        -0.7163498358107769
+      ]
+    },
+    {
+      "active": [],
+      "balance": 7.880182238295674e-06,
+      "defect": 8.0476857462907e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 59909416.01511875,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198243.78371565085,
+        "maximum_norm_rate_per_s": -4.4740757786889276e-08,
+        "minimum_heat_capacity_J_kg_K": 16022.069018990496,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2197933760859472e-16,
+        "relative_column_energy_error": 1.5247417201074342e-16,
+        "slowest_per_s": -4.481947956122512e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.0258227121084929e-06,
+      "iterations": 8,
+      "margin": 35619713.55455092,
+      "parameters": [
+        -0.021227616984012654,
+        0.6088834901137516,
+        -0.7120514789443528
+      ]
+    },
+    {
+      "active": [],
+      "balance": 6.049885996617377e-06,
+      "defect": 1.2513938435943264e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 53115690.49395564,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 192393.13848287467,
+        "maximum_norm_rate_per_s": -3.790415509277986e-08,
+        "minimum_heat_capacity_J_kg_K": 16158.86185970482,
+        "modes": 32,
+        "relative_cell_energy_error": 2.534206550194729e-16,
+        "relative_column_energy_error": 1.742267003258876e-16,
+        "slowest_per_s": -3.7980965490601046e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.4628894859924912e-06,
+      "iterations": 8,
+      "margin": 35499852.00420565,
+      "parameters": [
+        0.03913115789951305,
+        0.5771743444175403,
+        -0.6730659193412596
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.000404818361857906,
+      "defect": 1.5715813840446e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 57298990.01023393,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198385.63247628225,
+        "maximum_norm_rate_per_s": -4.299217992234738e-08,
+        "minimum_heat_capacity_J_kg_K": 15971.670233576902,
+        "modes": 32,
+        "relative_cell_energy_error": 2.4751706251143534e-16,
+        "relative_column_energy_error": 1.7790288868009414e-16,
+        "slowest_per_s": -4.306565269601616e-08,
+        "unstable": 0
+      },
+      "flux_error": 8.499919204041362e-07,
+      "iterations": 7,
+      "margin": 35528306.26565237,
+      "parameters": [
+        0.008758428297023002,
+        0.6127664969267271,
+        -0.7165225266703461
+      ]
+    },
+    {
+      "active": [],
+      "balance": 5.698137101717293e-06,
+      "defect": 1.0064070773220421e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 59803593.797622465,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198273.48146263623,
+        "maximum_norm_rate_per_s": -4.466076675609102e-08,
+        "minimum_heat_capacity_J_kg_K": 16020.491597925607,
+        "modes": 32,
+        "relative_cell_energy_error": 2.4413396350429627e-16,
+        "relative_column_energy_error": 2.36504777144787e-16,
+        "slowest_per_s": -4.473928802617755e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.0401563486084342e-06,
+      "iterations": 8,
+      "margin": 35616465.854969725,
+      "parameters": [
+        -0.02023758456199376,
+        0.6085592586859557,
+        -0.7122957864265747
+      ]
+    },
+    {
+      "active": [],
+      "balance": 1.1525364243425429e-05,
+      "defect": 1.0473930424089478e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 52483638.92336251,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 192388.79506041363,
+        "maximum_norm_rate_per_s": -3.737369990643955e-08,
+        "minimum_heat_capacity_J_kg_K": 16158.773513211127,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2706838894988994e-16,
+        "relative_column_energy_error": 1.9854435773420301e-16,
+        "slowest_per_s": -3.7449678131552036e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.4518445823341608e-06,
+      "iterations": 8,
+      "margin": 35480582.0640799,
+      "parameters": [
+        0.045115736945121165,
+        0.5739043590450494,
+        -0.6726084160519572
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.00042322684021200985,
+      "defect": 1.1758486687398562e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 57735244.865474224,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198398.80766492788,
+        "maximum_norm_rate_per_s": -4.336677544101598e-08,
+        "minimum_heat_capacity_J_kg_K": 15973.237677280807,
+        "modes": 32,
+        "relative_cell_energy_error": 1.233843316780901e-16,
+        "relative_column_energy_error": 1.8507649751713515e-16,
+        "slowest_per_s": -4.3440807005894456e-08,
+        "unstable": 0
+      },
+      "flux_error": 9.349168976768851e-07,
+      "iterations": 7,
+      "margin": 35540347.25101846,
+      "parameters": [
+        0.004654315039298806,
+        0.614374126845785,
+        -0.7166904853986333
+      ]
+    },
+    {
+      "active": [],
+      "balance": 6.899135769344866e-06,
+      "defect": 1.2078838609403734e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 59728984.07983968,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198302.33587046168,
+        "maximum_norm_rate_per_s": -4.4608106379708875e-08,
+        "minimum_heat_capacity_J_kg_K": 16018.99945722435,
+        "modes": 32,
+        "relative_cell_energy_error": 2.442565852094969e-16,
+        "relative_column_energy_error": 3.8165091438983885e-16,
+        "slowest_per_s": -4.468646818847381e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.2503587640821934e-06,
+      "iterations": 8,
+      "margin": 35613985.912440084,
+      "parameters": [
+        -0.019511594831863488,
+        0.6083908050144009,
+        -0.7125410467283202
+      ]
+    },
+    {
+      "active": [],
+      "balance": 5.606343620456755e-06,
+      "defect": 1.0516774392781555e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 51878488.3570344,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 192398.7998030791,
+        "maximum_norm_rate_per_s": -3.686895688975711e-08,
+        "minimum_heat_capacity_J_kg_K": 16158.495889002581,
+        "modes": 32,
+        "relative_cell_energy_error": 1.274251581612822e-16,
+        "relative_column_energy_error": 1.911377372419233e-16,
+        "slowest_per_s": -3.694413052991261e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.6089470591396093e-06,
+      "iterations": 8,
+      "margin": 35461587.96165577,
+      "parameters": [
+        0.050928228028412015,
+        0.5707983789766584,
+        -0.6721965368249097
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.00037645567499566823,
+      "defect": 9.772723686925485e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 58208454.09544468,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198413.3710715784,
+        "maximum_norm_rate_per_s": -4.377361258473463e-08,
+        "minimum_heat_capacity_J_kg_K": 15974.976103888359,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2298551130169696e-16,
+        "relative_column_energy_error": 2.4981431983157196e-16,
+        "slowest_per_s": -4.3848253293486555e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.0032090358436108e-06,
+      "iterations": 7,
+      "margin": 35553225.33212532,
+      "parameters": [
+        0.00024045514258519418,
+        0.6161295227210818,
+        -0.7168530516412093
+      ]
+    },
+    {
+      "active": [],
+      "balance": 5.483219865709543e-06,
+      "defect": 9.973889710126497e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 61208896.53853144,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198065.87931681456,
+        "maximum_norm_rate_per_s": -4.5804880436645974e-08,
+        "minimum_heat_capacity_J_kg_K": 16033.228236481837,
+        "modes": 32,
+        "relative_cell_energy_error": 1.209197644027722e-16,
+        "relative_column_energy_error": 2.87184440456584e-16,
+        "slowest_per_s": -4.588592364263403e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.4218821888789535e-06,
+      "iterations": 8,
+      "margin": 35654903.08312822,
+      "parameters": [
+        -0.03269677459013709,
+        0.614104592686542,
+        -0.7106355731458416
+      ]
+    },
+    {
+      "active": [],
+      "balance": 1.9871207769028842e-05,
+      "defect": 1.1061344575835893e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 51298373.188024625,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 192422.2756183558,
+        "maximum_norm_rate_per_s": -3.6388161916254786e-08,
+        "minimum_heat_capacity_J_kg_K": 16158.021032816443,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2777997167091826e-16,
+        "relative_column_energy_error": 1.5972496458864782e-16,
+        "slowest_per_s": -3.6462556227805975e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.2618256732821465e-06,
+      "iterations": 8,
+      "margin": 35442847.33625595,
+      "parameters": [
+        0.056582131042298256,
+        0.5678530825556998,
+        -0.6718288938624748
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.0002864755515474826,
+      "defect": 1.1693279778452404e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 58718249.195407085,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198429.95370236534,
+        "maximum_norm_rate_per_s": -4.421254498727906e-08,
+        "minimum_heat_capacity_J_kg_K": 15976.882597509839,
+        "modes": 32,
+        "relative_cell_energy_error": 2.4512816888999445e-16,
+        "relative_column_energy_error": 1.6852561611187117e-16,
+        "slowest_per_s": -4.42878456019897e-08,
+        "unstable": 0
+      },
+      "flux_error": 8.482747944071889e-07,
+      "iterations": 7,
+      "margin": 35566888.14215481,
+      "parameters": [
+        -0.004472474773635549,
+        0.6180309850438019,
+        -0.7170095192113013
+      ]
+    },
+    {
+      "active": [],
+      "balance": 5.448659067042172e-06,
+      "defect": 9.950009527383477e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 61538528.44802431,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198040.23413019365,
+        "maximum_norm_rate_per_s": -4.6082193869936725e-08,
+        "minimum_heat_capacity_J_kg_K": 16035.349097267697,
+        "modes": 32,
+        "relative_cell_energy_error": 3.619771188343423e-16,
+        "relative_column_energy_error": 5.278832983000825e-16,
+        "slowest_per_s": -4.616373508139748e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.6896810848265886e-06,
+      "iterations": 8,
+      "margin": 35663285.50026574,
+      "parameters": [
+        -0.035527035808260776,
+        0.6155206919291589,
+        -0.7104135193205696
+      ]
+    },
+    {
+      "active": [],
+      "balance": 9.119413152802736e-05,
+      "defect": 1.0593673759312348e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 50741559.5060552,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 192458.3943721621,
+        "maximum_norm_rate_per_s": -3.5929682689100216e-08,
+        "minimum_heat_capacity_J_kg_K": 16157.342149468566,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2813250346049879e-16,
+        "relative_column_energy_error": 1.581635589590532e-16,
+        "slowest_per_s": -3.600332078380099e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.1694355634972453e-06,
+      "iterations": 8,
+      "margin": 35424338.19940288,
+      "parameters": [
+        0.062090165519420815,
+        0.5650651125172144,
+        -0.6715041365557759
+      ]
+    },
+    {
+      "active": [],
+      "balance": 1.0252741049043834e-05,
+      "defect": 1.1656560536911952e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 59264160.867916815,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198449.1811708492,
+        "maximum_norm_rate_per_s": -4.468335032920368e-08,
+        "minimum_heat_capacity_J_kg_K": 15978.953875741616,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2212215893722458e-16,
+        "relative_column_energy_error": 1.2212215893722458e-16,
+        "slowest_per_s": -4.475936165602279e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.3210810720920563e-06,
+      "iterations": 8,
+      "margin": 35581280.04830874,
+      "parameters": [
+        -0.009472638525616861,
+        0.6200764945492543,
+        -0.7171591293041153
+      ]
+    },
+    {
+      "active": [],
+      "balance": 5.898182280361652e-06,
+      "defect": 1.3892785336183575e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 61901364.97467761,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198017.20720634834,
+        "maximum_norm_rate_per_s": -4.638907705843776e-08,
+        "minimum_heat_capacity_J_kg_K": 16037.544446387352,
+        "modes": 32,
+        "relative_cell_energy_error": 2.4075213608685713e-16,
+        "relative_column_energy_error": 1.9561111057057142e-16,
+        "slowest_per_s": -4.6471161355349864e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.3840326573699713e-06,
+      "iterations": 8,
+      "margin": 35672354.56304272,
+      "parameters": [
+        -0.03861931715308364,
+        0.617092467564724,
+        -0.710197259548671
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.0003840503341052681,
+      "defect": 1.1068065451886534e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 50206458.254940316,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 192506.34194605358,
+        "maximum_norm_rate_per_s": -3.549202307079464e-08,
+        "minimum_heat_capacity_J_kg_K": 16156.453397027122,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2848235106981156e-16,
+        "relative_column_energy_error": 1.9272352660471736e-16,
+        "slowest_per_s": -3.556492582048192e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.6970298020169139e-06,
+      "iterations": 8,
+      "margin": 35406039.73374356,
+      "parameters": [
+        0.06746405885865436,
+        0.5624311437430751,
+        -0.6712209686860806
+      ]
+    },
+    {
+      "active": [],
+      "balance": 6.201167707331479e-06,
+      "defect": 1.0121363512373904e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 59845593.45588855,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198471.62529290316,
+        "maximum_norm_rate_per_s": -4.5185708370213965e-08,
+        "minimum_heat_capacity_J_kg_K": 15981.186167003625,
+        "modes": 32,
+        "relative_cell_energy_error": 2.433239686118289e-16,
+        "relative_column_energy_error": 2.5092784263094855e-16,
+        "slowest_per_s": -4.526248066825836e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.1765805538743734e-06,
+      "iterations": 8,
+      "margin": 35596342.112469114,
+      "parameters": [
+        -0.014746898812831088,
+        0.6222636458134003,
+        -0.7173010591257971
+      ]
+    },
+    {
+      "active": [],
+      "balance": 5.696099833585322e-06,
+      "defect": 1.3851852268137812e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 62297468.02558273,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 197997.3504963948,
+        "maximum_norm_rate_per_s": -4.672570890866764e-08,
+        "minimum_heat_capacity_J_kg_K": 16039.812678615328,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2007193295634124e-16,
+        "relative_column_energy_error": 1.5008991619542656e-16,
+        "slowest_per_s": -4.6808381782279446e-08,
+        "unstable": 0
+      },
+      "flux_error": 8.848146535456181e-07,
+      "iterations": 8,
+      "margin": 35682086.614602074,
+      "parameters": [
+        -0.04197011369070647,
+        0.6188188313237586,
+        -0.709987242251894
+      ]
+    },
+    {
+      "active": [],
+      "balance": 6.833055522292852e-06,
+      "defect": 1.1725174275814944e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 49691592.494720116,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 192565.38026283364,
+        "maximum_norm_rate_per_s": -3.507379696603031e-08,
+        "minimum_heat_capacity_J_kg_K": 16155.349847891644,
+        "modes": 32,
+        "relative_cell_energy_error": 1.288292042419373e-16,
+        "relative_column_energy_error": 2.2343815110711e-16,
+        "slowest_per_s": -3.5145983578639924e-08,
+        "unstable": 0
+      },
+      "flux_error": 9.214709280058742e-07,
+      "iterations": 9,
+      "margin": 35387931.60017172,
+      "parameters": [
+        0.07271484301821474,
+        0.5599478473200774,
+        -0.6709781198904512
+      ]
+    },
+    {
+      "active": [],
+      "balance": 2.8667127480730414e-06,
+      "defect": 1.1575184043766892e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 60461806.70260821,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198497.8057633571,
+        "maximum_norm_rate_per_s": -4.5719184011541035e-08,
+        "minimum_heat_capacity_J_kg_K": 15983.575343312852,
+        "modes": 32,
+        "relative_cell_energy_error": 2.4237165768408905e-16,
+        "relative_column_energy_error": 2.1207520047357794e-16,
+        "slowest_per_s": -4.579676690157162e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.2078817235305905e-06,
+      "iterations": 8,
+      "margin": 35612012.41119672,
+      "parameters": [
+        -0.020280762024055377,
+        0.6245895993719377,
+        -0.7174344181921697
+      ]
+    },
+    {
+      "active": [],
+      "balance": 1.2311487807892263e-05,
+      "defect": 1.0209506701932974e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 62726858.45753742,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 197981.22285095663,
+        "maximum_norm_rate_per_s": -4.709224430360067e-08,
+        "minimum_heat_capacity_J_kg_K": 16042.152202803733,
+        "modes": 32,
+        "relative_cell_energy_error": 2.39495617805574e-16,
+        "relative_column_energy_error": 1.646532372413321e-16,
+        "slowest_per_s": -4.7175551151020334e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.3787939678877592e-06,
+      "iterations": 8,
+      "margin": 35692455.6462471,
+      "parameters": [
+        -0.045575311166079935,
+        0.6206984087331826,
+        -0.7097838920336452
+      ]
+    },
+    {
+      "active": [],
+      "balance": 2.9781804187223315e-06,
+      "defect": 1.496310093696884e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 49195643.11416375,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 192634.85815208935,
+        "maximum_norm_rate_per_s": -3.467375954052908e-08,
+        "minimum_heat_capacity_J_kg_K": 16154.027766337644,
+        "modes": 32,
+        "relative_cell_energy_error": 2.5834534842640585e-16,
+        "relative_column_energy_error": 3.2293168553300733e-16,
+        "slowest_per_s": -3.474524733873627e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.1649099178612232e-06,
+      "iterations": 9,
+      "margin": 35369996.08153961,
+      "parameters": [
+        0.07785228006067224,
+        0.5576120404468581,
+        -0.6707743950031346
+      ]
+    },
+    {
+      "active": [],
+      "balance": 5.99185295868665e-06,
+      "defect": 1.5374166634522467e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 61111896.70150368,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198528.18652636837,
+        "maximum_norm_rate_per_s": -4.628320620613791e-08,
+        "minimum_heat_capacity_J_kg_K": 15986.116909976028,
+        "modes": 32,
+        "relative_cell_energy_error": 2.4139207609166806e-16,
+        "relative_column_energy_error": 2.300768225248711e-16,
+        "slowest_per_s": -4.636164873615178e-08,
+        "unstable": 0
+      },
+      "flux_error": 6.333139026537538e-07,
+      "iterations": 8,
+      "margin": 35628226.31790546,
+      "parameters": [
+        -0.0260583263523243,
+        0.6270510333877066,
+        -0.7175582445941455
+      ]
+    },
+    {
+      "active": [],
+      "balance": 5.270660039968789e-06,
+      "defect": 8.763493545404384e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 63189505.19835462,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 197969.39763424598,
+        "maximum_norm_rate_per_s": -4.748880730367646e-08,
+        "minimum_heat_capacity_J_kg_K": 16044.561361957692,
+        "modes": 32,
+        "relative_cell_energy_error": 1.1940503966076645e-16,
+        "relative_column_energy_error": 1.940331894487455e-16,
+        "slowest_per_s": -4.757279419407361e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.451058778911829e-06,
+      "iterations": 8,
+      "margin": 35703433.26743339,
+      "parameters": [
+        -0.04943013060487689,
+        0.6227294978304974,
+        -0.7095876051038541
+      ]
+    },
+    {
+      "active": [],
+      "balance": 1.3053824659436941e-05,
+      "defect": 9.642476312494773e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 48717421.10468169,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 192714.09665612585,
+        "maximum_norm_rate_per_s": -3.429078650332651e-08,
+        "minimum_heat_capacity_J_kg_K": 16152.484133335593,
+        "modes": 32,
+        "relative_cell_energy_error": 2.590250416084085e-16,
+        "relative_column_energy_error": 4.209156926136638e-16,
+        "slowest_per_s": -3.43615917883273e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.1384108802303672e-06,
+      "iterations": 9,
+      "margin": 35352217.38135745,
+      "parameters": [
+        0.08288510633396262,
+        0.5554206474267556,
+        -0.6706086517572705
+      ]
+    },
+    {
+      "active": [],
+      "balance": 6.544214556924999e-06,
+      "defect": 9.569757562124644e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 61794776.94199587,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198562.93199984223,
+        "maximum_norm_rate_per_s": -4.687708813476094e-08,
+        "minimum_heat_capacity_J_kg_K": 15988.79704096888,
+        "modes": 32,
+        "relative_cell_energy_error": 2.4039043426568426e-16,
+        "relative_column_energy_error": 2.4039043426568426e-16,
+        "slowest_per_s": -4.695655907596425e-08,
+        "unstable": 0
+      },
+      "flux_error": 9.735813364386559e-07,
+      "iterations": 8,
+      "margin": 35644912.8961918,
+      "parameters": [
+        -0.032062226913033176,
+        0.6296440850621833,
+        -0.7176715012227595
+      ]
+    },
+    {
+      "active": [],
+      "balance": 6.821443093940616e-06,
+      "defect": 1.1749461028281997e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 63685309.99456588,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 197962.41408636136,
+        "maximum_norm_rate_per_s": -4.7915473704781167e-08,
+        "minimum_heat_capacity_J_kg_K": 16047.038565791636,
+        "modes": 32,
+        "relative_cell_energy_error": 2.3808984083768007e-16,
+        "relative_column_energy_error": 2.8273168599474508e-16,
+        "slowest_per_s": -4.800018607984667e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.3070093700662255e-06,
+      "iterations": 8,
+      "margin": 35714988.7123028,
+      "parameters": [
+        -0.05352904183793794,
+        0.6249100166858297,
+        -0.7093987419542662
+      ]
+    },
+    {
+      "active": [],
+      "balance": 1.2160424375906587e-05,
+      "defect": 1.7179590797085073e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 48255863.91531167,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 192802.45847138425,
+        "maximum_norm_rate_per_s": -3.3923866284354536e-08,
+        "minimum_heat_capacity_J_kg_K": 16150.716948663108,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2984849899466216e-16,
+        "relative_column_energy_error": 2.3535040442782513e-16,
+        "slowest_per_s": -3.399400352440251e-08,
+        "unstable": 0
+      },
+      "flux_error": 7.959897629916668e-07,
+      "iterations": 9,
+      "margin": 35334582.05803687,
+      "parameters": [
+        0.08782100783388413,
+        0.5533707213120791,
+        -0.6704798020965659
+      ]
+    },
+    {
+      "active": [],
+      "balance": 1.3218275853432715e-05,
+      "defect": 9.528542929817635e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 62510367.41898521,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198602.69981832567,
+        "maximum_norm_rate_per_s": -4.7501009487806396e-08,
+        "minimum_heat_capacity_J_kg_K": 15991.620087629912,
+        "modes": 32,
+        "relative_cell_energy_error": 1.1968498247684648e-16,
+        "relative_column_energy_error": 2.0944871933448133e-16,
+        "slowest_per_s": -4.7581437247131555e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.0029762051999569e-06,
+      "iterations": 8,
+      "margin": 35662034.303661406,
+      "parameters": [
+        -0.03828487154235438,
+        0.6323671113064573,
+        -0.7177740933889833
+      ]
+    },
+    {
+      "active": [],
+      "balance": 7.678143447265029e-06,
+      "defect": 1.1702412885074211e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 64214093.31442447,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 197960.7819347726,
+        "maximum_norm_rate_per_s": -4.837226247960429e-08,
+        "minimum_heat_capacity_J_kg_K": 16049.582210145238,
+        "modes": 32,
+        "relative_cell_energy_error": 1.1866901565199146e-16,
+        "relative_column_energy_error": 2.373380313039829e-16,
+        "slowest_per_s": -4.845774694792939e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.4057732187211514e-06,
+      "iterations": 8,
+      "margin": 35727088.819595724,
+      "parameters": [
+        -0.05786569593656421,
+        0.6272374522272433,
+        -0.709217621779259
+      ]
+    },
+    {
+      "active": [],
+      "balance": 7.182083209045231e-06,
+      "defect": 1.3985474165816087e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 47810029.66568772,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 192899.31702713206,
+        "maximum_norm_rate_per_s": -3.357209542259078e-08,
+        "minimum_heat_capacity_J_kg_K": 16148.724848850661,
+        "modes": 32,
+        "relative_cell_energy_error": 2.6036081714676357e-16,
+        "relative_column_energy_error": 3.0917847036178177e-16,
+        "slowest_per_s": -3.364157831098889e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.4391407603397965e-06,
+      "iterations": 9,
+      "margin": 35317079.05192908,
+      "parameters": [
+        0.09266663155945154,
+        0.551459450685214,
+        -0.6703868109410631
+      ]
+    },
+    {
+      "active": [],
+      "balance": 1.0987801942974329e-05,
+      "defect": 1.1382505883557381e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 63257097.235584006,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198647.71761537436,
+        "maximum_norm_rate_per_s": -4.815377066001366e-08,
+        "minimum_heat_capacity_J_kg_K": 15994.582719928278,
+        "modes": 32,
+        "relative_cell_energy_error": 1.1916792039354493e-16,
+        "relative_column_energy_error": 8.937594029515869e-17,
+        "slowest_per_s": -4.823520294427906e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.413689460605383e-06,
+      "iterations": 8,
+      "margin": 35679517.585191764,
+      "parameters": [
+        -0.04470504900729755,
+        0.6352148524013157,
+        -0.7178647562871279
+      ]
+    },
+    {
+      "active": [],
+      "balance": 8.657007128931582e-06,
+      "defect": 1.369821639836038e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 49521242.03594576,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 194884.94572703264,
+        "maximum_norm_rate_per_s": -3.6503905119592436e-08,
+        "minimum_heat_capacity_J_kg_K": 15967.9215884134,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2809932178610573e-16,
+        "relative_column_energy_error": 2.922265778245537e-16,
+        "slowest_per_s": -3.656888379015061e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.529246219433844e-06,
+      "iterations": 9,
+      "margin": 35279978.44464704,
+      "parameters": [
+        0.09841056086752276,
+        0.609785628471397,
+        -0.695902204052443
+      ]
+    },
+    {
+      "active": [],
+      "balance": 1.0460513294674456e-05,
+      "defect": 1.1741654137996788e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 62560704.42369006,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198788.24020347232,
+        "maximum_norm_rate_per_s": -4.5094934314892035e-08,
+        "minimum_heat_capacity_J_kg_K": 16176.329411881416,
+        "modes": 32,
+        "relative_cell_energy_error": 1.217458752370729e-16,
+        "relative_column_energy_error": 1.5598690264749967e-16,
+        "slowest_per_s": -4.518414675783128e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.2487871572375298e-06,
+      "iterations": 8,
+      "margin": 35765298.88151933,
+      "parameters": [
+        -0.07099571407106631,
+        0.555414878311888,
+        -0.6992709182691761
+      ]
+    },
+    {
+      "active": [],
+      "balance": 1.19705218821764e-05,
+      "defect": 1.3901587928102713e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 89753288.48439118,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 205686.67819240803,
+        "maximum_norm_rate_per_s": -7.067263715452177e-08,
+        "minimum_heat_capacity_J_kg_K": 16069.227461891092,
+        "modes": 32,
+        "relative_cell_energy_error": 2.198007720978255e-16,
+        "relative_column_energy_error": 4.670766407078792e-16,
+        "slowest_per_s": -7.07882932061985e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.8536520656198263e-06,
+      "iterations": 11,
+      "margin": 36122704.89848973,
+      "parameters": [
+        -0.2705175826957714,
+        0.650922813775827,
+        -0.7485342843667562
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.0006015917024342343,
+      "defect": 1.033719650927657e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 45996447.86054315,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 193071.41685035243,
+        "maximum_norm_rate_per_s": -3.400612402701815e-08,
+        "minimum_heat_capacity_J_kg_K": 15923.21717473619,
+        "modes": 32,
+        "relative_cell_energy_error": 2.590750214732763e-16,
+        "relative_column_energy_error": 2.590750214732763e-16,
+        "slowest_per_s": -3.4065828809394866e-08,
+        "unstable": 0
+      },
+      "flux_error": 7.322872988879681e-06,
+      "iterations": 9,
+      "margin": 35112553.603125066,
+      "parameters": [
+        0.15122647800154398,
+        0.6251146934104235,
+        -0.6885465454665347
+      ]
+    },
+    {
+      "active": [],
+      "balance": 1.1171418009325862e-05,
+      "defect": 1.2429889197334848e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 87508250.7528626,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 205661.95108445696,
+        "maximum_norm_rate_per_s": -6.620741017143016e-08,
+        "minimum_heat_capacity_J_kg_K": 16173.890822133373,
+        "modes": 32,
+        "relative_cell_energy_error": 2.2121016424738182e-16,
+        "relative_column_energy_error": 3.3181524637107275e-16,
+        "slowest_per_s": -6.63276881739129e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.1484662536531687e-06,
+      "iterations": 11,
+      "margin": 36153556.75298707,
+      "parameters": [
+        -0.2739022030061571,
+        0.5923841081325518,
+        -0.7347053161688997
+      ]
+    },
+    {
+      "active": [],
+      "balance": 4.5020817196927965e-05,
+      "defect": 8.445624539442596e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 43640660.48744819,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 192811.8665179292,
+        "maximum_norm_rate_per_s": -3.218929673704221e-08,
+        "minimum_heat_capacity_J_kg_K": 15899.46694330503,
+        "modes": 32,
+        "relative_cell_energy_error": 2.619112071336117e-16,
+        "relative_column_energy_error": 2.7828065757946244e-16,
+        "slowest_per_s": -3.224571226293542e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.5823461581021547e-06,
+      "iterations": 10,
+      "margin": 34994031.93964379,
+      "parameters": [
+        0.18379008501668959,
+        0.6253818985269712,
+        -0.6855165749910916
+      ]
+    },
+    {
+      "active": [],
+      "balance": 7.434097642544657e-05,
+      "defect": 9.46590778829854e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 52594820.58838015,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 191839.64681471314,
+        "maximum_norm_rate_per_s": -3.993952537336877e-08,
+        "minimum_heat_capacity_J_kg_K": 15936.135669033356,
+        "modes": 32,
+        "relative_cell_energy_error": 3.7401442658230976e-16,
+        "relative_column_energy_error": 3.7401442658230976e-16,
+        "slowest_per_s": -4.0007320065281866e-08,
+        "unstable": 0
+      },
+      "flux_error": 8.181377779692411e-07,
+      "iterations": 8,
+      "margin": 35351640.06361155,
+      "parameters": [
+        0.08697203553078259,
+        0.6660413663992478,
+        -0.6902853048334316
+      ]
+    },
+    {
+      "active": [],
+      "balance": 2.5040048058144748e-05,
+      "defect": 1.563773666064831e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 106745416.42693244,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 207329.13378993064,
+        "maximum_norm_rate_per_s": -8.463971000128478e-08,
+        "minimum_heat_capacity_J_kg_K": 16136.966834845185,
+        "modes": 32,
+        "relative_cell_energy_error": 2.1176715650572744e-16,
+        "relative_column_energy_error": 2.8456211655457125e-16,
+        "slowest_per_s": -8.478008373644846e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.2294040061533451e-06,
+      "iterations": 14,
+      "margin": 36306793.395803325,
+      "parameters": [
+        -0.3919004160026348,
+        0.6483567941647541,
+        -0.7590705203511312
+      ]
+    },
+    {
+      "active": [],
+      "balance": 9.693163156043738e-05,
+      "defect": 1.196513598684141e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 39137046.1160607,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 188564.65167978822,
+        "maximum_norm_rate_per_s": -2.883940699205323e-08,
+        "minimum_heat_capacity_J_kg_K": 15862.50176781265,
+        "modes": 32,
+        "relative_cell_energy_error": 1.3335080138578603e-16,
+        "relative_column_energy_error": 2.1252783970859645e-16,
+        "slowest_per_s": -2.889035169166714e-08,
+        "unstable": 0
+      },
+      "flux_error": 9.26302163861692e-07,
+      "iterations": 13,
+      "margin": 34718859.8199528,
+      "parameters": [
+        0.2617121537151248,
+        0.6481855009330355,
+        -0.664157327820506
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.00046774253132753074,
+      "defect": 1.205316438654083e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 85813245.93540083,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 203163.47961205948,
+        "maximum_norm_rate_per_s": -6.67277735157855e-08,
+        "minimum_heat_capacity_J_kg_K": 16124.883058910176,
+        "modes": 32,
+        "relative_cell_energy_error": 2.1989101786541494e-16,
+        "relative_column_energy_error": 2.9547855525665134e-16,
+        "slowest_per_s": -6.684383042910908e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.0750809451565146e-06,
+      "iterations": 10,
+      "margin": 36102010.23460994,
+      "parameters": [
+        -0.23564465704439552,
+        0.6614149639227435,
+        -0.7247109311834721
+      ]
+    },
+    {
+      "active": [],
+      "balance": 2.8806010959669948e-05,
+      "defect": 1.3161834066510567e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 38057214.3210491,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 189687.58936845607,
+        "maximum_norm_rate_per_s": -2.6517078177687055e-08,
+        "minimum_heat_capacity_J_kg_K": 16064.040343160907,
+        "modes": 32,
+        "relative_cell_energy_error": 2.7526173961564004e-16,
+        "relative_column_energy_error": 3.0966945706759508e-16,
+        "slowest_per_s": -2.6571891189588413e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.0615185601636767e-06,
+      "iterations": 13,
+      "margin": 34785900.44937402,
+      "parameters": [
+        0.23832246435721705,
+        0.5704360125679349,
+        -0.64809767652526
+      ]
+    },
+    {
+      "active": [],
+      "balance": 1.3793527614325285e-05,
+      "defect": 1.2700525955801718e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 87642839.22542734,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 205189.1999283898,
+        "maximum_norm_rate_per_s": -6.874674219039017e-08,
+        "minimum_heat_capacity_J_kg_K": 16071.848090406613,
+        "modes": 32,
+        "relative_cell_energy_error": 2.2058326304964074e-16,
+        "relative_column_energy_error": 1.9301035516843565e-16,
+        "slowest_per_s": -6.886028455223546e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.0679941624403e-06,
+      "iterations": 11,
+      "margin": 36100716.660739794,
+      "parameters": [
+        -0.2546756219316404,
+        0.649600744953486,
+        -0.7445272682750419
+      ]
+    },
+    {
+      "active": [],
+      "balance": 3.0169394449330866e-05,
+      "defect": 1.1918232393249604e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 101920169.75149092,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 205109.1067230548,
+        "maximum_norm_rate_per_s": -8.121259164635084e-08,
+        "minimum_heat_capacity_J_kg_K": 16173.226363377311,
+        "modes": 32,
+        "relative_cell_energy_error": 2.102698901178872e-16,
+        "relative_column_energy_error": 2.891210989120949e-16,
+        "slowest_per_s": -8.135381741035501e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.0194635251536965e-06,
+      "iterations": 13,
+      "margin": 36280816.3325963,
+      "parameters": [
+        -0.3416231673897139,
+        0.6993728506456436,
+        -0.730366057406157
+      ]
+    },
+    {
+      "active": [],
+      "balance": 8.482165867462754e-06,
+      "defect": 9.604763754285655e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 32807798.091263942,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 188134.91389565493,
+        "maximum_norm_rate_per_s": -2.3145298500309456e-08,
+        "minimum_heat_capacity_J_kg_K": 15929.519642375886,
+        "modes": 32,
+        "relative_cell_energy_error": 1.4227475104365307e-16,
+        "relative_column_energy_error": 1.600590949241097e-16,
+        "slowest_per_s": -2.3190966131511094e-08,
+        "unstable": 0
+      },
+      "flux_error": 4.40963776782155e-06,
+      "iterations": 16,
+      "margin": 34312655.549123,
+      "parameters": [
+        0.34640338821152583,
+        0.608810088987759,
+        -0.6352566634117003
+      ]
+    },
+    {
+      "active": [],
+      "balance": 1.0910778655670583e-05,
+      "defect": 1.5163908991564712e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 60860880.72674166,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 197511.34572969854,
+        "maximum_norm_rate_per_s": -4.5971008996245144e-08,
+        "minimum_heat_capacity_J_kg_K": 16003.876070011642,
+        "modes": 32,
+        "relative_cell_energy_error": 2.411881844812722e-16,
+        "relative_column_energy_error": 1.9596539989103365e-16,
+        "slowest_per_s": -4.605027335978256e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.0903604561462998e-06,
+      "iterations": 8,
+      "margin": 35628981.816217005,
+      "parameters": [
+        -0.021989512956623214,
+        0.6305623726184837,
+        -0.711156062272646
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.00028279754042159766,
+      "defect": 7.52351347130001e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 93094615.23675752,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 202804.11185517118,
+        "maximum_norm_rate_per_s": -7.339903466858825e-08,
+        "minimum_heat_capacity_J_kg_K": 16168.530121756581,
+        "modes": 32,
+        "relative_cell_energy_error": 4.3072227649819493e-16,
+        "relative_column_energy_error": 6.225282902512974e-16,
+        "slowest_per_s": -7.35290191899201e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.347449142485857e-06,
+      "iterations": 11,
+      "margin": 36197514.6800379,
+      "parameters": [
+        -0.27863899003370574,
+        0.6966164700252644,
+        -0.7172853015349461
+      ]
+    },
+    {
+      "active": [],
+      "balance": 9.403636795468628e-06,
+      "defect": 1.1751990369518403e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 34200074.44012719,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 184422.87692883928,
+        "maximum_norm_rate_per_s": -2.507693709763227e-08,
+        "minimum_heat_capacity_J_kg_K": 15817.345771408001,
+        "modes": 32,
+        "relative_cell_energy_error": 1.3725284546857477e-16,
+        "relative_column_energy_error": 2.2303587388643396e-16,
+        "slowest_per_s": -2.5121957448084993e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.314445398747921e-06,
+      "iterations": 16,
+      "margin": 34334955.92527167,
+      "parameters": [
+        0.35333319514497163,
+        0.666022017497985,
+        -0.6388806577726438
+      ]
+    },
+    {
+      "active": [],
+      "balance": 2.5748537154868245e-05,
+      "defect": 1.1577096473032435e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 45382246.82877631,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 191006.8366551217,
+        "maximum_norm_rate_per_s": -3.3536355206456466e-08,
+        "minimum_heat_capacity_J_kg_K": 15932.497451931287,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2953651525680984e-16,
+        "relative_column_energy_error": 2.10496837292316e-16,
+        "slowest_per_s": -3.359588047368996e-08,
+        "unstable": 0
+      },
+      "flux_error": 8.806237019598484e-07,
+      "iterations": 9,
+      "margin": 35084704.87696831,
+      "parameters": [
+        0.1639680228475291,
+        0.6348763472195078,
+        -0.6795493468305491
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.00033702437940519303,
+      "defect": 9.076660958370214e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 75551929.35720773,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 197874.92028660513,
+        "maximum_norm_rate_per_s": -5.797136665764004e-08,
+        "minimum_heat_capacity_J_kg_K": 16133.198040514068,
+        "modes": 32,
+        "relative_cell_energy_error": 1.1217614923946202e-16,
+        "relative_column_energy_error": 2.5940734511625595e-16,
+        "slowest_per_s": -5.807610752749011e-08,
+        "unstable": 0
+      },
+      "flux_error": 6.085581844672561e-06,
+      "iterations": 9,
+      "margin": 35963912.103735656,
+      "parameters": [
+        -0.1460888810123362,
+        0.6713406450385915,
+        -0.6994315298097113
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.0005504074215423316,
+      "defect": 9.583377852881135e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 43823425.67173302,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 191197.26631953297,
+        "maximum_norm_rate_per_s": -3.388961882918524e-08,
+        "minimum_heat_capacity_J_kg_K": 15811.342194166347,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2789280796603891e-16,
+        "relative_column_energy_error": 1.4387940896179376e-16,
+        "slowest_per_s": -3.394470090777835e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.078980858437717e-06,
+      "iterations": 11,
+      "margin": 34908984.76850591,
+      "parameters": [
+        0.23106637793098161,
+        0.7200720964999023,
+        -0.6615198321976885
+      ]
+    },
+    {
+      "active": [],
+      "balance": 3.596500027924776e-05,
+      "defect": 1.1624288630109805e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 41383714.894765586,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 187112.78971582453,
+        "maximum_norm_rate_per_s": -3.064350078832847e-08,
+        "minimum_heat_capacity_J_kg_K": 15898.226865530714,
+        "modes": 32,
+        "relative_cell_energy_error": 2.622548763714501e-16,
+        "relative_column_energy_error": 2.294730168250188e-16,
+        "slowest_per_s": -3.0698037639141915e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.3056560419499874e-06,
+      "iterations": 12,
+      "margin": 34856624.7442692,
+      "parameters": [
+        0.23368960993357302,
+        0.6608276949045904,
+        -0.6592036680967226
+      ]
+    },
+    {
+      "active": [],
+      "balance": 4.813948180526495e-06,
+      "defect": 8.561335364310606e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 71732725.42423657,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 196389.0366785509,
+        "maximum_norm_rate_per_s": -5.5308813379705864e-08,
+        "minimum_heat_capacity_J_kg_K": 16092.327249924387,
+        "modes": 32,
+        "relative_cell_energy_error": 2.26715520008164e-16,
+        "relative_column_energy_error": 2.8870804501039637e-16,
+        "slowest_per_s": -5.540659604316366e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.6685808077454567e-06,
+      "iterations": 9,
+      "margin": 35879783.66644632,
+      "parameters": [
+        -0.10726762488669284,
+        0.6815122571720962,
+        -0.6976185566641113
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.0004571994941215962,
+      "defect": 8.740452611662148e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 94512892.14529558,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 207049.33775878965,
+        "maximum_norm_rate_per_s": -7.112379010019205e-08,
+        "minimum_heat_capacity_J_kg_K": 16212.579077302133,
+        "modes": 32,
+        "relative_cell_energy_error": 2.1857491020658736e-16,
+        "relative_column_energy_error": 3.0054050153405763e-16,
+        "slowest_per_s": -7.1255400532039e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.1009396985173225e-06,
+      "iterations": 11,
+      "margin": 36246985.48460102,
+      "parameters": [
+        -0.3352219618230774,
+        0.5638692257541877,
+        -0.7434117058230378
+      ]
+    },
+    {
+      "active": [],
+      "balance": 7.71315535530448e-06,
+      "defect": 8.287344640251767e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 67572201.14096652,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 194601.63837824928,
+        "maximum_norm_rate_per_s": -5.1863056223496245e-08,
+        "minimum_heat_capacity_J_kg_K": 16089.491283412284,
+        "modes": 32,
+        "relative_cell_energy_error": 1.1466329163814168e-16,
+        "relative_column_energy_error": 1.1466329163814168e-16,
+        "slowest_per_s": -5.195587566860972e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.3886747183278203e-06,
+      "iterations": 9,
+      "margin": 35799307.52106847,
+      "parameters": [
+        -0.06537368893338258,
+        0.6872478770984927,
+        -0.6863599856990243
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.0007097536727087572,
+      "defect": 1.060690609337224e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 106444409.96365821,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 206002.04852077627,
+        "maximum_norm_rate_per_s": -8.440927285470603e-08,
+        "minimum_heat_capacity_J_kg_K": 16204.863276853841,
+        "modes": 32,
+        "relative_cell_energy_error": 2.0796421793056256e-16,
+        "relative_column_energy_error": 2.7945191784419346e-16,
+        "slowest_per_s": -8.455864635363735e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.1804368114098907e-06,
+      "iterations": 13,
+      "margin": 36332833.936474405,
+      "parameters": [
+        -0.3759965185540549,
+        0.6891799118192693,
+        -0.7322253081720353
+      ]
+    },
+    {
+      "active": [],
+      "balance": 4.9381007556803524e-05,
+      "defect": 8.077732908237152e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 72932696.58343677,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 200034.6584066394,
+        "maximum_norm_rate_per_s": -5.5568888081728135e-08,
+        "minimum_heat_capacity_J_kg_K": 16091.12356934842,
+        "modes": 32,
+        "relative_cell_energy_error": 1.1428698581849385e-16,
+        "relative_column_energy_error": 1.9107355441529442e-16,
+        "slowest_per_s": -5.566702263569699e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.3570534065365791e-06,
+      "iterations": 9,
+      "margin": 35908803.75998164,
+      "parameters": [
+        -0.13561813214473528,
+        0.6392950322549513,
+        -0.7144259979363472
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.00010112709423992783,
+      "defect": 1.210707394303127e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 105916676.1610733,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 204634.52284670528,
+        "maximum_norm_rate_per_s": -8.390126082254194e-08,
+        "minimum_heat_capacity_J_kg_K": 16233.962448375114,
+        "modes": 32,
+        "relative_cell_energy_error": 2.0673798325685103e-16,
+        "relative_column_energy_error": 1.550534874426383e-16,
+        "slowest_per_s": -8.405384335017896e-08,
+        "unstable": 0
+      },
+      "flux_error": 7.579510565847158e-07,
+      "iterations": 13,
+      "margin": 36341317.51784592,
+      "parameters": [
+        -0.3677166903710889,
+        0.703234424469489,
+        -0.7209093964280382
+      ]
+    },
+    {
+      "active": [],
+      "balance": 4.378118319436908e-06,
+      "defect": 7.819740929471865e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 97145237.36523326,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 205714.4451413552,
+        "maximum_norm_rate_per_s": -7.544162734022302e-08,
+        "minimum_heat_capacity_J_kg_K": 16192.760009671381,
+        "modes": 32,
+        "relative_cell_energy_error": 2.151197297038879e-16,
+        "relative_column_energy_error": 2.3528720436362737e-16,
+        "slowest_per_s": -7.557670238114603e-08,
+        "unstable": 0
+      },
+      "flux_error": 9.508512448519468e-07,
+      "iterations": 14,
+      "margin": 36253177.23986541,
+      "parameters": [
+        -0.32433150493362317,
+        0.6514801899811951,
+        -0.7301043549522033
+      ]
+    },
+    {
+      "active": [],
+      "balance": 7.547278073616326e-06,
+      "defect": 7.904846042968471e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 61993306.929139405,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 193908.88964400865,
+        "maximum_norm_rate_per_s": -4.843240936704209e-08,
+        "minimum_heat_capacity_J_kg_K": 15973.67854235728,
+        "modes": 32,
+        "relative_cell_energy_error": 1.1696927030973878e-16,
+        "relative_column_energy_error": 2.1931738183076022e-16,
+        "slowest_per_s": -4.8512882380401154e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.1954980436712503e-06,
+      "iterations": 8,
+      "margin": 35619813.0174129,
+      "parameters": [
+        0.00016162518483309185,
+        0.7059691470218474,
+        -0.6932908956419959
+      ]
+    },
+    {
+      "active": [],
+      "balance": 7.131668098736554e-05,
+      "defect": 1.0616426253935831e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 139023954.3752341,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 207706.99086683724,
+        "maximum_norm_rate_per_s": -1.1184052057903162e-07,
+        "minimum_heat_capacity_J_kg_K": 16289.040467700059,
+        "modes": 32,
+        "relative_cell_energy_error": 1.943341236140153e-16,
+        "relative_column_energy_error": 2.4291765451751915e-16,
+        "slowest_per_s": -1.120418078352773e-07,
+        "unstable": 0
+      },
+      "flux_error": 1.2610253179445863e-06,
+      "iterations": 20,
+      "margin": 36559803.25553883,
+      "parameters": [
+        -0.571007627418659,
+        0.6950013015553074,
+        -0.753761859486114
+      ]
+    },
+    {
+      "active": [],
+      "balance": 1.4410747098736465e-05,
+      "defect": 1.0631297335066903e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 55016256.451981716,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 192258.68019464533,
+        "maximum_norm_rate_per_s": -4.1465349301088816e-08,
+        "minimum_heat_capacity_J_kg_K": 16004.029794399012,
+        "modes": 32,
+        "relative_cell_energy_error": 2.455857752167162e-16,
+        "relative_column_energy_error": 2.86836510897649e-16,
+        "slowest_per_s": -4.1538714138265907e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.2932287063449621e-06,
+      "iterations": 8,
+      "margin": 35459740.54557081,
+      "parameters": [
+        0.05651564866127434,
+        0.6628069393565604,
+        -0.68228531816795
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.00019334841636009514,
+      "defect": 6.778819101959917e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 86419158.39713654,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 206185.7162339832,
+        "maximum_norm_rate_per_s": -6.405876389549015e-08,
+        "minimum_heat_capacity_J_kg_K": 16216.779742706569,
+        "modes": 32,
+        "relative_cell_energy_error": 2.2303309867587107e-16,
+        "relative_column_energy_error": 2.4307122863503136e-16,
+        "slowest_per_s": -6.41804785496132e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.3105309335514903e-06,
+      "iterations": 10,
+      "margin": 36166632.84355342,
+      "parameters": [
+        -0.2810015707522956,
+        0.5478950833526097,
+        -0.7345916208959942
+      ]
+    },
+    {
+      "active": [],
+      "balance": 8.397546480409801e-06,
+      "defect": 9.714661271931118e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 113074531.96299237,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 207380.53542183148,
+        "maximum_norm_rate_per_s": -8.691271840620479e-08,
+        "minimum_heat_capacity_J_kg_K": 16282.480095742001,
+        "modes": 32,
+        "relative_cell_energy_error": 2.0764057637785402e-16,
+        "relative_column_energy_error": 7.786521614169526e-17,
+        "slowest_per_s": -8.70744900509377e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.3429962564259768e-06,
+      "iterations": 14,
+      "margin": 36422655.97345837,
+      "parameters": [
+        -0.4425904619426223,
+        0.6139887583358967,
+        -0.7403029240699477
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.0003693469043355435,
+      "defect": 1.0998648012520125e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 46599734.671512716,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 189374.28306539098,
+        "maximum_norm_rate_per_s": -3.4706221367323085e-08,
+        "minimum_heat_capacity_J_kg_K": 15936.092140624252,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2836038940777624e-16,
+        "relative_column_energy_error": 1.8451805977367834e-16,
+        "slowest_per_s": -3.476739953451298e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.18302705232054e-06,
+      "iterations": 9,
+      "margin": 35131017.163690835,
+      "parameters": [
+        0.15596866936065257,
+        0.6522828417254811,
+        -0.6752993059942267
+      ]
+    },
+    {
+      "active": [],
+      "balance": 7.779060979373753e-06,
+      "defect": 8.108804729246837e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 74466858.39558348,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 203098.39247511572,
+        "maximum_norm_rate_per_s": -5.4567838898890796e-08,
+        "minimum_heat_capacity_J_kg_K": 16194.882669608849,
+        "modes": 32,
+        "relative_cell_energy_error": 1.155351286219188e-16,
+        "relative_column_energy_error": 1.0154454664035833e-16,
+        "slowest_per_s": -5.467310119897042e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.2006639735773206e-06,
+      "iterations": 9,
+      "margin": 35996256.76837089,
+      "parameters": [
+        -0.18155636074704873,
+        0.5552121775487682,
+        -0.7181284821058784
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.00011304838699288666,
+      "defect": 1.569438072035253e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 76959424.10645634,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 203585.13753571236,
+        "maximum_norm_rate_per_s": -5.6113357377527024e-08,
+        "minimum_heat_capacity_J_kg_K": 16233.035074558013,
+        "modes": 32,
+        "relative_cell_energy_error": 2.291179427480823e-16,
+        "relative_column_energy_error": 2.434378141698374e-16,
+        "slowest_per_s": -5.6224151594787104e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.374341081827879e-06,
+      "iterations": 9,
+      "margin": 36052878.97674745,
+      "parameters": [
+        -0.2061087368889002,
+        0.5464048016976267,
+        -0.7160434101134037
+      ]
+    },
+    {
+      "active": [],
+      "balance": 0.00011088870815001428,
+      "defect": 1.71738904282614e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 47017962.94087118,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 190014.42710582298,
+        "maximum_norm_rate_per_s": -3.5189146099126775e-08,
+        "minimum_heat_capacity_J_kg_K": 15919.927653757068,
+        "modes": 32,
+        "relative_cell_energy_error": 3.843726266840797e-16,
+        "relative_column_energy_error": 5.445278878024462e-16,
+        "slowest_per_s": -3.5250200097636084e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.461055944673717e-06,
+      "iterations": 9,
+      "margin": 35140230.91808063,
+      "parameters": [
+        0.15213821225052726,
+        0.6554608788607653,
+        -0.6794779024138562
+      ]
+    },
+    {
+      "active": [],
+      "balance": 8.992894436232746e-06,
+      "defect": 1.1970435564901447e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 67641320.21403143,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 198924.08333614285,
+        "maximum_norm_rate_per_s": -4.992152158955391e-08,
+        "minimum_heat_capacity_J_kg_K": 16149.345067044324,
+        "modes": 32,
+        "relative_cell_energy_error": 1.175734615666199e-16,
+        "relative_column_energy_error": 2.0575355774158482e-16,
+        "slowest_per_s": -5.001615515980066e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.3481330825015903e-06,
+      "iterations": 9,
+      "margin": 35849668.110625684,
+      "parameters": [
+        -0.10458164964880334,
+        0.5953648150390178,
+        -0.7033359009851956
+      ]
+    },
+    {
+      "active": [],
+      "balance": 4.371540853753686e-06,
+      "defect": 1.1108620454457472e-07,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 54314876.78151047,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 199153.22435778027,
+        "maximum_norm_rate_per_s": -3.8322323573047075e-08,
+        "minimum_heat_capacity_J_kg_K": 16158.812665213087,
+        "modes": 32,
+        "relative_cell_energy_error": 2.55168286934881e-16,
+        "relative_column_energy_error": 1.3213182045627015e-16,
+        "slowest_per_s": -3.840006289920032e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.2820819392800331e-06,
+      "iterations": 8,
+      "margin": 35553853.5963887,
+      "parameters": [
+        0.0018534932280358518,
+        0.5174988908616536,
+        -0.6978304524676975
+      ]
+    },
+    {
+      "active": [],
+      "balance": 1.889323175419122e-05,
+      "defect": 9.613704026513028e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 57127643.55042494,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 193011.2277459106,
+        "maximum_norm_rate_per_s": -4.369374053101106e-08,
+        "minimum_heat_capacity_J_kg_K": 15965.058295440793,
+        "modes": 32,
+        "relative_cell_energy_error": 1.2112707953373966e-16,
+        "relative_column_energy_error": 9.084530965030476e-17,
+        "slowest_per_s": -4.37677458462343e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.4479592209681869e-06,
+      "iterations": 8,
+      "margin": 35501022.9115923,
+      "parameters": [
+        0.037139076194306675,
+        0.672097077371675,
+        -0.6946791850398246
+      ]
+    },
+    {
+      "active": [],
+      "balance": 5.43477653991431e-06,
+      "defect": 7.915767817604416e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 68384061.8178714,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 195444.36536649466,
+        "maximum_norm_rate_per_s": -5.2282403931693577e-08,
+        "minimum_heat_capacity_J_kg_K": 16087.63187068943,
+        "modes": 32,
+        "relative_cell_energy_error": 2.2987054766278517e-16,
+        "relative_column_energy_error": 2.8015472996401943e-16,
+        "slowest_per_s": -5.2375691455961246e-08,
+        "unstable": 0
+      },
+      "flux_error": 7.003982318565249e-07,
+      "iterations": 9,
+      "margin": 35818451.68202472,
+      "parameters": [
+        -0.08009378990970062,
+        0.6713886240853884,
+        -0.6944011248577917
+      ]
+    },
+    {
+      "active": [],
+      "balance": 3.091944381594658e-05,
+      "defect": 9.123831575505862e-08,
+      "energy": {
+        "active_connections": 0,
+        "bottom_flux_log_temperature_derivative": 38991553.2803864,
+        "dynamic_groups": 32,
+        "entropy_tangent_residual": 0.0,
+        "layers": 32,
+        "maximum_heat_capacity_J_kg_K": 199368.400328245,
+        "maximum_norm_rate_per_s": -2.696894513533737e-08,
+        "minimum_heat_capacity_J_kg_K": 16048.201416559757,
+        "modes": 32,
+        "relative_cell_energy_error": 1.3894268185635834e-16,
+        "relative_column_energy_error": 1.6933639351243675e-16,
+        "slowest_per_s": -2.702380797428794e-08,
+        "unstable": 0
+      },
+      "flux_error": 1.0629737516865134e-06,
+      "iterations": 13,
+      "margin": 34864588.71551404,
+      "parameters": [
+        0.1996772496624486,
+        0.5124143839123663,
+        -0.681329276002526
+      ]
+    }
+  ],
+  "trajectories": [
+    [
+      {
+        "acceptance": 0.9999744627017073,
+        "depth_limited": true,
+        "directions": [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "maximum_energy_error": 0.000671200957867768,
+        "maximum_position_error": 2.220446049250313e-16,
+        "moved": true,
+        "phase": "warmup",
+        "retained": 13,
+        "reverse_error": 6.938893903907228e-18,
+        "step_size": 0.04,
+        "steps": 15,
+        "turned": false
+      },
+      {
+        "acceptance": 0.9594225929755107,
+        "depth_limited": false,
+        "directions": [
+          1,
+          1,
+          -1
+        ],
+        "maximum_energy_error": 0.13385524363843615,
+        "maximum_position_error": 2.7755575615628914e-15,
+        "moved": true,
+        "phase": "draw",
+        "retained": 21,
+        "reverse_error": 1.4210854715202004e-14,
+        "step_size": 0.5253923876040969,
+        "steps": 7,
+        "turned": true
+      },
+      {
+        "acceptance": 0.9174171195829517,
+        "depth_limited": false,
+        "directions": [
+          -1,
+          1,
+          -1
+        ],
+        "maximum_energy_error": 0.147674322634316,
+        "maximum_position_error": 1.5543122344752192e-15,
+        "moved": true,
+        "phase": "draw",
+        "retained": 26,
+        "reverse_error": 3.552713678800501e-15,
+        "step_size": 0.5253923876040969,
+        "steps": 7,
+        "turned": true
+      }
+    ],
+    [
+      {
+        "acceptance": 1.0,
+        "depth_limited": true,
+        "directions": [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "maximum_energy_error": 0.0009483765734330518,
+        "maximum_position_error": 6.661338147750939e-16,
+        "moved": true,
+        "phase": "warmup",
+        "retained": 15,
+        "reverse_error": 1.4210854715202004e-14,
+        "step_size": 0.04,
+        "steps": 15,
+        "turned": false
+      },
+      {
+        "acceptance": 0.8945872874186312,
+        "depth_limited": false,
+        "directions": [
+          -1,
+          -1,
+          1
+        ],
+        "maximum_energy_error": 1.0279840722622566,
+        "maximum_position_error": 2.4424906541753444e-15,
+        "moved": true,
+        "phase": "draw",
+        "retained": 17,
+        "reverse_error": 2.842170943040401e-14,
+        "step_size": 0.5254167829015798,
+        "steps": 7,
+        "turned": true
+      },
+      {
+        "acceptance": 0.9783032078111215,
+        "depth_limited": false,
+        "directions": [
+          -1,
+          1,
+          -1
+        ],
+        "maximum_energy_error": 0.5605210705047057,
+        "maximum_position_error": 2.4424906541753444e-15,
+        "moved": true,
+        "phase": "draw",
+        "retained": 29,
+        "reverse_error": 7.105427357601002e-15,
+        "step_size": 0.5254167829015798,
+        "steps": 7,
+        "turned": true
+      }
+    ],
+    [
+      {
+        "acceptance": 0.9999923309967292,
+        "depth_limited": true,
+        "directions": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "maximum_energy_error": 0.0012661196360568283,
+        "maximum_position_error": 3.3306690738754696e-16,
+        "moved": true,
+        "phase": "warmup",
+        "retained": 12,
+        "reverse_error": 1.4210854715202004e-14,
+        "step_size": 0.04,
+        "steps": 15,
+        "turned": false
+      },
+      {
+        "acceptance": 0.8998306364448807,
+        "depth_limited": false,
+        "directions": [
+          -1,
+          1,
+          -1
+        ],
+        "maximum_energy_error": 0.4815449278695496,
+        "maximum_position_error": 1.4432899320127035e-15,
+        "moved": true,
+        "phase": "draw",
+        "retained": 22,
+        "reverse_error": 2.842170943040401e-14,
+        "step_size": 0.525409456728972,
+        "steps": 7,
+        "turned": true
+      },
+      {
+        "acceptance": 0.8333709125123769,
+        "depth_limited": false,
+        "directions": [
+          -1,
+          -1,
+          -1
+        ],
+        "maximum_energy_error": 0.8463782532321602,
+        "maximum_position_error": 5.995204332975845e-15,
+        "moved": true,
+        "phase": "draw",
+        "retained": 26,
+        "reverse_error": 2.220446049250313e-15,
+        "step_size": 0.525409456728972,
+        "steps": 7,
+        "turned": true
+      }
+    ]
+  ]
+}

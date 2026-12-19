@@ -1,0 +1,83 @@
+{
+  "archive": {
+    "mceg/studies/wasp18b/local_recovery.json": "013c0779e423b3058b1a146e5d28493b0ad7c48de47e7b8d38e737a7576dafae",
+    "results/check_rce_p8_local_recovery_2026_12_15.py": "d1b45b0cb749c07ddcc377f0ba557f13b29bac6fcc0f48c348aade4369bbf4f7",
+    "results/check_rce_p8_recovery_loss_2026_12_17.py": "6a5d5f97a6e98f2ce14481b5b654f7ec784506697ef11ff42dffee587f8b6dda",
+    "results/rce_p8_pressure_2026_12_15_122_secant_continued_transfer_p7.npz": "8bd9ed2f0bb6a348b87169fd02021e98da554e291e4b38780a688b45291b60c9",
+    "results/rce_p8_recovery_2026_12_15_122_0_p7.npz": "233ff86a60b039f4c9601850ae29857ad734bc9bb3fc2be2c6c77747d38bc5d4",
+    "results/rce_p8_recovery_2026_12_15_122_10_p7.npz": "32350f6da4d10e0aa857e7689613a4c40c1f064f9fa692d968f7ba06ff0a754e",
+    "results/rce_p8_recovery_2026_12_15_122_11_p7.npz": "b2c9ad11247843ce997cc5824ae12c090a524bcb004acc0c56831e00a587d810",
+    "results/rce_p8_recovery_2026_12_15_122_12_p7.npz": "5af8c4616d8cfa0c1cf9002ce36e6460a08737dd4e36c0d936f4e5d4f6d229a5",
+    "results/rce_p8_recovery_2026_12_15_122_13_p7.npz": "369a8237daad26f5b4b951e9b7e3f46aa9d6a6f53141b1a2c637c7dba1342843",
+    "results/rce_p8_recovery_2026_12_15_122_14_p7.npz": "dfacf35926ba63a05f7974d53747e89a2a2e390cfa86531a3f0ed0f66932d62e",
+    "results/rce_p8_recovery_2026_12_15_122_15_p7.npz": "a9003bbe38ecc5e27865ba8c5aa2e04b8ee1b4a441a38c1e51258f1bc67aa144",
+    "results/rce_p8_recovery_2026_12_15_122_16_p7.npz": "e3f2b03beff5cc766d64dab529eb5dbd9cac4cd9ad3e12af195acf0dfee7a67b",
+    "results/rce_p8_recovery_2026_12_15_122_17_p7.npz": "02257b3ec14110b51333f6c62a4c448246c14fbefc923e15148ca6b2c9b90671",
+    "results/rce_p8_recovery_2026_12_15_122_18_p7.npz": "6e9f7d8e3885093231026bc336599e06aefd364c238cbb6f140607ac1aa3b855",
+    "results/rce_p8_recovery_2026_12_15_122_19_p7.npz": "edfa3b853247e521f64403132a18a211afa3c6e9921a3845e0c3b62f907b3501",
+    "results/rce_p8_recovery_2026_12_15_122_1_retry_p7.npz": "06a99766c3f8a781233f92d59f859e265f6bd601d6622c105b447d4a9c278afa",
+    "results/rce_p8_recovery_2026_12_15_122_20_p7.npz": "7d0987a8cf70058a91aadb9c90ca9dcf7085b648d5903abbb9c0b553576f1188",
+    "results/rce_p8_recovery_2026_12_15_122_21_p7.npz": "ec00efb00e5763e3e2e49fffaf4da049b03e36bc14a690b1c47f957ba358946f",
+    "results/rce_p8_recovery_2026_12_15_122_22_p7.npz": "a404bac54c99f65b229b61ab12dfa6ee91bd0386588c32a471de94e31663cb85",
+    "results/rce_p8_recovery_2026_12_15_122_23_p7.npz": "16be82f5f3bf8504f1b475f6a541f3fc0d73945ecca920593904b3db152ea606",
+    "results/rce_p8_recovery_2026_12_15_122_24_p7.npz": "667825ad8427f3828dad15c5ac5740421557337d0d7e046906a56e6a6b9a8bfe",
+    "results/rce_p8_recovery_2026_12_15_122_25_p7.npz": "8f37024f46e1dfa06cc3048989d30ecb7307c7b2fd74de27632f32533c918cae",
+    "results/rce_p8_recovery_2026_12_15_122_26_p7.npz": "9b6a72d52b4f87cb75bbb095522ddb9fa690cbc1b68ffd9ba49bd0fc7784e5a0",
+    "results/rce_p8_recovery_2026_12_15_122_2_p7.npz": "6a4a4aa4450430c7f0059fd01c717e2e3b7081a428e3cde2217eda554b5e0492",
+    "results/rce_p8_recovery_2026_12_15_122_3_p7.npz": "392b6ba724498732d196361f79afa138024d780df6ba777823e235d3acefe693",
+    "results/rce_p8_recovery_2026_12_15_122_4_p7.npz": "3dd60a3d584653d300eb9263065c5dfdfa56f1124028d65771d3e02b5f41295e",
+    "results/rce_p8_recovery_2026_12_15_122_5_p7.npz": "c5ebf94d80b3eb0da6302dae439ceda7e5aef67821400c4eae19820a47d0efbe",
+    "results/rce_p8_recovery_2026_12_15_122_6_p7.npz": "8139e11a99cdb4009b28aea3d3b7fb737727631057c218fd214f3bfb4e7f2fbf",
+    "results/rce_p8_recovery_2026_12_15_122_7_p7.npz": "9393d2b2d593d3bbd2e6f0e3948eb58f4a6c08c414285913f924b314679ea2e1",
+    "results/rce_p8_recovery_2026_12_15_122_8_p7.npz": "a28e9c71bbee26c30c8161712f37670c14088052686fc855a0969c4ac6bd673e",
+    "results/rce_p8_recovery_2026_12_15_122_9_p7.npz": "731a4a7f853620535115ec584bb72fe1b1f0e08089d42e93d0342240fa176de5"
+  },
+  "original_recovery_passed": false,
+  "schema": "exojax.p8-recovery-loss/1",
+  "scope": "Loss at known C/O relative to each measured synthetic fit. No coverage or mixing claim.",
+  "tests": [
+    {
+      "c_o_shift": 4.007908288234543,
+      "c_o_std": 0.06743411119853389,
+      "chi_square": 107.19133615009596,
+      "feasible_nonlinear": 3.288038023887797,
+      "independent_minimum": 16.067944517290055,
+      "linear_minimum": 16.067944517290016,
+      "linear_nuisance_step": [
+        0.5714815753187533,
+        0.04490778742942877
+      ],
+      "minimum_difference": 12.779906493402219,
+      "point": [
+        -0.07344381138348303,
+        0.49408191328101536,
+        -0.47224746941017576
+      ],
+      "projected_norm": 0.0007247127412236783
+    },
+    {
+      "c_o_shift": 4.009394065530511,
+      "c_o_std": 0.06741712948502382,
+      "chi_square": 107.19133552816825,
+      "feasible_nonlinear": 3.2880386458154667,
+      "independent_minimum": 16.077237103581226,
+      "linear_minimum": 16.07723710358124,
+      "linear_nuisance_step": [
+        0.5716255317360524,
+        0.04491482589819138
+      ],
+      "minimum_difference": 12.789198457765773,
+      "point": [
+        -0.07357432188163597,
+        0.49411401897103807,
+        -0.4722587053074132
+      ],
+      "projected_norm": 0.0003130236977347188
+    }
+  ],
+  "truth": [
+    0.2562917469833497,
+    0.22381218009868153,
+    -0.44252933068166866
+  ]
+}

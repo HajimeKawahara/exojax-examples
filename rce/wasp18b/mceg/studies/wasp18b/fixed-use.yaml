@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.fixed
+purpose: Replay one nonlinear P7 tree per candidate start at depth eight with a frozen metric and step.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: fixed_paths
+  context: fixed_physical
+  entry_point: tools/rce/physical_nuts.py:trajectory
+requirements:
+  - assessment: fixed_turns
+    role: implementation
+    sha256: c9cda63a33ad7ab69fdb798babd8255ce07d0bbf4f2aa3c5845152e00808e772

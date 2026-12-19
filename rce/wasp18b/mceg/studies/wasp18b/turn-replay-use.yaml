@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.turn_replay
+purpose: Verify the recorded 122-layer turn without external opacity tables.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: turn_replay
+  context: corrected_turn
+  entry_point: results/replay_rce_requests_2026_12_19.py:replay
+requirements:
+  - assessment: verified_turn_replay
+    role: implementation
+    sha256: a7b52e9cdaa6e6842ca44fc4737c41039379f63e5512bd1bd98eaf5daeb7edb6

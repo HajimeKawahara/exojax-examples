@@ -1,0 +1,273 @@
+{
+  "archive": {
+    "mceg/studies/wasp18b/corrected.json": "6b72c61cccfc195c9088ba3a3e7e91292ad45d5884c87851b66411101e0513da",
+    "results/_rce_p8_checked_column_2026_12_15.py": "f55ab8421dcb18e6ae6b134c8100534a060c205ecf41ed2725eb5bf7b1bbac52",
+    "results/_rce_p8_corrected_checks_2026_12_06.py": "735e09f2d85bda66694ad4f222d1c959f46582e5b8c61a005860d3459c53e2f0",
+    "results/analyze_rce_p8_corrected_branches_2026-12-05.py": "1438698a9e6f795e3e24ae08d1e12ebe772f381451687167ef20c2562bd5bdb7",
+    "results/analyze_rce_p8_displacement_2026_12_15.py": "458692242795371d992daacddc6796bf59da1cbd907634e8c007433673e8caa8",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c354.json": "4711dded2a997115fbede9df02cd75d56a1541608c89fe500163608f152780fa",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c354_audit.json": "27a221582814b5c997bea126666be8b956028e3a8f40a9209b9f303ff3892096",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c418.json": "9cb5c87789e6c59a6baa11bd5c037cdfdd392c8c0e0818a9947baa717852c4b7",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_a_c418_audit.json": "3cf2c1aa90cc1acbf4db5ccba46fcf0274aaf8cb43e3939b13e7afca6ac66ed1",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c354.json": "a365c4433a95ff9db98e5822d0745ff89fdbebf62e2044b5c2948dc607e09d64",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c354_audit.json": "ab19e9c8bebcc6bb04acb80289c512fc437824e9abc034c19e3dad056572936f",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c418.json": "59f05f4244141607afa59c6f5c6d07877a864240075f6996678505b37c540758",
+    "results/rce_p8_corrected_branches_2026-12-05_v2_b_c418_audit.json": "2dc2e46bc44ed2da5692ae3cd1bfdc37dc025d6560330f93eb4e1b7c06a0f68a",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c450.json": "fab52229794e544e1fc5161ae1330d8f0cc581b0d7eee5c822be82345823f9e6",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c450_audit.json": "125ac9bbcd0df51a86a0fd3d4098d72a19715c266afeb22717e379c489124e44",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_analysis.json": "1fa1063377ae682c4e0d954db74de57d4d5d440fe100f58c57b0c06904cfd91b",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_b_c482.json": "3a5e9bf895921eac8a0fc5938bd8e5784664682d32c7fb8a8565e33610c9301d",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_b_c482_audit.json": "57625d55526f4aebfc6c578c6fb332d1f65191b16a3e4918ee1bb4e0d4237bab"
+  },
+  "comparisons": [
+    {
+      "aligned_to_first": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 61.85839804280431,
+        "rms_K": 1.507732224465208
+      },
+      "aligned_to_second": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 61.85839804280431,
+        "rms_K": 1.507732224465208
+      },
+      "branch": "a",
+      "indices": [
+        97,
+        133
+      ],
+      "layers": [
+        354,
+        418
+      ],
+      "log_shift": 0.0,
+      "maximum_sigma": 3.6488152787887336e-05,
+      "physical": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 61.85839804280431,
+        "rms_K": 1.507732224465208
+      },
+      "pressure_bar": [
+        0.0001321580889564509,
+        0.0001321580889564509
+      ],
+      "rigid_on_shared_interval": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 61.85839804280431,
+        "rms_K": 1.507732224465208
+      },
+      "signed_drops_K": [
+        -452.5352865315872,
+        -404.29627527315097
+      ]
+    },
+    {
+      "aligned_to_first": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 51.652789222319825,
+        "rms_K": 1.667646745127894
+      },
+      "aligned_to_second": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 51.652789222319825,
+        "rms_K": 1.667646745127894
+      },
+      "branch": "a",
+      "indices": [
+        97,
+        151
+      ],
+      "layers": [
+        354,
+        450
+      ],
+      "log_shift": 0.0,
+      "maximum_sigma": 4.6111949268853776e-05,
+      "physical": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 51.652789222319825,
+        "rms_K": 1.667646745127894
+      },
+      "pressure_bar": [
+        0.0001321580889564509,
+        0.0001321580889564509
+      ],
+      "rigid_on_shared_interval": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 51.652789222319825,
+        "rms_K": 1.667646745127894
+      },
+      "signed_drops_K": [
+        -452.5352865315872,
+        -381.14625768410497
+      ]
+    },
+    {
+      "aligned_to_first": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 230.06867027475073,
+        "rms_K": 4.29343696164422
+      },
+      "aligned_to_second": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 230.06867027475073,
+        "rms_K": 4.282159895495011
+      },
+      "branch": "b",
+      "indices": [
+        100,
+        138
+      ],
+      "layers": [
+        354,
+        418
+      ],
+      "log_shift": 0.0026233879640233937,
+      "maximum_sigma": 0.0001065135503922672,
+      "physical": {
+        "fraction_between_fronts": 0.5284275308785497,
+        "maximum_K": 252.53797882517165,
+        "rms_K": 4.432088039933049
+      },
+      "pressure_bar": [
+        0.00013531553415597978,
+        0.00013567098533895147
+      ],
+      "rigid_on_shared_interval": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 230.06867027475073,
+        "rms_K": 4.584308447366976
+      },
+      "signed_drops_K": [
+        -290.0807746909227,
+        -409.1221148623322
+      ]
+    },
+    {
+      "aligned_to_first": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 219.7152083276751,
+        "rms_K": 4.212881465806229
+      },
+      "aligned_to_second": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 219.7152083276751,
+        "rms_K": 4.1958696015201715
+      },
+      "branch": "b",
+      "indices": [
+        100,
+        176
+      ],
+      "layers": [
+        354,
+        482
+      ],
+      "log_shift": 0.003935081946034202,
+      "maximum_sigma": 0.00015625609893426675,
+      "physical": {
+        "fraction_between_fronts": 0.7155318429328431,
+        "maximum_K": 242.9174010151046,
+        "rms_K": 4.487083683101198
+      },
+      "pressure_bar": [
+        0.00013531553415597978,
+        0.00013584906091875505
+      ],
+      "rigid_on_shared_interval": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 219.7152083276751,
+        "rms_K": 4.64449844597652
+      },
+      "signed_drops_K": [
+        -290.0807746909227,
+        -377.16739377817566
+      ]
+    },
+    {
+      "aligned_to_first": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 78.57930820850879,
+        "rms_K": 1.1021386304898189
+      },
+      "aligned_to_second": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 78.57930820850879,
+        "rms_K": 1.1021386304898189
+      },
+      "branch": "a",
+      "indices": [
+        133,
+        151
+      ],
+      "layers": [
+        418,
+        450
+      ],
+      "log_shift": 0.0,
+      "maximum_sigma": 9.623796480966438e-06,
+      "physical": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 78.57930820850879,
+        "rms_K": 1.1021386304898189
+      },
+      "pressure_bar": [
+        0.0001321580889564509,
+        0.0001321580889564509
+      ],
+      "rigid_on_shared_interval": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 78.57930820850879,
+        "rms_K": 1.1021386304898189
+      },
+      "signed_drops_K": [
+        -404.29627527315097,
+        -381.14625768410497
+      ]
+    },
+    {
+      "aligned_to_first": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 63.13107229051457,
+        "rms_K": 1.0643684547617622
+      },
+      "aligned_to_second": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 63.13107229051457,
+        "rms_K": 1.064353994076891
+      },
+      "branch": "b",
+      "indices": [
+        138,
+        176
+      ],
+      "layers": [
+        418,
+        482
+      ],
+      "log_shift": 0.0013116939820108087,
+      "maximum_sigma": 4.9742548541999556e-05,
+      "physical": {
+        "fraction_between_fronts": 0.9183605880217902,
+        "maximum_K": 399.5015370522651,
+        "rms_K": 3.7607220328637982
+      },
+      "pressure_bar": [
+        0.00013567098533895147,
+        0.00013584906091875505
+      ],
+      "rigid_on_shared_interval": {
+        "fraction_between_fronts": 0.0,
+        "maximum_K": 118.98196978890428,
+        "rms_K": 1.5403020032635288
+      },
+      "signed_drops_K": [
+        -409.1221148623322,
+        -377.16739377817566
+      ]
+    }
+  ],
+  "pressure_grid_convergence_verified": false,
+  "schema": "exojax.p8-grid-displacement/1",
+  "scope": "Temperature is constant in each cell. Only the alignment diagnostic moves cell faces."
+}

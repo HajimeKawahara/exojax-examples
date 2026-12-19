@@ -1,0 +1,16 @@
+schema_version: '0.1'
+id: wasp18b.conditional
+purpose: Replay three short physical NUTS paths using the conditional P7 observation model.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: current_column
+  context: current_p7
+  entry_point: tools/rce/physical_nuts.py:trajectory
+requirements:
+  - assessment: conditional_start
+    role: implementation
+    sha256: bbd1accfa0bec668c2e5a0eb1dbf2edf50c719eaf154df57f306e3c2f9b0b424
+  - assessment: conditional_paths
+    role: implementation
+    sha256: d07bef1deb46c3c83fbb291d22323e93ad834d08dccc854108598706750b1b1e

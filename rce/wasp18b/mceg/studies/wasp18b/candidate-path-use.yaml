@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.candidate_path
+purpose: Reproduce one corrected local P8 numerical transition at the measured candidate.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: corrected_path
+  context: local_candidate
+  entry_point: tools/rce/physical_nuts.py:trajectory
+requirements:
+  - assessment: local_tree
+    role: implementation
+    sha256: df6e23d74102485b8a2cc558183d150a1506ea6a5d069d9ad3d45c292146bfb1

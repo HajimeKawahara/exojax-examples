@@ -1,0 +1,2216 @@
+{
+  "archive": {
+    "mceg/studies/wasp18b/corrected.json": "6b72c61cccfc195c9088ba3a3e7e91292ad45d5884c87851b66411101e0513da",
+    "results/_rce_p8_checked_column_2026_12_15.py": "f55ab8421dcb18e6ae6b134c8100534a060c205ecf41ed2725eb5bf7b1bbac52",
+    "results/analyze_rce_p8_prior_2026_12_15.py": "0d1d43ca0589c4e4ba2d08f799e21dd1b5383da093644c7812f9ec27bfa27f2b",
+    "results/center_rce_p8_prior_2026_12_15.py": "200a9c23e10e26db83418b234bb149ec18eb09770422a779cd1c593f7a83afc2",
+    "results/check_rce_p8_chemistry_derivatives_2026_12_15.py": "a365b9e7a1bb726f0e6b4031f89ba5b0ba8fabbb2ea12acab437ed1457b3fcf7",
+    "results/check_rce_p8_prior_chemistry_2026_12_15.py": "383f4580cfe536b8ff9b5d13709fceb0e7c74da6bd6b06487e4b34b7cf920d64",
+    "results/check_rce_p8_prior_seeds_2026_12_15.py": "a53818637efebe2a1f349f9a5a3297131a2f41e4f9c77dd88c382c8be868508b",
+    "results/rce_p8_chemistry_derivatives_2026_12_15.json": "371f4acda9320c58551c5d6a1b64ca627ce0d7a4a86b0e1571d19ca4ce1916de",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_a_c450.json": "fab52229794e544e1fc5161ae1330d8f0cc581b0d7eee5c822be82345823f9e6",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_analysis.json": "1fa1063377ae682c4e0d954db74de57d4d5d440fe100f58c57b0c06904cfd91b",
+    "results/rce_p8_corrected_recovery_2026-12-06_v5_b_c482.json": "3a5e9bf895921eac8a0fc5938bd8e5784664682d32c7fb8a8565e33610c9301d",
+    "results/rce_p8_prior_centered_2026_12_15_fixed_a.jsonl": "2a39d7820e7cde6b10609010b61a6189125433dc1af41a59de3dbb7e24356990",
+    "results/rce_p8_prior_centered_2026_12_15_fixed_b.jsonl": "4d2fd220939ca540aa04fbc83989e60bd5fa552a8fc5cc40e04efdc1b7d71d3c",
+    "results/rce_p8_prior_centered_2026_12_15_rays_a.jsonl": "49bba87b7ae7ffe569f78c54fd903b14866d09fa21d36223174c3257631c9efa",
+    "results/rce_p8_prior_centered_2026_12_15_rays_b.jsonl": "758e659eb781f73d49a77eb1f6a73184cee8f4ec574f98f3a1cab7c760fc8427",
+    "results/rce_p8_prior_chemistry_2026_12_15_a.jsonl": "b106c36850b1030579b4a681340541816ba928e012a5e0ace8b06b3a88ab8a34",
+    "results/rce_p8_prior_chemistry_2026_12_15_b.jsonl": "e7049aad10eb8e95392bda195fb80a2584935e23d23e089cda3af1028b07403a",
+    "results/rce_p8_prior_retry_2026_12_15_fixed_a.jsonl": "939c68fc3a34c21a33667f9ffd2d765f8840b55e6883eefcd1b6b29729333d46",
+    "results/rce_p8_prior_retry_2026_12_15_fixed_b.jsonl": "3391211fa23c7e1a3f0fb44902fc3e2f642e60ba3a84ddddea2606d11fd05776",
+    "results/rce_p8_prior_retry_2026_12_15_rays_a.jsonl": "542e9ae5b11e5973379c576116a00011e264d3bac3ff55d5a980bfd420a22bd9",
+    "results/rce_p8_prior_retry_2026_12_15_rays_b.jsonl": "0b664c775f182af62bcbd4f7aabffab913551592239c00e69046e8f5fae35770",
+    "results/rce_p8_prior_seeds_2026_12_15_a.jsonl": "8948bb0ade2ec8a3fd9926d78a98699bdd19319def19cc3486deb85686168db1",
+    "results/rce_p8_prior_seeds_2026_12_15_b.jsonl": "1766627e9ce4ff714a7309f79102a2fd3b9ba9e33a95724a432d937c691559ec",
+    "results/rce_wasp18b_final8_prior_diagnostic.json": "962c6c8cb11800b2d16c24697ed55920d355a694cc5aa2cf183cbcaf43d6c46d",
+    "results/retry_rce_p8_prior_2026_12_15.py": "776ca3b4b309b4881be046df48a6f5f610e80753bdf6d8badf9db4cd2b3671aa",
+    "tools/rce/branch.py": "bf03b0d22dd051dd88a787ddf553070eda775a1e13cfd2e1c762cc967a9b1023",
+    "tools/rce/chemistry.py": "0442cb7eb5936aa08a5fbe1743c2092805627d45be3d7e56331563c020b1782f",
+    "tools/rce/continuation.py": "1e2a7d8776e37e7987fd859391b86497da2261fbfd73ebc85c65f39f9d20f735",
+    "tools/rce/element_basis.py": "ab30f55114adcbc2a5280f9a916104290e80f85999b786b1774cd2cb6787927b"
+  },
+  "branches": {
+    "a": {
+      "centered": {
+        "failures": [],
+        "maximum_conservation_error": 2.9752843318570535e-06,
+        "nodes": 451,
+        "passed": 10
+      },
+      "centered_rays": {
+        "certified": 0,
+        "chemistry_failures": [],
+        "full_step_failures": {
+          "Unresolved affine active set": 23,
+          "temperature_domain": 1,
+          "temperature_step": 3
+        },
+        "proposals": [
+          {
+            "changed_interfaces": 26,
+            "fraction": 0.03125,
+            "index": 0,
+            "shift_K": 126.96705909845787,
+            "target": [
+              -1.0,
+              0.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 28,
+            "fraction": 0.015625,
+            "index": 1,
+            "shift_K": 151.2077333353168,
+            "target": [
+              -1.0,
+              0.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 26,
+            "fraction": 0.0078125,
+            "index": 2,
+            "shift_K": 125.11852166253448,
+            "target": [
+              -1.0,
+              0.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 26,
+            "fraction": 0.015625,
+            "index": 3,
+            "shift_K": 79.8995853064539,
+            "target": [
+              -1.0,
+              0.7,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 23,
+            "fraction": 0.0078125,
+            "index": 4,
+            "shift_K": 89.5203119971934,
+            "target": [
+              -1.0,
+              0.7,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.0078125,
+            "index": 5,
+            "shift_K": 140.5702705869835,
+            "target": [
+              -1.0,
+              0.7,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 26,
+            "fraction": 0.015625,
+            "index": 6,
+            "shift_K": 110.31883090979545,
+            "target": [
+              -1.0,
+              1.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 26,
+            "fraction": 0.0078125,
+            "index": 7,
+            "shift_K": 104.74305395279998,
+            "target": [
+              -1.0,
+              1.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 17,
+            "fraction": 0.00390625,
+            "index": 8,
+            "shift_K": 76.71121821490942,
+            "target": [
+              -1.0,
+              1.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 26,
+            "fraction": 0.125,
+            "index": 9,
+            "shift_K": 102.23254350981688,
+            "target": [
+              0.0,
+              0.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 22,
+            "fraction": 0.015625,
+            "index": 10,
+            "shift_K": 104.93472170745235,
+            "target": [
+              0.0,
+              0.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 19,
+            "fraction": 0.0078125,
+            "index": 11,
+            "shift_K": 102.05651738703682,
+            "target": [
+              0.0,
+              0.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.0625,
+            "index": 12,
+            "shift_K": 143.0304483392474,
+            "target": [
+              0.0,
+              0.7,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.015625,
+            "index": 13,
+            "shift_K": 135.67701332426805,
+            "target": [
+              0.0,
+              0.7,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.0078125,
+            "index": 14,
+            "shift_K": 117.35911474671548,
+            "target": [
+              0.0,
+              0.7,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.03125,
+            "index": 15,
+            "shift_K": 131.35182916610074,
+            "target": [
+              0.0,
+              1.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 20,
+            "fraction": 0.0078125,
+            "index": 16,
+            "shift_K": 81.87639398018746,
+            "target": [
+              0.0,
+              1.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.0078125,
+            "index": 17,
+            "shift_K": 132.76094785884106,
+            "target": [
+              0.0,
+              1.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 14,
+            "fraction": 0.03125,
+            "index": 18,
+            "shift_K": 75.17053141036104,
+            "target": [
+              1.0,
+              0.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 16,
+            "fraction": 0.03125,
+            "index": 19,
+            "shift_K": 120.50619302470795,
+            "target": [
+              1.0,
+              0.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 11,
+            "fraction": 0.0078125,
+            "index": 20,
+            "shift_K": 79.22867177996886,
+            "target": [
+              1.0,
+              0.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 1,
+            "fraction": 0.03125,
+            "index": 21,
+            "shift_K": 80.72636685417638,
+            "target": [
+              1.0,
+              0.7,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 18,
+            "fraction": 0.015625,
+            "index": 22,
+            "shift_K": 89.57407978457013,
+            "target": [
+              1.0,
+              0.7,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 17,
+            "fraction": 0.0078125,
+            "index": 23,
+            "shift_K": 94.37357916695373,
+            "target": [
+              1.0,
+              0.7,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 18,
+            "fraction": 0.03125,
+            "index": 24,
+            "shift_K": 88.44264335495745,
+            "target": [
+              1.0,
+              1.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.015625,
+            "index": 25,
+            "shift_K": 120.11515891078989,
+            "target": [
+              1.0,
+              1.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 26,
+            "fraction": 0.0078125,
+            "index": 26,
+            "shift_K": 109.6247756892576,
+            "target": [
+              1.0,
+              1.2,
+              0.0
+            ]
+          }
+        ],
+        "rejections": {
+          "Unresolved affine active set": 46,
+          "temperature_domain": 1,
+          "temperature_step": 117
+        },
+        "step_limit_K": 151.51376206650002
+      },
+      "cold": {
+        "failures": [
+          {
+            "index": 0,
+            "nodes": [
+              11
+            ],
+            "parameters": [
+              0.5,
+              0.2182862883383252
+            ],
+            "status": [
+              1
+            ]
+          },
+          {
+            "index": 2,
+            "nodes": [
+              52
+            ],
+            "parameters": [
+              -1.0,
+              0.7
+            ],
+            "status": [
+              1
+            ]
+          }
+        ],
+        "maximum_conservation_error": 2.9752843318570535e-06,
+        "nodes": 451,
+        "passed": 8
+      },
+      "original_rays": {
+        "incomplete": "Model header only. The anchor failed the independent cold screen."
+      },
+      "restarted": {
+        "failures": [],
+        "maximum_conservation_error": 2.9752843318570535e-06,
+        "nodes": 451,
+        "passed": 10
+      },
+      "restarted_rays": {
+        "certified": 0,
+        "chemistry_failures": [],
+        "full_step_failures": {
+          "Unresolved affine active set": 23,
+          "temperature_domain": 1,
+          "temperature_step": 3
+        },
+        "proposals": [
+          {
+            "changed_interfaces": 26,
+            "fraction": 0.03125,
+            "index": 0,
+            "shift_K": 126.96705909845787,
+            "target": [
+              -1.0,
+              0.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 28,
+            "fraction": 0.015625,
+            "index": 1,
+            "shift_K": 151.2077333353168,
+            "target": [
+              -1.0,
+              0.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 26,
+            "fraction": 0.0078125,
+            "index": 2,
+            "shift_K": 125.11852166253448,
+            "target": [
+              -1.0,
+              0.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 26,
+            "fraction": 0.015625,
+            "index": 3,
+            "shift_K": 79.8995853064539,
+            "target": [
+              -1.0,
+              0.7,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 23,
+            "fraction": 0.0078125,
+            "index": 4,
+            "shift_K": 89.5203119971934,
+            "target": [
+              -1.0,
+              0.7,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.0078125,
+            "index": 5,
+            "shift_K": 140.5702705869835,
+            "target": [
+              -1.0,
+              0.7,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 26,
+            "fraction": 0.015625,
+            "index": 6,
+            "shift_K": 110.31883090979545,
+            "target": [
+              -1.0,
+              1.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 26,
+            "fraction": 0.0078125,
+            "index": 7,
+            "shift_K": 104.74305395279998,
+            "target": [
+              -1.0,
+              1.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 17,
+            "fraction": 0.00390625,
+            "index": 8,
+            "shift_K": 76.71121821490942,
+            "target": [
+              -1.0,
+              1.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 26,
+            "fraction": 0.125,
+            "index": 9,
+            "shift_K": 102.23254350981688,
+            "target": [
+              0.0,
+              0.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 22,
+            "fraction": 0.015625,
+            "index": 10,
+            "shift_K": 104.93472170745235,
+            "target": [
+              0.0,
+              0.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 19,
+            "fraction": 0.0078125,
+            "index": 11,
+            "shift_K": 102.05651738703682,
+            "target": [
+              0.0,
+              0.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.0625,
+            "index": 12,
+            "shift_K": 143.0304483392474,
+            "target": [
+              0.0,
+              0.7,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.015625,
+            "index": 13,
+            "shift_K": 135.67701332426805,
+            "target": [
+              0.0,
+              0.7,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.0078125,
+            "index": 14,
+            "shift_K": 117.35911474671548,
+            "target": [
+              0.0,
+              0.7,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.03125,
+            "index": 15,
+            "shift_K": 131.35182916610074,
+            "target": [
+              0.0,
+              1.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 20,
+            "fraction": 0.0078125,
+            "index": 16,
+            "shift_K": 81.87639398018746,
+            "target": [
+              0.0,
+              1.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.0078125,
+            "index": 17,
+            "shift_K": 132.76094785884106,
+            "target": [
+              0.0,
+              1.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 14,
+            "fraction": 0.03125,
+            "index": 18,
+            "shift_K": 75.17053141036104,
+            "target": [
+              1.0,
+              0.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 16,
+            "fraction": 0.03125,
+            "index": 19,
+            "shift_K": 120.50619302470795,
+            "target": [
+              1.0,
+              0.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 11,
+            "fraction": 0.0078125,
+            "index": 20,
+            "shift_K": 79.22867177996886,
+            "target": [
+              1.0,
+              0.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 1,
+            "fraction": 0.03125,
+            "index": 21,
+            "shift_K": 80.72636685417638,
+            "target": [
+              1.0,
+              0.7,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 18,
+            "fraction": 0.015625,
+            "index": 22,
+            "shift_K": 89.57407978457013,
+            "target": [
+              1.0,
+              0.7,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 17,
+            "fraction": 0.0078125,
+            "index": 23,
+            "shift_K": 94.37357916695373,
+            "target": [
+              1.0,
+              0.7,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 18,
+            "fraction": 0.03125,
+            "index": 24,
+            "shift_K": 88.44264335495745,
+            "target": [
+              1.0,
+              1.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.015625,
+            "index": 25,
+            "shift_K": 120.11515891078989,
+            "target": [
+              1.0,
+              1.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 26,
+            "fraction": 0.0078125,
+            "index": 26,
+            "shift_K": 109.6247756892576,
+            "target": [
+              1.0,
+              1.2,
+              0.0
+            ]
+          }
+        ],
+        "rejections": {
+          "Unresolved affine active set": 46,
+          "temperature_domain": 1,
+          "temperature_step": 117
+        },
+        "step_limit_K": 151.51376206650002
+      },
+      "stalled_row_checks": [
+        {
+          "branch": "a",
+          "charge": 1.6993651902499432e-16,
+          "differences": [
+            {
+              "component": 104,
+              "max_scaled": 0.0017237920628925293,
+              "step": 0.001
+            },
+            {
+              "component": 14,
+              "max_scaled": 0.0003208984213324844,
+              "step": 0.0001
+            }
+          ],
+          "direction": [
+            5.0,
+            -0.1,
+            0.2
+          ],
+          "element": 1.623077476732492e-15,
+          "final_iterations": 1,
+          "jvp": 0.1904592597429615,
+          "maximum_mole_fraction_change": 2.6645352591003757e-15,
+          "node": 11,
+          "original_kkt": 3.679798039002917e-16,
+          "parameters": [
+            3183.547331746367,
+            0.5,
+            0.2182862883383252
+          ],
+          "passed": true,
+          "pressure_bar": 3.2052312992657844e-05,
+          "previous_converged": true,
+          "previous_residual": 2.0989731760740344e-14,
+          "residual": 2.482536281816046e-16,
+          "source": "results/rce_p8_prior_chemistry_2026_12_15_a.jsonl",
+          "transpose_scaled": 2.769198654252086e-08,
+          "vjp": 0.19045925974296155
+        },
+        {
+          "branch": "a",
+          "charge": 2.2332033584173425e-16,
+          "differences": [
+            {
+              "component": 0,
+              "max_scaled": 0.00022957737553688982,
+              "step": 0.001
+            },
+            {
+              "component": 0,
+              "max_scaled": 0.0025274532144187135,
+              "step": 0.0001
+            }
+          ],
+          "direction": [
+            5.0,
+            0.1,
+            0.2
+          ],
+          "element": 1.7552375752929953e-15,
+          "final_iterations": 1,
+          "jvp": -0.0023892020706351674,
+          "maximum_mole_fraction_change": 5.828670879282072e-16,
+          "node": 52,
+          "original_kkt": 1.9765101376963266e-16,
+          "parameters": [
+            3147.794626705635,
+            -1.0,
+            0.7
+          ],
+          "passed": true,
+          "pressure_bar": 8.486154562084133e-05,
+          "previous_converged": true,
+          "previous_residual": 1.2036789934117588e-14,
+          "residual": 2.4825341573267036e-16,
+          "source": "results/rce_p8_prior_chemistry_2026_12_15_a.jsonl",
+          "transpose_scaled": 1.0501423736289932e-08,
+          "vjp": -0.0023892020706351687
+        }
+      ]
+    },
+    "b": {
+      "centered": {
+        "failures": [],
+        "maximum_conservation_error": 2.994844454455674e-06,
+        "nodes": 483,
+        "passed": 10
+      },
+      "centered_rays": {
+        "certified": 0,
+        "chemistry_failures": [],
+        "full_step_failures": {
+          "Unresolved affine active set": 23,
+          "temperature_domain": 1,
+          "temperature_step": 3
+        },
+        "proposals": [
+          {
+            "changed_interfaces": 16,
+            "fraction": 0.015625,
+            "index": 0,
+            "shift_K": 78.71798281750989,
+            "target": [
+              -1.0,
+              0.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 16,
+            "fraction": 0.0078125,
+            "index": 1,
+            "shift_K": 87.51956586169717,
+            "target": [
+              -1.0,
+              0.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 29,
+            "fraction": 0.0078125,
+            "index": 2,
+            "shift_K": 136.69321114528339,
+            "target": [
+              -1.0,
+              0.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 42,
+            "fraction": 0.03125,
+            "index": 3,
+            "shift_K": 145.6359644536792,
+            "target": [
+              -1.0,
+              0.7,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 21,
+            "fraction": 0.0078125,
+            "index": 4,
+            "shift_K": 85.20662445397056,
+            "target": [
+              -1.0,
+              0.7,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 38,
+            "fraction": 0.0078125,
+            "index": 5,
+            "shift_K": 134.42114762805295,
+            "target": [
+              -1.0,
+              0.7,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 43,
+            "fraction": 0.03125,
+            "index": 6,
+            "shift_K": 146.12742290701954,
+            "target": [
+              -1.0,
+              1.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.0078125,
+            "index": 7,
+            "shift_K": 82.9022246860568,
+            "target": [
+              -1.0,
+              1.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 39,
+            "fraction": 0.0078125,
+            "index": 8,
+            "shift_K": 132.1506444555812,
+            "target": [
+              -1.0,
+              1.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 32,
+            "fraction": 0.125,
+            "index": 9,
+            "shift_K": 130.78075177385836,
+            "target": [
+              0.0,
+              0.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 20,
+            "fraction": 0.015625,
+            "index": 10,
+            "shift_K": 112.9504930130538,
+            "target": [
+              0.0,
+              0.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 19,
+            "fraction": 0.0078125,
+            "index": 11,
+            "shift_K": 104.63710707186374,
+            "target": [
+              0.0,
+              0.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 39,
+            "fraction": 0.0625,
+            "index": 12,
+            "shift_K": 92.70132072557635,
+            "target": [
+              0.0,
+              0.7,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 35,
+            "fraction": 0.015625,
+            "index": 13,
+            "shift_K": 108.30282955146549,
+            "target": [
+              0.0,
+              0.7,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 25,
+            "fraction": 0.0078125,
+            "index": 14,
+            "shift_K": 102.31379170874061,
+            "target": [
+              0.0,
+              0.7,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 39,
+            "fraction": 0.03125,
+            "index": 15,
+            "shift_K": 84.71367931264331,
+            "target": [
+              0.0,
+              1.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 39,
+            "fraction": 0.015625,
+            "index": 16,
+            "shift_K": 108.17903986052124,
+            "target": [
+              0.0,
+              1.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 31,
+            "fraction": 0.0078125,
+            "index": 17,
+            "shift_K": 99.998272370427,
+            "target": [
+              0.0,
+              1.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 15,
+            "fraction": 0.03125,
+            "index": 18,
+            "shift_K": 89.66158836765044,
+            "target": [
+              1.0,
+              0.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 16,
+            "fraction": 0.03125,
+            "index": 19,
+            "shift_K": 99.86883560665547,
+            "target": [
+              1.0,
+              0.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 29,
+            "fraction": 0.015625,
+            "index": 20,
+            "shift_K": 146.2822696208682,
+            "target": [
+              1.0,
+              0.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 1,
+            "fraction": 0.03125,
+            "index": 21,
+            "shift_K": 98.87189539745759,
+            "target": [
+              1.0,
+              0.7,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 39,
+            "fraction": 0.03125,
+            "index": 22,
+            "shift_K": 117.8699882271012,
+            "target": [
+              1.0,
+              0.7,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 42,
+            "fraction": 0.015625,
+            "index": 23,
+            "shift_K": 142.21716884061925,
+            "target": [
+              1.0,
+              0.7,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 18,
+            "fraction": 0.03125,
+            "index": 24,
+            "shift_K": 109.2541134170051,
+            "target": [
+              1.0,
+              1.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.015625,
+            "index": 25,
+            "shift_K": 77.57669679025548,
+            "target": [
+              1.0,
+              1.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 40,
+            "fraction": 0.015625,
+            "index": 26,
+            "shift_K": 144.87888603322017,
+            "target": [
+              1.0,
+              1.2,
+              0.0
+            ]
+          }
+        ],
+        "rejections": {
+          "Unresolved affine active set": 44,
+          "temperature_domain": 1,
+          "temperature_step": 113
+        },
+        "step_limit_K": 151.51376206650002
+      },
+      "cold": {
+        "failures": [
+          {
+            "index": 1,
+            "nodes": [
+              48
+            ],
+            "parameters": [
+              -1.0,
+              0.2
+            ],
+            "status": [
+              1
+            ]
+          }
+        ],
+        "maximum_conservation_error": 2.994844454455674e-06,
+        "nodes": 483,
+        "passed": 9
+      },
+      "original_rays": {
+        "certified": 0,
+        "chemistry_failures": [
+          {
+            "index": 6,
+            "trial": {
+              "invalid": [
+                64
+              ],
+              "parameters": [
+                0.453125,
+                0.24896484182775253,
+                -2.125961084849902
+              ],
+              "reason": "chemistry"
+            }
+          },
+          {
+            "index": 14,
+            "trial": {
+              "invalid": [
+                112
+              ],
+              "parameters": [
+                0.49609375,
+                0.22204967671068204,
+                -2.103698977323528
+              ],
+              "reason": "chemistry"
+            }
+          },
+          {
+            "index": 16,
+            "trial": {
+              "invalid": [
+                96
+              ],
+              "parameters": [
+                0.4921875,
+                0.23362556508303886,
+                -2.1051233644859804
+              ],
+              "reason": "chemistry"
+            }
+          },
+          {
+            "index": 21,
+            "trial": {
+              "invalid": [
+                62
+              ],
+              "parameters": [
+                0.515625,
+                0.23333984182775253,
+                -2.125961084849902
+              ],
+              "reason": "chemistry"
+            }
+          },
+          {
+            "index": 21,
+            "trial": {
+              "invalid": [
+                94
+              ],
+              "parameters": [
+                0.5078125,
+                0.22581306508303886,
+                -2.1231123105249967
+              ],
+              "reason": "chemistry"
+            }
+          },
+          {
+            "index": 22,
+            "trial": {
+              "invalid": [
+                114
+              ],
+              "parameters": [
+                0.515625,
+                0.23333984182775253,
+                -2.08998319277187
+              ],
+              "reason": "chemistry"
+            }
+          },
+          {
+            "index": 25,
+            "trial": {
+              "invalid": [
+                110
+              ],
+              "parameters": [
+                0.5078125,
+                0.23362556508303886,
+                -2.1051233644859804
+              ],
+              "reason": "chemistry"
+            }
+          }
+        ],
+        "full_step_failures": {
+          "Unresolved affine active set": 23,
+          "temperature_domain": 1,
+          "temperature_step": 3
+        },
+        "proposals": [
+          {
+            "changed_interfaces": 16,
+            "fraction": 0.015625,
+            "index": 0,
+            "shift_K": 78.71798281750989,
+            "target": [
+              -1.0,
+              0.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 16,
+            "fraction": 0.0078125,
+            "index": 1,
+            "shift_K": 87.51956586169717,
+            "target": [
+              -1.0,
+              0.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 29,
+            "fraction": 0.0078125,
+            "index": 2,
+            "shift_K": 136.69321114528339,
+            "target": [
+              -1.0,
+              0.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 42,
+            "fraction": 0.03125,
+            "index": 3,
+            "shift_K": 145.6359644536792,
+            "target": [
+              -1.0,
+              0.7,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 21,
+            "fraction": 0.0078125,
+            "index": 4,
+            "shift_K": 85.20662445397056,
+            "target": [
+              -1.0,
+              0.7,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 38,
+            "fraction": 0.0078125,
+            "index": 5,
+            "shift_K": 134.42114762805295,
+            "target": [
+              -1.0,
+              0.7,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 38,
+            "fraction": 0.015625,
+            "index": 6,
+            "shift_K": 72.0092505593152,
+            "target": [
+              -1.0,
+              1.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.0078125,
+            "index": 7,
+            "shift_K": 82.9022246860568,
+            "target": [
+              -1.0,
+              1.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 39,
+            "fraction": 0.0078125,
+            "index": 8,
+            "shift_K": 132.1506444555812,
+            "target": [
+              -1.0,
+              1.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 32,
+            "fraction": 0.125,
+            "index": 9,
+            "shift_K": 130.78075177385836,
+            "target": [
+              0.0,
+              0.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 20,
+            "fraction": 0.015625,
+            "index": 10,
+            "shift_K": 112.9504930130538,
+            "target": [
+              0.0,
+              0.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 19,
+            "fraction": 0.0078125,
+            "index": 11,
+            "shift_K": 104.63710707186374,
+            "target": [
+              0.0,
+              0.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 39,
+            "fraction": 0.0625,
+            "index": 12,
+            "shift_K": 92.70132072557635,
+            "target": [
+              0.0,
+              0.7,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 35,
+            "fraction": 0.015625,
+            "index": 13,
+            "shift_K": 108.30282955146549,
+            "target": [
+              0.0,
+              0.7,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 11,
+            "fraction": 0.00390625,
+            "index": 14,
+            "shift_K": 50.66563831644589,
+            "target": [
+              0.0,
+              0.7,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 39,
+            "fraction": 0.03125,
+            "index": 15,
+            "shift_K": 84.71367931264331,
+            "target": [
+              0.0,
+              1.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 19,
+            "fraction": 0.0078125,
+            "index": 16,
+            "shift_K": 53.37842796272071,
+            "target": [
+              0.0,
+              1.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 31,
+            "fraction": 0.0078125,
+            "index": 17,
+            "shift_K": 99.998272370427,
+            "target": [
+              0.0,
+              1.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 15,
+            "fraction": 0.03125,
+            "index": 18,
+            "shift_K": 89.66158836765044,
+            "target": [
+              1.0,
+              0.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 16,
+            "fraction": 0.03125,
+            "index": 19,
+            "shift_K": 99.86883560665547,
+            "target": [
+              1.0,
+              0.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 29,
+            "fraction": 0.015625,
+            "index": 20,
+            "shift_K": 146.2822696208682,
+            "target": [
+              1.0,
+              0.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 1,
+            "fraction": 0.0078125,
+            "index": 21,
+            "shift_K": 25.048628019988882,
+            "target": [
+              1.0,
+              0.7,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 18,
+            "fraction": 0.015625,
+            "index": 22,
+            "shift_K": 58.11729269076068,
+            "target": [
+              1.0,
+              0.7,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 42,
+            "fraction": 0.015625,
+            "index": 23,
+            "shift_K": 142.21716884061925,
+            "target": [
+              1.0,
+              0.7,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 18,
+            "fraction": 0.03125,
+            "index": 24,
+            "shift_K": 109.2541134170051,
+            "target": [
+              1.0,
+              1.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 12,
+            "fraction": 0.0078125,
+            "index": 25,
+            "shift_K": 38.41624907427786,
+            "target": [
+              1.0,
+              1.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 40,
+            "fraction": 0.015625,
+            "index": 26,
+            "shift_K": 144.87888603322017,
+            "target": [
+              1.0,
+              1.2,
+              0.0
+            ]
+          }
+        ],
+        "rejections": {
+          "Unresolved affine active set": 44,
+          "correction_failed": 7,
+          "temperature_domain": 1,
+          "temperature_step": 113
+        },
+        "step_limit_K": 151.51376206650002
+      },
+      "restarted": {
+        "failures": [],
+        "maximum_conservation_error": 2.994844454455674e-06,
+        "nodes": 483,
+        "passed": 10
+      },
+      "restarted_rays": {
+        "certified": 0,
+        "chemistry_failures": [
+          {
+            "index": 22,
+            "trial": {
+              "invalid": [
+                114
+              ],
+              "parameters": [
+                0.515625,
+                0.23333984182775253,
+                -2.08998319277187
+              ],
+              "reason": "chemistry"
+            }
+          }
+        ],
+        "full_step_failures": {
+          "Unresolved affine active set": 23,
+          "temperature_domain": 1,
+          "temperature_step": 3
+        },
+        "proposals": [
+          {
+            "changed_interfaces": 16,
+            "fraction": 0.015625,
+            "index": 0,
+            "shift_K": 78.71798281750989,
+            "target": [
+              -1.0,
+              0.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 16,
+            "fraction": 0.0078125,
+            "index": 1,
+            "shift_K": 87.51956586169717,
+            "target": [
+              -1.0,
+              0.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 29,
+            "fraction": 0.0078125,
+            "index": 2,
+            "shift_K": 136.69321114528339,
+            "target": [
+              -1.0,
+              0.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 42,
+            "fraction": 0.03125,
+            "index": 3,
+            "shift_K": 145.6359644536792,
+            "target": [
+              -1.0,
+              0.7,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 21,
+            "fraction": 0.0078125,
+            "index": 4,
+            "shift_K": 85.20662445397056,
+            "target": [
+              -1.0,
+              0.7,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 38,
+            "fraction": 0.0078125,
+            "index": 5,
+            "shift_K": 134.42114762805295,
+            "target": [
+              -1.0,
+              0.7,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 43,
+            "fraction": 0.03125,
+            "index": 6,
+            "shift_K": 146.12742290701954,
+            "target": [
+              -1.0,
+              1.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.0078125,
+            "index": 7,
+            "shift_K": 82.9022246860568,
+            "target": [
+              -1.0,
+              1.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 39,
+            "fraction": 0.0078125,
+            "index": 8,
+            "shift_K": 132.1506444555812,
+            "target": [
+              -1.0,
+              1.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 32,
+            "fraction": 0.125,
+            "index": 9,
+            "shift_K": 130.78075177385836,
+            "target": [
+              0.0,
+              0.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 20,
+            "fraction": 0.015625,
+            "index": 10,
+            "shift_K": 112.9504930130538,
+            "target": [
+              0.0,
+              0.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 19,
+            "fraction": 0.0078125,
+            "index": 11,
+            "shift_K": 104.63710707186374,
+            "target": [
+              0.0,
+              0.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 39,
+            "fraction": 0.0625,
+            "index": 12,
+            "shift_K": 92.70132072557635,
+            "target": [
+              0.0,
+              0.7,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 35,
+            "fraction": 0.015625,
+            "index": 13,
+            "shift_K": 108.30282955146549,
+            "target": [
+              0.0,
+              0.7,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 25,
+            "fraction": 0.0078125,
+            "index": 14,
+            "shift_K": 102.31379170874061,
+            "target": [
+              0.0,
+              0.7,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 39,
+            "fraction": 0.03125,
+            "index": 15,
+            "shift_K": 84.71367931264331,
+            "target": [
+              0.0,
+              1.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 39,
+            "fraction": 0.015625,
+            "index": 16,
+            "shift_K": 108.17903986052124,
+            "target": [
+              0.0,
+              1.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 31,
+            "fraction": 0.0078125,
+            "index": 17,
+            "shift_K": 99.998272370427,
+            "target": [
+              0.0,
+              1.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 15,
+            "fraction": 0.03125,
+            "index": 18,
+            "shift_K": 89.66158836765044,
+            "target": [
+              1.0,
+              0.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 16,
+            "fraction": 0.03125,
+            "index": 19,
+            "shift_K": 99.86883560665547,
+            "target": [
+              1.0,
+              0.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 29,
+            "fraction": 0.015625,
+            "index": 20,
+            "shift_K": 146.2822696208682,
+            "target": [
+              1.0,
+              0.2,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 1,
+            "fraction": 0.03125,
+            "index": 21,
+            "shift_K": 98.87189539745759,
+            "target": [
+              1.0,
+              0.7,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 18,
+            "fraction": 0.015625,
+            "index": 22,
+            "shift_K": 58.11729269076068,
+            "target": [
+              1.0,
+              0.7,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 42,
+            "fraction": 0.015625,
+            "index": 23,
+            "shift_K": 142.21716884061925,
+            "target": [
+              1.0,
+              0.7,
+              0.0
+            ]
+          },
+          {
+            "changed_interfaces": 18,
+            "fraction": 0.03125,
+            "index": 24,
+            "shift_K": 109.2541134170051,
+            "target": [
+              1.0,
+              1.2,
+              -2.302585092994046
+            ]
+          },
+          {
+            "changed_interfaces": 27,
+            "fraction": 0.015625,
+            "index": 25,
+            "shift_K": 77.57669679025548,
+            "target": [
+              1.0,
+              1.2,
+              -1.151292546497023
+            ]
+          },
+          {
+            "changed_interfaces": 40,
+            "fraction": 0.015625,
+            "index": 26,
+            "shift_K": 144.87888603322017,
+            "target": [
+              1.0,
+              1.2,
+              0.0
+            ]
+          }
+        ],
+        "rejections": {
+          "Unresolved affine active set": 44,
+          "correction_failed": 1,
+          "temperature_domain": 1,
+          "temperature_step": 113
+        },
+        "step_limit_K": 151.51376206650002
+      },
+      "stalled_row_checks": [
+        {
+          "branch": "b",
+          "charge": 4.068420253334266e-16,
+          "differences": [
+            {
+              "component": 0,
+              "max_scaled": 0.0007028154929940768,
+              "step": 0.001
+            },
+            {
+              "component": 0,
+              "max_scaled": 0.001446697908945866,
+              "step": 0.0001
+            }
+          ],
+          "direction": [
+            5.0,
+            0.1,
+            0.2
+          ],
+          "element": 1.8507049202140465e-15,
+          "final_iterations": 1,
+          "jvp": -0.002385682854009725,
+          "maximum_mole_fraction_change": 4.579669976578771e-16,
+          "node": 48,
+          "original_kkt": 6.437801751219098e-17,
+          "parameters": [
+            3154.315718445214,
+            -1.0,
+            0.2
+          ],
+          "passed": true,
+          "pressure_bar": 8.22547776670317e-05,
+          "previous_converged": true,
+          "previous_residual": 2.383704146075236e-14,
+          "residual": 1.5700924644284878e-16,
+          "source": "results/rce_p8_prior_chemistry_2026_12_15_b.jsonl",
+          "transpose_scaled": 0.0,
+          "vjp": -0.002385682854009725
+        },
+        {
+          "branch": "b",
+          "charge": 1.9652222257302136e-16,
+          "differences": [
+            {
+              "component": 104,
+              "max_scaled": 0.0016672653091232878,
+              "step": 0.001
+            },
+            {
+              "component": 14,
+              "max_scaled": 0.00038758437281770846,
+              "step": 0.0001
+            }
+          ],
+          "direction": [
+            5.0,
+            -0.1,
+            0.2
+          ],
+          "element": 1.6689838909166014e-15,
+          "final_iterations": 1,
+          "jvp": 0.1661801846893437,
+          "maximum_mole_fraction_change": 1.249000902703301e-16,
+          "node": 64,
+          "original_kkt": 5.0808483561834335e-17,
+          "parameters": [
+            3133.896924769651,
+            0.453125,
+            0.24896484182775253
+          ],
+          "passed": true,
+          "pressure_bar": 8.760015665433203e-05,
+          "previous_converged": true,
+          "previous_residual": 2.843242411039283e-14,
+          "residual": 1.570107320392044e-16,
+          "source": "results/rce_p8_prior_seeds_2026_12_15_b.jsonl",
+          "transpose_scaled": 4.726225426185692e-08,
+          "vjp": 0.16618018468934379
+        },
+        {
+          "branch": "b",
+          "charge": 6.64176649213605e-17,
+          "differences": [
+            {
+              "component": 104,
+              "max_scaled": 0.0017207597837516878,
+              "step": 0.001
+            },
+            {
+              "component": 14,
+              "max_scaled": 0.00015106951202362878,
+              "step": 0.0001
+            }
+          ],
+          "direction": [
+            5.0,
+            -0.1,
+            0.2
+          ],
+          "element": 1.638073620682228e-15,
+          "final_iterations": 1,
+          "jvp": 0.18140218956092355,
+          "maximum_mole_fraction_change": 6.5503158452884236e-15,
+          "node": 112,
+          "original_kkt": 3.564512455825898e-16,
+          "parameters": [
+            3119.258640778168,
+            0.49609375,
+            0.22204967671068204
+          ],
+          "passed": true,
+          "pressure_bar": 0.00010581229469733965,
+          "previous_converged": true,
+          "previous_residual": 2.4076032017859995e-14,
+          "residual": 3.140189194398407e-16,
+          "source": "results/rce_p8_prior_seeds_2026_12_15_b.jsonl",
+          "transpose_scaled": 1.4501179782373535e-08,
+          "vjp": 0.18140218956092358
+        },
+        {
+          "branch": "b",
+          "charge": 2.900481739324288e-15,
+          "differences": [
+            {
+              "component": 104,
+              "max_scaled": 0.0017171873044367326,
+              "step": 0.001
+            },
+            {
+              "component": 14,
+              "max_scaled": 0.00043394912773521676,
+              "step": 0.0001
+            }
+          ],
+          "direction": [
+            5.0,
+            -0.1,
+            0.2
+          ],
+          "element": 2.5025996651007648e-14,
+          "final_iterations": 181,
+          "jvp": 0.17994996653729226,
+          "maximum_mole_fraction_change": 0.0,
+          "node": 96,
+          "original_kkt": 4.2452750822672915e-15,
+          "parameters": [
+            3128.544609128161,
+            0.4921875,
+            0.23362556508303886
+          ],
+          "passed": true,
+          "pressure_bar": 9.935560742330816e-05,
+          "previous_converged": true,
+          "previous_residual": 2.983594070884776e-14,
+          "residual": 2.983594070884776e-14,
+          "source": "results/rce_p8_prior_seeds_2026_12_15_b.jsonl",
+          "transpose_scaled": 5.844818216418006e-08,
+          "vjp": 0.17994996653729237
+        },
+        {
+          "branch": "b",
+          "charge": 2.20036889609837e-16,
+          "differences": [
+            {
+              "component": 104,
+              "max_scaled": 0.0017473630610238852,
+              "step": 0.001
+            },
+            {
+              "component": 14,
+              "max_scaled": 0.00015397005612676157,
+              "step": 0.0001
+            }
+          ],
+          "direction": [
+            5.0,
+            -0.1,
+            0.2
+          ],
+          "element": 1.2386637185253131e-15,
+          "final_iterations": 1,
+          "jvp": 0.18972795239493362,
+          "maximum_mole_fraction_change": 5.218048215738236e-15,
+          "node": 62,
+          "original_kkt": 2.500192732332052e-16,
+          "parameters": [
+            3139.832585565899,
+            0.515625,
+            0.23333984182775253
+          ],
+          "passed": true,
+          "pressure_bar": 8.691343491540355e-05,
+          "previous_converged": true,
+          "previous_residual": 2.7200804609402102e-14,
+          "residual": 2.482543891209761e-16,
+          "source": "results/rce_p8_prior_seeds_2026_12_15_b.jsonl",
+          "transpose_scaled": 1.3896690614815e-08,
+          "vjp": 0.18972795239493365
+        },
+        {
+          "branch": "b",
+          "charge": 2.4082728158977675e-16,
+          "differences": [
+            {
+              "component": 104,
+              "max_scaled": 0.0017357815466560254,
+              "step": 0.001
+            },
+            {
+              "component": 10,
+              "max_scaled": 0.001102132224137384,
+              "step": 0.0001
+            }
+          ],
+          "direction": [
+            5.0,
+            -0.1,
+            0.2
+          ],
+          "element": 1.5944638106274688e-15,
+          "final_iterations": 1,
+          "jvp": 0.1861551170253558,
+          "maximum_mole_fraction_change": 3.3306690738754696e-16,
+          "node": 94,
+          "original_kkt": 6.296301366860326e-17,
+          "parameters": [
+            3122.8882178190415,
+            0.5078125,
+            0.22581306508303886
+          ],
+          "passed": true,
+          "pressure_bar": 9.857673147025181e-05,
+          "previous_converged": true,
+          "previous_residual": 2.873320814531989e-14,
+          "residual": 2.4825386011943614e-16,
+          "source": "results/rce_p8_prior_seeds_2026_12_15_b.jsonl",
+          "transpose_scaled": 4.244942885488088e-08,
+          "vjp": 0.1861551170253559
+        },
+        {
+          "branch": "b",
+          "charge": 1.406524111562276e-16,
+          "differences": [
+            {
+              "component": 104,
+              "max_scaled": 0.0017482532009989882,
+              "step": 0.001
+            },
+            {
+              "component": 14,
+              "max_scaled": 0.0006925447631305972,
+              "step": 0.0001
+            }
+          ],
+          "direction": [
+            5.0,
+            -0.1,
+            0.2
+          ],
+          "element": 9.135218943234644e-16,
+          "final_iterations": 1,
+          "jvp": 0.18842990781028945,
+          "maximum_mole_fraction_change": 6.38378239159465e-16,
+          "node": 114,
+          "original_kkt": 2.1575956619156447e-16,
+          "parameters": [
+            3117.9485589673477,
+            0.515625,
+            0.23333984182775253
+          ],
+          "passed": true,
+          "pressure_bar": 0.00010664834039137183,
+          "previous_converged": false,
+          "previous_residual": 3.812535484914218e-14,
+          "residual": 2.4825394233101527e-16,
+          "source": "results/rce_p8_prior_seeds_2026_12_15_b.jsonl",
+          "transpose_scaled": 2.7975193781942243e-08,
+          "vjp": 0.1884299078102895
+        },
+        {
+          "branch": "b",
+          "charge": 3.450458590909405e-16,
+          "differences": [
+            {
+              "component": 104,
+              "max_scaled": 0.001738082131183201,
+              "step": 0.001
+            },
+            {
+              "component": 14,
+              "max_scaled": 8.362549414336577e-05,
+              "step": 0.0001
+            }
+          ],
+          "direction": [
+            5.0,
+            -0.1,
+            0.2
+          ],
+          "element": 1.348888599063843e-15,
+          "final_iterations": 1,
+          "jvp": 0.185508256653905,
+          "maximum_mole_fraction_change": 1.8041124150158794e-16,
+          "node": 110,
+          "original_kkt": 9.162624064588351e-17,
+          "parameters": [
+            3114.559366457239,
+            0.5078125,
+            0.23362556508303886
+          ],
+          "passed": true,
+          "pressure_bar": 0.00010498280299561476,
+          "previous_converged": true,
+          "previous_residual": 2.890769951462768e-14,
+          "residual": 1.1102330502926487e-16,
+          "source": "results/rce_p8_prior_seeds_2026_12_15_b.jsonl",
+          "transpose_scaled": 1.4196625805304337e-08,
+          "vjp": 0.18550825665390502
+        }
+      ]
+    }
+  },
+  "centered_derivatives_valid": true,
+  "first_steps_valid": true,
+  "fixed_temperature_valid": true,
+  "hmc_ready": false,
+  "nonlinear_roots_certified": 0,
+  "schema": "exojax.p8-prior/1",
+  "scope": "Fixed temperatures, gas responses and first trial states. Radiation and prior support remain open."
+}

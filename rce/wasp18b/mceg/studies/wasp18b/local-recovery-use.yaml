@@ -1,0 +1,16 @@
+schema_version: '0.1'
+id: wasp18b.local_recovery
+purpose: Check all original numerical and injection precision requirements for these local fits.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: recovery_column
+  context: local_injection
+  entry_point: results/retry_rce_p8_local_recovery_2026_12_16.py:advance
+requirements:
+  - assessment: verified_local_fits
+    role: implementation
+    sha256: 3dae215dea2451777837e3b81d612f3affc8fa952c9d1fedc6c8d94d1c1fd5d4
+  - assessment: corrected_injection
+    role: implementation
+    sha256: 46ac3c29d3da479a144fcfff4b03e0ee9eab1574163c98d766c46271c756b3ce

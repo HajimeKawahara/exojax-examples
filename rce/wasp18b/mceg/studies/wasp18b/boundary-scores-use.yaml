@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.boundary_scores
+purpose: Test the physical and logit gradient at the first rounded proposal in stream two.
+mode: exploration
+target:
+  contract: inference.yaml
+  subject: face_score
+  context: boundary_derivative
+  entry_point: results/check_rce_p7_boundary_2026_12_17.py:scores
+requirements:
+  - assessment: face_response
+    role: implementation
+    sha256: 301cc99e77e6dd4e1df68fced6752eb240150080011438fe5f5ac32ab010177a

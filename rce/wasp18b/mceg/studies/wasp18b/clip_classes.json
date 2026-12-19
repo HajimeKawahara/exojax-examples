@@ -1,0 +1,35 @@
+{
+  "schema": "exojax.clip-classes/1",
+  "archive": {
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b.json": "8857ca6077c4d508c8ecdcd2e1373876b58c07ae005b9f306bf6c48b5470e1cd",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b_audit.json": "5f84898f6d151d4fc51f17e52454be74fdf3eb6e3a1d375424ea847a7f86d085",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b_root.json": "7b93ad82bfa6096aef478cbc4d0b091b88093c60461909137c62ba0e87208f38",
+    "results/rce_p8_transition_2026_12_15_1_audit_b_b.npz": "ce8836ab7371e0420aca3731fbc487e5e72f3de5d8a45bfd688da5ade5394a63",
+    "results/locate_rce_p8_clip_2026_12_15.py": "7ea23bd1bfbb5c4f47dc70d250cd51a422f4d47bc21ef2c01e78a018d1d5250b",
+    "examples/_rce_wasp18b_streaming.py": "be0795b49df81c0c92b0dfe5e69d1a75d52b53edd2c66d8c9be4d39b598f5cbd",
+    "src/exojax/opacity/diffgrid/core.py": "7c1fcdf2633e8abacd1f9cc0c282430fed877942f6f0a60895bd5ef45709e82e",
+    "results/_rce_wasp18b_p8_model.py": "73440bfe1656a8178d497572a7d8e29b3a8df1aa7af1d9af0510ac0065c2de0f",
+    "results/_rce_p7_cpu_2026_12_15.py": "0676306822db4ab8d0242dc659f28d6d4f9ecf7287916cb439b0278e5ebb2f76",
+    "results/classify_rce_p8_clip_2026_12_15.py": "9fbf5934f21262f2ff549ad67d9a6f449545b64a8eb4a7e3f7296898aacf3fd9",
+    "results/rce_p8_clip_2026_12_15_bound_b1.json": "89b035fb29dfac0d2d0c1c9e53d672a80ef1d3c6209f07f7d0e81698919505f9",
+    "results/rce_p8_clip_2026_12_15_bound_b1.log": "5d136c5ac3adfc4ddfa0e80003c03cc5fd7b0753c5936cea674998a1a5eb891c",
+    "results/read_rce_p8_clip_2026_12_15.py": "cfc0cca505b003e57c5ec8ad051964208af5c08a9e5d5a50c25fa1eef4fe8ec0",
+    "results/rce_p8_clip_2026_12_15_b1.json": "3458095c698407af4b5d7838e4083c750aea600bfa80bb63e1ff3f0be8201b32",
+    "results/rce_p8_clip_2026_12_15_b1.log": "71e2322af6f7dfdd8bf16ef51dcdec29a97b7d3084df20547f3f9494dc4bc120",
+    "results/diagnose_rce_wasp18b_p8_initialization.py": "062ca546e6d3a929a642b3781757b5bedd2eb479d89cf13ca51f97c54fbbf561",
+    "results/review_rce_p8_clip_classes_2026_12_15.py": "89656cd12a9d6e3fab96c1faa624b588d2ed17c89cbe34291570f9155316e2a7",
+    "results/rce_p8_clip_2026_12_15_classified_b1.json": "414134595134bb1142951ca5097e55dbc9d491b42972c0afcbc6d3c243d25da5"
+  },
+  "widened": 4692,
+  "exact_constants": 4660,
+  "remaining": 32,
+  "flat_rows": [
+    169,
+    170
+  ],
+  "minimum_knot_distance_K": 73.20866785174485,
+  "repeated_prefix": 936,
+  "covered": 84,
+  "line_tables": "8b10cf7482e4c0ef6eb57ab9520dd847fa3584368c334c62965b055d22805bf5",
+  "proof": "At both pressure nodes the two endpoint values are the same floor and both slopes vanish. The Hermite basis sums to one for equal values. Every derivative of this constant cubic is zero."
+}

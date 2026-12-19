@@ -1,0 +1,489 @@
+{
+  "archive": {
+    "examples/_rce_observation.py": "f94028d230b953c415d225e7a35c81c62dc44d75c665c8854698593cad349440",
+    "mceg/studies/wasp18b/corrected.json": "6b72c61cccfc195c9088ba3a3e7e91292ad45d5884c87851b66411101e0513da",
+    "mceg/studies/wasp18b/observation.json": "bbe8057b2cab615903a54e3c25656f3f52d2bc2e0c50e9f12bad5d60f9f8a097",
+    "mceg/studies/wasp18b/timing.json": "89559106d2c42a986b8c6e3436bd97392e2e903f6ceadcfb8232e24365871f15",
+    "results/analyze_rce_p8_observation_2026_12_15.py": "b91b7dc460f8d96df88c70829ff695d1ceb57bb1c2c9f9ba88b0872a69a62e9a",
+    "results/analyze_rce_p8_time_windows_2026_12_15.py": "e73c5a90051aa31979ac46dd8e723930c94f13b3bf95f9c821a7662d2de0820c",
+    "results/analyze_rce_p8_timing_2026_12_15.py": "a7e9e610e630ed3aa7a54d305f18324ff28d28e0a574ed17a99f77041a2b8d8a",
+    "results/measure_rce_p8_timing_2026_12_15.py": "ffc15004e4b7b5917ccdb8aeac9fe324aae63c0e5b43f88f83d672a31fd46e7c",
+    "results/preflight_rce_wasp18b_p8_opacity_completion.py": "3a7853e745723c8de2915428b6a4d6ba148bc86c48b2753cffa2a30c74263819",
+    "results/rce_p8_corrected_checks_2026-12-06_a_spectrum.npz": "d252b6be8cec7f6ca5126f4ef4c1d4ca6816aa62456b464c259bba42c9928667",
+    "results/rce_p8_corrected_checks_2026-12-06_b_spectrum.npz": "e49d44a0ff3ab7918b0b2c20064a9e3bd98d7f76d7c62e58d04aa3c5b691fd23",
+    "results/rce_p8_timing_2026_12_15.json": "6fdd60ff08bf90b9bba1cbfe63979d220c2431707c45cfed079ebe46b926ef06",
+    "results/rce_wasp18b_final8_prior_plan.json": "c6835c9415f92bb0e2aed338a70bccd6bc9fbccd3653b8235fb1a2d78dd7862f"
+  },
+  "cause_identified": false,
+  "design": [
+    "stellar_at_eclipse",
+    "stellar_slope_per_hour",
+    "planet_at_eclipse",
+    "planet_cosine_curvature",
+    "tilt_step"
+  ],
+  "error_model_selected": false,
+  "external": {
+    "diagnostics.npz": "e836e21e81e816c8a286e3b1089eca8b5d629585434767daf7140f0cd0aed0ef",
+    "emission_candidate.ecsv": "81e71c2b367ef7bd6706e5672497ed02fdb84dddd06b7c68fa6d3fa03e8f6543",
+    "recipe.json": "fe52a6012586856b26868755c57ec28428d04c312a5ddde99cfdd4c9bf14fd15",
+    "summary.json": "be7265794437103108ed44c63dae1fdb551e8392c0feb7306685999515ac5c3e"
+  },
+  "model_sha256": "1e43410603f8038b768c4fbb3faa8bf3d2024fd0e3fad638598840d7cb70dc56",
+  "parameter_order": [
+    "log10_metallicity",
+    "carbon_to_oxygen",
+    "log_irradiation"
+  ],
+  "removed_integrations": [],
+  "results": [
+    {
+      "direct_error": 2.570643350963131e-15,
+      "length": 6,
+      "profiles": {
+        "a450": {
+          "aligned_fraction": 0.08754562305103258,
+          "aligned_refit_dominant_start": 1257,
+          "common_projection_sd": [
+            0.2767554505426186,
+            0.12421918374023976,
+            1.7228056984237405
+          ],
+          "fixed_projection_sd": [
+            1.0683623668996445,
+            1.0880917642956842,
+            1.8924011400469467
+          ],
+          "maximum_sd_shift": 0.6125451837434821,
+          "mean_white_residual_ppm": 249.52022146187042,
+          "offset_sd_range": [
+            [
+              1.0683623669016356,
+              1.0852353457064343,
+              1.892401140047499
+            ],
+            [
+              1.1364761849695253,
+              1.1491446344336407,
+              2.01498631053928
+            ]
+          ],
+          "orthogonal_projection_sd": [
+            1.0586380750986282,
+            1.0941615381940981,
+            0.9592594370529162
+          ],
+          "smallest_information_fraction": 0.9667593957007589,
+          "strongest_start": 1277,
+          "strongest_stop": 1282,
+          "visibility": [
+            0.0,
+            0.0
+          ],
+          "weakest_retained_information_at_peak": 0.9689836988865436
+        },
+        "b482": {
+          "aligned_fraction": 0.09060537918400816,
+          "aligned_refit_dominant_start": 1257,
+          "common_projection_sd": [
+            0.2878971574087807,
+            0.13782332183876836,
+            1.636084537659955
+          ],
+          "fixed_projection_sd": [
+            1.0711606421302098,
+            1.0878934593150682,
+            1.8226271509556662
+          ],
+          "maximum_sd_shift": 0.5867955569475245,
+          "mean_white_residual_ppm": 249.52022146187042,
+          "offset_sd_range": [
+            [
+              1.0711606421325324,
+              1.085625321664799,
+              1.8226271509566407
+            ],
+            [
+              1.1409779260732928,
+              1.1484043090650158,
+              1.9490134163318702
+            ]
+          ],
+          "orthogonal_projection_sd": [
+            1.0589799860074296,
+            1.0934761096799785,
+            0.9693284224149922
+          ],
+          "smallest_information_fraction": 0.9667593957007589,
+          "strongest_start": 1277,
+          "strongest_stop": 1282,
+          "visibility": [
+            0.0,
+            0.0
+          ],
+          "weakest_retained_information_at_peak": 0.9689836988865436
+        }
+      },
+      "windows": 2647
+    },
+    {
+      "direct_error": 2.3990141470586757e-15,
+      "length": 12,
+      "profiles": {
+        "a450": {
+          "aligned_fraction": 0.14662606193195368,
+          "aligned_refit_dominant_start": 1257,
+          "common_projection_sd": [
+            0.33724797738670453,
+            0.15137070791880247,
+            2.0993723378691818
+          ],
+          "fixed_projection_sd": [
+            1.1849369951556166,
+            1.1735422227143961,
+            2.2749938630604696
+          ],
+          "maximum_sd_shift": 1.0087805532062797,
+          "mean_white_residual_ppm": 185.38778600182826,
+          "offset_sd_range": [
+            [
+              1.099935931460329,
+              1.1408970768859592,
+              2.001361452047264
+            ],
+            [
+              1.2799996431361198,
+              1.2854049961117493,
+              2.3876329100671305
+            ]
+          ],
+          "orthogonal_projection_sd": [
+            1.1352637145940077,
+            1.1659822862039122,
+            0.9837976590502152
+          ],
+          "smallest_information_fraction": 0.9338031319969663,
+          "strongest_start": 1273,
+          "strongest_stop": 1284,
+          "visibility": [
+            0.0,
+            0.0
+          ],
+          "weakest_retained_information_at_peak": 0.9380424235823054
+        },
+        "b482": {
+          "aligned_fraction": 0.14766095525986947,
+          "aligned_refit_dominant_start": 1257,
+          "common_projection_sd": [
+            0.3508250111827205,
+            0.1679484051197893,
+            1.9936958787177093
+          ],
+          "fixed_projection_sd": [
+            1.1894674066103388,
+            1.174434440429103,
+            2.190651187558584
+          ],
+          "maximum_sd_shift": 0.9746628266420527,
+          "mean_white_residual_ppm": 174.65038293317434,
+          "offset_sd_range": [
+            [
+              1.0997830399537065,
+              1.139969896353564,
+              1.9247855060746628
+            ],
+            [
+              1.2827894536452562,
+              1.284928964816857,
+              2.302495670220528
+            ]
+          ],
+          "orthogonal_projection_sd": [
+            1.134857419263355,
+            1.1643440981750108,
+            0.9944196008775966
+          ],
+          "smallest_information_fraction": 0.9338031319969663,
+          "strongest_start": 1271,
+          "strongest_stop": 1282,
+          "visibility": [
+            0.0,
+            0.0
+          ],
+          "weakest_retained_information_at_peak": 0.9382166298392172
+        }
+      },
+      "windows": 2641
+    },
+    {
+      "direct_error": 2.403784636617612e-15,
+      "length": 26,
+      "profiles": {
+        "a450": {
+          "aligned_fraction": 0.3558921326480619,
+          "aligned_refit_dominant_start": 1265,
+          "common_projection_sd": [
+            0.37724168479532344,
+            0.16932152218209576,
+            2.3483336027316053
+          ],
+          "fixed_projection_sd": [
+            1.088711692573259,
+            1.081810790947202,
+            2.2783748046015355
+          ],
+          "maximum_sd_shift": 2.0665419305109665,
+          "mean_white_residual_ppm": 158.5188762553638,
+          "offset_sd_range": [
+            [
+              1.0887116925734992,
+              1.0595404154707317,
+              2.185396321597968
+            ],
+            [
+              1.5050972629861474,
+              1.4770581448637257,
+              2.86314425506024
+            ]
+          ],
+          "orthogonal_projection_sd": [
+            1.0437875765992775,
+            1.0913035414252141,
+            1.0310756283420481
+          ],
+          "smallest_information_fraction": 0.8577929099710291,
+          "strongest_start": 1259,
+          "strongest_stop": 1284,
+          "visibility": [
+            0.0,
+            0.0
+          ],
+          "weakest_retained_information_at_peak": 0.8670393585209942
+        },
+        "b482": {
+          "aligned_fraction": 0.3455346809812188,
+          "aligned_refit_dominant_start": 1265,
+          "common_projection_sd": [
+            0.3924287976830582,
+            0.18786514243027908,
+            2.230125138436522
+          ],
+          "fixed_projection_sd": [
+            1.0922715436062944,
+            1.0794172725541356,
+            2.189735877847773
+          ],
+          "maximum_sd_shift": 1.9967919134943408,
+          "mean_white_residual_ppm": 158.5188762553638,
+          "offset_sd_range": [
+            [
+              1.092271543606501,
+              1.0576429897227755,
+              2.0998302288920185
+            ],
+            [
+              1.5110960092932277,
+              1.4789851648261967,
+              2.76751017754096
+            ]
+          ],
+          "orthogonal_projection_sd": [
+            1.0418509489772119,
+            1.087683397725626,
+            1.0294858527595916
+          ],
+          "smallest_information_fraction": 0.8577929099710291,
+          "strongest_start": 1259,
+          "strongest_stop": 1284,
+          "visibility": [
+            0.0,
+            0.0
+          ],
+          "weakest_retained_information_at_peak": 0.8670393585209942
+        }
+      },
+      "windows": 2627
+    },
+    {
+      "direct_error": 2.463090495452569e-15,
+      "length": 39,
+      "profiles": {
+        "a450": {
+          "aligned_fraction": 0.28234050768795455,
+          "aligned_refit_dominant_start": 1278,
+          "common_projection_sd": [
+            0.43439339994668985,
+            0.1949735532136008,
+            2.704103652948926
+          ],
+          "fixed_projection_sd": [
+            1.3583551579118192,
+            1.449877976526058,
+            2.498550195014369
+          ],
+          "maximum_sd_shift": 2.3768195624150708,
+          "mean_white_residual_ppm": 122.74859565354089,
+          "offset_sd_range": [
+            [
+              1.2094818246172487,
+              1.1623523111911656,
+              2.3908020722768244
+            ],
+            [
+              1.542655160038391,
+              1.526511415986363,
+              3.274319447887242
+            ]
+          ],
+          "orthogonal_projection_sd": [
+            1.3931424297133055,
+            1.4939065261245812,
+            1.281425563336947
+          ],
+          "smallest_information_fraction": 0.7884033343836282,
+          "strongest_start": 1255,
+          "strongest_stop": 1293,
+          "visibility": [
+            0.0,
+            0.0
+          ],
+          "weakest_retained_information_at_peak": 0.8000103054008939
+        },
+        "b482": {
+          "aligned_fraction": 0.25977217798420843,
+          "aligned_refit_dominant_start": 1278,
+          "common_projection_sd": [
+            0.45188134432976257,
+            0.21632651226238436,
+            2.567986731682715
+          ],
+          "fixed_projection_sd": [
+            1.3548222928492006,
+            1.4372382473034606,
+            2.4007873931371453
+          ],
+          "maximum_sd_shift": 2.2661553858899297,
+          "mean_white_residual_ppm": 122.74859565354089,
+          "offset_sd_range": [
+            [
+              1.2145106505437218,
+              1.1665252232086931,
+              2.3086592416416827
+            ],
+            [
+              1.5518961422605422,
+              1.5313232026685373,
+              3.1443946897968202
+            ]
+          ],
+          "orthogonal_projection_sd": [
+            1.384835072699031,
+            1.4831056418884336,
+            1.2906752432304935
+          ],
+          "smallest_information_fraction": 0.7884033343836282,
+          "strongest_start": 1255,
+          "strongest_stop": 1293,
+          "visibility": [
+            0.0,
+            0.0
+          ],
+          "weakest_retained_information_at_peak": 0.8000103054008939
+        }
+      },
+      "windows": 2614
+    },
+    {
+      "direct_error": 2.8297676701871666e-15,
+      "length": 78,
+      "profiles": {
+        "a450": {
+          "aligned_fraction": 0.5643491682782757,
+          "aligned_refit_dominant_start": 1239,
+          "common_projection_sd": [
+            0.6472118843379426,
+            0.2904952073096068,
+            4.028901039668119
+          ],
+          "fixed_projection_sd": [
+            1.6174555514108802,
+            1.65260534973717,
+            3.8398555106284857
+          ],
+          "maximum_sd_shift": 4.572591779695366,
+          "mean_white_residual_ppm": 84.22105909474732,
+          "offset_sd_range": [
+            [
+              1.2716191611935406,
+              1.201636688313803,
+              2.7659440621411666
+            ],
+            [
+              1.6227831607071195,
+              1.755488585488636,
+              5.140588077763569
+            ]
+          ],
+          "orthogonal_projection_sd": [
+            1.5935086607022586,
+            1.6920237031749807,
+            1.4831568672391189
+          ],
+          "smallest_information_fraction": 0.5890542025572462,
+          "strongest_start": 1255,
+          "strongest_stop": 1332,
+          "visibility": [
+            0.0,
+            0.0
+          ],
+          "weakest_retained_information_at_peak": 0.5905067353701345
+        },
+        "b482": {
+          "aligned_fraction": 0.5446781126708284,
+          "aligned_refit_dominant_start": 1239,
+          "common_projection_sd": [
+            0.6732675413501232,
+            0.32230943115336314,
+            3.8260975690956043
+          ],
+          "fixed_projection_sd": [
+            1.6208604659779058,
+            1.6428663245268156,
+            3.677461919401576
+          ],
+          "maximum_sd_shift": 4.363641977796809,
+          "mean_white_residual_ppm": 84.22105909474732,
+          "offset_sd_range": [
+            [
+              1.2738418576676567,
+              1.2000141821252408,
+              2.672626679766613
+            ],
+            [
+              1.6208604659632833,
+              1.7331277096635764,
+              4.912585554809179
+            ]
+          ],
+          "orthogonal_projection_sd": [
+            1.585256681771336,
+            1.6810606495606926,
+            1.4962526966095815
+          ],
+          "smallest_information_fraction": 0.5890542025572462,
+          "strongest_start": 1255,
+          "strongest_stop": 1332,
+          "visibility": [
+            0.0,
+            0.0
+          ],
+          "weakest_retained_information_at_peak": 0.5905067353701345
+        }
+      },
+      "windows": 2575
+    }
+  ],
+  "schema": "exojax.eclipse-windows/1",
+  "scope": "Fixed timing in the sliding windows. Refit times only for the original equal groups.",
+  "tilt_step": 1336
+}
