@@ -41,6 +41,7 @@ and recovery of C/O with noise remain open before scientific interpretation.
 | Location | Purpose |
 | --- | --- |
 | [examples](examples/) | Atmospheric inputs, opacity preparation and the [P7 workflow](examples/rce_wasp18b_p7.rst) |
+| [continuation](continuation/) | Branch selection, thermal seeds, mask changes and recovery checks |
 | [tools/rce](tools/rce/) | Numerical controls, likelihoods and trajectories |
 | [tests/rce_study](tests/rce_study/) | Numerical checks using compact inputs |
 | [tests/integration/offline](tests/integration/offline/) and [tests/unittests](tests/unittests/) | Tests for the atmospheric examples |
