@@ -16,4 +16,5 @@ __pycache__/
 *.hdf5
 *.zarr/
 *.log
+!/mceg/evidence/rce_review/pytest.log
 *.jsonl
