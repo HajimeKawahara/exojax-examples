@@ -1,8 +1,8 @@
 # WASP-18b model records
 
 Run from `rce/wasp18b/` after initializing the ExoJAX submodule.
-The inspection environment reads the selected source files as data.
-It works without JAX, NumPyro or an installed ExoJAX package.
+MCEG 0.2.1 reads the selected source files as data. Inspection works
+without JAX, NumPyro or an installed ExoJAX package.
 
 ```sh
 python3.11 -m venv .venv-review
