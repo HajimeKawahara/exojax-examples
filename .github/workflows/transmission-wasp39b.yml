@@ -1,0 +1,33 @@
+name: WASP-39b transmission
+
+on:
+  push:
+    branches: [main]
+    paths: ['transmission/wasp39b/**', '.github/workflows/transmission-wasp39b.yml']
+  pull_request:
+    paths: ['transmission/wasp39b/**', '.github/workflows/transmission-wasp39b.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: transmission/wasp39b
+    env:
+      JAX_PLATFORMS: cpu
+      MPLBACKEND: Agg
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: transmission/wasp39b/requirements.txt
+      - run: python -m pip install -r requirements.txt pytest
+      - run: python -m pytest -q tests

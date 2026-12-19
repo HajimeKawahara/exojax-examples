@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.database/
+path_to/
+*.zarr/
+output*/
+wasp39bckd_workmemo.txt
+wasp39b_transmission_spectrum.png

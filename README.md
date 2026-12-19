@@ -3,6 +3,13 @@
 This repository contains worked examples that use [ExoJAX](https://github.com/HajimeKawahara/exojax).
 Each example documents its inputs, dependencies and checks in its own directory.
 
+## Transmission spectroscopy
+
+[WASP-39b](transmission/wasp39b/) covers JWST NIRSpec retrievals, a joint
+NIRISS, NIRSpec and MIRI fit, and a comparison of correlated-k tables.
+Start with the [bundled spectra](transmission/wasp39b/#inspect-the-observations)
+in a regular checkout. This example installs ExoJAX with pip.
+
 ## Radiative–convective equilibrium
 
 [WASP-18b](rce/wasp18b/) follows atmospheric equilibria, checks their
