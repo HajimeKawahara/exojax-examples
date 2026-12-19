@@ -18,6 +18,21 @@ currently reports `not_ready` for scientific preparation. A command with
 `--require wasp18b.preparation` returns exit code 1 while that use is blocked.
 An integrity error returns 2.
 
+## Check a separate private archive
+
+With the original research files on disk, supply the directory containing
+the original `results/`, `mceg/`, `tools/` and provider source tree.
+
+```sh
+python tools/review_rce_study.py --archive /path/to/research-root --summary
+```
+
+The command reads the expected hashes from the public measurements and
+resolves those references using the private tree's location map. It reads
+the files in place. Leave out `--archive` for a public-only check.
+
+## Track the models
+
 The [inventory](studies/wasp18b/models.yaml) and [tracking file](studies/wasp18b/tracking.yaml)
 cover the [physical model](studies/wasp18b/contract.yaml) and
 [inference](studies/wasp18b/inference.yaml). Check them directly with MCEG.

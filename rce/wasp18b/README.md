@@ -57,4 +57,6 @@ The ExoJAX submodule fixes the provider version used for the transfer.
 Relative links expose the original `src/`, common helpers and test fixtures
 without maintaining a fork. Full physical solves and `--archive` require the
 original private tables, raw outputs and additional historical drivers.
+Use the [archive check](mceg/README.md#check-a-separate-private-archive)
+to verify the original working files in place.
 Use `outputs/` for new local runs.

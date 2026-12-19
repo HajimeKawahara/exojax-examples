@@ -257,8 +257,9 @@ python -m mceg graph --provider exojax --root . mceg/contracts/radiative_convect
 ```
 
 The report separates recorded model revisions, file integrity and support
-for each use. On the research workstation add `--archive` to verify the
-local evidence maps. Each map covers the named reports, arrays or programs.
+for each use. Supply [`--archive ROOT`](../../README.md#check-a-separate-private-archive)
+to verify local evidence stored separately. Each map covers the named
+reports, arrays or programs.
 The [location map](artifact-locations.yaml) resolves historical source
 files by path and SHA-256 for this archive check only. Current code is
 checked against the study inventory and the files selected by each subject.

@@ -772,6 +772,27 @@ def test_unreadable_or_changed_archive_keeps_other_checks_visible(study, tmp_pat
     assert files["changed.json"]["status"] == files["absent.json"]["status"] == "FAIL"
 
 
+def test_external_archive_uses_the_public_record_and_private_locations(study, tmp_path):
+    public, private = tmp_path / "public", tmp_path / "private"
+    study.ROOT, study.STUDY = public, public / "study"
+    public.mkdir()
+    folder = private / "study"
+    folder.mkdir(parents=True)
+    digest = sha256(b"original").hexdigest()
+    record = {"archive": {"state": digest}}
+    (public / "record.json").write_text(json.dumps(record))
+    (folder / "artifact-locations.yaml").write_text(json.dumps({
+        "format": "mceg-artifact-locations-v1",
+        "locations": [{"source": "state", "sha256": digest, "stored_path": "snapshot"}],
+    }))
+    (private / "snapshot").write_bytes(b"original")
+    assert not study.audit_archives(["record.json"], private)[1]
+    (private / "snapshot").write_bytes(b"changed")
+    (private / "record.json").write_text(json.dumps({"archive": {"state": sha256(b"changed").hexdigest()}}))
+    _, issues = study.audit_archives(["record.json"], private)
+    assert [issue["source"] for issue in issues] == ["state"]
+
+
 def test_recorded_sources_are_checked_separately_from_live_code(study, tmp_path):
     from mceg.integrity import load_artifact_locations
 

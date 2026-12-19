@@ -25,13 +25,15 @@ def measurement_maps(contract):
             if a.source.endswith(".json") and (ROOT / a.source).resolve().is_relative_to(STUDY)}
 
 
-def audit_archives(paths):
-    """Keep other measurements visible if one local map is unavailable."""
+def audit_archives(paths, root=None):
+    """Check public measurement hashes against files in the chosen research tree."""
+    root = ROOT if root is None else Path(root).resolve()
+    directory = STUDY if root == ROOT else root / STUDY.relative_to(ROOT)
     files, issues = {}, []
     for path in sorted(paths):
         try:
-            report = audit_references(ROOT / path, maps=["/archive"], root=ROOT,
-                                      artifact_locations=STUDY / "artifact-locations.yaml")
+            report = audit_references(ROOT / path, maps=["/archive"], root=root,
+                                      artifact_locations=directory / "artifact-locations.yaml")
         except (OSError, ValueError) as exc:
             files[path] = dict(status="FAIL", count=0)
             issues.append(dict(record=path, check="archive", status="FAIL", message=str(exc)))
@@ -238,7 +240,7 @@ def review(*, archive=False):
             required=[r["assessment"] for r in result["requirements"]], blocked=blocked,
             follow_ups=[w["follow_up"] for w in work if w["contract"] == source and w["assessment"] in blocked])
     if archive:
-        files, errors = audit_archives(reports)
+        files, errors = audit_archives(reports, None if archive is True else archive)
         issues.extend(errors)
     return dict(status=tracking["status"] if not issues else "FAIL",
                 models={m["id"]: m["state"] for m in tracking["models"]}, issues=issues,
@@ -249,7 +251,8 @@ def review(*, archive=False):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--archive", action="store_true", help="Also verify private files on this workstation")
+    parser.add_argument("--archive", nargs="?", type=Path, const=ROOT, metavar="ROOT",
+                        help="Verify private files under the given research root (default: this example)")
     parser.add_argument("--summary", action="store_true", help="Summarize all uses or the ones named by --require")
     target = parser.add_mutually_exclusive_group()
     target.add_argument("--require", action="append", default=[],
