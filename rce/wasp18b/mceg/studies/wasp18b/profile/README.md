@@ -110,7 +110,8 @@ the outgoing flux with respect to a multiplier on each cell's source
 therefore isolates its escaping flux. We applied the same instrument
 response and bin weights to every component. An [isothermal test](../../../../tests/integration/offline/examples/test_rce_wasp18b_emission.py)
 checks the layer contributions against the loss of transmission times
-the Planck source.
+the Planck source. The [shared equations](../../../README.md#inspect-the-shared-equations)
+describe the flux ratio, absorber partition and pressure normalization.
 
 The original run used symmetric finite differences in log₁₀ metal scale,
 C/O and the natural log of irradiation. For each free coordinate, we

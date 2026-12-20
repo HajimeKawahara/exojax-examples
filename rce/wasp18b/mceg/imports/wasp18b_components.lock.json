@@ -1,0 +1,32 @@
+{
+  "format": "planetlib.imports.v1",
+  "imports": [
+    {
+      "path": "catalog/radiation/eclipse.yaml",
+      "sha256": "b2186daddcf276819028a2c8bf372b49f60e5eaa2fce93c821e110a87d117777",
+      "model": {
+        "id": "planetlib.radiation.eclipse.flux_ratio",
+        "revision": "1",
+        "sha256": "c7ca1cca4daa3d59c6bfee05a42f20ecfbce0d6bb40b158ef48c8555a91fdf9c"
+      }
+    },
+    {
+      "path": "catalog/radiation/eclipse.yaml",
+      "sha256": "b2186daddcf276819028a2c8bf372b49f60e5eaa2fce93c821e110a87d117777",
+      "model": {
+        "id": "planetlib.radiation.eclipse.contributions",
+        "revision": "1",
+        "sha256": "aa524885a370ac85fe10644473f794682a7d1542f60fabc4ff27238438117b29"
+      }
+    },
+    {
+      "path": "catalog/atmosphere/entropy_dynamics.yaml",
+      "sha256": "29ac8c7ed666f66ebf4ded83abf46a7a8e1e848dc7bfb3668bb21182a4b7a1be",
+      "model": {
+        "id": "planetlib.atmosphere.entropy_dynamics.group",
+        "revision": "1",
+        "sha256": "2f77cb2f21ac9a10210d5a0b56eb058c12fde153ad334e0abd8bb6b050349a49"
+      }
+    }
+  ]
+}

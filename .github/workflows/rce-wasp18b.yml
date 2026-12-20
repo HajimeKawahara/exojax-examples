@@ -35,6 +35,13 @@ jobs:
         with:
           submodules: true
           persist-credentials: false
+      - uses: actions/checkout@v4
+        if: matrix.suite == 'metadata'
+        with:
+          repository: HajimeKawahara/planetlib
+          ref: fb2176fedd580b9c485cbfc0249be6db09426b10
+          path: planetlib-source
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -43,11 +50,16 @@ jobs:
         run: |
           python -m pip install -r mceg/requirements.txt
           python -I -c 'from importlib.util import find_spec; assert not any(find_spec(m) for m in ("exojax", "jax", "numpyro"))'
+          python "$GITHUB_WORKSPACE/planetlib-source/tools/planetlib.py" build \
+            mceg/templates/wasp18b_components.yaml \
+            --lock mceg/imports/wasp18b_components.lock.json \
+            --output "$RUNNER_TEMP/wasp18b_components.yaml"
+          diff -u mceg/contracts/wasp18b_components.yaml "$RUNNER_TEMP/wasp18b_components.yaml"
           python -m pytest -q --confcutdir=tests/mceg_metadata tests/mceg_metadata
       - name: Run the compact numerical tests and replay all nine trajectories
         if: matrix.suite == 'replay'
         run: |
-          python -m pip install -r requirements.txt
+          python -m pip install -r requirements.txt astropy
           PYTHONPATH=src python -m pytest -q tests/rce_study tests/model_contracts
           python -B tools/replay_rce.py
       - name: Test the atmospheric examples with the full provider
