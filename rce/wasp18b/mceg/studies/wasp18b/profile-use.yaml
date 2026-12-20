@@ -1,0 +1,13 @@
+schema_version: '0.1'
+id: wasp18b.profile
+purpose: Check the best-fit flux contributions, conditional likelihood ratios and threshold crossings.
+mode: exploration
+target:
+  contract: contract.yaml
+  subject: profile_replay
+  context: eclipse_profile
+  entry_point: tools/rce/likelihood.py:log_likelihood
+requirements:
+  - assessment: verified_profile
+    role: implementation
+    sha256: 7d16475de6fad2ff412e10606b15744270f039cbd112ff8b583b456fb6c15e18

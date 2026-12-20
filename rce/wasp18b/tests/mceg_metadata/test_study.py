@@ -52,7 +52,7 @@ def test_unresolved_use_links_the_pending_assessment_to_its_work(report):
                 "half_step", "step_pair", "fit_geometry", "turning_path", "turn_replay", "fresh_steps",
                 "third_step", "local_fit", "carbon_response", "recovery_loss", "fit_replay",
                 "cold_response", "grid_contrast", "tenth_step", "continued_turn", "resume_candidate",
-                "carbon_contrast"):
+                "carbon_contrast", "profile"):
         assert report["uses"]["wasp18b." + key] == "exploration_permitted"
     assert report["uses"]["wasp18b.local_recovery"] == "not_ready"
     local = report["requirements"]["wasp18b.local_recovery"]
