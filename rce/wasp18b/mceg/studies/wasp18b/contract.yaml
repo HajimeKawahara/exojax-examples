@@ -330,6 +330,14 @@ subjects:
       tools/rce/response.py: 05a6bc5d42e8de1d225696af712aaa29d46d1c4d25ce2de6f4fc5d796b636024
       results/measure_rce_p8_krylov_2026_12_15.py: acf2a89a1de57a4c302018b3683b54881fe1f5313259bca7bbfe4385b5bdaa39
       results/measure_rce_p8_transition_2026_12_15.py: ba992bcbdae12f75e7d8be1513e960e2d2a7e8163b661900bf60063fcb285043
+  - id: profile_replay
+    implementation:
+      repository: https://github.com/HajimeKawahara/exojax-examples
+      revision: 8aad0212c2fac3dc42f66b429546da7c640fec34
+      entry_points: [tools/rce/likelihood.py:log_likelihood, tests/rce_study/test_profile.py:test_profile_likelihood]
+    selected_files:
+      tools/rce/likelihood.py: 3d853b540040b9b7d7cb4b8bd8151f6cb51decae6139da4e1d1c8678dc2a556c
+      tests/rce_study/test_profile.py: 3fb0e34ff43debf3b3f3e185df465f40c6e85b68826b092341905fef2c07e1de
 contexts:
   - id: december
     scope: A C450 and B C482 at the archived point, their local probes and the six certified grids.
@@ -492,6 +500,24 @@ contexts:
       correction: Solve again with the same capped Newton update, fresh matrix and paired residual check from both displacements. Record every failure.
       comparison: Check the final interfaces, temperature within 0.05 K, temperature derivatives within 0.005 plus 0.005 times each absolute reference response and local thermal rates.
       limits: These are equilibrium searches. Counting their outcomes does not assign physical branch probabilities.
+  - id: eclipse_profile
+    scope: One corrected 122-layer P8 solution initialized from P7. Fixed geometry and eclipse timing.
+    settings:
+      observation: ExoSpecDB WASP-18b JWST/NIRISS SOSS spatial GLS 0.1.0 r1
+      accepted_bins: 121
+      errors: Independent Gaussian with the supplied standard deviations.
+      resolving_power: 700
+      parameters: log10 metal scale from -1 to 1, C/O from 0.001 to 1.2, irradiation factor from 0.1 to 1
+      previous_carbon_oxygen_floor: 0.20
+      delta68: 1.0
+      delta95: 3.841458820694124
+      crossing_tolerance: 0.002
+      exojax_revision: 1d7fcd13bbeff4d3f12734a5f78f4cf8f3f50acd
+      examples_revision: e98f83d3e9d5464b9233afbf363ee59ecf343166
+      exogibbs_base_revision: f0cc953d294dea2647db4c3e1911f19fd75e2f5d
+      exogibbs_modified_code_sha256: 48c08a79d971c47aea36559d8fdf28865c5e4d9e6dc2b5b9390739a9e00f42a2
+      original_run_manifest_sha256: fe5c14fb8b5a39c3380eeacf98ff9f17b8fa1db6f5966f6cad9f0aab6fbe93f3
+      limits: Coverage near the boundary, model errors and the choice of equilibrium remain open.
 assumptions:
   - statement: Fixed geometry and stellar spectrum, gas equilibrium, instantaneous isentropic adjustment and independent supplied errors.
     evidence: [replay]
@@ -1272,6 +1298,39 @@ evidence:
         actor_name: Codex
         human_verification: none
         source: Session of 2026-12-15 identified by the operator as 6.3 persistent.
+  - id: profile_points
+    subject: profile_replay
+    context: eclipse_profile
+    kind: numerical_test
+    result: passed
+    scope: The joint fit, the earlier fit at C/O = 0.20, eleven crossings and the search floor.
+    summary: The minimum chi square is 98.529402. Fixing C/O at 0.20 increases it by 0.226104. At 0.001 the increase is 1.747410, below the nominal 95% threshold.
+    sources:
+      - mceg/studies/wasp18b/profile/points.csv
+      - mceg/studies/wasp18b/profile/spectra.csv
+      - mceg/studies/wasp18b/profile/temperatures.csv
+      - mceg/studies/wasp18b/continued_turn.json
+      - documents/design/rce/p8_profiles_2026-12-20.png
+      - documents/design/rce/p8_eclipse_2026-12-20.png
+    artifacts:
+      - {source: mceg/studies/wasp18b/profile/points.csv, sha256: 43512bac5928f9f1161705e37249e30f3de16e4b2bc8c03979853515bbab1ce0}
+      - {source: mceg/studies/wasp18b/profile/spectra.csv, sha256: 6eb6e9919dfd195806c450db513c8670e3055a9681f36b5bb25ed4f950e306c8}
+      - {source: mceg/studies/wasp18b/profile/temperatures.csv, sha256: 29ac4d12c22bb2e38ab38c8e35fe0e82d13d0c7aa6fe76099d26df03fa380880}
+      - {source: mceg/studies/wasp18b/continued_turn.json, sha256: afe49b702c447b1dbb613efb4ad173f5890ed6b57321d20b6ab55807f8f1ea55}
+      - {source: documents/design/rce/p8_profiles_2026-12-20.png, sha256: 740736a15bdffac66a40f982ffe00c4534000ea92df1e7fa80622872ba1c2c03}
+      - {source: documents/design/rce/p8_eclipse_2026-12-20.png, sha256: 764d77f9cea1ea2dcacc58911a577f62a8f3d6a56235cb959043296bacd7ee25}
+    provenance:
+      role: primary
+      inspection: inspected
+      location: Selected fits and model spectra in profile/ with observed and sigma in continued_turn.json.
+      note: The run used a locally modified ExoGibbs solver. The replay starts from the stored spectra.
+    reviews:
+      - scope: Likelihood differences and endpoint classification on the recorded branch.
+        method: Match the observations and predictions to the original run. Recompute chi square for each spectrum and compare the crossings with their target levels.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Numerical replay on 2026-12-20.
 claims:
   - id: projected_extremum
     revision: '1'
@@ -1458,6 +1517,13 @@ claims:
     scope: Two cold profiles at fixed physical parameters. C354 and C418 for both, then C450 for A and C482 for B.
     statement: At the measured cold inputs each refinement changes the normalized spectrum by less than 0.001 and the three scaled spectral derivative columns by less than 0.25 percent. A pointwise thermal derivative can still change by more than 4700 K per unit of log irradiation.
     mathematical_models: [{id: wasp18b.corrected, revision: '1'}]
+  - id: profile_ratios
+    revision: '1'
+    kind: numerical_verification
+    scope: Stored predictions for the 121 accepted bins on the selected branch.
+    statement: All fourteen spectra reproduce the recorded chi squares. Eleven crossings meet their tolerances and the lower 95% C/O endpoint remains unresolved.
+    mathematical_models: *models
+    quantities: [{id: f, revision: '1'}, {id: l, revision: '1'}]
 assessments:
   - id: grid_location
     kind: evidence_support
@@ -1992,6 +2058,23 @@ assessments:
     origin: reviewed
     mathematical_model_pins:
       - {id: wasp18b.corrected, revision: '1', sha256: 94fd96a9d64364a170d69e93d52d23e0a2f75f8c9aa67705c0bef299fd49d55c}
+  - id: verified_profile
+    kind: evidence_support
+    claim: profile_ratios
+    claim_revision: '1'
+    subject: profile_replay
+    context: eclipse_profile
+    method:
+      id: replay_profile
+      revision: '1'
+      description: Subtract each log likelihood from the saturated log likelihood and double the result. Compare changes from the minimum with the one-parameter thresholds.
+    evidence: [profile_points]
+    reasons:
+      - Chi squares and their differences agree within 1e-9. All eleven crossing errors are below 0.002.
+      - The C/O search stops at 0.001 inside the outer threshold. The replay cannot establish global optimality or interval coverage.
+    status: supported
+    origin: reviewed
+    mathematical_model_pins: *pin
 follow_ups:
   - id: a_front
     target_kind: assessment

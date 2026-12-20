@@ -1,5 +1,13 @@
 # Radiative–convective equilibrium on WASP-18b
 
+The [JWST eclipse fit](mceg/studies/wasp18b/profile/) uses 121 measured
+eclipse depths and a 122-layer atmosphere. Lowering the C/O search floor
+moves the best fit from 0.20 to 0.135, yet changes every predicted depth
+by less than one eighth of its uncertainty. See the spectra and profile
+likelihoods there, or check the values with the CPU test below.
+
+## Why check multiple equilibria?
+
 Two solutions of the same 482-layer test differ locally by up to 610 K.
 Their spectra differ by only 0.00452 in the norm weighted by the supplied
 errors. [The numerical report](documents/design/rce/p8_nuts_2026-12-15.rst)
@@ -28,11 +36,18 @@ physical calculation. Omitting `continued_turn` replays all nine cases.
 The runner maps the provider checkout to the original source names before
 checking hashes. It leaves the recorded sampler and gradients unchanged.
 
+Use the same environment to verify the eclipse fit and its interval
+endpoints from the stored spectra.
+
+```sh
+PYTHONPATH=src .venv/bin/python -m pytest -q tests/rce_study/test_profile.py
+```
+
 ## Inspect the scientific limits
 
 The [MCEG guide](mceg/) shows how to inspect the evidence without installing
 the numerical dependencies. [The study record](mceg/studies/wasp18b/)
-tracks 17 models and 53 uses. Short numerical trials reproduce the recorded
+tracks 17 models and 54 uses. Short numerical trials reproduce the recorded
 transitions. Error calibration, resolution, physical support for the branches
 and recovery of C/O with noise remain open before scientific interpretation.
 

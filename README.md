@@ -12,8 +12,9 @@ in a regular checkout. This example installs ExoJAX with pip.
 
 ## Radiative–convective equilibrium
 
-[WASP-18b](rce/wasp18b/) follows atmospheric equilibria, checks their
-derivatives and replays measured NUTS trajectories. Start with the short
+[WASP-18b](rce/wasp18b/) uses a [JWST eclipse spectrum](rce/wasp18b/mceg/studies/wasp18b/profile/)
+to constrain the metal abundance, C/O ratio and irradiation. Explore
+the atmospheric equilibria, run the short
 [CPU replay](rce/wasp18b/#replay-two-transitions) or inspect the
 [model decisions](rce/wasp18b/mceg/) without installing JAX.
 
