@@ -1,6 +1,6 @@
 schema_version: '0.1'
 id: wasp18b.profile
-purpose: Replay the conditional eclipse likelihood ratios and distinguish a search limit from a measured crossing.
+purpose: Check the best-fit flux contributions, conditional likelihood ratios and threshold crossings.
 mode: exploration
 target:
   contract: contract.yaml
@@ -10,4 +10,4 @@ target:
 requirements:
   - assessment: verified_profile
     role: implementation
-    sha256: 4a7d9daabc850afa48913eea6a4e3fcaf649a5aee146eb3417b30caf4a5a5aa0
+    sha256: 7d16475de6fad2ff412e10606b15744270f039cbd112ff8b583b456fb6c15e18

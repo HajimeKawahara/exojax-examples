@@ -333,11 +333,22 @@ subjects:
   - id: profile_replay
     implementation:
       repository: https://github.com/HajimeKawahara/exojax-examples
-      revision: 8aad0212c2fac3dc42f66b429546da7c640fec34
-      entry_points: [tools/rce/likelihood.py:log_likelihood, tests/rce_study/test_profile.py:test_profile_likelihood]
+      revision: b58af23ba97d036e2712a2bed19245a870867444
+      entry_points:
+        - tools/rce/likelihood.py:log_likelihood
+        - examples/_rce_wasp18b_emission.py:emission_budget
+        - tests/rce_study/test_profile.py:test_profile_likelihood
+        - tests/rce_study/test_profile.py:test_emission_and_layer_sums
+        - tests/integration/offline/examples/test_rce_wasp18b_emission.py:test_emission_budget
     selected_files:
       tools/rce/likelihood.py: 3d853b540040b9b7d7cb4b8bd8151f6cb51decae6139da4e1d1c8678dc2a556c
-      tests/rce_study/test_profile.py: 3fb0e34ff43debf3b3f3e185df465f40c6e85b68826b092341905fef2c07e1de
+      tests/rce_study/test_profile.py: 5b999040c0e9dea0e37d1ca660e1597f2656e7aa81eaf0bcf58869fb1b5918ff
+      examples/_rce_wasp18b_emission.py: 9761a5fb8c8d42f178ce858a621b92d8a2e6a33476f6c5e7f76df414d203c0f8
+      tests/integration/offline/examples/test_rce_wasp18b_emission.py: 00da8a57a5fa9133a1990f7f8fe056538025c41e60e023a6fe74bc4a4ad2eace
+      examples/_rce_wasp18b.py: 89bb891e0fe50824790ae933ee3f8989d3afa9b3018d48b9042fe8a8a22c1836
+      examples/_rce_wasp18b_streaming.py: be0795b49df81c0c92b0dfe5e69d1a75d52b53edd2c66d8c9be4d39b598f5cbd
+      results/_rce_wasp18b_p8_cell_source.py: 0900640cbd16c840f993828d5fa38e4a9a3dd1e039a3a5f203c4ce501d14d70f
+      src/exojax/rt/flux.py: bff589de7053463f86b022c74bd30ff1c2742b56e83fab4b5f4f0808ae8e1b3e
 contexts:
   - id: december
     scope: A C450 and B C482 at the archived point, their local probes and the six certified grids.
@@ -509,6 +520,11 @@ contexts:
       resolving_power: 700
       parameters: log10 metal scale from -1 to 1, C/O from 0.001 to 1.2, irradiation factor from 0.1 to 1
       previous_carbon_oxygen_floor: 0.20
+      emission: Split each cell's escaping thermal flux by local absorption depth before applying the observation response. Track the black boundary and reflected starlight separately.
+      contribution: Divide the atmospheric flux in each layer by the total atmospheric flux of its bin and the layer width in log10 pressure. Average the 121 bins equally.
+      native_wavenumbers: 681951
+      opacity_chunks: 84
+      flux_sum_rtol: 2.0e-12
       delta68: 1.0
       delta95: 3.841458820694124
       crossing_tolerance: 0.002
@@ -1303,12 +1319,14 @@ evidence:
     context: eclipse_profile
     kind: numerical_test
     result: passed
-    scope: The joint fit, the earlier fit at C/O = 0.20, eleven crossings and the search floor.
+    scope: The best-fit flux by source and pressure, the earlier fit at C/O = 0.20, eleven crossings and the search floor.
     summary: The minimum chi square is 98.529402. Fixing C/O at 0.20 increases it by 0.226104. At 0.001 the increase is 1.747410, below the nominal 95% threshold.
     sources:
       - mceg/studies/wasp18b/profile/points.csv
       - mceg/studies/wasp18b/profile/spectra.csv
       - mceg/studies/wasp18b/profile/temperatures.csv
+      - mceg/studies/wasp18b/profile/emission.csv
+      - mceg/studies/wasp18b/profile/contribution.csv
       - mceg/studies/wasp18b/continued_turn.json
       - documents/design/rce/p8_profiles_2026-12-20.png
       - documents/design/rce/p8_eclipse_2026-12-20.png
@@ -1316,15 +1334,23 @@ evidence:
       - {source: mceg/studies/wasp18b/profile/points.csv, sha256: 43512bac5928f9f1161705e37249e30f3de16e4b2bc8c03979853515bbab1ce0}
       - {source: mceg/studies/wasp18b/profile/spectra.csv, sha256: 6eb6e9919dfd195806c450db513c8670e3055a9681f36b5bb25ed4f950e306c8}
       - {source: mceg/studies/wasp18b/profile/temperatures.csv, sha256: 29ac4d12c22bb2e38ab38c8e35fe0e82d13d0c7aa6fe76099d26df03fa380880}
+      - {source: mceg/studies/wasp18b/profile/emission.csv, sha256: 0d8d9fc3400fac1f028a044b3f2f055ae05e4916fb88133474bb9903b87e4a40}
+      - {source: mceg/studies/wasp18b/profile/contribution.csv, sha256: c73b45808b27c364adda77ccb9d509fb3fef7e94b0882da97dea2206ea9191fe}
       - {source: mceg/studies/wasp18b/continued_turn.json, sha256: afe49b702c447b1dbb613efb4ad173f5890ed6b57321d20b6ab55807f8f1ea55}
       - {source: documents/design/rce/p8_profiles_2026-12-20.png, sha256: 740736a15bdffac66a40f982ffe00c4534000ea92df1e7fa80622872ba1c2c03}
-      - {source: documents/design/rce/p8_eclipse_2026-12-20.png, sha256: 764d77f9cea1ea2dcacc58911a577f62a8f3d6a56235cb959043296bacd7ee25}
+      - {source: documents/design/rce/p8_eclipse_2026-12-20.png, sha256: 01b0d70498ace9e5e8ff3e1af4dc9fb20caf95aebc687ffc58d613378323fa5c}
     provenance:
       role: primary
       inspection: inspected
       location: Selected fits and model spectra in profile/ with observed and sigma in continued_turn.json.
       note: The run used a locally modified ExoGibbs solver. The replay starts from the stored spectra.
     reviews:
+      - scope: Emission at fixed composition and temperature on the fitted branch.
+        method: Check the isothermal solution and the separate stellar flux. Compare the sums over absorbers and cells with the full spectrum before and after binning.
+        actor: ai
+        actor_name: Codex
+        human_verification: none
+        source: Resolved transfer at the recorded minimum on 2026-12-20.
       - scope: Likelihood differences and endpoint classification on the recorded branch.
         method: Match the observations and predictions to the original run. Recompute chi square for each spectrum and compare the crossings with their target levels.
         actor: ai
@@ -1521,7 +1547,7 @@ claims:
     revision: '1'
     kind: numerical_verification
     scope: Stored predictions for the 121 accepted bins on the selected branch.
-    statement: All fourteen spectra reproduce the recorded chi squares. Eleven crossings meet their tolerances and the lower 95% C/O endpoint remains unresolved.
+    statement: All fourteen spectra reproduce the recorded chi squares. Both flux decompositions recover the best fit. Eleven crossings meet their tolerances and the lower 95% C/O endpoint remains unresolved.
     mathematical_models: *models
     quantities: [{id: f, revision: '1'}, {id: l, revision: '1'}]
 assessments:
@@ -2067,9 +2093,10 @@ assessments:
     method:
       id: replay_profile
       revision: '1'
-      description: Subtract each log likelihood from the saturated log likelihood and double the result. Compare changes from the minimum with the one-parameter thresholds.
+      description: Subtract each log likelihood from the saturated log likelihood and double the result. Compare changes from the minimum with the one-parameter thresholds. Check both emission sums at the minimum.
     evidence: [profile_points]
     reasons:
+      - Both sums with reflected light and the bottom boundary reproduce all 121 eclipse depths to a relative tolerance of 2e-12. A flux share does not establish a detection.
       - Chi squares and their differences agree within 1e-9. All eleven crossing errors are below 0.002.
       - The C/O search stops at 0.001 inside the outer threshold. The replay cannot establish global optimality or interval coverage.
     status: supported
