@@ -1,0 +1,1226 @@
+schema_version: '0.6'
+model:
+  id: wasp18b.components
+  name: WASP-18b eclipse and entropy diagnostics
+  description: Three shared definitions with local mappings to the observation, thermal
+    transfer and group energy calculations.
+  implementation:
+    repository: https://github.com/HajimeKawahara/exojax-examples
+    revision: 8556bdb76ac07dd7e1d8a3cba68cf7eaf3fbbb86
+    entry_points:
+    - examples/_rce_observation.py:pixel_flux_ratio
+    - examples/_rce_wasp18b_emission.py:cell_emission
+    - examples/_rce_wasp18b_emission.py:emission_budget
+    - tests/rce_study/test_profile.py:test_emission_and_layer_sums
+    - tools/rce/thermal.py:energy
+assumptions:
+- statement: The emission budget fixes the total attenuation. The energy calculation
+    fixes each contiguous group.
+  evidence:
+  - wasp18b.components.implementation
+domains:
+- kind: scientific_applicability
+  status: unknown
+  description: An absorber fraction alone cannot establish detection. An entropy tendency
+    alone cannot establish stability.
+  conditions: []
+  evidence:
+  - wasp18b.components.implementation
+claims:
+- id: wasp18b.components.correspondence
+  revision: '1'
+  statement: The selected operations implement the imported partial models in the
+    declared conventions.
+  kind: theoretical
+  scope: Source correspondence for the three components. No change to study readiness.
+  equations:
+  - id: planetlib.radiation.eclipse.binned_ratio
+    revision: '1'
+  - id: planetlib.radiation.eclipse.layer_flux
+    revision: '1'
+  - id: planetlib.radiation.eclipse.absorber_flux
+    revision: '1'
+  - id: planetlib.radiation.eclipse.pressure_density
+    revision: '1'
+  - id: planetlib.atmosphere.entropy_dynamics.mass_temperature
+    revision: '1'
+  - id: planetlib.atmosphere.entropy_dynamics.rate
+    revision: '1'
+  mathematical_models:
+  - id: planetlib.radiation.eclipse.flux_ratio
+    revision: '1'
+  - id: planetlib.radiation.eclipse.contributions
+    revision: '1'
+  - id: planetlib.atmosphere.entropy_dynamics.group
+    revision: '1'
+evidence:
+- id: wasp18b.components.implementation
+  kind: implementation
+  summary: The import lock identifies the shared equations. The example supplies the
+    instrument response, atmospheric state and group membership.
+  sources:
+  - mceg/imports/wasp18b_components.lock.json
+  - examples/_rce_observation.py
+  - examples/_rce_wasp18b.py
+  - examples/_rce_wasp18b_emission.py
+  - results/_rce_wasp18b_p8_cell_source.py
+  - tests/rce_study/test_profile.py
+  - tools/rce/thermal.py
+  scope: Model identities, function declarations and array conventions at the selected
+    revisions.
+  result: null
+  provenance:
+    role: primary
+    location: The import lock, the selected functions and the pressure normalization
+      in the profile replay.
+    inspection: inspected
+    note: These files are primary sources for the local array conventions only. The
+      earlier assessments remain scoped to their original models.
+    derived_from: []
+  subject: wasp18b.components.source
+  context: wasp18b.components.scope
+  artifacts:
+  - source: mceg/imports/wasp18b_components.lock.json
+    sha256: 7db41e0f9448e119e6d898dd4ec738b016bc1492e702fb084cc4a4e2041f8399
+- id: planetlib.radiation.eclipse.source
+  kind: implementation
+  summary: The pixel_flux_ratio and emission_budget functions and the per-bin pressure
+    normalization test.
+  sources:
+  - https://github.com/HajimeKawahara/exojax-examples/blob/8556bdb76ac07dd7e1d8a3cba68cf7eaf3fbbb86/rce/wasp18b/examples/_rce_observation.py#L188-L217
+  - https://github.com/HajimeKawahara/exojax-examples/blob/8556bdb76ac07dd7e1d8a3cba68cf7eaf3fbbb86/rce/wasp18b/examples/_rce_wasp18b.py#L426-L437
+  - https://github.com/HajimeKawahara/exojax-examples/blob/8556bdb76ac07dd7e1d8a3cba68cf7eaf3fbbb86/rce/wasp18b/examples/_rce_wasp18b_emission.py#L12-L78
+  - https://github.com/HajimeKawahara/exojax-examples/blob/8556bdb76ac07dd7e1d8a3cba68cf7eaf3fbbb86/rce/wasp18b/tests/rce_study/test_profile.py#L65-L89
+  - https://github.com/HajimeKawahara/exojax-examples/blob/8556bdb76ac07dd7e1d8a3cba68cf7eaf3fbbb86/rce/wasp18b/mceg/studies/wasp18b/contract.yaml#L514-L536
+  scope: Extraction of conventions from the pinned WASP-18b example.
+  result: null
+  provenance:
+    role: implementation
+    location: The pixel_flux_ratio and emission_budget functions and the per-bin pressure
+      normalization test.
+    inspection: partial
+    note: The example retains its numerical evidence and study-specific assessments.
+    derived_from: []
+  subject: null
+  context: null
+  artifacts: []
+- id: planetlib.atmosphere.entropy_dynamics.source
+  kind: implementation
+  summary: Group heating and heat storage in thermal.energy and the three original
+    thermal relations.
+  sources:
+  - https://github.com/HajimeKawahara/exojax-examples/blob/8556bdb76ac07dd7e1d8a3cba68cf7eaf3fbbb86/rce/wasp18b/tools/rce/thermal.py#L35-L41
+  - https://github.com/HajimeKawahara/exojax-examples/blob/8556bdb76ac07dd7e1d8a3cba68cf7eaf3fbbb86/rce/wasp18b/mceg/studies/wasp18b/contract.yaml#L571-L599
+  - https://github.com/HajimeKawahara/exojax-examples/blob/8556bdb76ac07dd7e1d8a3cba68cf7eaf3fbbb86/rce/wasp18b/results/_rce_wasp18b_p8_convective_stability.py#L1-L15
+  scope: Extraction of conventions from the pinned WASP-18b example.
+  result: null
+  provenance:
+    role: implementation
+    location: Group heating and heat storage in thermal.energy and the three original
+      thermal relations.
+    inspection: partial
+    note: The example retains its numerical evidence and study-specific assessments.
+    derived_from: []
+  subject: null
+  context: null
+  artifacts: []
+limitations:
+- statement: These mappings leave the atmospheric solve, opacity tables and instrument
+    calibration with the study.
+  evidence:
+  - wasp18b.components.implementation
+subjects:
+- id: wasp18b.components.source
+  implementation:
+    repository: https://github.com/HajimeKawahara/exojax-examples
+    revision: 8556bdb76ac07dd7e1d8a3cba68cf7eaf3fbbb86
+    entry_points:
+    - examples/_rce_observation.py:pixel_flux_ratio
+    - examples/_rce_wasp18b_emission.py:cell_emission
+    - examples/_rce_wasp18b_emission.py:emission_budget
+    - tests/rce_study/test_profile.py:test_emission_and_layer_sums
+    - tools/rce/thermal.py:energy
+  selected_files:
+    examples/_rce_observation.py: f94028d230b953c415d225e7a35c81c62dc44d75c665c8854698593cad349440
+    examples/_rce_wasp18b.py: 89bb891e0fe50824790ae933ee3f8989d3afa9b3018d48b9042fe8a8a22c1836
+    examples/_rce_wasp18b_emission.py: 9761a5fb8c8d42f178ce858a621b92d8a2e6a33476f6c5e7f76df414d203c0f8
+    results/_rce_wasp18b_p8_cell_source.py: 0900640cbd16c840f993828d5fa38e4a9a3dd1e039a3a5f203c4ce501d14d70f
+    tools/rce/thermal.py: c5f292e9081bc544a9787d26e303154be01455a79080db8d66a9ec67ce9aec1c
+    tests/rce_study/test_profile.py: 5b999040c0e9dea0e37d1ca660e1597f2656e7aa81eaf0bcf58869fb1b5918ff
+contexts:
+- id: wasp18b.components.scope
+  scope: Resolved P8 cell sources and the separate entropy diagnostic on a supplied
+    grouping.
+  quantities: {}
+  settings:
+    planetlib_revision: fb2176fedd580b9c485cbfc0249be6db09426b10
+    observation: Apply the same response to both surface spectra in per-wavenumber
+      units. Use the recipe radius ratio squared.
+    emission: Split each native layer before binning and use the same stellar denominator
+      for every component.
+    entropy: Use upward net fluxes in cgs and specific entropy in J kg^-1 K^-1. Exclude
+      the massless bottom.
+conditions: []
+assessments:
+- id: wasp18b.components.pending
+  subject: wasp18b.components.source
+  context: wasp18b.components.scope
+  method:
+    id: adoption
+    revision: '1'
+    description: Record the source mappings for independent review.
+  evidence:
+  - wasp18b.components.implementation
+  reasons:
+  - Selected comparisons do not establish general correspondence across the full domain.
+  kind: evidence_support
+  claim: wasp18b.components.correspondence
+  claim_revision: '1'
+  status: unknown
+  origin: reviewed
+  equation_pins:
+  - id: planetlib.radiation.eclipse.binned_ratio
+    revision: '1'
+    sha256: 528dc33e05e74ac9d4f3864f32eca556f8cee58741947d43b897f5286a79833b
+  - id: planetlib.radiation.eclipse.layer_flux
+    revision: '1'
+    sha256: 9948f5daaffe5198f610e3e99cb3b1980f1cb8485034781e1fa7044490db4ce5
+  - id: planetlib.radiation.eclipse.absorber_flux
+    revision: '1'
+    sha256: 6f9943279fa24ee93dfc424b5c035d64dde14dda5f28e9ac97b7dc02b6b68441
+  - id: planetlib.radiation.eclipse.pressure_density
+    revision: '1'
+    sha256: f5692f15240fcfcfd8def17f919f07d3ecb254d404fcebf496dc827784b6009d
+  - id: planetlib.atmosphere.entropy_dynamics.mass_temperature
+    revision: '1'
+    sha256: 6605967c1986b6553c8c0afdd4bb169e6ea7feef462dcbfb90db97244ab3871e
+  - id: planetlib.atmosphere.entropy_dynamics.rate
+    revision: '1'
+    sha256: 9ca5f1c8375c33d6ac2deec86e55986aa84ec5f936e237c9bcf4f48ecfd1f72c
+  binding_pins:
+  - id: pixels
+    sha256: d4ddbe0fa13ee694665cfd6d3f4bbd3698c72d5f861a71317ef9ec438ac26b71
+  - id: cells
+    sha256: 00474bf61db2db9fb78ac05d33ece6762a16e6fea221e8077a095b661d6686c4
+  - id: absorbers
+    sha256: 2ec15cd41b13b088b5ede17e3359c2c41397a4f32b4c3ec8ef52d023259dd867
+  - id: pressure
+    sha256: 48acc8123d868781cb13ad275af8e2e8d1ed10ce01f637bfccd5cbeb4d9894b6
+  - id: groups
+    sha256: 482e93f5f534a021a5a61155937687d80e5cb5a1dccb56266c74e0a3153b6773
+  - id: tendency
+    sha256: 935d487199bfd862a510f4af26170c30c0be6a75865d7ba6938fa55ed5546ee3
+  mathematical_model_pins:
+  - id: planetlib.radiation.eclipse.flux_ratio
+    revision: '1'
+    sha256: c7ca1cca4daa3d59c6bfee05a42f20ecfbce0d6bb40b158ef48c8555a91fdf9c
+  - id: planetlib.radiation.eclipse.contributions
+    revision: '1'
+    sha256: aa524885a370ac85fe10644473f794682a7d1542f60fabc4ff27238438117b29
+  - id: planetlib.atmosphere.entropy_dynamics.group
+    revision: '1'
+    sha256: 2f77cb2f21ac9a10210d5a0b56eb058c12fde153ad334e0abd8bb6b050349a49
+follow_ups:
+- id: wasp18b.components.review
+  target_kind: assessment
+  target: wasp18b.components.pending
+  revision: null
+  action: Review the local arrays and projections against the imported definitions.
+  requires: []
+  completion: Record a scoped comparison with its own execution evidence and assessment.
+  sources: []
+follow_up_resolutions: []
+migration: null
+equations:
+- id: planetlib.radiation.eclipse.area_ratio
+  revision: '1'
+  description: Projected area ratio of two disks.
+  scope: Geometric scaling for uniform disks or equivalent disk-averaged surface fluxes
+    at the same distance.
+  symbols:
+    R:
+      latex: \left(R_p/R_\star\right)
+      description: Planet-to-star radius ratio.
+      unit: '1'
+    A:
+      latex: A
+      description: Planet-to-star projected area ratio.
+      unit: '1'
+  assumptions: []
+  evidence:
+  - planetlib.radiation.eclipse.source
+  sympy:
+    format: sympy-srepr-v1
+    expression: Equality(Symbol('A'), Pow(Symbol('R'), Integer(2)))
+- id: planetlib.radiation.eclipse.binned_ratio
+  revision: '1'
+  description: Apply the same linear bin weights to each surface spectrum before dividing.
+  scope: One bin with a positive weighted stellar flux. The denominator is stellar
+    flux alone.
+  symbols:
+    D:
+      latex: D
+      description: Binned planet-to-star flux ratio at the observer.
+      unit: '1'
+    A:
+      latex: A
+      description: Planet-to-star projected area ratio.
+      unit: '1'
+    k:
+      latex: k
+      description: Pixel index.
+      unit: '1'
+    n:
+      latex: n
+      description: Number of sampled pixels.
+      unit: '1'
+    w:
+      latex: w
+      description: Pixel weight for the selected bin.
+      unit: '1'
+    Fp:
+      latex: F_p
+      description: Planetary surface flux density at a pixel.
+      unit: erg s^-1 cm^-2 (cm^-1)^-1
+    Fs:
+      latex: F_\star
+      description: Stellar surface flux density at a pixel.
+      unit: erg s^-1 cm^-2 (cm^-1)^-1
+  assumptions:
+  - The two pixel spectra already include the same instrument response. Hold the weights
+    and area ratio fixed.
+  - A common conversion from per wavenumber to per Hz cancels. Convert per-wavelength
+    densities before binning.
+  evidence:
+  - planetlib.radiation.eclipse.source
+  sympy:
+    format: sympy-srepr-v1
+    expression: Equality(Symbol('D'), Mul(Symbol('A'), Sum(Mul(Function('Fp')(Symbol('k')),
+      Function('w')(Symbol('k'))), Tuple(Symbol('k'), Integer(1), Symbol('n'))), Pow(Sum(Mul(Function('Fs')(Symbol('k')),
+      Function('w')(Symbol('k'))), Tuple(Symbol('k'), Integer(1), Symbol('n'))), Integer(-1))))
+- id: planetlib.radiation.eclipse.absorber_flux
+  revision: '1'
+  description: Allocate escaping layer emission by absorption depth with zero contribution
+    in a transparent layer.
+  scope: One absorber in one layer at one native wavenumber. Split before the instrument
+    response and sum over layers.
+  symbols:
+    E:
+      latex: E
+      description: Escaping thermal flux density from this layer.
+      unit: erg s^-1 cm^-2 (cm^-1)^-1
+    E_s:
+      latex: E_s
+      description: Escaping flux density attributed to absorber s.
+      unit: erg s^-1 cm^-2 (cm^-1)^-1
+    tau:
+      latex: \Delta\tau
+      description: Total absorption depth of this layer.
+      unit: '1'
+    tau_s:
+      latex: \Delta\tau_s
+      description: Absorption depth of component s in this layer.
+      unit: '1'
+  assumptions:
+  - LTE absorbers share the local Planck source and have additive nonnegative absorption
+    depths with fixed fractions in the layer.
+  - Thermal transfer uses pure absorption. Hold total attenuation fixed. The bottom
+    and reflected light are separate.
+  evidence:
+  - planetlib.radiation.eclipse.source
+  sympy:
+    format: sympy-srepr-v1
+    expression: Or(And(StrictGreaterThan(Symbol('tau'), Integer(0)), Equality(Mul(Symbol('E_s'),
+      Symbol('tau')), Mul(Symbol('E'), Symbol('tau_s')))), And(Equality(Symbol('E'),
+      Integer(0)), Equality(Symbol('E_s'), Integer(0)), Equality(Symbol('tau'), Integer(0)),
+      Equality(Symbol('tau_s'), Integer(0))))
+- id: planetlib.radiation.eclipse.atmospheric_sum
+  revision: '1'
+  description: Sum binned thermal contributions from atmospheric layers only.
+  scope: Each layer flux has passed through the same response, area scaling and stellar
+    denominator as the full flux.
+  symbols:
+    i:
+      latex: i
+      description: Atmospheric layer index from the top.
+      unit: '1'
+    N:
+      latex: N
+      description: Number of atmospheric layers.
+      unit: '1'
+    d:
+      latex: d
+      description: Contribution of one layer to the binned planet-to-star ratio.
+      unit: '1'
+    H:
+      latex: D_{\rm atm}
+      description: Atmospheric thermal contribution in the bin.
+      unit: '1'
+  assumptions: []
+  evidence:
+  - planetlib.radiation.eclipse.source
+  sympy:
+    format: sympy-srepr-v1
+    expression: Equality(Symbol('H'), Sum(Function('d')(Symbol('i')), Tuple(Symbol('i'),
+      Integer(1), Symbol('N'))))
+- id: planetlib.radiation.eclipse.layer_flux
+  revision: '1'
+  description: Isolate the escaping flux from one layer by scaling all its thermal
+    source terms together.
+  scope: One native wavenumber before instrument response. The transfer is linear
+    in the sources at fixed attenuation.
+  symbols:
+    a:
+      latex: a
+      description: Multiplier on the selected layer source alone.
+      unit: '1'
+    F:
+      latex: F_{\rm th}
+      description: Emergent thermal flux density under source scaling.
+      unit: erg s^-1 cm^-2 (cm^-1)^-1
+    E:
+      latex: E
+      description: Escaping thermal flux density from this layer.
+      unit: erg s^-1 cm^-2 (cm^-1)^-1
+  assumptions:
+  - Hold temperatures, composition, optical depths, other sources and the black bottom
+    fixed. Exclude reflected light.
+  evidence:
+  - planetlib.radiation.eclipse.source
+  sympy:
+    format: sympy-srepr-v1
+    expression: Equality(Symbol('E'), Subs(Derivative(Function('F')(Symbol('a')),
+      Tuple(Symbol('a'), Integer(1))), Tuple(Symbol('a')), Tuple(Integer(1))))
+- id: planetlib.radiation.eclipse.pressure_density
+  revision: '1'
+  description: Atmospheric contribution per decade of pressure normalized separately
+    within each bin.
+  scope: Layer i with positive ordered pressure edges and positive atmospheric thermal
+    sum. A dark bin has no normalized density.
+  symbols:
+    i:
+      latex: i
+      description: Atmospheric layer index from the top.
+      unit: '1'
+    d:
+      latex: d
+      description: Contribution of one layer to the binned planet-to-star ratio.
+      unit: '1'
+    H:
+      latex: D_{\rm atm}
+      description: Atmospheric thermal contribution in the bin.
+      unit: '1'
+    P_top:
+      latex: P_t
+      description: Pressure at the top of layer i.
+      unit: bar
+    P_base:
+      latex: P_b
+      description: Pressure at the base of layer i.
+      unit: bar
+    C:
+      latex: C_i
+      description: Normalized thermal contribution density of layer i.
+      unit: dex^-1
+  assumptions: []
+  evidence:
+  - planetlib.radiation.eclipse.source
+  sympy:
+    format: sympy-srepr-v1
+    expression: Equality(Symbol('C'), Mul(Pow(Symbol('H'), Integer(-1)), Function('d')(Symbol('i')),
+      log(Integer(10)), Pow(log(Mul(Symbol('P_base'), Pow(Symbol('P_top'), Integer(-1)))),
+      Integer(-1))))
+- id: planetlib.radiation.eclipse.total_ratio
+  revision: '1'
+  description: Reconstruct the binned flux ratio including the bottom and reflected
+    starlight once each.
+  scope: Additive flux components at the same fixed geometry, bin weights and stellar
+    denominator.
+  symbols:
+    D:
+      latex: D
+      description: Binned planet-to-star flux ratio at the observer.
+      unit: '1'
+    H:
+      latex: D_{\rm atm}
+      description: Atmospheric thermal contribution in the bin.
+      unit: '1'
+    B:
+      latex: D_{\rm bot}
+      description: Binned contribution of the attenuated black lower boundary.
+      unit: '1'
+    L:
+      latex: D_{\rm refl}
+      description: Binned contribution of reflected starlight.
+      unit: '1'
+  assumptions: []
+  evidence:
+  - planetlib.radiation.eclipse.source
+  sympy:
+    format: sympy-srepr-v1
+    expression: Equality(Symbol('D'), Add(Symbol('B'), Symbol('H'), Symbol('L')))
+- id: planetlib.atmosphere.entropy_dynamics.entropy_capacity
+  revision: '1'
+  description: Convert the group weight to cgs energy per area per unit SI specific
+    entropy.
+  scope: One joule per kilogram equals ten thousand erg per gram.
+  symbols:
+    W:
+      latex: W
+      description: Temperature-weighted column mass.
+      unit: g K cm^-2
+    G:
+      latex: G
+      description: Energy storage per unit change of group entropy.
+      unit: erg cm^-2 / (J kg^-1 K^-1)
+  assumptions: []
+  evidence:
+  - planetlib.atmosphere.entropy_dynamics.source
+  sympy:
+    format: sympy-srepr-v1
+    expression: Equality(Symbol('G'), Mul(Integer(10000), Symbol('W')))
+- id: planetlib.atmosphere.entropy_dynamics.heating
+  revision: '1'
+  description: Radiative energy entering the group per unit area and time.
+  scope: Upward net flux is positive everywhere. Convective flux vanishes at both
+    exterior faces and cancels internally.
+  symbols:
+    F_base:
+      latex: F_b
+      description: Net radiative flux at the lower face.
+      unit: erg cm^-2 s^-1
+    F_top:
+      latex: F_t
+      description: Net radiative flux at the upper face.
+      unit: erg cm^-2 s^-1
+    Q:
+      latex: Q
+      description: Group heating per area.
+      unit: erg cm^-2 s^-1
+  assumptions: []
+  evidence:
+  - planetlib.atmosphere.entropy_dynamics.source
+  sympy:
+    format: sympy-srepr-v1
+    expression: Equality(Symbol('Q'), Add(Symbol('F_base'), Mul(Integer(-1), Symbol('F_top'))))
+- id: planetlib.atmosphere.entropy_dynamics.mass_temperature
+  revision: '1'
+  description: Sum cell column masses weighted by temperature.
+  scope: One fixed group of N cells at positive absolute temperature. A massless lower
+    boundary carries no storage.
+  symbols:
+    i:
+      latex: i
+      description: Cell index within the group.
+      unit: '1'
+    N:
+      latex: N
+      description: Number of cells in this group.
+      unit: '1'
+    m:
+      latex: m
+      description: Cell mass per horizontal area.
+      unit: g cm^-2
+    T:
+      latex: T
+      description: Cell temperature.
+      unit: K
+    W:
+      latex: W
+      description: Temperature-weighted column mass.
+      unit: g K cm^-2
+  assumptions: []
+  evidence:
+  - planetlib.atmosphere.entropy_dynamics.source
+  sympy:
+    format: sympy-srepr-v1
+    expression: Equality(Symbol('W'), Sum(Mul(Function('T')(Symbol('i')), Function('m')(Symbol('i'))),
+      Tuple(Symbol('i'), Integer(1), Symbol('N'))))
+- id: planetlib.atmosphere.entropy_dynamics.rate
+  revision: '1'
+  description: The cells in the group share one specific entropy tendency.
+  scope: Instantaneous isentropic adjustment at fixed pressures and elemental inventories
+    with no additional heat source.
+  symbols:
+    Q:
+      latex: Q
+      description: Group heating per area.
+      unit: erg cm^-2 s^-1
+    G:
+      latex: G
+      description: Energy storage per unit change of group entropy.
+      unit: erg cm^-2 / (J kg^-1 K^-1)
+    rate:
+      latex: \dot{s}
+      description: Time rate of change of mass-specific entropy.
+      unit: J kg^-1 K^-1 s^-1
+  assumptions: []
+  evidence:
+  - planetlib.atmosphere.entropy_dynamics.source
+  sympy:
+    format: sympy-srepr-v1
+    expression: Equality(Symbol('rate'), Mul(Pow(Symbol('G'), Integer(-1)), Symbol('Q')))
+bindings:
+- id: pixels
+  equation:
+    id: planetlib.radiation.eclipse.binned_ratio
+    revision: '1'
+  subject: wasp18b.components.source
+  source: examples/_rce_observation.py
+  symbol: pixel_flux_ratio
+  arguments:
+    weights:
+      symbol: w
+      scale: 1.0
+      offset: 0.0
+    planet_fnu:
+      symbol: Fp
+      scale: 1.0
+      offset: 0.0
+    star_fnu:
+      symbol: Fs
+      scale: 1.0
+      offset: 0.0
+    area_ratio:
+      symbol: A
+      scale: 1.0
+      offset: 0.0
+  result: D
+  constants: {}
+  note: One row of weights per output bin. Both spectra have the same density conversion
+    to per Hz.
+- id: cells
+  equation:
+    id: planetlib.radiation.eclipse.layer_flux
+    revision: '1'
+  subject: wasp18b.components.source
+  source: examples/_rce_wasp18b_emission.py
+  symbol: cell_emission
+  arguments: {}
+  result: null
+  constants: {}
+  note: The first tuple item contains source derivatives per layer and wavenumber
+    with the bottom in the last row.
+- id: absorbers
+  equation:
+    id: planetlib.radiation.eclipse.absorber_flux
+    revision: '1'
+  subject: wasp18b.components.source
+  source: examples/_rce_wasp18b_emission.py
+  symbol: emission_budget
+  arguments: {}
+  result: null
+  constants: {}
+  note: The fourth tuple item sums the local absorber contributions over layers. The
+    bottom and reflection stay separate.
+- id: pressure
+  equation:
+    id: planetlib.radiation.eclipse.pressure_density
+    revision: '1'
+  subject: wasp18b.components.source
+  source: tests/rce_study/test_profile.py
+  symbol: test_emission_and_layer_sums
+  arguments: {}
+  result: null
+  constants: {}
+  note: Each column of per_dex uses the atmospheric sum of that bin and the pressure
+    edges in bar.
+- id: groups
+  equation:
+    id: planetlib.atmosphere.entropy_dynamics.mass_temperature
+    revision: '1'
+  subject: wasp18b.components.source
+  source: tools/rce/thermal.py
+  symbol: energy
+  arguments:
+    temperature:
+      symbol: T
+      scale: 1.0
+      offset: 0.0
+    mass:
+      symbol: m
+      scale: 1.0
+      offset: 0.0
+  result: null
+  constants: {}
+  note: Within each group use the cell temperatures excluding the final boundary.
+    The conversion factor is applied before summing.
+- id: tendency
+  equation:
+    id: planetlib.atmosphere.entropy_dynamics.rate
+    revision: '1'
+  subject: wasp18b.components.source
+  source: tools/rce/thermal.py
+  symbol: energy
+  arguments: {}
+  result: null
+  constants: {}
+  note: The first tuple item contains one tendency per group in increasing pressure
+    order.
+decisions: []
+quantities:
+- id: planetlib.radiation.eclipse.quantity.A
+  revision: '1'
+  latex: A
+  description: Planet-to-star projected area ratio.
+  unit: '1'
+  domain: Positive real
+  coordinates: []
+- id: planetlib.radiation.eclipse.quantity.D
+  revision: '1'
+  latex: D
+  description: Binned planet-to-star flux ratio at the observer.
+  unit: '1'
+  domain: Nonnegative real
+  coordinates: []
+- id: planetlib.radiation.eclipse.quantity.Fp
+  revision: '1'
+  latex: F_p
+  description: Planetary surface flux density at a pixel.
+  unit: erg s^-1 cm^-2 (cm^-1)^-1
+  domain: Nonnegative real
+  coordinates:
+  - id: planetlib.radiation.eclipse.quantity.k
+    revision: '1'
+- id: planetlib.radiation.eclipse.quantity.Fs
+  revision: '1'
+  latex: F_\star
+  description: Stellar surface flux density at a pixel.
+  unit: erg s^-1 cm^-2 (cm^-1)^-1
+  domain: Positive weighted sum in the selected bin
+  coordinates:
+  - id: planetlib.radiation.eclipse.quantity.k
+    revision: '1'
+- id: planetlib.radiation.eclipse.quantity.R
+  revision: '1'
+  latex: \left(R_p/R_\star\right)
+  description: Planet-to-star radius ratio.
+  unit: '1'
+  domain: Positive real
+  coordinates: []
+- id: planetlib.radiation.eclipse.quantity.k
+  revision: '1'
+  latex: k
+  description: Pixel index.
+  unit: '1'
+  domain: Integer from 1 through n
+  coordinates: []
+- id: planetlib.radiation.eclipse.quantity.n
+  revision: '1'
+  latex: n
+  description: Number of sampled pixels.
+  unit: '1'
+  domain: Positive integer
+  coordinates: []
+- id: planetlib.radiation.eclipse.quantity.w
+  revision: '1'
+  latex: w
+  description: Pixel weight for the selected bin.
+  unit: '1'
+  domain: Nonnegative with at least one positive weight
+  coordinates:
+  - id: planetlib.radiation.eclipse.quantity.k
+    revision: '1'
+- id: planetlib.radiation.eclipse.quantity.B
+  revision: '1'
+  latex: D_{\rm bot}
+  description: Binned contribution of the attenuated black lower boundary.
+  unit: '1'
+  domain: Nonnegative real
+  coordinates: []
+- id: planetlib.radiation.eclipse.quantity.C
+  revision: '1'
+  latex: C_i
+  description: Normalized thermal contribution density of layer i.
+  unit: dex^-1
+  domain: Nonnegative real
+  coordinates:
+  - id: planetlib.radiation.eclipse.quantity.i
+    revision: '1'
+- id: planetlib.radiation.eclipse.quantity.E
+  revision: '1'
+  latex: E
+  description: Escaping thermal flux density from this layer.
+  unit: erg s^-1 cm^-2 (cm^-1)^-1
+  domain: Nonnegative real
+  coordinates: []
+- id: planetlib.radiation.eclipse.quantity.E_s
+  revision: '1'
+  latex: E_s
+  description: Escaping flux density attributed to absorber s.
+  unit: erg s^-1 cm^-2 (cm^-1)^-1
+  domain: From zero through E
+  coordinates: []
+- id: planetlib.radiation.eclipse.quantity.F
+  revision: '1'
+  latex: F_{\rm th}
+  description: Emergent thermal flux density under source scaling.
+  unit: erg s^-1 cm^-2 (cm^-1)^-1
+  domain: Differentiable and affine in a
+  coordinates:
+  - id: planetlib.radiation.eclipse.quantity.a
+    revision: '1'
+- id: planetlib.radiation.eclipse.quantity.H
+  revision: '1'
+  latex: D_{\rm atm}
+  description: Atmospheric thermal contribution in the bin.
+  unit: '1'
+  domain: Nonnegative and strictly positive for normalization
+  coordinates: []
+- id: planetlib.radiation.eclipse.quantity.L
+  revision: '1'
+  latex: D_{\rm refl}
+  description: Binned contribution of reflected starlight.
+  unit: '1'
+  domain: Nonnegative real
+  coordinates: []
+- id: planetlib.radiation.eclipse.quantity.N
+  revision: '1'
+  latex: N
+  description: Number of atmospheric layers.
+  unit: '1'
+  domain: Positive integer
+  coordinates: []
+- id: planetlib.radiation.eclipse.quantity.P_base
+  revision: '1'
+  latex: P_b
+  description: Pressure at the base of layer i.
+  unit: bar
+  domain: Greater than P_top
+  coordinates:
+  - id: planetlib.radiation.eclipse.quantity.i
+    revision: '1'
+- id: planetlib.radiation.eclipse.quantity.P_top
+  revision: '1'
+  latex: P_t
+  description: Pressure at the top of layer i.
+  unit: bar
+  domain: Positive real
+  coordinates:
+  - id: planetlib.radiation.eclipse.quantity.i
+    revision: '1'
+- id: planetlib.radiation.eclipse.quantity.a
+  revision: '1'
+  latex: a
+  description: Multiplier on the selected layer source alone.
+  unit: '1'
+  domain: Neighborhood of one
+  coordinates: []
+- id: planetlib.radiation.eclipse.quantity.d
+  revision: '1'
+  latex: d
+  description: Contribution of one layer to the binned planet-to-star ratio.
+  unit: '1'
+  domain: Nonnegative real
+  coordinates:
+  - id: planetlib.radiation.eclipse.quantity.i
+    revision: '1'
+- id: planetlib.radiation.eclipse.quantity.i
+  revision: '1'
+  latex: i
+  description: Atmospheric layer index from the top.
+  unit: '1'
+  domain: Integer from 1 through N
+  coordinates: []
+- id: planetlib.radiation.eclipse.quantity.tau
+  revision: '1'
+  latex: \Delta\tau
+  description: Total absorption depth of this layer.
+  unit: '1'
+  domain: Nonnegative real
+  coordinates: []
+- id: planetlib.radiation.eclipse.quantity.tau_s
+  revision: '1'
+  latex: \Delta\tau_s
+  description: Absorption depth of component s in this layer.
+  unit: '1'
+  domain: From zero through tau
+  coordinates: []
+- id: planetlib.atmosphere.entropy_dynamics.quantity.F_base
+  revision: '1'
+  latex: F_b
+  description: Net radiative flux at the lower face.
+  unit: erg cm^-2 s^-1
+  domain: Real
+  coordinates: []
+- id: planetlib.atmosphere.entropy_dynamics.quantity.F_top
+  revision: '1'
+  latex: F_t
+  description: Net radiative flux at the upper face.
+  unit: erg cm^-2 s^-1
+  domain: Real
+  coordinates: []
+- id: planetlib.atmosphere.entropy_dynamics.quantity.G
+  revision: '1'
+  latex: G
+  description: Energy storage per unit change of group entropy.
+  unit: erg cm^-2 / (J kg^-1 K^-1)
+  domain: Positive real
+  coordinates: []
+- id: planetlib.atmosphere.entropy_dynamics.quantity.N
+  revision: '1'
+  latex: N
+  description: Number of cells in this group.
+  unit: '1'
+  domain: Positive integer
+  coordinates: []
+- id: planetlib.atmosphere.entropy_dynamics.quantity.Q
+  revision: '1'
+  latex: Q
+  description: Group heating per area.
+  unit: erg cm^-2 s^-1
+  domain: Real
+  coordinates: []
+- id: planetlib.atmosphere.entropy_dynamics.quantity.T
+  revision: '1'
+  latex: T
+  description: Cell temperature.
+  unit: K
+  domain: Positive real
+  coordinates:
+  - id: planetlib.atmosphere.entropy_dynamics.quantity.i
+    revision: '1'
+- id: planetlib.atmosphere.entropy_dynamics.quantity.W
+  revision: '1'
+  latex: W
+  description: Temperature-weighted column mass.
+  unit: g K cm^-2
+  domain: Positive real
+  coordinates: []
+- id: planetlib.atmosphere.entropy_dynamics.quantity.i
+  revision: '1'
+  latex: i
+  description: Cell index within the group.
+  unit: '1'
+  domain: Integer from 1 through N
+  coordinates: []
+- id: planetlib.atmosphere.entropy_dynamics.quantity.m
+  revision: '1'
+  latex: m
+  description: Cell mass per horizontal area.
+  unit: g cm^-2
+  domain: Positive real
+  coordinates:
+  - id: planetlib.atmosphere.entropy_dynamics.quantity.i
+    revision: '1'
+- id: planetlib.atmosphere.entropy_dynamics.quantity.rate
+  revision: '1'
+  latex: \dot{s}
+  description: Time rate of change of mass-specific entropy.
+  unit: J kg^-1 K^-1 s^-1
+  domain: Real
+  coordinates: []
+mathematical_models:
+- id: planetlib.radiation.eclipse.flux_ratio
+  revision: '1'
+  description: Planet-to-star flux ratio from two sampled surface spectra.
+  scope: One secondary eclipse bin at fixed geometry. The instrument response and
+    weights are supplied.
+  quantities:
+    R:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.R
+        revision: '1'
+      role: parameter
+    n:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.n
+        revision: '1'
+      role: parameter
+    k:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.k
+        revision: '1'
+      role: coordinate
+    w:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.w
+        revision: '1'
+      role: input
+    Fp:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.Fp
+        revision: '1'
+      role: input
+    Fs:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.Fs
+        revision: '1'
+      role: input
+    A:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.A
+        revision: '1'
+      role: derived
+    D:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.D
+        revision: '1'
+      role: derived
+  relations:
+  - id: area_ratio
+    equation:
+      id: planetlib.radiation.eclipse.area_ratio
+      revision: '1'
+    kind: equation
+    role: Geometric scaling
+    quantities:
+      R: R
+      A: A
+  - id: binned_ratio
+    equation:
+      id: planetlib.radiation.eclipse.binned_ratio
+      revision: '1'
+    kind: equation
+    role: Observation
+    quantities:
+      D: D
+      A: A
+      k: k
+      n: n
+      w: w
+      Fp: Fp
+      Fs: Fs
+- id: planetlib.radiation.eclipse.contributions
+  revision: '1'
+  description: Thermal flux by layer and absorber, with a pressure density for each
+    observed bin.
+  scope: Native source attribution and binned accounting at fixed atmospheric state.
+    The adopter applies the flux-ratio operator to each component between these stages.
+  quantities:
+    a:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.a
+        revision: '1'
+      role: coordinate
+    i:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.i
+        revision: '1'
+      role: coordinate
+    N:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.N
+        revision: '1'
+      role: parameter
+    F:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.F
+        revision: '1'
+      role: input
+    tau:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.tau
+        revision: '1'
+      role: input
+    tau_s:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.tau_s
+        revision: '1'
+      role: input
+    d:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.d
+        revision: '1'
+      role: input
+    B:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.B
+        revision: '1'
+      role: input
+    L:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.L
+        revision: '1'
+      role: input
+    P_top:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.P_top
+        revision: '1'
+      role: input
+    P_base:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.P_base
+        revision: '1'
+      role: input
+    E:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.E
+        revision: '1'
+      role: derived
+    E_s:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.E_s
+        revision: '1'
+      role: derived
+    H:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.H
+        revision: '1'
+      role: derived
+    D:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.D
+        revision: '1'
+      role: derived
+    C:
+      quantity:
+        id: planetlib.radiation.eclipse.quantity.C
+        revision: '1'
+      role: derived
+  relations:
+  - id: layer_flux
+    equation:
+      id: planetlib.radiation.eclipse.layer_flux
+      revision: '1'
+    kind: equation
+    role: Source response
+    quantities:
+      a: a
+      F: F
+      E: E
+  - id: absorber_flux
+    equation:
+      id: planetlib.radiation.eclipse.absorber_flux
+      revision: '1'
+    kind: constraint
+    role: Local LTE partition
+    quantities:
+      E: E
+      E_s: E_s
+      tau: tau
+      tau_s: tau_s
+  - id: atmospheric_sum
+    equation:
+      id: planetlib.radiation.eclipse.atmospheric_sum
+      revision: '1'
+    kind: equation
+    role: Atmospheric normalization
+    quantities:
+      i: i
+      N: N
+      d: d
+      H: H
+  - id: total_ratio
+    equation:
+      id: planetlib.radiation.eclipse.total_ratio
+      revision: '1'
+    kind: equation
+    role: Flux budget
+    quantities:
+      D: D
+      H: H
+      B: B
+      L: L
+  - id: pressure_density
+    equation:
+      id: planetlib.radiation.eclipse.pressure_density
+      revision: '1'
+    kind: equation
+    role: Contribution per dex
+    quantities:
+      i: i
+      d: d
+      H: H
+      P_top: P_top
+      P_base: P_base
+      C: C
+- id: planetlib.atmosphere.entropy_dynamics.group
+  revision: '1'
+  description: Specific entropy tendency of a group from supplied radiative fluxes
+    and cell properties.
+  scope: Fixed membership, including a radiative singleton. No group selection, heat
+    storage at the bottom boundary or stability criterion.
+  quantities:
+    F_base:
+      quantity:
+        id: planetlib.atmosphere.entropy_dynamics.quantity.F_base
+        revision: '1'
+      role: input
+    F_top:
+      quantity:
+        id: planetlib.atmosphere.entropy_dynamics.quantity.F_top
+        revision: '1'
+      role: input
+    Q:
+      quantity:
+        id: planetlib.atmosphere.entropy_dynamics.quantity.Q
+        revision: '1'
+      role: derived
+    i:
+      quantity:
+        id: planetlib.atmosphere.entropy_dynamics.quantity.i
+        revision: '1'
+      role: coordinate
+    N:
+      quantity:
+        id: planetlib.atmosphere.entropy_dynamics.quantity.N
+        revision: '1'
+      role: parameter
+    m:
+      quantity:
+        id: planetlib.atmosphere.entropy_dynamics.quantity.m
+        revision: '1'
+      role: input
+    T:
+      quantity:
+        id: planetlib.atmosphere.entropy_dynamics.quantity.T
+        revision: '1'
+      role: input
+    W:
+      quantity:
+        id: planetlib.atmosphere.entropy_dynamics.quantity.W
+        revision: '1'
+      role: derived
+    G:
+      quantity:
+        id: planetlib.atmosphere.entropy_dynamics.quantity.G
+        revision: '1'
+      role: derived
+    rate:
+      quantity:
+        id: planetlib.atmosphere.entropy_dynamics.quantity.rate
+        revision: '1'
+      role: derived
+  relations:
+  - id: flux_difference
+    equation:
+      id: planetlib.atmosphere.entropy_dynamics.heating
+      revision: '1'
+    kind: equation
+    role: Net heating
+    quantities:
+      F_base: F_base
+      F_top: F_top
+      Q: Q
+  - id: weight
+    equation:
+      id: planetlib.atmosphere.entropy_dynamics.mass_temperature
+      revision: '1'
+    kind: equation
+    role: Group sum
+    quantities:
+      i: i
+      N: N
+      m: m
+      T: T
+      W: W
+  - id: capacity
+    equation:
+      id: planetlib.atmosphere.entropy_dynamics.entropy_capacity
+      revision: '1'
+    kind: equation
+    role: Unit conversion
+    quantities:
+      W: W
+      G: G
+  - id: tendency
+    equation:
+      id: planetlib.atmosphere.entropy_dynamics.rate
+      revision: '1'
+    kind: equation
+    role: Energy conservation
+    quantities:
+      Q: Q
+      G: G
+      rate: rate

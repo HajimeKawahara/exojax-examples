@@ -2,7 +2,8 @@
 
 from pathlib import Path
 
-from mceg import load_contract
+import sympy as sp
+from mceg import load_contract, mathematical_model_digest, to_sympy
 from mceg.check import check_contract
 from mceg.layout import check_layout
 from mceg.readiness import check_readiness
@@ -68,6 +69,34 @@ def test_study_adoption_and_drift():
     bad = check_tracking(ROOT, inventory, Tracking.model_validate(data), stage="exploration")
     assert bad["status"] == "FAIL"
     assert next(m for m in bad["models"] if m["id"] == "wasp18b.corrected")["state"] == "stale"
+
+
+def test_planetlib_components_match_imports_and_source():
+    path = ROOT / "mceg/contracts/wasp18b_components.yaml"
+    contract = load_contract(path)
+    lock = read_document(ROOT / "mceg/imports/wasp18b_components.lock.json")
+    pins = [entry["model"] for entry in lock["imports"]]
+    assert {(m.id, m.revision): mathematical_model_digest(contract, m.id, m.revision)
+            for m in contract.mathematical_models} == {
+        (pin["id"], pin["revision"]): pin["sha256"] for pin in pins
+    }
+    report = check_contract(path, {}, "wasp18b.components.pending", root=ROOT)
+    assert [(i["name"], i["status"]) for i in report["checks"] if i["status"] != "PASS"] == [
+        ("recorded_support", "UNKNOWN")
+    ]
+
+
+def test_shared_entropy_equations_preserve_the_study_definition():
+    original = load_contract(STUDY / "contract.yaml")
+    shared = load_contract(ROOT / "mceg/contracts/wasp18b_components.yaml")
+    rename = dict(zip(sp.symbols("b t w q c r"), sp.symbols("F_base F_top W Q G rate")))
+    local = {e.id: to_sympy(e.sympy) for e in original.equations}
+    imported = {e.id: to_sympy(e.sympy) for e in shared.equations}
+    for name in ("heating", "entropy_capacity", "rate"):
+        old = local[name].xreplace(rename)
+        new = imported["planetlib.atmosphere.entropy_dynamics." + name]
+        assert old.lhs == new.lhs
+        assert sp.simplify(old.rhs - new.rhs) == 0
 
 
 def test_december_does_not_establish_prior_support():

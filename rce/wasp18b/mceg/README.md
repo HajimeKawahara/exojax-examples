@@ -18,6 +18,44 @@ currently reports `not_ready` for scientific preparation. A command with
 `--require wasp18b.preparation` returns exit code 1 while that use is blocked.
 An integrity error returns 2.
 
+## Inspect the shared equations
+
+The [component contract](contracts/wasp18b_components.yaml) includes three
+Planetlib models. Read them offline in the inspection environment.
+
+```sh
+contract=mceg/contracts/wasp18b_components.yaml
+for model in planetlib.radiation.eclipse.flux_ratio \
+             planetlib.radiation.eclipse.contributions \
+             planetlib.atmosphere.entropy_dynamics.group
+do
+    python -m mceg model "$contract" --model "$model" --revision 1 --format tex
+done
+python -m mceg check "$contract" --assessment wasp18b.components.pending --root .
+```
+
+The first model bins the planet and star separately. The second splits
+thermal emission before binning and normalizes each bin over log pressure.
+The third computes the specific entropy rate for a fixed group of layers.
+The [comparison tests](../tests/model_contracts/test_wasp18b_components.py)
+use the pixel calculation, the [saved spectra](studies/wasp18b/profile/)
+and the group energy calculation. The pixel test also needs Astropy.
+
+The [template](templates/wasp18b_components.yaml) maps these definitions
+to local functions. The correspondence assessment remains `unknown` pending
+review. The original `wasp18b.thermal` definition and the study decisions
+retain their historical pins.
+
+To rebuild, set `PLANETLIB` to a checkout of
+[Planetlib at fb2176f](https://github.com/HajimeKawahara/planetlib/tree/fb2176fedd580b9c485cbfc0249be6db09426b10).
+CI checks the generated file against the committed copy.
+
+```sh
+python "$PLANETLIB/tools/planetlib.py" build mceg/templates/wasp18b_components.yaml \
+    --lock mceg/imports/wasp18b_components.lock.json \
+    --output mceg/contracts/wasp18b_components.yaml
+```
+
 ## Check a separate private archive
 
 With the original research files on disk, supply the directory containing
