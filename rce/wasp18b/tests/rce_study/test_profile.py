@@ -60,3 +60,30 @@ def test_profile_likelihood(isolated_test_environment):
                 assert 1 < change < outer
             else:
                 assert point["kind"] == "crossing" and abs(change - target) <= 0.002
+
+
+def test_emission_and_layer_sums():
+    spectra = np.genfromtxt(PROFILE / "spectra.csv", delimiter=",", names=True)
+    sources = np.genfromtxt(PROFILE / "emission.csv", delimiter=",", names=True)
+    layers = np.loadtxt(PROFILE / "contribution.csv", delimiter=",", skiprows=1)
+    pressure = np.loadtxt(PROFILE / "temperatures.csv", delimiter=",", skiprows=1, usecols=0)
+    np.testing.assert_array_equal(sources["wavelength_um"], spectra["wavelength_um"])
+    assert layers.shape == (122, 2 + len(spectra))
+    top, base = layers[:, 0], layers[:, 1]
+    np.testing.assert_array_equal(top[1:], base[:-1])
+    np.testing.assert_allclose(np.sqrt(top * base), pressure[:-1], rtol=1e-12, atol=0)
+    assert base[-1] == pressure[-1] and np.all(base > top)
+
+    # The two decompositions share reflected light and the black bottom.
+    cells = layers[:, 2:]
+    names = "Hminus H2O CO CO2 TiO SiO Fe Na K CIA_H2_H2 CIA_H2_He".split()
+    parts = np.stack([sources[key] for key in names])
+    assert np.all(parts >= 0) and np.all(cells >= 0)
+    for thermal in (cells.sum(axis=0), parts.sum(axis=0)):
+        total = thermal + sources["bottom"] + sources["reflected"]
+        np.testing.assert_allclose(total, spectra["best"], rtol=2e-12, atol=0)
+
+    # Normalize each wavelength before averaging on the nonuniform pressure grid.
+    per_dex = cells / cells.sum(axis=0) / np.log10(base / top)[:, None]
+    peak = pressure[per_dex.mean(axis=1).argmax()]
+    assert round(1000 * peak) == 43

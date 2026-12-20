@@ -6,11 +6,36 @@ For 121 eclipse depths and three free parameters, χ² falls from 98.7555 to
 98.5294. The largest change in any predicted depth is 0.125 times that bin's
 uncertainty. The residuals of the new fit have an RMS of 84 ppm.
 
-![Eclipse depths, residuals, change in the fit and temperature profiles](../../../../documents/design/rce/p8_eclipse_2026-12-20.png)
+![Eclipse spectrum, source fractions by wavelength, temperature profiles and thermal contribution by pressure](../../../../documents/design/rce/p8_eclipse_2026-12-20.png)
 
-The bottom left panel magnifies the change between the two fits. Each
-difference is divided by the uncertainty in that bin. The right panel
-compares the temperatures of the two fitted atmospheres at each pressure.
+## Where does the light come from?
+
+**By absorber.** The colored areas under the best fit show the main
+sources of eclipse depth. The map below separates all eight line absorbers,
+the H⁻ continuum, both collision-induced absorption (CIA) pairs and
+reflected starlight. Read down a column to compare their shares at one
+wavelength. The color scale is logarithmic.
+
+TiO supplies 77% of the modeled depth at 0.855 µm, H⁻ supplies 76% at
+1.074 µm, and H₂O supplies 99% at 1.875 µm. CO reaches 12% at 2.357 µm.
+Both CIA shares peak at 2.287 µm, with 1.13% from H₂–H₂ and 0.14% from
+H₂–He. Each number refers to one wavelength bin.
+
+At each native wavenumber we split the thermal flux escaping from each
+layer in proportion to each absorber's share of its absorption optical
+depth. This works because the absorbers share a thermal source in local
+thermodynamic equilibrium. We kept the fitted atmosphere and total
+attenuation fixed. A large share alone cannot establish a detection.
+
+**By pressure.** Read temperature on the bottom axis and thermal
+contribution on the top axis. For each wavelength bin we divided the
+thermal flux from each layer by the atmospheric thermal flux in that bin
+and by the layer width in log₁₀ pressure. The resulting curve integrates
+to one over log₁₀ pressure. The purple curve averages the 121 bins
+equally. The band spans their 10th to 90th percentiles at each pressure.
+The mean peaks in the layer centered at **43 mbar**. Individual bins
+peak between 26 and 253 mbar. The band shows this variation with
+wavelength and carries no statistical confidence level.
 
 ## How much can each parameter change?
 
@@ -69,6 +94,23 @@ PYTHONPATH=src .venv/bin/python -m pytest -q tests/rce_study/test_profile.py
   0.002 and identifies the C/O search floor separately.
 - [`temperatures.csv`](temperatures.csv) gives both profiles in kelvin at each
   pressure in bar. The final row is the bottom boundary.
+- [`emission.csv`](emission.csv) gives the best-fit planet-to-star flux
+  ratio from each source. Sum the columns after wavelength to recover
+  `best` in `spectra.csv`.
+- [`contribution.csv`](contribution.csv) gives each layer's escaping
+  thermal flux ratio between `top_bar` and `base_bar`. Columns `bin_000`
+  to `bin_120` follow the row order of `spectra.csv`. Sum over layers
+  and add `reflected` and `bottom` from `emission.csv` to recover the
+  same spectrum.
+
+The [emission calculation](../../../../examples/_rce_wasp18b_emission.py) uses the
+[P8 cell source](../../../../results/_rce_wasp18b_p8_cell_source.py).
+With opacity fixed, thermal transfer is linear in the source. Differentiating
+the outgoing flux with respect to a multiplier on each cell's source
+therefore isolates its escaping flux. We applied the same instrument
+response and bin weights to every component. An [isothermal test](../../../../tests/integration/offline/examples/test_rce_wasp18b_emission.py)
+checks the layer contributions against the loss of transmission times
+the Planck source.
 
 The original run used symmetric finite differences in log₁₀ metal scale,
 C/O and the natural log of irradiation. For each free coordinate, we
