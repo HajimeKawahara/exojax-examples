@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:29:34.428040Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "files": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "opposite_coadds": {
+      "unit": "1",
+      "value": 104.0
+    },
+    "opposite_models": {
+      "unit": "1",
+      "value": 104.0
+    },
+    "orders": {
+      "unit": "1",
+      "value": 13.0
+    }
+  },
+  "outputs": {
+    "rrMarch_registration.csv": "5e3343b4104f1ca968994f653ee51ec6b1fe0759d755a7a408df50009d06a380",
+    "rrMarch_templates.csv": "e02b53edb5cc792f357d579e65655cea6ba712bb7d26c23ee49e34e0f5bdf2ac"
+  },
+  "start_sha256": "8616b099711a467883978499d2726129cb19334ca4c5ece01f003ab297fb0f3a",
+  "summary": "All 104 held-out order comparisons and both reference choices favor the template opposite to the FITS name. B-labelled spectra match the narrower A template around 16.2 km/s. A-labelled spectra match B near 20 km/s. Preserve the headers and treat these as spectral matches.",
+  "trial_id": "1f6e2692ae4f46bea34c85db81a43cf2"
+}

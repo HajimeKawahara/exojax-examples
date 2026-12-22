@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T03:50:09.908207Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "fits": {
+      "unit": "1",
+      "value": 271.0
+    },
+    "positive_175665": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "positive_H_289313": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "profiles": {
+      "unit": "1",
+      "value": 509.0
+    }
+  },
+  "outputs": {
+    "stellarOther_fits.csv": "0f1015330011e7adcc78e34e54c4ec0f6834d47a61d6d6df2e96cabe47904505",
+    "stellarOther_samples.csv": "801668773d907517bd9fc29b4de8ae800c63b36dddc890a3b2e40091587ea214",
+    "stellarOther_scores.csv": "c5e58709d0088b3b6458feab04e1fa740d9d3f609282b757646b0d13bbf28b03"
+  },
+  "start_sha256": "2a31c09409b43d9d2493eae61c90026fa925d8ba37aa4ed1928ae2db546e1fac",
+  "summary": "All 271 local fits converged. Ten of ten new sources prefer the changes at 1.516945, 1.52085, 1.56390 and 1.75665. All four prefer the 289313 and 282816 predictions. Six of six disfavor the linked 1.742305 change and nine of ten disfavor moving 245991 at 1.52595.",
+  "trial_id": "5430ba3d004a4dcd8d67b22b7adfc827"
+}

@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:22:51.506919Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "lines": {
+      "unit": "1",
+      "value": 22.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 2550.0
+    },
+    "temperatures": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "osShort_fits.csv": "9ae169018ac93519ea0987dbcaf7ee90d280abd0d9e1aa93044eb9d1d711b129",
+    "osShort_profiles.csv": "ad81a8bf23ef960da4fd22dd237e0128b7601976f61dc1c84add98b664953b07",
+    "osShort_scores.csv": "b49cd4da859444c3501d7bd309e5bdeb2b3f7f56dab28121bc9e59538452d870"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "d6358cb7d395ff9a4d46a0d11c3eb7226429dc9aafcd086a96e7e7ad02fa47ca",
+  "summary": "In the 1992 edition the fixed 2774.977 prediction beats the original level and removal at 2700, 3000 and 3300 K. The unrestricted optimum is elsewhere. The 4054 line of 351571 peaks at -0.18, and the 4043 line is masked. Reprocessed umbral spectra can share data. Temperatures use the same pixels.",
+  "trial_id": "854528169ce44119b3783bda133b296a"
+}

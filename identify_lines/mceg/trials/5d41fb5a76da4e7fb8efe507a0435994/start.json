@@ -1,0 +1,49 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u sulfur.py && mv ayt.csv aytK.csv && mv ayt.npz aytK.npz",
+  "expected_outputs": [
+    "aytK.csv",
+    "aytK.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-32S__AYT2.def": "c2cfadbe2b9fac47fcf8314687ed2552c022a49ff3d47994f291918349243ce9",
+    "data/1H2-32S__AYT2.pf": "786beaca5627d4f318324983de8bc8104a2f11d33890657260adc610374910a3",
+    "data/1H2-32S__AYT2.states.bz2": "52cf071aee6af131bcf2dc950434e7e7b4756cdaf893a4a0e5fcb91d9b4cda13",
+    "data/1H2-32S__AYT2__04000-05000.trans.bz2": "90b18fc2bda0466a71b1b3a9cf0fd5320a641e0bd6b09e2f905e691c464acc91",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "joint.py": "8a82a5b389bb32e3cc00dfa966bbe3333cfd06cae328039f1b6e7c8169817c02",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "sulfur.py": "6792d74f3dc1b4cbf28ba907fcbd82fc062c6aa99f6e601ee5bc059edb7bbfc3",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "dcacf0a7c58eec4879234abce0b711710831e9b3d070a762783cccf22e1c903a",
+      "trial_id": "0f9e0a0e32694ecf9aa3c9036cbf6088"
+    },
+    {
+      "finish_sha256": "ed9c7cad2725b358fa2728a1d194a2f54de32000dd5031d41adde0fd5ff2daf2",
+      "trial_id": "0adb7ea9ff70498484ba2135e0ebcb14"
+    }
+  ],
+  "scope": "Add the ExoMol AYT2 4000-5000 cm^-1 interval to test H2S at the newly covered CRIRES+ sites. Apply the same 1300 K selection and state-difference rule as the H-band and order 90 trial.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "min_strength": 1e-27,
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "temperature_K": 1300
+  },
+  "started_at": "2026-12-21T02:51:51.798060Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "5d41fb5a76da4e7fb8efe507a0435994"
+}

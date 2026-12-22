@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:49:40.418936Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "components": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 103.0
+    }
+  },
+  "outputs": {
+    "traceCH4_103_A.npz": "8514f98a8ff29dfb16f5b3efa36e5426ce0ed6f36e2ac91b37da3106e109e59e",
+    "traceCH4_103_B.npz": "7ccfc547d68b75aece82095f4e5d040ee92c097a14244475a2d0576c55afa51e",
+    "traceCH4_103_lines.csv": "59534e26f26051d7c03e1e653e03953706a24bf1d3e0cea20dfe416e20813319"
+  },
+  "start_sha256": "ab5d9cd69efae48f225e6befb91b1f8ff5102b198192a976aac4d1fe933dd030",
+  "summary": "CH4 in order 103 has finite, nonnegative layer optical depths for A and B. The components sum to the full retained opacity. The split uses the reported quadrature uncertainty, with a 0.01 cm^-1 threshold.",
+  "trial_id": "bc51d8e46faf4f5fad3a7082ca9a05df"
+}

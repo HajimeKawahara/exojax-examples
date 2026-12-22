@@ -1,0 +1,25 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:04:33.012587Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "profiles": {
+      "unit": "1",
+      "value": 277.0
+    }
+  },
+  "outputs": {
+    "dualGram86_fits.csv": "25b8ca93dfca083bf005c2869923c128a9c130754e74e1f5ac54facdf6c00b7b",
+    "dualGram86_profiles.csv": "c3d03d1ecfd69baab01cda034dacfd700b9120a1128592d5e5a003d72896888f",
+    "dualGram86_scores.csv": "8fbbd528864bfd2cc278e22fba5a4da4b633dd16065d3f8ce1579037c65c12ca"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "537651818d4ee07a33e0d32301ef1a38f5adaa03c105bc191fc596f082429c86",
+  "summary": "All 277 fixed profile summaries and all previous score and fit columns reproduce exactly. The residual and omission inner products recover the fixed score within rounding. The six intensity changes are shared across binary components.",
+  "trial_id": "6bbd5bb0c564410ab4741fd3acc152f3"
+}

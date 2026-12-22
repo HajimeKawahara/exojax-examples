@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:51:52.342840Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "hot_wins": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "wins": {
+      "unit": "1",
+      "value": 11.0
+    }
+  },
+  "outputs": {
+    "rrRevH_fits.csv": "80b6c6d0abe79aa2afd4cf070b3f7374d22b26e68c0a3b7c163c9f8f35b59bdd",
+    "rrRevH_profiles.csv": "3ce83cc1ce70fe21eace2812413ad4339675dcb14d44e3f0089db8dfa8213313",
+    "rrRevH_scores.csv": "160ac17975291bba0473ed311b66009e482d3dc21ab437495a0cad92d6f9abb4"
+  },
+  "referenced_outputs": {
+    "rrRevH_profiles.csv": 8270846,
+    "rrRevH_scores.csv": 7023949
+  },
+  "start_sha256": "99d6e7051f75ef5350433dfeb4ae0d9daf3bdbe081727a0febb28efa453dbe4d",
+  "summary": "With MM the full CO revision helps at 1.62739 on 11/20 nights, with HITEMP on 8/20. Its median -0.00073 change is small compared with -0.0179. The apparent agreement is concentrated in the mixed 2018 traces.",
+  "trial_id": "47945edb90374493a73aae6f01e923ab"
+}

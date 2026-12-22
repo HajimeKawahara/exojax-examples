@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:58:51.596425Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": -1.5420234664999999
+    },
+    "psf": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dualHotNH83_fits.csv": "0da8a540e34aa40ee86cc910b4ee855279acb86053466b40d9fc5c5859c70736",
+    "dualHotNH83_profiles.csv": "6f0a5926a5c454bc192995b2005966d0e6d0c167118424f765919f105748dd90",
+    "dualHotNH83_scores.csv": "c0c5e3f89a76814ee24d55b65615521be443f7f47f527f180d3b08cc88fdf89b"
+  },
+  "start_sha256": "636e8f35798acb2da6af69d2191290908ffa255dc5a68a5677cbf639ad203a09",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 2.14736 no_eight 1/48 (0 A, 0/14 nights, 4 fixed), 2/48, -1.54. 2.14736 more_eight 41/48 (24 A, 14/14 nights, 22 fixed), 38/48, 0.416. 2.14736 no_highj 1/48 (0 A, 0/14 nights, 11 fixed), 6/48, -0.253. 2.14736 no_nh_other 4/48 (0 A, 0/14 nights, 20 fixed), 4/48, -0.244. A has -0.0254 in the PSF fit and -0.0345 in the narrow aperture compared with +0.0013 and +0.0036 in B. The eight methane lines contribute only 0.0057 to the direct A depth.",
+  "trial_id": "2b561517315841629f3cdd633574d5c2"
+}

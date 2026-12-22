@@ -1,0 +1,56 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u co2_branch.py",
+  "expected_outputs": [
+    "co2_earth.csv",
+    "co2_earth_profiles.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "co2_branch.py": "7f888637d89ddcee49dc426b6e3f61f00d880e5d8d943cbf76f06362bf328e56",
+    "data/Luhman16A_m86_dataandbestfitmodel.dat": "2a7b223d81e117ba9e8895146ac9cd9a7b2de4a79680d8f70dbe8534c8a8332c",
+    "data/Luhman16B_m86_dataandbestfitmodel.dat": "1790776794e068ee821f53d214d3c141462109c8d48a3848610b74fa38b7b18b",
+    "data/each_epoch_spectra.zip": "16977a56576039a1ac69c4991ca68f40455fcf426ea8c6322589100ef77ea03f",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/hitran/CO2.par": "23d1508f42885d8c9c68d1a2fb5965763cd85cfcbe3ab2f850c8b1d24a71d1a5",
+    "epochs.py": "67ec35361fa87aeb96b1340ddf306ea02146908be8d8c63b37d1b612f2b59443",
+    "foreground.py": "58d9caec5efaba9cebdd68985aaad0d2dc13f0982feb1662e3c90f03f35cc17d",
+    "frames.py": "d26db11fe76c8eca867ff93577ce5606c9632d1e3f7bb54436eb9718104fe3aa",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "sky_split.py": "ab23c49b3e158629cb25bdd0df36ac8829c9e1eecaeddaf845ffaa68750d9303",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "3fb28d6f58a85c126b6ff0d7837587c8cbde431134337a2b292eae74dc635a43",
+      "trial_id": "1fbd895dc9b94e0ba779e539b1d8f63d"
+    },
+    {
+      "finish_sha256": "e43442c7d244fedb81dc4e9ce1f6fc56528af5dcdc67eba08c05f3c8afb50ac0",
+      "trial_id": "c686d0a1162840f68e2e25b764a8597e"
+    }
+  ],
+  "scope": "Align both components on identical terrestrial coordinates and use only empirical same-exposure profiles at four or eight other P lines in order 86 to predict P(38)e and ten controls. Subtract the flanks of the predictor lines and test varying strength scalings and both components.",
+  "settings": {
+    "backend": "CPU float64",
+    "band": "20013-00001",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "neighbors": "4,8",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "target_J": 38
+  },
+  "started_at": "2026-12-21T05:03:48.480308Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "a5f1628979e8485080fcd36361aed68e"
+}

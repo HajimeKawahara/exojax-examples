@@ -1,0 +1,56 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:58:30.309574Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "improved": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "individual": {
+      "unit": "1",
+      "value": 18.0
+    },
+    "median_q": {
+      "unit": "1",
+      "value": 0.04548
+    },
+    "over_omit": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "over_reverse": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "over_strong": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "traces": {
+      "unit": "1",
+      "value": 38.0
+    }
+  },
+  "outputs": {
+    "wDual101_fits.csv": "0f7cbe9fe877a5f050e271291cf4a344c311800be164c0afdc257c93aac14cda",
+    "wDual101_profiles.csv": "ad8ab3317c073364dda0c3f13952327bdaaaefde929e70f33ac5e26bc8a8314b",
+    "wDual101_scores.csv": "0b5a150db39426e901dad7b63dd511a7f806aa40255c6905bafb6f3daf256da9"
+  },
+  "referenced_outputs": {
+    "wDual101_profiles.csv": 2294211,
+    "wDual101_scores.csv": 1912968
+  },
+  "start_sha256": "850ba429fb52a0d45be8841cffd6e880e0464bd65c14f2de66bd25606ae087f0",
+  "summary": "At transmission at least 0.85 with two pixels within 6 km/s of each position and the midpoint using the slit extraction, the fixed shift beats no shift on 5/14 daily medians (18/38 individual profiles), omission on 6 and the stronger unshifted line on 5. Coverage and nuisance treatment affect this comparison.",
+  "trial_id": "fd03d76957164c75a4d85a5747e28feb"
+}

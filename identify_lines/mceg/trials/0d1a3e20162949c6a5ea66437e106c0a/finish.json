@@ -1,0 +1,22 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:57:36.628444Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "lines": {
+      "unit": "1",
+      "value": 66221.0
+    }
+  },
+  "outputs": {
+    "bt203500.dat": "6f48ff199ffe39286dd04cf7070b330a35cae04b70c06c09d42bfe1943283ba1"
+  },
+  "start_sha256": "a9772f31e195e1c5a0bda985201714ea988e1e3f70e640826769689eef5971ee",
+  "summary": "Cross-matched 66221 calculated BT2 lines with common labels, compatible energies and statistical weights, subject to an intensity cutoff. These calculations may share theory inputs with POKAZATEL. Use as a diagnostic only.",
+  "trial_id": "0d1a3e20162949c6a5ea66437e106c0a"
+}

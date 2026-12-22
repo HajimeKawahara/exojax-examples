@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:46:27.302955Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 1566.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 7.0
+    }
+  },
+  "outputs": {
+    "ctKAll.csv": "d2f7f722bdecb7ffc17305379a65b645bd88090c319f28b7bde1dfc73b89a95b"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "f4d66821835349f48a9d21d5e909fdc22f8c68cc984a564d23ed9986b8bfb7cc",
+  "summary": "All-transmission stress test on simultaneous flux ratios using common original samples. The 1.94519 um contrast is small with median central terrestrial transmission 0.34. Model CO2 deletion at 2.07405 um improves only 4/29 at low sensitivity. These include terrestrial features and the same exposures as the restricted tests.",
+  "trial_id": "33d1df18075445d8a935231375dbf9c0"
+}

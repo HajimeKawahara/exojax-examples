@@ -1,0 +1,75 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u ammonia_peak.py",
+  "expected_outputs": [
+    "ammonia_peak.csv",
+    "ammonia_peak.pdf"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "ammonia_peak.py": "da0c6dd5d4b44098b4f8e7c1dd003af1edf3aec225b98a3676a209379388dacd",
+    "mceg/evidence/beamCalMarch.csv": "55423a1bbefeca73a69178c2210932043326a62ea701289b3a5e83f0493b835a",
+    "mceg/evidence/beamCalOuter.csv": "72e979806060425064d371613e5a7e52fecb337d48266d2effacea84be0a9e76",
+    "mceg/evidence/beamCalSlit.csv": "927fa5373654568a584bda966ba4c877e4501d869e82864769edab661e7d817c",
+    "mceg/evidence/beamCalSpring.csv": "a95f1164c92ca36f24c4f4d34acf9c92f7e946fc65427aea2c0e7eed70cac471",
+    "mceg/evidence/esoWBand81_scores.csv": "023eab58ab5c3dc3d2e18b7a0c2f5f49316f2e88872959ac9c6b9747cff7bf72",
+    "mceg/evidence/eso_split.csv": "c1df69aa75b38ef4cdb6daee1a3cad04661eccac2c4f80bbaa7fa3725e5b014e",
+    "mceg/evidence/nhFitMarch.csv": "03ffae04d4ce4243082d5e6eff33672540ec6b17a9469ab8dbe2c21c1a0eb2ac",
+    "mceg/evidence/nhFitOuter.csv": "df37daa703c4b01c209069a45e4010f4eaf6c929f909e048e7b8c70a8f182aed",
+    "mceg/evidence/nhFitSlit.csv": "37ad99d93056d1c5bae41e79e0e152c0b0154e159876b21b2cbfb3466b3af140",
+    "mceg/evidence/nhFitSpring.csv": "26c514cd6f0fc0722cf2c4e01eb08015abe0fb8290e9d5f653499670763d166b",
+    "mceg/evidence/nhStepCRIRES.csv": "d4bb54cb6c89b04e021e823b7de342320c59a2260dedbb61855d88c52a80018e",
+    "mceg/evidence/nhStepMarch.csv": "49c28596d426c5666ffcdcdf31804aeb858ed69ecb28df14d8dd7352b8028449",
+    "mceg/evidence/nhStepOuter.csv": "72f846e3b43be5a0f2278ed2af9bf246cc5005879f4bba121540c388e761c090",
+    "mceg/evidence/nhStepSlit.csv": "5f9049e70a49fddc61a95554382abe57108bdeb564025fb8f6d94ddc73080ccd",
+    "mceg/evidence/nhStepSpring.csv": "e0d6590cd421c230ac9ccef9c7ca3d0ea5e7c2e7cdaf27670e1587ca43aee605"
+  },
+  "max_object_bytes": 262144,
+  "parents": [
+    {
+      "finish_sha256": "740d62c362f9360c283b54bfb000ee4aabb3e30790e15addd754d192f7f887dc",
+      "trial_id": "84838529a8d642a08eea38d2a51d59c2"
+    },
+    {
+      "finish_sha256": "47eece9d051a2cef305e161223443dc65dedc6991862954a6c249f349ec7f122",
+      "trial_id": "27ab1b2169c94762a233cd613c4a227a"
+    },
+    {
+      "finish_sha256": "b5bd26d92101b16b7666c07ead5560e98173102a7b0f0a7c01c1d5bb0bc408e8",
+      "trial_id": "baab1fb0cbc748509c7d8d5ec9639d31"
+    },
+    {
+      "finish_sha256": "80a2075742949a1030e9723f534c8fbe248a59959225f65964f4ba2e98b52195",
+      "trial_id": "a522dec531e94063ba7fcf3735f86360"
+    },
+    {
+      "finish_sha256": "0394d1e0832cadb424b7af18691622f6dadb9326ddf4ac4a05e8ad29f21a08cd",
+      "trial_id": "0a192a7ed8a744b6b548f725fd4ee33b"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/beamCalOuter.csv": 329955,
+    "mceg/evidence/beamCalSlit.csv": 523382,
+    "mceg/evidence/beamCalSpring.csv": 271121,
+    "mceg/evidence/nhFitOuter.csv": 645058,
+    "mceg/evidence/nhFitSlit.csv": 806613,
+    "mceg/evidence/nhFitSpring.csv": 463198,
+    "mceg/evidence/nhStepOuter.csv": 645134,
+    "mceg/evidence/nhStepSlit.csv": 806559,
+    "mceg/evidence/nhStepSpring.csv": 463150
+  },
+  "scope": "Verify all original gains and summarize position profiles per component and date. Keep repeat reductions separate.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "position_current": 1,
+    "position_old": 0,
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T23:54:57.125872Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "5c4d4f24a94c418d8820cff50012072d"
+}

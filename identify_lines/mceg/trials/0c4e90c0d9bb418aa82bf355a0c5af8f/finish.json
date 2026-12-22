@@ -1,0 +1,19 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "sky_gases.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/skyGases/sky_gases.csv'",
+    "sky_profiles.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/skyGases/sky_profiles.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T04:29:51.132101Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "start_sha256": "74ba2deb3121f79608bd12511f49985a0355e7e1597c34cb0010ef8c3d7f1a86",
+  "summary": "skyGases command failed. See recorded output capture.",
+  "trial_id": "0c4e90c0d9bb418aa82bf355a0c5af8f"
+}

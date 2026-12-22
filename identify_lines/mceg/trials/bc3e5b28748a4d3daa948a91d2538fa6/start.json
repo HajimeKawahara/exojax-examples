@@ -1,0 +1,41 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python order_overlap.py widthSeam118 match118 local119 1.51877",
+  "expected_outputs": [
+    "widthSeam118_A.npz",
+    "widthSeam118_B.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "data/local119_A.npz": "a071d7845b9bd38a9dfdc6d5b65f267ae90d98fca8d7d4df7527896ab8dc46c5",
+    "data/local119_B.npz": "97d4cb247dfaf0ac7eeab198b491f631ed1e289bdbd214508a64398265ea5379",
+    "data/match118_A.npz": "078f2f247820717da7a319549c1b4a75323bb52b7665e5933c10cc31b7510f41",
+    "data/match118_B.npz": "f930111b91a44c5a513455ee14303e7189076d781e1d9e4ca2314426833c832f",
+    "order_overlap.py": "f6edb954cfe89898b5862475a2cecb9f1d7826273e09525e2576aa7c56267f6f"
+  },
+  "parents": [
+    {
+      "finish_sha256": "043fbfd9da314a33f7ad42951035dc5b76a3763b11ba6bd413932a126b6ad615",
+      "trial_id": "f9f2f69eed3342168bfc7777ff9cb03b"
+    },
+    {
+      "finish_sha256": "77ac5721a620b6fd594f85a377927b20ecd5761587c3fad694ae8325e90a694b",
+      "trial_id": "6b618078a7874d6e9b7942b8e5a397b8"
+    }
+  ],
+  "scope": "Use the red order through the site and extend its controls using the overlapping order after scaling by the overlap. Taper local responses absent from the blue order to zero well outside the target.",
+  "settings": {
+    "backend": "CPU float64",
+    "blue": "local119",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "red": "match118",
+    "target": 1.51877
+  },
+  "started_at": "2026-12-21T11:31:06.780930Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "bc3e5b28748a4d3daa948a91d2538fa6"
+}

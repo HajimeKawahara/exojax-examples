@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T06:31:24.896252Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "control_rms_a": {
+      "unit": "1",
+      "value": 0.0095
+    },
+    "control_rms_b": {
+      "unit": "1",
+      "value": 0.014
+    }
+  },
+  "outputs": {
+    "head78_A.npz": "8369a26c26d97fc080873ac35f9b818f4c06def7c4cde7b37cfc79595e224994",
+    "head78_B.npz": "a21e335a68e385a09166b9ef63c46e7bc4c5fcabfd34db77b143fbb9bfef77a9",
+    "head78_fits.csv": "a364c8bfaeacda2baf0949fd79f2c6435e007790f4ac2bfb5c497c2c31bebdbd",
+    "head78_samples.csv": "088b71e5a8435c8590f350d7e831716c91c3ec105d0158fd6a85b7796e4bc3bd",
+    "head78_scores.csv": "4c7d148a3938585c7438153187dc83209a4352a358ec6f034ee06bff167d5ec2"
+  },
+  "start_sha256": "c19a5e1cf3b4d94a23c10fcb7958384bb70b844492fe74d193fb66f1abc7c5d5",
+  "summary": "Quadratic limb darkening with the transferred velocities minimizes control RMS. The 2.29393 um residual falls below 0.008 for both components but the blue residual is still about +0.05. Reducing high-J CO suppresses the blue excess at the cost of a poor red prediction. No common correction.",
+  "trial_id": "dc45acf844974dc199b0074c089eb6d5"
+}

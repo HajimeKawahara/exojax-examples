@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:01:36.473172Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates_triple": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "local": {
+      "unit": "1",
+      "value": 34.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "triple": {
+      "unit": "1",
+      "value": 44.0
+    }
+  },
+  "outputs": {
+    "rrExact83_fits.csv": "4380adf2356a29969f9d33e2b7914e731e6829f1c09bd2a38fdf236f9959bfc7",
+    "rrExact83_profiles.csv": "f33c2a079bb52b205c894657a97e4135e86d206761f0d131428e35b56e554e01",
+    "rrExact83_scores.csv": "6beba45520970a44294fbf6491781dab1b8940bbd5b7b5c334bfe7df2570af36"
+  },
+  "referenced_outputs": {
+    "rrExact83_profiles.csv": 2977210,
+    "rrExact83_scores.csv": 2486639
+  },
+  "start_sha256": "437f93e99308badc9ef6bc4b0d88c2db9b8293eacd8134798a8052b8df988d00",
+  "summary": "At 2.14736 doubling the three strongest hot water contributors at the blue offset improves 44/56 profiles (16/20 dates). Doubling all 52 local lines helps 34/56, omission of the local list or methane helps none. For higher J the intensity change helps 19/20 dates at 2.155844 and 9/20 at 2.136206.",
+  "trial_id": "3416c4c349c04fe09facd77429f562de"
+}

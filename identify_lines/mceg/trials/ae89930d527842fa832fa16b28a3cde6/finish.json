@@ -1,0 +1,38 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:27:14.175651Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "id_A": {
+      "unit": "1",
+      "value": 32.76
+    },
+    "id_B": {
+      "unit": "1",
+      "value": 14.47
+    },
+    "label_A": {
+      "unit": "1",
+      "value": -3.31
+    },
+    "label_B": {
+      "unit": "1",
+      "value": -1.94
+    },
+    "sites": {
+      "unit": "1",
+      "value": 10.0
+    }
+  },
+  "outputs": {
+    "labels.csv": "51cf5bf172c22143f5646f11ac8c7cc665b1af65ee36df68938e4317adb61fdc"
+  },
+  "start_sha256": "c752e96fe114c7741339eebb15d9b7c50d44cbf45aca70bd3452379c452b497c",
+  "summary": "At 1.53842 um using the W2024 indices for 351569/351570 gives +32.76/+14.47, while mapping by the exchanged labels gives -3.31/-1.94. Other lines give weak or mixed checks. The 351569 blend barely affects the linked 1.742305 result. At 1.55114 the choice of line strength between the label partners changes gains by less than one, so the energy evidence cannot settle the approximate label.",
+  "trial_id": "ae89930d527842fa832fa16b28a3cde6"
+}

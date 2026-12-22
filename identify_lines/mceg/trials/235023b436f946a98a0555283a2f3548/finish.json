@@ -1,0 +1,47 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:31:21.923988Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "A": {
+      "unit": "1",
+      "value": 19.110345285
+    },
+    "B": {
+      "unit": "1",
+      "value": 17.08946945
+    },
+    "count": {
+      "unit": "1",
+      "value": 617.0
+    },
+    "mad": {
+      "unit": "1",
+      "value": 0.0259377983
+    },
+    "matched": {
+      "unit": "1",
+      "value": 617.0
+    },
+    "resolution": {
+      "unit": "1",
+      "value": 78787.23651
+    },
+    "success": {
+      "unit": "1",
+      "value": 616.0
+    }
+  },
+  "outputs": {
+    "resFit.csv": "65250e70873fe94b70900d7cb54a6162b5210101ae7b8e2c907fd97f830b9034"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "c1fdba5210ab4862187ddfcb0cca0d8f6c82d8818bab5a661b47b1b3e25dcba6",
+  "summary": "Off-target controls favor the pilot orientation in 617/617 detector spectra. Of the designated fits 616 converge without active bounds. Median estimated resolving power 78787. Median velocities 19.110 and 17.089 km/s for A and B.",
+  "trial_id": "235023b436f946a98a0555283a2f3548"
+}

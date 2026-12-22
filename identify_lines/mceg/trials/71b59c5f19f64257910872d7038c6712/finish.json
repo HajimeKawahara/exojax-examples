@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:15:35.572412Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "clean": {
+      "unit": "1",
+      "value": 17196.0
+    },
+    "cold": {
+      "unit": "1",
+      "value": 9661.0
+    }
+  },
+  "outputs": {
+    "edges.dat": "312ad302a3c7b294d8fe67422ce2520506916cb2df399a598e5905dfcddf1e76",
+    "outside.dat": "dd920f1ceee0fb6753328d50af24d14c98a1902dbae06d22319caf19e9966f41"
+  },
+  "start_sha256": "371d2f6f4d08650f66f0720329ca311f2748b527e7ebe9977eef077c0737beb6",
+  "summary": "The two spin graphs yield 17196 levels with the full IGRINS interval excluded and 9661 without hot and unresolved doublet tags. Even the stricter paths support +0.17613 (153353), -0.24208 (198288), +0.15470 (148216) and +0.24877 (198266). No virtual 289313 link is used. The path error is a weight diagnostic, not a formal uncertainty.",
+  "trial_id": "71b59c5f19f64257910872d7038c6712"
+}

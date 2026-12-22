@@ -1,0 +1,25 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:01:02.609056Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "group": {
+      "unit": "1",
+      "value": 7.0
+    }
+  },
+  "outputs": {
+    "sMesh90_A.npz": "9690c22f09047c5308033b7e358782c6f29052c8c716ce289a9d3af18a61d833",
+    "sMesh90_B.npz": "fe1e6975041c1d5c348f9f585a8729a3bc45decc0ae6b20c78cea057f5645b3a",
+    "sMesh90_lines.csv": "068daab1e0e8b31cada733465c4bab3a692343929b4ed0442cbb5ef639293921"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "4cbf9b528553bb6387cf6fdce8a179293aaceef70128bfebd8508a478044723e",
+  "summary": "The seven-line omission changes the 1.98139 window by up to 0.0378 and 0.0481 in normalized flux. The largest differences on replacing the lines with direct profiles are 0.000240 and 0.000274. Changing nearby water widths can affect the passband by 0.0168 and 0.0203.",
+  "trial_id": "14d013cd96ee4f1d9d9ead887f55ae53"
+}

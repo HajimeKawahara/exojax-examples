@@ -1,0 +1,26 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:54:08.999118Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "kept": {
+      "unit": "1",
+      "value": 4163227.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 6416488.0
+    }
+  },
+  "outputs": {
+    "methane.npz": "582f3d72b45886e9ee847a095cd69ce1a921c52a0a503e035c4a0583fb634f4e"
+  },
+  "start_sha256": "2945641f0e59c2b15dbd144236620fb82faa884a2d0c5fdf7e5845e720bf51fb",
+  "summary": "The intensity cut retains 4163227 of 6416488 HITEMP records for three methane isotopes. Include as background only. Use the listed air widths as a sensitivity proxy for substellar broadening.",
+  "trial_id": "cf7eee81284b45f693d851400411d65b"
+}

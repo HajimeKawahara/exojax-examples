@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:04:21.291848Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 46.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": 3.9804942949999997
+    },
+    "psf": {
+      "unit": "1",
+      "value": 47.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dualSpin_fits.csv": "47712d43c926e8b9fbe883f43e7212a3db6d39686fc4a922029abb39c33cebea",
+    "dualSpin_profiles.csv": "7ef134432f61fcfa4803261702809b286725c34d77389ff03465b2168394c147",
+    "dualSpin_scores.csv": "7772f1ede3d914205449918f42979c7c87d90a52d10d86a28f1eb3ed2f6d5073"
+  },
+  "start_sha256": "356593331cdf73fda7bb6a023c892eedd62e19a7159ff011dc9c238e749185de",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 1.78675 spin 47/48 (24 A, 14/14 nights, 48 fixed), 46/48, 3.98. 1.78675 w24 47/48 (24 A, 14/14 nights, 48 fixed), 46/48, 3.99. The spin-compatible 289313 assignment predicts a median core of -0.0371 versus -0.0366 observed. The global water update gives almost the same result.",
+  "trial_id": "94a89d6fd29141c1868d34e3ea038f42"
+}

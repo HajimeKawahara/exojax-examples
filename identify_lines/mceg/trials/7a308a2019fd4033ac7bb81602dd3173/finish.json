@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:08:35.735458Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "files": {
+      "unit": "1",
+      "value": 31.0
+    },
+    "relative_error": {
+      "unit": "1",
+      "value": 7.67e-05
+    },
+    "transitions": {
+      "unit": "1",
+      "value": 2977602.0
+    }
+  },
+  "outputs": {
+    "hrPrimary.npz": "a7bde2a894be5eb0b6d5db637a31671474dce6a84126792008cb5d4100ada631",
+    "hrPrimary_counts.csv": "099e09e4cc9206517ae491c7185491324429be6cbab13bf8f42f86908f8076f0",
+    "hrPrimary_limits.csv": "0f547d69b5724d4566fe31ac052c819696a7ef66891ebd48f5fe5f42ab60315d"
+  },
+  "start_sha256": "0e935fa6f57cf8898f2145fba53016713de8162571de22d5464b38be430ffff8",
+  "summary": "The first 31 source files supply 2977602 lines between 4050 and 6800 cm^-1. The largest relative discrepancy among checked S296 is 7.67e-5. Isotopologues use the whole parent budget in the screen. The warm, dense stress test is not a prediction of line depth.",
+  "trial_id": "7a308a2019fd4033ac7bb81602dd3173"
+}

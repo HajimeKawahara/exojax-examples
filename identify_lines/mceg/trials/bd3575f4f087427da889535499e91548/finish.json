@@ -1,0 +1,19 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T02:07:30.008045Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {
+    "heatBranch.csv": "68c6eabc908f453bd778fbf523e51a186cd82c11415b4209094b1543a65cbab5",
+    "heatBranch.txt": "c8d66930b09944c7ace24b815db48e3e0c8347b94659ed3d7316ae96d9c7aea4"
+  },
+  "start_sha256": "ececd7d28926462ca39e2cc314c83847830398ab01f630118f0d20618338af45",
+  "summary": "heatBranch command failed. See recorded output capture.",
+  "trial_id": "bd3575f4f087427da889535499e91548"
+}

@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:46:06.851399Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "T1000": {
+      "unit": "1",
+      "value": 10.01
+    },
+    "T1100": {
+      "unit": "1",
+      "value": 9.04
+    }
+  },
+  "outputs": {
+    "t6pinRev_profiles.csv": "31bca25d08196ec96a46abf55a31d60ad3b4909211e7bd1323f91b583a7275f5",
+    "t6pinRev_scores.csv": "f8f50a5bd1d1c9108aca1cd367ef312d7710fa189accaa80686f5eb54454d169"
+  },
+  "start_sha256": "62ed8f168e85f99e13f1748fc5ffb5c32eaf36c13096f15ec9dad98595fdca13",
+  "summary": "In the T6 spectrum the fixed updated 1.56890 um response improves both Bobcat backgrounds by 10.01 and 9.04. At 1.5639 and 1.516945 the two-endpoint W2024 changes also improve both models. Other revised or withdrawn levels are weak.",
+  "trial_id": "8c06b61387fe4f7fa1c992402faa4948"
+}

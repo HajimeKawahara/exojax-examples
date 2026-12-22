@@ -1,0 +1,45 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python reference.py review",
+  "expected_outputs": [
+    "reference.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/bt205500.dat": "7b0b762c2462400a2dbb1358ae665181341f113c13e2b788fe2fc479fce0020c",
+    "data/laboratory.dat": "6b92bbf7040f3b3818be3456857c021cb04e3d19b79aa632fba98165c3198cd3",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "mceg/evidence/pilot_lines.csv": "07e29bda23bbbb21aa027dd93b2e6ff5efe84bc03b96d8d070096738283c9c15",
+    "reference.py": "ceae365657c5b9cfe62941efe424963bf655205d02a8e7c8640ef4306bdce736",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "967f13d062aac2b9e39d6d0fa1fe373cc10c3c5bec269e464a6be00880c2af59",
+      "trial_id": "89d3d85aa20f4f5f9c6916cf3e8b56e0"
+    },
+    {
+      "finish_sha256": "ea907fa1d6255739dafdd76381184641781d7428182ebc097324e31048ce593d",
+      "trial_id": "c0e96c546c534945bc933e9e82ae95b4"
+    },
+    {
+      "finish_sha256": "2c79cb92010e5a1599fd50fb6131aed05258732edbc73095b7baf10468a7aac5",
+      "trial_id": "b040826920b94b5ebfd01570b7815b3f"
+    }
+  ],
+  "scope": "Compare calculated strengths and explicitly track rejected and accepted experimental positions for the pilot transitions.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "positions": "POKAZATEL, W2024, signed measurements, BT2",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-20T23:44:05.221267Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "17c8e06c8bb14ba2989dfe66c648e603"
+}

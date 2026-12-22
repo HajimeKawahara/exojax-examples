@@ -1,0 +1,22 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:06:00.817841Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "windows": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "branchCO.csv": "2892444945b1e8b6ad163646868a84ce9652f3bf3b2538aa38e949039f32a83a"
+  },
+  "start_sha256": "33007babb2842094d8cfef166e865138a6670c2ff481a549639a901bc102c297",
+  "summary": "Allowing an offset and slope turns the full CH4 contrast at 2.29393 to +1.5/-17.0, disfavoring a simple missing column. A CO redshift of 1 km/s helps both m78 sites modestly. HITRAN CO changes alone do not reproduce them. The 2.24378 water strength test stays positive in both direct models.",
+  "trial_id": "97f6783e3b3445c88187b52ecda7866a"
+}

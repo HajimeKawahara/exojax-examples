@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:46:04.496378Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "improve_5692": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "stars_5692": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "tested_lines": {
+      "unit": "1",
+      "value": 9.0
+    }
+  },
+  "outputs": {
+    "virtStar_fits.csv": "17aca0e833be473f7964371830c8b09cc6122a10d197915868055f2494105b0e",
+    "virtStar_samples.csv": "8a44e6dfc17d4e30ae56307cfc8c099fa122d2bdfc815b426641abf3e4e6a354",
+    "virtStar_scores.csv": "83dd3e5094b1adedcbcb37aa2049877d7aea014335d68179939901949b64c53c"
+  },
+  "referenced_outputs": {
+    "virtStar_samples.csv": 1596022
+  },
+  "start_sha256": "5e53cc283c2e32df2bd136b6a3f3c3c2f14feecab7dbb110b377d1c5aca525ed",
+  "summary": "Relative to the same lower-state and partner corrections, the 1.75665 change improves 15/15 stars and beats reversal in all 15. The median maximizing shift is -0.16 cm^-1. Only one comparison star survives at 4860 cm^-1 and it disagrees. At 1.78675 all 8 improve but only 5 beat reversal and the median maximizing shift is +0.29. At 6662 cm^-1 18 of 22 favor changing 307804 but the median best shift is -0.07. Weaker companion lines can contradict the same change. Spot scans excluded from these counts.",
+  "trial_id": "bba3922f941d4c58ad9f60001b42ee4f"
+}

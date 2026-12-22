@@ -1,0 +1,49 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u sulfide_law.py",
+  "expected_outputs": [
+    "sulfide_law.csv",
+    "sulfide_endpoint.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-32S__AYT2.states.bz2": "52cf071aee6af131bcf2dc950434e7e7b4756cdaf893a4a0e5fcb91d9b4cda13",
+    "data/ayt.npz": "f073fe4644f478425e30bc82e2c44901f98457659688caf6fb46ae094c2f908b",
+    "data/aytK.npz": "0d01f2b79d68ad0b402d2485b317c07af6c14a2817840239c9dc878209bda405",
+    "data/candidates.par": "d27efbe1c1a63803b22b4e0c990b81f6a42a327169ff1416525dfae1774fbf57",
+    "data/h2s_width.csv": "39cffd256ea32d8fb8cbbfce04690831e959373fe6037118098bea4f12c5aba9",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "sulfide_law.py": "134e2aed3eb1f45321ea4f979fb2168d36a337095ce103fcc6b5a1983d37e8a7",
+    "sulfide_links.py": "6a5af31617791e18a78f5f4e8322bbf36b66c9d960445dc485bc49da71db0db1",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parent": {
+    "finish_sha256": "8323d1dc2a8ed8b8457a7a9886b153d14076fa8c17364e04b79ef79c017aba92",
+    "trial_id": "34ac445e8b424b439bf66b9a1dd65082"
+  },
+  "referenced_inputs": {
+    "data/1H2-32S__AYT2.states.bz2": 3290381,
+    "data/ayt.npz": 22103074,
+    "data/aytK.npz": 17619194,
+    "data/candidates.par": 23821721,
+    "data/h2s_width.csv": 2665894
+  },
+  "scope": "Test the H2 and He broadener prescriptions against the matched HITRAN transitions and measure the endpoint contribution to selected AYT2 intensities.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "rounding": 5.001e-05,
+    "temperature_K": 1300
+  },
+  "started_at": "2026-12-21T21:28:48.050271Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "08f802774ed14fa1bb661dccbe0291ac"
+}

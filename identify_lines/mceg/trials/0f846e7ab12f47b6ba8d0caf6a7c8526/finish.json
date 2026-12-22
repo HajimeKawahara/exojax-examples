@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:42:29.733953Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "lines": {
+      "unit": "1",
+      "value": 941.0
+    },
+    "median_after": {
+      "unit": "1",
+      "value": 0.0052068478584
+    },
+    "median_before": {
+      "unit": "1",
+      "value": 0.042960051372
+    },
+    "planes": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "regions": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "stable": {
+      "unit": "1",
+      "value": 268.0
+    },
+    "thin_max": {
+      "unit": "1",
+      "value": 0.018597009382
+    }
+  },
+  "outputs": {
+    "clusterWing_fits.csv": "bdaf8cc75dcf10447f5ced00001cf4ee58852e7893b95e93031957b5c3bcd5a5",
+    "clusterWing_planes.csv": "1ca2d6728614e243969d8a94fe65aba844f033afaa2b2d2ab5ede8c62d1a6141"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "220f5654bfb43c17c169f8f841694cc9b590a5bf066548116a07aec2593981bf",
+  "summary": "The blended width fit improves each of 15 withheld BT2 pressure planes. Median relative discrepancy 0.0430 to 0.0052. Selected 268 individual line and temperature records after sensitivity and group checks. The grid is theoretical. Nearby windows can overlap.",
+  "trial_id": "0f846e7ab12f47b6ba8d0caf6a7c8526"
+}

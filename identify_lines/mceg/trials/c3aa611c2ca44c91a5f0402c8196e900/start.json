@@ -1,0 +1,40 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python sulfur_audit.py",
+  "expected_outputs": [
+    "sulfur_transfer.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "mceg/evidence/rrStdSulfur_scores.csv": "f0f985fb661c2d649888ddcb3094f79386cc30e91c7621f693e3fde754b7cc74",
+    "mceg/evidence/rrSulfur_scores.csv": "e9d32123c684e1987fd51d3d842f147b8f6d7497714a62d096b2a201fa417b9c",
+    "sulfur_audit.py": "9bf8e87d5b12b4047d9ac8b616b049ab748bd2bccf978fe24336040f7905839d"
+  },
+  "parents": [
+    {
+      "finish_sha256": "1e25eaea17cdb03d85cb1d90ddc4cb5d7a915ed1d301da22484d6cb0773ed8a0",
+      "trial_id": "1c208c9dd3b940dba68def15a0f36e47"
+    },
+    {
+      "finish_sha256": "60f7ea2898c5fd0f6da5894d73a1a7372df2bb79dbed124048000e3e8a301efd",
+      "trial_id": "f861eb157b4e4731a6bb39922fc5604b"
+    }
+  ],
+  "scope": "Select a common H2S column from the eight other windows excluding all data in the test year. Require two central pixels and balance civil dates and control windows. Compare the zero abundance prediction and the two-component free chemistry baseline.",
+  "settings": {
+    "alternative": "median and fixed",
+    "backend": "CPU float64",
+    "center_pixels": 2,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "numpy": "2.1.0",
+    "primary": "mean projected",
+    "python": "3.12.2",
+    "scale": 1,
+    "threshold": 0.85
+  },
+  "started_at": "2026-12-21T10:16:53.654497Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "c3aa611c2ca44c91a5f0402c8196e900"
+}

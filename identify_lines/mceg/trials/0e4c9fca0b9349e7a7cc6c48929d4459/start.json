@@ -1,0 +1,102 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u family.py testLinks --followup 94 99 100 104",
+  "expected_outputs": [
+    "testLinks_fixed.csv",
+    "testLinks_samples.csv",
+    "testLinks_scans.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/Luhman16A_m100_dataandbestfitmodel.dat": "4111676bca9c92c8b328bba5ddfb302757c1d1359cbc9c33b55f06537e5894d5",
+    "data/Luhman16A_m104_dataandbestfitmodel.dat": "83ac487a0b9ab6bcda94fd24ed6ff47dfbcd7700aaf2f47ecf8e03830eab8eaf",
+    "data/Luhman16A_m94_dataandbestfitmodel.dat": "569385ecc31a398ffa3dee83f5e335b17c7a7c2f59044f59f0c84a84386daafe",
+    "data/Luhman16A_m99_dataandbestfitmodel.dat": "b82cda4b43ddb1f313811b74d1f7bebd10ce1b23da0f8920ddeef9eb94837c30",
+    "data/Luhman16B_m100_dataandbestfitmodel.dat": "bd4a0cddd0367806ecaafe312eae790b27441c4bbbd7408140acc0799e40d659",
+    "data/Luhman16B_m104_dataandbestfitmodel.dat": "213b6993f09e1168ccb48a44abf731aad326149c1010a18dd1e48902d6e258b3",
+    "data/Luhman16B_m94_dataandbestfitmodel.dat": "4ea09a51621108349ca9eb824751d8404d0b73a1812c371e40fbe1f4427115e4",
+    "data/Luhman16B_m99_dataandbestfitmodel.dat": "88cac3841a09ca034e243ea14137a13d58509fd4e2d10d8d6a118ea611443bf1",
+    "data/each_epoch_spectra.zip": "16977a56576039a1ac69c4991ca68f40455fcf426ea8c6322589100ef77ea03f",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/hitran/CH4.json": "680127524c69d6f71e2b8db42647e044ffee6395096b4b0429c5398216a0e020",
+    "data/hitran/CH4.par": "60fc5c96e7acf336b61dfcffdc20a7b675f9e83a2bc7c6fbe8981661561e8172",
+    "data/hitran/CO.json": "25af61038a53eae73cb453eb6bed5b25723ea204b5948efbdf569c45deccf4a5",
+    "data/hitran/CO.par": "94927450fbfebd6ccb05528fc58a254c875d0464c8225f323249c8c18225f775",
+    "data/hitran/CO2.json": "f3182a057c7c43d51e6faa8b3ce28264c6d90a0316382c7b24217d314423a410",
+    "data/hitran/CO2.par": "23d1508f42885d8c9c68d1a2fb5965763cd85cfcbe3ab2f850c8b1d24a71d1a5",
+    "data/hitran/H2O.json": "12779e6e517ddfaccd554ef9a39e8fb59f207c4def4778b3c6cee175694deef7",
+    "data/hitran/H2O.par": "bb4b0ada6a3df37ffdb88febb7cdbcb1ee2ff8cdb328f3773cbf32b6fd1ac03a",
+    "data/hitran/N2O.json": "3fb77398525fd1739f8f7ef17f104007cb12dc8f78f24c30f01b318650b94914",
+    "data/hitran/N2O.par": "e49afc18be051131ecf17201a08476f8ff08b1b2472e7c3c3c95d60b7afa8308",
+    "data/hitran/O2.json": "8b5129c63c276008014f675f8007e537dbb0b13abb46757f5166b0d4ca134ecc",
+    "data/hitran/O2.par": "5f55e014fffd9e38edb70cb54b4bd6b1b07ff84d6ade35602d6d48636573be66",
+    "data/hitran/O3.json": "b5258541ef38860d16f876d76a71d6ff7f6a551f08dac7e4dc1e535ead8e214e",
+    "data/hitran/O3.par": "4594b6f1326f5f81b59dda4c5950f40e269c394ddb29e69176e7259934cb4980",
+    "data/hitran/standard_atmosphere.json": "51d94a2f018f971e4e5f70fed7c808d431a1a6940d3ae92f81437a3d103683cf",
+    "data/hitran/standard_atmosphere.npz": "ba1291629264bf6841dd646f2ed146b434f87944adaa211b879969afce43dc02",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/op_A100.npz": "d2d5b526188b84de1afe69e1d8acd307f046edd7f041e1a16e0200a74f1343aa",
+    "data/op_A104.npz": "c4dda487d1069240f5e4891fa9694367a0fa5801f9caa6b45641e73e8759e204",
+    "data/op_A94.npz": "7c56f83b0554e72741743e8e82f1ee4bd3d3cf82246c5d3660dbc4f45312bd3e",
+    "data/op_A99.npz": "eb486ff41a7a6f1bd3018ac3331a8ca0cbdc76bfeb72e0dd1ece4d42fbff0d3d",
+    "data/op_B100.npz": "c3a8f0997a92d1a4236ceca9758e6eeac453f0da019c881ceff2aa0ab5b64b10",
+    "data/op_B104.npz": "e8175309c6fe9b32e591d07d1431dc9dd2d6678ac9479e8a6658031381e92745",
+    "data/op_B94.npz": "ffc7b5bf14b46ddb3e062e98f54a85e8cd85065205ab23f7725a8efdae4ed8e4",
+    "data/op_B99.npz": "f11b6efe7e24596165dc41145af5fd640d1f25595ad6e74b1f9d4bc749941df0",
+    "data/water52.npz": "5eea1ce0e76b85b068047e09426c8aa61a6315b8634be45c2cf886fc420d5acd",
+    "data/water55.npz": "fb16dfca4255c9d6f4ca194363cef7a87ba15ffd7eb469f0677d362bfb9942b0",
+    "data/water56.npz": "824ae42dc4108c2ecd50a543775a0fdede1e3f1107be2f1cc7c150dbfa9d2525",
+    "data/water57.npz": "574bc735f850b5b50c7b661657f7eeab500e209a030e91f3d95fce6d92d38c90",
+    "data/water58.npz": "6e1f8fc9a854c601a9ca9dfd7749602f8078a0ee4f3ef9536c78b572b9167e4c",
+    "family.py": "c22491f13062aab7f0aaa59882b96a124bd6965e65edc87c70e8578f28e8e786",
+    "followup.csv": "d1e4a1fbe139ec87f55b8549a4a93438fb934821fb121feaea66d119dc36b6c6",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "joint.py": "8a82a5b389bb32e3cc00dfa966bbe3333cfd06cae328039f1b6e7c8169817c02",
+    "mceg/evidence/network.csv": "e8a40f304f0b4152d44a6633a8224bfa3aff95f7a9286bd0ad307e489aef0a49",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "c905b120b77b856ccfd8db166d72f570bf861ef70cabbee0e88ab703932d8ca1",
+      "trial_id": "cfb32e6e9ac849098d9f0d4fcc62320d"
+    },
+    {
+      "finish_sha256": "27b52de8d24dbe12d7e95ab42af44e1343c1d31647a18c452d672943c3b4f207",
+      "trial_id": "fb990d597e7c4703833179daf190bc86"
+    },
+    {
+      "finish_sha256": "47be3f2234972d181bce4f8d99cacb61067e46f6e3c5f16fb0fca4cca39c83c8",
+      "trial_id": "8d27c1e38eff4e0cb5f9a8d0709d8b74"
+    },
+    {
+      "finish_sha256": "bea9cddc23969dfc14079533a574590a3929478e91685bea8bc9f1a69114786a",
+      "trial_id": "ca12a0e2c2064d46b2b94c66e9809554"
+    }
+  ],
+  "scope": "Test index-based W2024 assignments with matching J and exact symmetry. Apply the A-derived empirical shifts to other transitions of the same states and compare the influence of neighbours and spin partners. Use one core per overlapping group and keep duplicate orders separate.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "grid_cm_1": 0.05,
+    "half_width_kms": 50,
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "min_clear": 0.85,
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T01:11:39.469971Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "0e4c9fca0b9349e7a7cc6c48929d4459"
+}

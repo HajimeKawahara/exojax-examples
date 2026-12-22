@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:29:42.436254Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "ch4_A": {
+      "unit": "1",
+      "value": 13.62
+    },
+    "ch4_B": {
+      "unit": "1",
+      "value": 23.92
+    },
+    "nh3_A": {
+      "unit": "1",
+      "value": 2.388
+    },
+    "nh3_B": {
+      "unit": "1",
+      "value": 1.873
+    }
+  },
+  "outputs": {
+    "trHITEMP77_fits.csv": "1271869f2e13dd76e46c5d10b7e98a9d2d9d6ee512813e0f27960e24ecec82a1",
+    "trHITEMP77_samples.csv": "bbfcb374dbc0c789ff775dd12f6f91b04805e317d8fb4ef2814b4f91e902bf7c",
+    "trHITEMP77_tests.csv": "f06b3533d5baaa3ce987ada2366677cfdd11e648cefaea053541ccf950a0fa7c"
+  },
+  "start_sha256": "a880c4416cb87e0fe208d91ae33fd6bb97bf88496f90cba3236857bcf5278d86",
+  "summary": "Both CO fits reach their ceiling. At 2.32248 the projected effect of removing CH4 is positive in A and B but too large in B without projection. The response of NH3 is small. The overlapping edge at 2.29393 has a large B disagreement with order 78.",
+  "trial_id": "50f36086359b41f285577771771f1a7d"
+}

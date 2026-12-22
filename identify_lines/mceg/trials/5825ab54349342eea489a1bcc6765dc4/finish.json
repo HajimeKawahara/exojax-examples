@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:46:47.263674Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "T1000": {
+      "unit": "1",
+      "value": 5.49
+    },
+    "T1100": {
+      "unit": "1",
+      "value": 3.75
+    }
+  },
+  "outputs": {
+    "t6pinLink_profiles.csv": "89c3b38156e3f19e54e5b56b9428cd74b14abdc66a954a743bfeadf8302a9486",
+    "t6pinLink_scores.csv": "ce9488d870daf8beb6ac50af75a7b8ccd60990ce760398872ed94cd18d3668e5"
+  },
+  "start_sha256": "76fbdc9493f5e136b6e7432b7d7ba8e8dec4846db04008c61a428676d86ef3ba",
+  "summary": "T6 responds with the same sign at 1.742305 in both models, with gains 5.49 and 3.75. At 1.75064 the response is weakly positive and the other linked lines are insensitive. The W2024 displacement at 1.75665 worsens both fits.",
+  "trial_id": "5825ab54349342eea489a1bcc6765dc4"
+}

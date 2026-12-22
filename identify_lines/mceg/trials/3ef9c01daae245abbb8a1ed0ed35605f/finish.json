@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:14:27.886038Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 40.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": 0.1492239988
+    },
+    "psf": {
+      "unit": "1",
+      "value": 39.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 23.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dualHot78_fits.csv": "8365c57539e396153f5b03549a2dc334df795279b7a3b4b8082ca5b1b2d1c212",
+    "dualHot78_profiles.csv": "4f422936ad45a70454c6c164384aadf2d7cc6407d5b351490a1578363ad3a9d0",
+    "dualHot78_scores.csv": "15f03561f3b26b975720740a4d7d3656422c9fdaaf585f5ee66a9ed43fbf6b41"
+  },
+  "start_sha256": "1421e0989a24e249e88dc72b61ec4b2de05530633f6f36763a272cb164ccc189",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 2.29338 mix 39/48 (23 A, 13/14 nights, 47 fixed), 40/48, 0.149. 2.29338 no_missed 14/48 (4 A, 3/14 nights, 41 fixed), 18/48, -0.0676. 2.29338 no_small 38/48 (23 A, 13/14 nights, 23 fixed), 40/48, 0.0894. 2.29393 mix 39/48 (17 A, 11/14 nights, 25 fixed), 32/48, 0.0612. The trial mixing profile helps in both orders but leaves a substantial 2.29338 excess in this calibration. Removing unmatched strong lines disagrees between scores.",
+  "trial_id": "3ef9c01daae245abbb8a1ed0ed35605f"
+}

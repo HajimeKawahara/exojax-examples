@@ -1,0 +1,60 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u virtual_review.py",
+  "expected_outputs": [
+    "virtual_review.csv",
+    "virtual_scan.pdf"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "mceg/evidence/virtCool_scores.csv": "eca2ccced6c91258598e7499fe24b4f637dff719536f3564d7e8107dd68c1065",
+    "mceg/evidence/virtDropCool_scores.csv": "02a42ce6ec2a4e2143a13f041c080bbd8cb2cdadd7eb72be721e6ba01d9609e0",
+    "mceg/evidence/virtDropHot_scores.csv": "c6365c4bc472f46ff6a7bbbcb6e9bb9230ca40dea088f6e975a03bdd63bade92",
+    "mceg/evidence/virtDrop_scores.csv": "3e44695dd61d4ac76c865ebcfa4c3f256c95fdfb023c20ba2c85455466812bb7",
+    "mceg/evidence/virtHot_scores.csv": "fdb719fa22001add0ad441345a57deb09c6c607d4c7f6a7e28669167ff14aeb8",
+    "mceg/evidence/virtStar_scores.csv": "83dd3e5094b1adedcbcb37aa2049877d7aea014335d68179939901949b64c53c",
+    "virtual_review.py": "ee45c45e6736bd6318d11ac9a647f7964806e573f91c58fca404561346db41bd"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "bf25309a0b2f90d83b5e4214244214a032c938efdc1de9a9fa42686088960e92",
+      "trial_id": "bba3922f941d4c58ad9f60001b42ee4f"
+    },
+    {
+      "finish_sha256": "4f3c35f6a3f021b11ddab95835c0f58848c82a48aae965e477de150033eae101",
+      "trial_id": "9ad736448ce644d3bad940203e83c77e"
+    },
+    {
+      "finish_sha256": "48d7231954a3f780e355ee32fde4b2eacd9a595782aa999941846642bfcbf9c4",
+      "trial_id": "d171df3cf53642c6ba4385976c625194"
+    },
+    {
+      "finish_sha256": "0fd471e64dae96498bb8d52b29d93ed36a5bb191c8234f030d97679eb9a1ad57",
+      "trial_id": "3da534db66544090a2e75fdbc917012a"
+    },
+    {
+      "finish_sha256": "fc464a539ceefb843bcb7876bd0534ee3178bd5f63a0058a6728caf332375de9",
+      "trial_id": "7dea3e9b5fe2408cbd10457cbacfd4b5"
+    },
+    {
+      "finish_sha256": "b96c94af211715eaee5b66a90929de2a8fea9ade3dbc989f3120bb61de5d789f",
+      "trial_id": "a728df41108144bc8086ff84ed3e7841"
+    }
+  ],
+  "referenced_inputs": {},
+  "scope": "Compare per-star median gains for a virtual assignment, the reverse shift, line removal and varying strength. Exclude sunspot spectra. Reconcile the two sets of scores and report each shift scan.",
+  "settings": {
+    "aggregation": "median per star",
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "temperatures": "2300,2600,3200 K"
+  },
+  "started_at": "2026-12-21T14:09:01.094719Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "4b054968c96e4a4d8a5135bae6d38ece"
+}

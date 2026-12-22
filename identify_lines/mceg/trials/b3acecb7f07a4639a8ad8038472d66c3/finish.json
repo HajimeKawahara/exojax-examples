@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:06:58.330395Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "water282830K1000": {
+      "unit": "1",
+      "value": -1.98
+    },
+    "water282830K1100": {
+      "unit": "1",
+      "value": -1.6
+    },
+    "water289313K1000": {
+      "unit": "1",
+      "value": 2.47
+    },
+    "water289313K1100": {
+      "unit": "1",
+      "value": 3.62
+    }
+  },
+  "outputs": {
+    "t6_pair.csv": "5ab925c91198040ce7fb618c69ad1b45ed6809cd336256677e064537ce484d84"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "12a01e62029b1edf1f0aecaf4dc768a2b4113cd3d38ad4fd0019aa59d8b556cb",
+  "summary": "At fixed amplitude the projected T6 comparisons at 1000/1100 K for 1.78675 give +2.47/+3.62, 1.52085 +9.06/+12.98 and 1.75665 -1.98/-1.60. The candidate pair at 1.500935 improves order 120 by +0.45/+1.03. The overlap in order 119 has no coverage. At 1.62739 the response norm is below 0.08, fixed and projected signs disagree. Temperatures are alternatives for a single observation.",
+  "trial_id": "b3acecb7f07a4639a8ad8038472d66c3"
+}

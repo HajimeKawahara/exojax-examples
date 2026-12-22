@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:34:49.699245Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "CO2_A": {
+      "unit": "1",
+      "value": 0.429564
+    },
+    "CO2_B": {
+      "unit": "1",
+      "value": 0.385584
+    },
+    "cases": {
+      "unit": "1",
+      "value": 136.0
+    }
+  },
+  "outputs": {
+    "atmospheric_lines.csv": "1e8af2cb95c1db6186ce669636f2c4ae8c48d92175fc81156e807ab37b4bbea1"
+  },
+  "start_sha256": "a5e1324074456c264cbf8c5e374af6b59389589dbc69359b39c61ce95c14cfd0",
+  "summary": "Omitting the single 12C16O2 P(38)e transition at 4821.059866 cm^-1 while keeping all controls fixed reduces cross-component dynamic R\u00b2 from 0.43017 to 0.00061 in A and 0.40504 to 0.01945 in B. Its central contributions have different signs. At 1.94519 the 5140.007413 CO2 line and two water lines jointly matter.",
+  "trial_id": "7370f76e181f4763a023ae4e45b57042"
+}

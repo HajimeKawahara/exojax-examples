@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T07:03:24.102235Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "A_ratio": {
+      "unit": "1",
+      "value": 1.259
+    },
+    "B_ratio": {
+      "unit": "1",
+      "value": 1.244
+    },
+    "order": {
+      "unit": "1",
+      "value": 77.0
+    }
+  },
+  "outputs": {
+    "width77_A.npz": "9e6e10ff2ee0c23e472e2318d13b870047a9734994e9b36dee49c0da5a58dae6",
+    "width77_B.npz": "a3fcd7a25e57b0a4a65817e5370036d99809fc29641ebec6fb5e20481c6bea12",
+    "width77_fits.csv": "fa2432ddd0a7beb588df9b788aff374fb4a2391e23a18381d284969bd6340cb9",
+    "width77_samples.csv": "3e68fd5f5eee922bd2b56e0256babc198adee48d2c9a3327f5f23479dc49f901",
+    "width77_scores.csv": "13efd0f807943053eee79806415db5c16c48cc826490cfc97faebeec0054d1e4",
+    "width77_widths.csv": "8a7fa5b26baafeac33fad80848218679723bce161738d0f7fa99e69ed2e27138"
+  },
+  "start_sha256": "94f9048faf3d51526008bba54ad2d00da4b5e12462c50c40502960592798a962",
+  "summary": "The reference CO optical depth and both emergent spectra match the previous arrays. Near one bar the Pad\u00e9 extrapolation increases the median J=48 to 52 R half-width by 26/24 percent for A/B. The alternate widths reduce the model flux near 2.32248 and 2.32392 and give negative projected gains on both objects. The quadratic rotation alternative improves both projected scores.",
+  "trial_id": "6a038da18846454a86fd7d219797fcfb"
+}

@@ -1,0 +1,29 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:53:16.841426Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "orders": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "lCO_76.npz": "0dd6ececc6070835458394644215923e878f255a217c87610237da894cf67820",
+    "lCO_77.npz": "51abec7e41efc3a3315bba0598ae5e910eca090a4968f264f8f603e790d0bd5b",
+    "lCO_78.npz": "307360ef5faf6a2dccaa71ccbce769f614601bc68293cc065374e1d5f17ef6bb"
+  },
+  "referenced_outputs": {
+    "lCO_76.npz": 2351751,
+    "lCO_77.npz": 2421716,
+    "lCO_78.npz": 1787315
+  },
+  "start_sha256": "c522ddc2f1831fca594ea74b6629b66508abc46164b19fcb6c18decbfbb1ba8d",
+  "summary": "Three CO orders include 13CO and independent trace removals. Switching the full methane opacity changes the peak normalized unsmoothed flux by 0.0325, 0.0238 and 0.0249 at 5 ppm.",
+  "trial_id": "c24b5f9bc3264112a4b1f973450065a7"
+}

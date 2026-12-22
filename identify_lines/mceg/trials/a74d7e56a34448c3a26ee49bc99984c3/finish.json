@@ -1,0 +1,22 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:59:51.557332Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "transferred": {
+      "unit": "1",
+      "value": 5.0
+    }
+  },
+  "outputs": {
+    "wide73_B.csv": "d7d140bfc41fa091a654ea663c582ebf81dc9f10161baa57da7ee23dcd225b36"
+  },
+  "start_sha256": "ef9910d5758541c89a116befe9b780dc9f683b700c41a72f94598b2b2aaf369d",
+  "summary": "The five A-selected changes transfer on the shared reference. W2024 gives 105.8 while a reduction to one tenth of the intensity gives 96.7. The B direct score for the isolated W2024 line is slightly negative, unlike the full two-level model.",
+  "trial_id": "a74d7e56a34448c3a26ee49bc99984c3"
+}

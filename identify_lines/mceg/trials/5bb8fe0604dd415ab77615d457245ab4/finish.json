@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:45:13.303442Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "degree": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "jThirteen119_A.npz": "145a2c68316a933d0d4a92db3ed4ba6c4ecaaaaa26547bbe0113a43d8f23a435",
+    "jThirteen119_B.npz": "a8e45d760342ce44d63215bf747758eba3b8e2e7fa7d20a649905fd42448b4ac",
+    "jThirteen119_controls.csv": "8abe110cfb8245980d843e0a3e26edb8a16bbea2c64c57d8a962758e2889b18d",
+    "jThirteen119_lines.csv": "514c3b0fe50980f3dfe2875328cd847590024729720a41884f22652520c6e828"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "e12d3ab64f4a4db2e4a11a92bde7737da80acc281e74b2a3587f725a6b491fcd",
+  "summary": "There are 2 selected lines across both spin components of the J=13 doublet. All endpoints have at least 48 links and the largest network displacement is below 0.001772 inverse centimeters. The same 158443 and 142466 pair has limited red coverage in this order. Join the complementary order for transfer.",
+  "trial_id": "5bb8fe0604dd415ab77615d457245ab4"
+}

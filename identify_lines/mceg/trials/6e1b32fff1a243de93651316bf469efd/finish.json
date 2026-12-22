@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:36:59.405735Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "pairs_positive": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "strong_positive": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "weak_other": {
+      "unit": "1",
+      "value": 7.0
+    }
+  },
+  "outputs": {
+    "esoBlueRef76_fits.csv": "0814c7266e9680ffc15bcfc8b659bce81d677baa9a65a6f4e084e8b3d6cdf928",
+    "esoBlueRef76_profiles.csv": "ad6f010c936c514ccbb06f0ed3bd96753a1d6ee26ec70d46f2f6477743a13d84",
+    "esoBlueRef76_scores.csv": "71cbe02ac6f3b07dac081b217f3752a98a9e049e50c380cf6e2d9e3846972e7f"
+  },
+  "referenced_outputs": {
+    "esoBlueRef76_profiles.csv": 3537035,
+    "esoBlueRef76_scores.csv": 1589561
+  },
+  "start_sha256": "59ee220d585cf4a4b9290c341ac3df006959fb64cd0a81d142e36f161b883714",
+  "summary": "One night with both components, measured resolution, transmission >=0.85. The 2.34465 pair shifts improve 4/8, 25 percent strengthening with shifts 8/8 and omission 1/8. At 2.34201 weakening the main line by 10 percent improves 7/8, the reverse 0/8. The median central +0.0088 change is close to +0.0077 observed in this atmosphere.",
+  "trial_id": "6e1b32fff1a243de93651316bf469efd"
+}

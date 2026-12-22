@@ -1,0 +1,63 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python co_update_review.py",
+  "expected_outputs": [
+    "co_revision.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "co_update_review.py": "580a0fcfe61682213348bbc915ea928d92e284ce3191e3f71590c788314c2d4e",
+    "mceg/evidence/dualRevH_scores.csv": "cd8b33e773bf47bef4bf5f3b6f6426dbfd3460242a63bd07f294d8d7f7f0486a",
+    "mceg/evidence/esoRevK77_scores.csv": "c6131b1b13bab8ba9c20a86139b89f568cb603742a0a93a3292715545e0c442a",
+    "mceg/evidence/rrRevH_scores.csv": "160ac17975291bba0473ed311b66009e482d3dc21ab437495a0cad92d6f9abb4",
+    "mceg/evidence/rrRevK76_scores.csv": "176fac2f07efc9ff737d975cfb255d9e1a0c3cdc347cb97dbf66767e17392b50",
+    "mceg/evidence/rrRevK77_scores.csv": "afd09d54d0fa8c165a7dee206ea5311e8a001182dc441baab8953d99684ea328",
+    "mceg/evidence/rrRevK78_scores.csv": "54b44dfbc746852fda7d4185a23388de25234e520e1047ce89ffa5ee81d7ac13"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "58e7d13977149e88cba86aebc1168f59e9cd1f2c0351def8e74e4bea89c2cd74",
+      "trial_id": "47945edb90374493a73aae6f01e923ab"
+    },
+    {
+      "finish_sha256": "9c871714b7fdbea97fb068852a5882148ac9385c41ccbad9be6bd46d487b245f",
+      "trial_id": "b5d85cee3d104d64b90715fddfe986a1"
+    },
+    {
+      "finish_sha256": "f4eb4cf4dbf3afdf34cb15adda9721eb9b0e5e17567d032786608e993ecb2f44",
+      "trial_id": "91c41146d6664817b2f47991fc2b3657"
+    },
+    {
+      "finish_sha256": "f396ca2992bc38ff680f3ede3a81129e02296d2c730f86eda45415914320c6da",
+      "trial_id": "7c2aba2f68a241429f26d8a933e1429c"
+    },
+    {
+      "finish_sha256": "58166863f458e0c669d67ed8ac5362718331b810d2b5d66bae39464562c2ce43",
+      "trial_id": "f5f45e533e0040cdb15365c615ab7308"
+    },
+    {
+      "finish_sha256": "58d4eaed58f52b078b49d58fd34bde5a4163c7fd70f87bd28479692d240e97fa",
+      "trial_id": "5f2177b0477c409a99144bc3098ed56f"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/dualRevH_scores.csv": 11684089,
+    "mceg/evidence/rrRevH_scores.csv": 7023949,
+    "mceg/evidence/rrRevK76_scores.csv": 1471566
+  },
+  "scope": "Compare the 2025 main-isotope responses, the three minor isotopes and the interaction with 2-0 mixing. Require matched spectra and group each IGRINS setting by observing date.",
+  "settings": {
+    "backend": "CPU float64",
+    "core": 2,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "scale": 1
+  },
+  "started_at": "2026-12-21T22:54:10.473634Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "826814ec895548a4817d1db3ce02a416"
+}

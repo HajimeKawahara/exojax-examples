@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:05:17.047997Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 1.75804103
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 52.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrLocal102_fits.csv": "3122252990092e8b51f061ba50257abb205d2a59e94726d3ebba14b5fbe657aa",
+    "rrLocal102_profiles.csv": "fa8b2e705e2a080a044b506bb0e4be5b26715476676cd271abf960181f6bab86",
+    "rrLocal102_scores.csv": "5456ab6f1929e307c8041fa963c7e60a0f78113b268f6930ab88441d608b1388"
+  },
+  "start_sha256": "bf27786b8bcc2a83bda004e2d2db45a2fa4f3f1e54eb862e11276463d9592e73",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 1.75665 virtual 52/56 (18/20 nights), 52 and 1.76. 1.75665 half 52/56 (18/20 nights), 55 and 1.15. 1.75665 reverse 8/56 (3/20 nights), 0 and -1.18. 1.75064 alternative 34/56 (6/20 nights), 45 and 0.651. One of the two virtual splittings. A shift toward W2024 is favored in H, with limited precision on the amplitude. The 642.64 link improves in resolved data.",
+  "trial_id": "16f680d1b6e44440a253d8c46da60226"
+}

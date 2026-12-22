@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:02:43.560683Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "free": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "prior": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "qualified_prior": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "esoHold86_fits.csv": "2f89b85fc697565ee1d08f930f24e361c9483de4f54f6d3105fd50e2c4988996",
+    "esoHold86_profiles.csv": "73b0782613c234795c176684af03952bdcf8cb22b50bfb34492e460c6bebcee0",
+    "esoHold86_scores.csv": "05b4b369c926e5fc0e696f75fc721072ba63f34978c2a7454e1c26118f4dac08"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "1a6ca359fec481d4c39a1ab8c580428789f16cc9ed4c00debc991ba9066a5bfe",
+  "summary": "The four lines improve 8/8 CRIRES+ dual traces at 0.85 and R 60000 with 10 percent water priors. Freeing the water strengths leaves 2/8 and 0.00115 of the squared response.",
+  "trial_id": "9fe1ce245b64490bbc7471838e752903"
+}

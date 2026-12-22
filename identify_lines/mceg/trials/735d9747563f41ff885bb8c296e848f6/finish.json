@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:20:20.946248Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": -0.002550780624
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrSeam101_fits.csv": "2a43ef7190ad4001a5bf78547aaad5daaf5353fbbe6e76220e3925df760c62a1",
+    "rrSeam101_profiles.csv": "e1ef66876cf204cfae1f9051a915c6bfc33f24a592f5535f7219d3d34865a045",
+    "rrSeam101_scores.csv": "2cb44ae7c03163034193c37bdc149f4f8afb2bce4fd0f1aa2c6566f506279e10"
+  },
+  "start_sha256": "84bc86d67a0a95c6bd0c042d52e5f4051ebf25f122a40afea348beb4d3542264",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 1.78081 no_ch4 14/56 (3/20 nights), 46 and -0.00255. 1.78081 no_feh 39/56 (16/20 nights), 46 and 0.00149. 1.78081 no_nh3 15/56 (3/20 nights), 46 and -0.00109. 1.78081 no_h2s 13/56 (1/20 nights), 46 and -0.000444. The changes in central flux are below 0.0006 at the fitted abundances. The residual in this order is strongly positive and inconsistent with the same stellar model measured on order 100. Some traces have no usable center.",
+  "trial_id": "735d9747563f41ff885bb8c296e848f6"
+}

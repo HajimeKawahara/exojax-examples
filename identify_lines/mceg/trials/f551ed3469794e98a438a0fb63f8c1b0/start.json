@@ -1,0 +1,52 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u absorbers.py library",
+  "expected_outputs": [
+    "traces.csv",
+    "traces.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "absorbers.py": "5a2215865e7d82b8b3e7a9e3e9f93ca89b3f288a914e918b903f86a714310629",
+    "alternatives.py": "0efa8fff51319353166d0ae3decee3890c229b1d3313812558c731b123cf087e",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/candidates.par": "d27efbe1c1a63803b22b4e0c990b81f6a42a327169ff1416525dfae1774fbf57",
+    "data/hitran/CO2.par": "23d1508f42885d8c9c68d1a2fb5965763cd85cfcbe3ab2f850c8b1d24a71d1a5",
+    "data/hitran/H2O.par": "bb4b0ada6a3df37ffdb88febb7cdbcb1ee2ff8cdb328f3773cbf32b6fd1ac03a",
+    "data/methane.npz": "582f3d72b45886e9ee847a095cd69ce1a921c52a0a503e035c4a0583fb634f4e",
+    "explore.py": "deec7b2a94e847710701f20a972e429d5963fe2c725982b9c50f7364de65d4fd",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "pilot.py": "f74218bd8ec2f0eb4be854ecc17a36de2d88ad21c04f6eaac5b32a793fef5a91",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "19f03a09480169d6f6915f276c7f116af25568b3b47fcd15ffeed32ede501532",
+      "trial_id": "cf7eee81284b45f693d851400411d65b"
+    },
+    {
+      "finish_sha256": "d7690a4a42da22a3b172cb10423c66cef73cae5bec89853c1a29953bbd0a7690",
+      "trial_id": "77dc5ad5e32147bf93adb9fcd7ac157f"
+    }
+  ],
+  "scope": "Prepare one-layer MODIT responses for nine additional gases, three minor water isotopologues, CO2 and HITEMP methane. HITRAN request iso_ids_list=45,46,48,49,51,52,53,70,76,79,81,82,103, 4050 to 6900 cm^-1. All 147961 fixed records agree in two fetches. Use air widths as a screening proxy.",
+  "settings": {
+    "backend": "CPU float64",
+    "column_bar": 3,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "pressure_bar": 1,
+    "python": "3.12.2",
+    "temperature_K": 1300,
+    "vmr_cap": "sensitivity only"
+  },
+  "started_at": "2026-12-21T00:38:07.864171Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "f551ed3469794e98a438a0fb63f8c1b0"
+}

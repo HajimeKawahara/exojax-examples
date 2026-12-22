@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:50:54.910457Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": -1.2331757595
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrMeth83_fits.csv": "679cf3a3ae37a9618ce9ca66b35c698f86e8bab9e244a5f6740ec0ed02b6a3e3",
+    "rrMeth83_profiles.csv": "b2fa6859c4652aa21326af35c6aff4354e70329d91ead1cf9864c427f197f8c0",
+    "rrMeth83_scores.csv": "2f447917c32160f03af2f243039985d97866fd88bc655c916fa7b043425f4370"
+  },
+  "start_sha256": "8504375a7412bd5233ed143d51f063a56dff8f49983a7cdab1277a1c45a48be7",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.14736 no_ch4 2/56 (0/20 nights), 5 and -1.23. 2.14736 HITEMP 7/56 (0/20 nights), 2 and -0.0899. 2.14736 no_nh3 3/56 (1/20 nights), 41 and -0.304. The current MM prediction outperforms the HITEMP replacement in most comparisons. The average change at the center is only about 0.003.",
+  "trial_id": "2b737471263248c2be7f399307ca3576"
+}

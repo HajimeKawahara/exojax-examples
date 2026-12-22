@@ -1,0 +1,57 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:09:38.068170Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "control_pairs": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "count1": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "count2": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "gain1": {
+      "unit": "1",
+      "value": -0.13745197544999999
+    },
+    "gain2": {
+      "unit": "1",
+      "value": 1.559824570755
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 512.0
+    },
+    "wins1": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "wins2": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "esoContrast81_fits.csv": "cec7c81ab454291e0600c367b74deba8c4c1520c3c261ea267d56b5c92ac2e9a",
+    "esoContrast81_profiles.csv": "abc8c7f4c99f9562ef88cb897f81a4a57dbba8cbb658284beadc05db67af56cb",
+    "esoContrast81_scores.csv": "566e268bedae85ecda231b14cd59c65e16cb2318fca2029073722a7bfdfa6f2f"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "f01c9ab4d66a10dc8cc50cc37159286e14d416c15be5a2c04658be66958f766a",
+  "summary": "Native column log ratios. Count exposures for CRIRES+ and dates within each IGRINS sample. Restrict to radius 50 km/s and transmission 0.85 except at 1.94519 (0.65). Zero denotes the original model. crires 2.16681 far vs 0 gives 0/4 positive, median -0.137. crires 2.18466 far vs far_pair_old gives 4/4 positive, median +1.56.",
+  "trial_id": "34cebef612e541719040e953f2c96b90"
+}

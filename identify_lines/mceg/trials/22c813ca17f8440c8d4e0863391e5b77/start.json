@@ -1,0 +1,107 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 12 taskset --cpu-list 24-27 python -u offset_test.py",
+  "expected_outputs": [
+    "offset_test.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "analog_archive.py": "c4ec9b22daaa33b4c966824c3479cd437b7d9355f83671a59bf80ab90585025a",
+    "analog_velocity.py": "2c5fe59b351a5f028b9fcac3fba88c080d5b27a95d8359c714146eafb7434dce",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/Luhman16A_m110_dataandbestfitmodel.dat": "1793bdf6a28eb1b9424cbd9d39ece32eb0cf87fcc0f9db64efd85e44c65754b2",
+    "data/Luhman16A_m83_dataandbestfitmodel.dat": "4f13ea1b99b3f921b292aa567adaf12e1c39d3481257c498053418ad8f09cb4f",
+    "data/Luhman16B_m110_dataandbestfitmodel.dat": "b820205ead75592c40f3ce8ce36cb9f778d4871690ce46cee8020a33ec57dbba",
+    "data/Luhman16B_m83_dataandbestfitmodel.dat": "902b2332ea73c238d57c68364f4d5a554ef85e40cd314f16836195d3b0c981fe",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "mceg/evidence/dualCellMask_fits.csv": "bf0caa1b85af4cd4c24967fcd4b5dcbcca39783a5791273870c6163e4f1202ee",
+    "mceg/evidence/dualCellMask_profiles.csv": "44943162ea080acbc1943bf8adcd1974b8d1d5fea98c16108d858a19c61b20fc",
+    "mceg/evidence/dualHotNH83_fits.csv": "0da8a540e34aa40ee86cc910b4ee855279acb86053466b40d9fc5c5859c70736",
+    "mceg/evidence/dualHotNH83_profiles.csv": "6f0a5926a5c454bc192995b2005966d0e6d0c167118424f765919f105748dd90",
+    "mceg/evidence/esoHotNH83_fits.csv": "36dd7cf838368b81c9a73f8d31f76b0896c974809c4a37c13249c38d3e1b1114",
+    "mceg/evidence/esoHotNH83_profiles.csv": "771edc37560157058afc8178dda31592a853ae062d4d1fe4cfff17d9ca7ce297",
+    "mceg/evidence/nearMask110_fits.csv": "ef2019ad1202862cae5087a4aa9d9d98fbcfa633e6fcfc0441071daf3e82b7b7",
+    "mceg/evidence/nearMask110_profiles.csv": "4d945bc064da71de0a8c6310ed8942c4d354aba38a0331b90ddf8001dea8c61b",
+    "mceg/evidence/nearMask83_fits.csv": "18dcb6cdded5acf7780d2c5ce72636e0bf35599b7db346334a0e533d7e9e126c",
+    "mceg/evidence/nearMask83_profiles.csv": "a873ee1965c5f2852822f7912e6d4815fa98043da8aeed283836471828f72fce",
+    "mceg/evidence/rowCut83_fits.csv": "2c1a945aa46c058d65a1856127ec0588d18d70a0fa09936bdb6e37e79370edf6",
+    "mceg/evidence/rowCut83_profiles.csv": "6fe3744c23e97b34422290289fadb0daabcea2d677a9ae4c2c284f576434deb1",
+    "mceg/evidence/rowFit110_fits.csv": "e6d9daf71e1dab38c866d99d18fe8fe8a421a968eceb79efb18fe30a15c454b2",
+    "mceg/evidence/rowFit110_profiles.csv": "41b2f3cea815f143b4bfcacba7bd1399d6a2a7c02601def1b16a60f78dbb9fb5",
+    "mceg/evidence/rrCellMask_fits.csv": "8e1ba98baa5cb595710100e04c4ff8d4af1cefe33595bbe3df70acc9e58296ce",
+    "mceg/evidence/rrCellMask_profiles.csv": "7ecd02020041da0f1c6107de3ef79c4fc0cc64823f0972fc9c14247f4d9c7a7e",
+    "mceg/evidence/rrHotNH83_fits.csv": "cc881cf8832ffb433315e36e9230d9c5420897c9413520cff823cf4039e061d4",
+    "mceg/evidence/rrHotNH83_profiles.csv": "6cc777a7b90d49c62bd4f47aecc4bde3cbb3e1e24f9ba1aa80a0f7ba8c124ad2",
+    "mceg/evidence/shared_peaks.csv": "ab89a20df05a8e20522cd44eeaf0a7e0ef328589dc8f1316fbb78780bdd78ad6",
+    "offset_test.py": "3dd4b386dcc8f3f94f13d525b5361ead1939548b90ec34c48e267f23e2cff15e",
+    "rrisa.py": "218419089ffaa26f6ba4ae6f233621d65c7c814167c90d1d69c07a3e40f36cfe"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "14f98d7ca98cea068533d4421d9f9ae94363bd63fb869e89935f255697831d45",
+      "trial_id": "8fd9995871e24339b63f9d9b279d4218"
+    },
+    {
+      "finish_sha256": "05d770abb4c618449438a38b5e4e640227b646afbb4a6d858b65a22453ef800e",
+      "trial_id": "2b561517315841629f3cdd633574d5c2"
+    },
+    {
+      "finish_sha256": "fee3bb3f5e6fd34368e37aac4e30473c0e08c6f00d116a0505add20f0506ad34",
+      "trial_id": "cd2ba4cc166c43caa6d836e5caf6b13f"
+    },
+    {
+      "finish_sha256": "b10822fd613a76c5f27837b2d033a4426e473e9fab62f9454d5707eb438dbe29",
+      "trial_id": "82e481d4fae64c4a87dbdaf0c4ffa624"
+    },
+    {
+      "finish_sha256": "8d537816be307ace2b0446d7f2956379dcf3e67a630c0040d0ed0d77234aa63a",
+      "trial_id": "5353c3900abd490ba9dd7837c10c2234"
+    },
+    {
+      "finish_sha256": "39f06c920784aeab31c37ebeefa82aed6f9025ef8531910d092eb782caa2c4e8",
+      "trial_id": "33b1a5f8f89c45aaa486bdae064d7548"
+    },
+    {
+      "finish_sha256": "197d8621405c05912f90ffe31d671c9c132263a7f15e51658c7ddf2dcbe4dba8",
+      "trial_id": "a45b5a1787c74ed69869dbfb41cb5ee9"
+    },
+    {
+      "finish_sha256": "e2a5de727486e3b64bf9c15f84d1fa03886baa783d4eb1cfd3a2168bd82f0d05",
+      "trial_id": "b8d34e16000540939d01b690aaabf793"
+    },
+    {
+      "finish_sha256": "4c0ec9dd94b65ac19cf57a238168c5e979d29a18062cb668ab822eba7cdf93eb",
+      "trial_id": "a0968dba67774c3ea9f806a5a9f213ce"
+    },
+    {
+      "finish_sha256": "4bba2e57c25018ae0d0909ccbc64d91c1b152d32edaa2a44601e3b0fb7e0d62b",
+      "trial_id": "83a72f0b515b4380bd07eb60290a740e"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/dualCellMask_profiles.csv": 4304275,
+    "mceg/evidence/dualHotNH83_profiles.csv": 1974703,
+    "mceg/evidence/esoHotNH83_profiles.csv": 1381765,
+    "mceg/evidence/nearMask110_profiles.csv": 2145132,
+    "mceg/evidence/rowFit110_profiles.csv": 2020493,
+    "mceg/evidence/rrCellMask_profiles.csv": 2557327,
+    "mceg/evidence/rrHotNH83_profiles.csv": 1178014
+  },
+  "scope": "Transfer the strongest L-sequence residual in the 2.14736 and 1.62739 um windows to original and masked slit profiles, later IGRINS spectra and CRIRES+ K. Compare the nominal position and its mirror. Report the conditional amplitude after projecting out a line at zero velocity. Exclude the two mask discovery dates.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "halfwindow_kms": 60,
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "min_coverage": 0.7,
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "transmission": 0.85
+  },
+  "started_at": "2026-12-21T15:19:31.508229Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "22c813ca17f8440c8d4e0863391e5b77"
+}

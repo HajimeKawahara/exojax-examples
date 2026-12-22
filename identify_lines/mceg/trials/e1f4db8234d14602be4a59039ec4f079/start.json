@@ -1,0 +1,72 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u level_review.py",
+  "expected_outputs": [
+    "level_stars.csv",
+    "level_summary.csv",
+    "level_sequence.pdf"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "level_review.py": "4675934da892db689014c0ca40c1af87c89ec0a6c6c83ec02ab66234fdc3b169",
+    "mceg/evidence/levels100.csv": "88495ce01b5f8329995dd4ab65cdb01b850f3d3417fcd40368bae3f03a2ebd99",
+    "mceg/evidence/levels102.csv": "9e0e30848f91e3256a5de88695abc69bdf419c4836fbc5f317f2c0966482a792",
+    "mceg/evidence/levels103.csv": "b02c57eeebd9704a6523dbdbf7335d384234a05ad760127a0e2787179befbff5",
+    "mceg/evidence/levels117.csv": "32d6b04881f77f10a9bad08da55baa9ff6043cee9bf20526454003f9ba91bfed",
+    "mceg/evidence/levels118.csv": "f37c13d9c15717dc6f9c809003da86058682cf24159db0dafbd5db71a42feb5b",
+    "mceg/evidence/levels72.csv": "dfb0befd9c3a36e023f248671243ce4ed5e062b1e3e5a74b392a69bcc5dda167",
+    "mceg/evidence/levels86.csv": "3fd5523efc354bd2390b80bc1ff53d83e38836c55edf2405553d883da9aed7d7",
+    "mceg/evidence/levels87.csv": "dada0b03e030e931b024f2ff5629090c6796a15e7291b7dee4d8b0704b11f8b5"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "ac4c92b4dfedf4241f0990b1becfe32271aebf13a26c4db941782d6c4beeb2af",
+      "trial_id": "3c77512efe9e4a7eaf882f9e4d36cf90"
+    },
+    {
+      "finish_sha256": "d9fbf1c4648431947ac2b98e5ab8d7d37ce0d6bd162a3d56dd153d08046f9eaf",
+      "trial_id": "dd86c900a60543e18797c7445784bf47"
+    },
+    {
+      "finish_sha256": "470b799875a83e2c6f518e175cfc452f97c5bdf5d7d324cefb68e52e056ec762",
+      "trial_id": "a52b960a1133401086d924eaf5f49347"
+    },
+    {
+      "finish_sha256": "a15190bf383a614ece3f5389f482d824c27b773268adefc0e772b399299b7678",
+      "trial_id": "52974eaf30344a4bb40077cec2c164c7"
+    },
+    {
+      "finish_sha256": "130011068f60e81fa7a8dba9efc95208085112874a5fc013967c6efa8a01f71a",
+      "trial_id": "0d0e5b4c79b54f14a8ef560cb6295d9d"
+    },
+    {
+      "finish_sha256": "40a36bfafde412497573c851ca0dba06ac64a6dcc2111d9103d4a3ac39647a08",
+      "trial_id": "bf119c0a1cbc4f949ce029024c8de159"
+    },
+    {
+      "finish_sha256": "ef155a2302e0ceb758388eb28c55d1ed41f9ddfc087f5446d8a3c93fe814ce9b",
+      "trial_id": "2c925bc0c40045bdb882a9e87084cbf1"
+    },
+    {
+      "finish_sha256": "53fd1bb937df3da82cc35293bbf754dbdddebffd1f080dae9f23cf6252a8d3ea",
+      "trial_id": "4db3f43aa0ae457789c8450db7de1523"
+    }
+  ],
+  "referenced_inputs": {},
+  "scope": "Compare proposed upper energy changes against unchanged, reversed and rescaled lines on L dwarfs. Estimate a correction from the other transitions with five or more eligible stars and keep duplicate order measurements of a transition together.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "primary_fraction": 0.7,
+    "python": "3.12.2",
+    "thresholds": "0.3 0.7 0.9",
+    "training_min": 5
+  },
+  "started_at": "2026-12-21T15:43:05.367352Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "e1f4db8234d14602be4a59039ec4f079"
+}

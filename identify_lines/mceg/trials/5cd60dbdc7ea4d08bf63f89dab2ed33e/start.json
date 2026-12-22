@@ -1,0 +1,37 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python apogee_catalog.py",
+  "expected_outputs": [
+    "apogee_visits.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "apogee_catalog.py": "0e503779644d581716e8188d317869973800729f8322675c07c4731916321781",
+    "apogee_queries.sql": "f0e399e38dc11e09043ae4d178686157e36d636200b0177f915ee86071255933",
+    "data/apogee/apogNear17.csv": "72b594f08ce956fc5d8ef76e9692757811ad6b57395575f0e388815666f91a08",
+    "data/apogee/apogTargets19.csv": "f9a0dca328cae68bc1788d39c5ed4564ea7374b84544e79b8fe9c533b4f8f2a9",
+    "data/apogee/apogTargets20b.csv": "f9a0dca328cae68bc1788d39c5ed4564ea7374b84544e79b8fe9c533b4f8f2a9",
+    "data/apogee/apogVisitsIDs17.csv": "a2abc7fd04c0d0eecf27d61d2191784732a7e77b611dc983ef2fbbe6b3229f83"
+  },
+  "max_object_bytes": 262144,
+  "parent": {
+    "finish_sha256": "c67f1d6ce6cab32e348dd14fe0f9f4f8b7762a5e5c7bbded0d53df9a3fcadc97",
+    "trial_id": "e25718f9492b462e85a48c3b1cbb5489"
+  },
+  "referenced_inputs": {},
+  "scope": "Search the public DR19 and DR20 allspec coordinates, list the faint nearby DR17 comparisons and select one APOGEE spectrum per source by visit S/N. Reserve repeats.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "minG": 14.5,
+    "minParallaxMas": 12,
+    "minSN": 12,
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T23:05:27.777259Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "5cd60dbdc7ea4d08bf63f89dab2ed33e"
+}

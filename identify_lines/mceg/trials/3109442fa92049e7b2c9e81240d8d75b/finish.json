@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:39:19.232650Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "files": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "points": {
+      "unit": "1",
+      "value": 270001.0
+    }
+  },
+  "outputs": {
+    "bt2_grid.csv": "9172743353edd688b3069d0ad8a69908c22d7a45c486d7ea0d9a9125d6224f08",
+    "bt2_grid.npz": "b99701fb0e6f1b1ff2e92df3f8e9d02855ad63d24d070ad23529b2fd18d0bea1"
+  },
+  "referenced_outputs": {
+    "bt2_grid.npz": 25084115
+  },
+  "start_sha256": "0dcfab1361fd57430fe988d1bf419087c4c8f0de8ed598b4c2a8a73395242459",
+  "summary": "All twelve files returned the exact byte ranges with 270001 positive or zero cross sections on the shared grid. Raw H and K byte digests and public URLs accompany a single local archive. The 25 MB archive is reference-only in MCEG.",
+  "trial_id": "3109442fa92049e7b2c9e81240d8d75b"
+}

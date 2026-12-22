@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:05:04.251422Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "groups": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "singles": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "sulfide_common.csv": "7e30f29d93f15b4504626f7f54fc2f21f57e176acf73ad5270c3495c760fd5c1",
+    "sulfide_water.csv": "c4d75d9d87ff435e5a470f0ea9e1042ec8ca3ddcc3c9b5c53fc820a0d714f116"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "e0202702012b5b1bc70627a5a1349ef9b2580b9b89293d5f9316fb9c2e9fec61",
+  "summary": "One water strength vector bounded at 10 percent leaves 0.0164 of the squared four-line response at 2.07405 and 0.5737 of the seven-line response at 1.98139. The latter still improves all 20 primary dates and 47/48 dual profiles. In the former only 2/6 dates and 3/8 CRIRES+ traces remain favorable. UCL lacks matches at 2.07405. Large linear changes are diagnostic only.",
+  "trial_id": "3a34e4f0e2614d09b896ef4d53c2a45a"
+}

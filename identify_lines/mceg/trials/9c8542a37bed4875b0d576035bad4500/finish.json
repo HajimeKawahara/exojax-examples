@@ -1,0 +1,22 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:18:41.134485Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "verified": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "crowdLast.csv": "03e10d12060aa78ed438ee260c0d9eee07906278511a765732becf51651e37f9"
+  },
+  "start_sha256": "0d804c4dfedacc36f31cb32c23e8543c5bcb71218892ed75100cc761ffd5997d",
+  "summary": "All six zero-scale gains recover the unbounded local calibration test. Allowing neighbor errors leaves +1.9/+3.8 in order 105 and under +0.4 in 110. Neither target is strong.",
+  "trial_id": "9c8542a37bed4875b0d576035bad4500"
+}

@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:20:29.744253Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "full": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "spatial": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "spin": {
+      "unit": "1",
+      "value": 42.0
+    }
+  },
+  "outputs": {
+    "nodFitSpin_fits.csv": "67e1e14ef6bc8e2e154a913504ccd5eb0925b5bdb84f06ac86bce12c705af13d",
+    "nodFitSpin_profiles.csv": "59c046741cee387ab7a15aaf51016b2204760f42a494cb40420b8e7daa2dce5f",
+    "nodFitSpin_scores.csv": "be2815f1adb935791688fe146d4f8f548a1cf4f6a005a2f3050cae8a1634f368"
+  },
+  "referenced_outputs": {
+    "nodFitSpin_profiles.csv": 1521359
+  },
+  "start_sha256": "b5aea25b9f9064da545b9496edd09a7d5822116004d3821b95eae9553246fceb",
+  "summary": "Common throughput matches the parent PSF scores. At 1.78675 the water spin correction associated with level 289313 improves 42/42 profiles under all three models. The median prediction near -0.03695 agrees with the observed -0.0340 to -0.0390. The extraction test uses the same photons. Counts follow common, separation-scaled and full nod response in that order at transmission at least 0.85.",
+  "trial_id": "19e80550187a4e468cbdb6a372784461"
+}

@@ -1,0 +1,37 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:56:10.315097Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "shift": {
+      "unit": "1",
+      "value": -0.14
+    },
+    "stars": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "target": {
+      "unit": "1",
+      "value": 1.769570767
+    }
+  },
+  "outputs": {
+    "wComp101_A.npz": "535137eac80d30b8c98261ea2d08a945505123d787afc3ffb9712d4539c3619f",
+    "wComp101_B.npz": "c6cb74baf2c76e3f88e82b985cbf68d7e8b0a8d54f98230d598602558857a532",
+    "wComp101_controls.csv": "b6d3d32a426eb4efbb8f75bd9588e690f7c203e10ac924ae27f525012e7dfc29",
+    "wComp101_sites.csv": "caeeabb1f9ea3c773047f7f58aa3b73e7c01349c043dd43d6cb4525aaf73176c"
+  },
+  "referenced_outputs": {
+    "wComp101_A.npz": 1703588,
+    "wComp101_B.npz": 1703588
+  },
+  "start_sha256": "a5eeb01f04141edc023548bb634ab521a1e28c7b932d5728cd73b661413a246e",
+  "summary": "Generated separate A and B disk spectra with MM methane. The umbral displacement predicts a transition near 1.769570767 microns. Both sets of predictions are finite. The alternative shifts and line amplitude are tests of sensitivity.",
+  "trial_id": "2e8a8e9d8cb74ff18e850c5722dedb8e"
+}

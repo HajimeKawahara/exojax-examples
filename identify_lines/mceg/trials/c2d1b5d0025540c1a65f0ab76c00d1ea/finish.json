@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:16:14.318388Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "conflicting": {
+      "unit": "1",
+      "value": 452.0
+    },
+    "exact": {
+      "unit": "1",
+      "value": 15572.0
+    },
+    "unlabelled": {
+      "unit": "1",
+      "value": 3001.0
+    }
+  },
+  "outputs": {
+    "network.csv": "e8a40f304f0b4152d44a6633a8224bfa3aff95f7a9286bd0ad307e489aef0a49"
+  },
+  "start_sha256": "fbf29a0f75e9f5c278713b544f49945ecbd7c38af3d29d10afe2abeee7863824",
+  "summary": "All 19025 unique W2024 state indices reproduce the exact J and permutation-inversion symmetry. In 3001 cases POKAZATEL has no six-label assignment and 452 disagree. Test these separately from the primary screen and track single-edge updates.",
+  "trial_id": "c2d1b5d0025540c1a65f0ab76c00d1ea"
+}

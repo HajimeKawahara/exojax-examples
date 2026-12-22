@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:18:08.397045Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "m100A": {
+      "unit": "1",
+      "value": 75.17
+    },
+    "m100B": {
+      "unit": "1",
+      "value": 49.3
+    },
+    "single_edge_A": {
+      "unit": "1",
+      "value": 254.62
+    },
+    "single_edge_B": {
+      "unit": "1",
+      "value": 87.64
+    }
+  },
+  "outputs": {
+    "crossH_fixed.csv": "8f54351a1eebbb2b8f013948b547a2e40abe79eb71d4b776fc2e8f4ae7a35752",
+    "crossH_samples.csv": "57518b8a4d51b8f6a7af5f4aad042abd5aa3c22f1fc408d91b9f15928f4720ef",
+    "crossH_scans.csv": "41992e89e9f607da7438531dd04f51cec24fb8f37e5b405894cac23d01082bd1"
+  },
+  "start_sha256": "e143c7ca7a524216f2c9c75199b841023dda3b7b9a6ff2fcdf7f83ea080cbf11",
+  "summary": "At the combined 1.78675 core the one-edge 289313 update yields 254.62/87.64, or 240.74/78.19 on high-transmission pixels. Its sole positive incident edge is 24virt.2836-pert. The 1.79740 blend improves m99 and m100. A conditional scan also finds a competing 158510 shift there, but the 1.495066 companion prefers the W2024 direction.",
+  "trial_id": "8d27c1e38eff4e0cb5f9a8d0709d8b74"
+}

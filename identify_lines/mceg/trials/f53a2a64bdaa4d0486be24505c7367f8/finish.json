@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:03:25.371687Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "files": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 72.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "upRR72_fits.csv": "9360f2e51a0f49358ff8cb287ebd5e72bd0b95a2490db6a4cb42323983e627f2",
+    "upRR72_profiles.csv": "e3ff4119cdf3d3090ec82d6b2f9712fc0809fc91505a2ddc89703a318a6349e1",
+    "upRR72_scores.csv": "d2577c7391b7eb8f2e29c568724651e8203c2bb027ccc4005e7d44a2dc8db8a1"
+  },
+  "referenced_outputs": {
+    "upRR72_profiles.csv": 2506162,
+    "upRR72_scores.csv": 2182332
+  },
+  "start_sha256": "f19242ba4d5e3cab45ec45e47d5061acfe36a709e5a4865d21609ad7e51b3e2b",
+  "summary": "Both reddest lines have little power. Omission can outperform the midpoint. The 2.466492 um companion improves just 14/56. Counts refer to the midpoint relative to the corrected lower level at transmission 0.85 and unit nuisance scale. The extractions are correlated.",
+  "trial_id": "f53a2a64bdaa4d0486be24505c7367f8"
+}

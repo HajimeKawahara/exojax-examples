@@ -1,0 +1,23 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:18:27.190174Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "scores": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "pinFinal_null.csv": "26811677fe0e0f75f31b993c3bdd878f01bcc9ae1c1f5a3a11a3d7faf763b0f3",
+    "pinFinal_orth.csv": "14a64d16357451a9080c4e134bf9473fe2ef7fc28daf5172f286bd5240d326f5"
+  },
+  "start_sha256": "b9b27dc6a3c1dfed019e2a9ceff989cf5744255a0cc74b87fc6ad98084cfee82",
+  "summary": "All six marginal gains reproduced by Gaussian OrthRAMP. With extra local continuum and velocity freedom the 1.62739 um trend gains only 0.33 and 0.06. Both locations have shifted controls that do better.",
+  "trial_id": "93df02bfe6b74e1486f7af12061f9fb1"
+}

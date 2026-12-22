@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:44:59.277830Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 88.0
+    },
+    "targets": {
+      "unit": "1",
+      "value": 72.0
+    },
+    "targets_4": {
+      "unit": "1",
+      "value": 36.0
+    }
+  },
+  "outputs": {
+    "umbra61_fits.csv": "68deb5910b87ce1ff2a5a133526277514df0fba77725bd8b1bf85ef949b3cfd3",
+    "umbra61_targets.csv": "dab5e09fd2be5752235a94f8a56c6d4508020498a0a64d05ae732c6209c9f74d",
+    "umbra61_tests.csv": "9ef9955a8c5c068e94dbace953d1281ef95e0e2c23c2a9d1d76a1d486ed5af25"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "3a73a66729f832d0c8fedeff9b417ce7b6d7d49039a8b94d6e5162f625ddf597",
+  "summary": "72 target and 88 control comparisons over the two FTS spectra, three temperatures and two absorption models, with 36 target comparisons in spectrum 4. The median projected response for 227978 is small relative to the control scatter.",
+  "trial_id": "b93eedb5b0d742d7b5e62dd788dba3cb"
+}

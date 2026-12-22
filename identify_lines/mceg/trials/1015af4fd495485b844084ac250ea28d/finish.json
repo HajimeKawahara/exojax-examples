@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:02:42.829079Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "free": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "prior": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "qualified_prior": {
+      "unit": "1",
+      "value": 17.0
+    }
+  },
+  "outputs": {
+    "dualHold86_fits.csv": "25b8ca93dfca083bf005c2869923c128a9c130754e74e1f5ac54facdf6c00b7b",
+    "dualHold86_profiles.csv": "df66c88d6206024402b3ab91930fea327735c32c210e72a8d740c05b748dc859",
+    "dualHold86_scores.csv": "fcaba02ae0a4e341a508fa56fc32fb13db341b0c9344d9a538cff42aac80f00d"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "e1797e858a6f575cbfee6f2354aaa047b6855ece59dae751771cb490e21ff263",
+  "summary": "No 2018 PSF extraction has two clean core pixels above 0.85. With 0.65 the four lines improve 15/17 with a 10 percent water prior or 6/17 with free strengths. In the latter case 2.06 percent of the squared response survives.",
+  "trial_id": "1015af4fd495485b844084ac250ea28d"
+}

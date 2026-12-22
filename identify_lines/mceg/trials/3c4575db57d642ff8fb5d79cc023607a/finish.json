@@ -1,0 +1,50 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T22:27:12.585948Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "both_complete_interior": {
+      "unit": "1",
+      "value": 26.0
+    },
+    "distinct_wavelengths": {
+      "unit": "1",
+      "value": 44.0
+    },
+    "empty": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "near_edge": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "order_rows": {
+      "unit": "1",
+      "value": 45.0
+    },
+    "truncated": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 90.0
+    },
+    "with_masks": {
+      "unit": "1",
+      "value": 21.0
+    }
+  },
+  "outputs": {
+    "coverage.csv": "0b6a8f333ce22f224ffa11cb5fbc0169d807f46b4289de2627978a22a9bc56e8"
+  },
+  "start_sha256": "ea43144277805ca066743dd169111db43104ca52fe27daab36baa20c0b8a92f7",
+  "summary": "All 90 component windows have valid pixels. In 21 windows at least one pixel is masked and 8 windows extend outside their order. Sampling alone cannot verify the published morphologies.",
+  "trial_id": "3c4575db57d642ff8fb5d79cc023607a"
+}

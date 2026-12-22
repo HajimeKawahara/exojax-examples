@@ -1,0 +1,58 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 12 taskset --cpu-list 8-15 python -u paired_edge.py --sweep",
+  "expected_outputs": [
+    "edge_sweep.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/rousselot.dat": "77f8f7eaa42cda15009b2a13197b35cbd3d61684ffd939b0fdfc541c704fc5af",
+    "lab_transfer.py": "36480d07c1e7068a99c139c17e848932fda82fe9d0fabf2fcd4612d3f9bda2a0",
+    "mceg/evidence/airglow_slit.csv": "936b79f46030e5e5a506e25ea5d0e24ff42126c140117babfdf41ec93a841040",
+    "mceg/evidence/dualJ118_fits.csv": "3b84d0a3081bb13b807f49c367994d7d2de604f258a6bf4271ff5342036f7bdc",
+    "mceg/evidence/dualJ118_profiles.csv": "0c5a18cbcf13b9382166485f527e7add04ca219ee760f86c2b8dd07825cc2cdd",
+    "mceg/evidence/dualJ119_fits.csv": "99578eb785c3032b5160e4e3e06500dae1f635dfb18286cebc451b65783ca7aa",
+    "mceg/evidence/dualJ119_profiles.csv": "a564ec89183ec952737a6074b7d71ec950a53c8a72ce363093c598054e2e7ddd",
+    "mceg/evidence/paired_edge.csv": "b3b91b0bf91bf3c52b107bbf2cc7ad7c3e6927b277c229e953d56ad18b126be1",
+    "mceg/evidence/rrJ118_fits.csv": "3d5e9adbcbb9b62fda2f03aabb539fd8d49eaf3982256093d5f9bcb9fdac50d1",
+    "mceg/evidence/rrJ118_profiles.csv": "48fb9db5ea77fa34bc6045162fab9c4d70c31defc0cade0e2b3a10a0c0fd572c",
+    "mceg/evidence/rrJ119_fits.csv": "9f7302db0664325f13be48b484a211924b649fc391087a80cf5b6c83a00627aa",
+    "mceg/evidence/rrJ119_profiles.csv": "3e59ef0c64c0e6507503c5c5df4548e0842c879904173151113b0a97957baef0",
+    "mceg/evidence/rrMarch_archive.csv": "d17e00b34ba11c854608ceba3793956420690d0f011812ce344e13bb69b0940b",
+    "mceg/evidence/rrOuter_archive.csv": "da32382507f7f4e7d3082118c9ce2dbef73eee5d7eff378d755ac5f5de2a529a",
+    "mceg/evidence/rrSpring_archive.csv": "d51b21a44c097e0270008f7e77fd05475faaaa05eb2b06a534a223e5e995aedb",
+    "paired_edge.py": "d579d2c8286a839ef9bc605152e15291a51a11f145e8cac1d41061fcb162e763"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "bfb77307ba4c1b8292f7fa4a6975a20d2d7fa780f783acac54dbd443ca43965d",
+      "trial_id": "7526488aab094b4b949d8f44e58e11ea"
+    },
+    {
+      "finish_sha256": "db3b5440a2003e2a0661cefba4c05b76032de4c1a58d4c55bdd1841338419b5b",
+      "trial_id": "01e435ec96bb4926abb0dd982c2dea34"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/dualJ118_profiles.csv": 2151183,
+    "mceg/evidence/dualJ119_profiles.csv": 2454258,
+    "mceg/evidence/rrJ118_profiles.csv": 1250191,
+    "mceg/evidence/rrJ119_profiles.csv": 1429555
+  },
+  "scope": "Vary the night-sky mask and continuum degree, then replace the mask with the measured OH shape and its velocity derivative in the paired orders. Retain separate components and compare date medians.",
+  "settings": {
+    "backend": "CPU float64",
+    "cut": 0.85,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "target": 1.51877
+  },
+  "started_at": "2026-12-21T17:52:29.361763Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "0b4661845f4f42aa97a4b12c0cfe388b"
+}

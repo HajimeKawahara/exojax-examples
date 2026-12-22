@@ -1,0 +1,37 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:13:07.345503Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "joint1000": {
+      "unit": "1",
+      "value": -10.528
+    },
+    "joint1100": {
+      "unit": "1",
+      "value": -3.488
+    },
+    "water1000": {
+      "unit": "1",
+      "value": -6.602
+    },
+    "water1100": {
+      "unit": "1",
+      "value": -5.357
+    }
+  },
+  "outputs": {
+    "t6Mix102_fits.csv": "edaa36885fab033a254eb3d947eb2058185db066027af3c4106beb88c76558d5",
+    "t6Mix102_profiles.csv": "9c88882df9daf7b137bf453b2db9642791ee4cbffaac977aacabc3897ec34206",
+    "t6Mix102_scores.csv": "267604f1eb5e225fd2022b15176e499c064746372dfe14f5689ad82364690d53"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "34bc077bba0d000200d4e17a2c2f6e14a4f4ba85329a1936e74cedef8a63aecc",
+  "summary": "At 1.75665 the T6 water correction gives projected -6.60 and -5.36 at 1000 and 1100 K. The change from HITEMP to MM gives -1.13 and +3.88. Both changes together score -10.53 and -3.49. Methane-list uncertainty does not restore the water prediction. Three active fit bounds at each temperature, including the NH3 floor. The two fits share the data.",
+  "trial_id": "d611f363c4a04373b04dee5f4651501c"
+}

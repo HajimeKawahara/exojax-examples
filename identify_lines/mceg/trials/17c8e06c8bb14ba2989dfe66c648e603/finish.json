@@ -1,0 +1,22 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:44:34.902771Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bt2_245991_cm_inverse": {
+      "unit": "1",
+      "value": 6552.934444
+    }
+  },
+  "outputs": {
+    "reference.csv": "53a56fdfeb35e9cea829d1c3ae655994785de39658967965b07f2ecc23a3310e"
+  },
+  "start_sha256": "71c33c30e435f93f9877754e4558f303c7088d44f8f9355ad20c14015d2f8ee7",
+  "summary": "The 153353 line has a direct hot-water position at 6575.547 cm^-1. For 332907 the accepted 6656.4978 cm^-1 measurement is blended with 169420 and three nearby values for 332907 are rejected. BT2 agrees with both relative strengths within 1 percent. 245991 has no direct positive measurement in this match. Its BT2 position favors the astronomical shift but the W2024 energy network predicts a substantially different value.",
+  "trial_id": "17c8e06c8bb14ba2989dfe66c648e603"
+}

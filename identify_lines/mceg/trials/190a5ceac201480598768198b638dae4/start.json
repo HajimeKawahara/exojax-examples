@@ -1,0 +1,78 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u spring_id.py",
+  "expected_outputs": [
+    "rrSlit_templates.csv",
+    "rrSlit_registration.csv",
+    "rrPin_templates.csv",
+    "rrPin_registration.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "anchors.csv": "f9fa2512256850494db6134ca99d0d7a2dd9fe9f78674c8efc87e39618f79d59",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/Luhman16A_m104_dataandbestfitmodel.dat": "83ac487a0b9ab6bcda94fd24ed6ff47dfbcd7700aaf2f47ecf8e03830eab8eaf",
+    "data/Luhman16A_m105_dataandbestfitmodel.dat": "4921194317179d74ca83dce26396f56dca5ef5799485ac40e7b30f6502624b05",
+    "data/Luhman16A_m107_dataandbestfitmodel.dat": "770214e734de7f469e5d72806b1da8a3ce878cd2adacad1773071d7c1b14c78a",
+    "data/Luhman16A_m108_dataandbestfitmodel.dat": "721689cbe4f625b682c216979968b9d3a777a7607debd8a0e0437ea954a57ea3",
+    "data/Luhman16A_m111_dataandbestfitmodel.dat": "9beef29f7fe429009ffad8cc7fcfbad78263b07cb70d46fbaf3b35001c2cb116",
+    "data/Luhman16A_m112_dataandbestfitmodel.dat": "3483a8a41d288d8911abe55aa903e839ff0adb75169dd1acf57b9f896e89029f",
+    "data/Luhman16A_m116_dataandbestfitmodel.dat": "6f43fe64aa51359c7545dd64f943c5f8deb88de9d0932e354168720c58eddabf",
+    "data/Luhman16A_m117_dataandbestfitmodel.dat": "0fd5bd5aa8c74c922d3fb409a1eed349902e1e87704495f2f8879c0499045482",
+    "data/Luhman16A_m74_dataandbestfitmodel.dat": "16b1c6f336209283c43ae8b3c4d31a5899e7d261cce61f320c43d6c76388bf1d",
+    "data/Luhman16A_m75_dataandbestfitmodel.dat": "c1d50730ba52bf4c1378c63a28d84ca298c718371146612ebb1706beeb39cd7f",
+    "data/Luhman16A_m80_dataandbestfitmodel.dat": "ab9e2c043c2801b4ee5fe3d79349b37b5330afea71fc40e8490e415423851513",
+    "data/Luhman16A_m84_dataandbestfitmodel.dat": "8b62869f3edad121093c0ef06d7eff41cbdb7efd1c926998fb89947c54eb6f5c",
+    "data/Luhman16A_m87_dataandbestfitmodel.dat": "3c995959e374cff6e4f0197e434a90ad26c9789b8dc6bb0e3c2ac5d918c0b689",
+    "data/Luhman16B_m104_dataandbestfitmodel.dat": "213b6993f09e1168ccb48a44abf731aad326149c1010a18dd1e48902d6e258b3",
+    "data/Luhman16B_m105_dataandbestfitmodel.dat": "f8750a6d2bb84cf98176501712815b87ef62d97662fb02f1b5b295bdbd9e0846",
+    "data/Luhman16B_m107_dataandbestfitmodel.dat": "bedcae98e70cefd48d505973be4c5603fd6edc1b2f1f57a7f2cd9dd5797e30d8",
+    "data/Luhman16B_m108_dataandbestfitmodel.dat": "c2b1d90ae01e0169c82ca15d92a5c18b24628f56d8f50aa67e42ec581889e0e1",
+    "data/Luhman16B_m111_dataandbestfitmodel.dat": "92e708f224fea6afa138008183ff081eee7f28c7abd08d4bec9b799758425c3a",
+    "data/Luhman16B_m112_dataandbestfitmodel.dat": "eaaba78515b1f2136368242e392eebc775e3afba9cd77113b146cdbbc43ee153",
+    "data/Luhman16B_m116_dataandbestfitmodel.dat": "68bb538d7e6d8a03589f0e1aa341ef43fed370621adfa219fb9f393c8088979b",
+    "data/Luhman16B_m117_dataandbestfitmodel.dat": "5e36651a3a71ad3ac8a390157a1d6faed21a1dfaed178c64dafc630aaccdd510",
+    "data/Luhman16B_m74_dataandbestfitmodel.dat": "779934c812b225e181c702a7332dda7921a4977537dd595ebc853db009d09a8a",
+    "data/Luhman16B_m75_dataandbestfitmodel.dat": "0d4297dfa9f597ea5a22a2de2b3dea076a82e7a77bf5b8cb5562ba753637d9e1",
+    "data/Luhman16B_m80_dataandbestfitmodel.dat": "4e3e988bf40b64346b9ca6a75dc6c8986e2fe00f8a9e48b8112b00dd4fa95f67",
+    "data/Luhman16B_m84_dataandbestfitmodel.dat": "e0ccc187541542341b859ff40dad6120a24892ae2ee184dc5aeff11824013770",
+    "data/Luhman16B_m87_dataandbestfitmodel.dat": "8e2eedc881874f407ffc6fbb2e2ee4dc8e3a29e24ee33cd2041d41433ec66ede",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/rrSlit.npz": "43cf15962d9384c7c586b870cdc4282aef99ad0a8923268c4318104f81e025be",
+    "data/rrSpring.npz": "aadfe26e8968252d8c37424f9352d61bfbfdf4960439e586b8a0f0820019bb90",
+    "eso.py": "a85a13e016fb93e734b16302281ef92b4fd4c8bea46e7a9133d5540cdcfa7761",
+    "eso_split.py": "ac33991956e6384240bacfb9c5d58095727f9466cbbc72f9893aec9c063a4425",
+    "mceg/evidence/rrSpring_archive.csv": "d51b21a44c097e0270008f7e77fd05475faaaa05eb2b06a534a223e5e995aedb",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "rr_register.py": "d337b1b5a8a75351d6e627012e5ccb5bf3749aa2c1698356a1b7d534e3304732",
+    "spring_id.py": "5836e53a6c54c34a8cf20457d30dab316cf398172919c78a53419f03e50d9fc2",
+    "spring_slit.py": "9e116f92ff4014563f58c873807f4285cd58de4e9b4d6e767c42a9d9348622d3",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f"
+  },
+  "parents": [
+    {
+      "finish_sha256": "55f706b211081f725a6afdefc2359ca7e5bafca3dd76779c4d1353973490fd66",
+      "trial_id": "043ddc8c41f94d7d9288ed7759e54630"
+    },
+    {
+      "finish_sha256": "934ce0fb05df75d769ef810e75cce7b2d01c3b113926f6ad03980fff59748fab",
+      "trial_id": "1f6e2692ae4f46bea34c85db81a43cf2"
+    }
+  ],
+  "scope": "Measure the two extraction velocities against both archived coadds and the published order models on the 13 control orders. Hold out Table 4 and anchor positions. Compare PSF and narrow aperture extractions while preserving both unassigned trace labels.",
+  "settings": {
+    "backend": "CPU float64",
+    "controls": 13,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "guard_kms": 113,
+    "jax": "0.10.0",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "methods": "dual Moffat, narrow",
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T10:52:01.373161Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "190a5ceac201480598768198b638dae4"
+}

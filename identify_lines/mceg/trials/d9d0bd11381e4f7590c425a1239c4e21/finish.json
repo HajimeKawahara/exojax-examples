@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:00:06.708166Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "disjoint73": {
+      "unit": "1",
+      "value": 19.0
+    },
+    "verified": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "pinEdge_null.csv": "34c31985b62c818bc65d288881f0316314b7c5d130b5bdcda1373e0266c8d08c",
+    "pinEdge_orth.csv": "1157742b721725ccd2646c5293c056f3cd489e6fcc0ba720a8553e3bca22eadd"
+  },
+  "start_sha256": "2d081d190ba4134cb4ad161cd7cf4e44a4773f2c74b1e3336c68c4e99bb1782a",
+  "summary": "Eight OrthRAMP checks match. At 2.44152 and 1.72719 both components favor the endpoint prediction with independent local slope and velocity terms. Their joint translated scores rank first but there are only 19 and 20 disjoint offsets. The 2.411589 and 2.457102 companions do not separate from translated controls.",
+  "trial_id": "d9d0bd11381e4f7590c425a1239c4e21"
+}

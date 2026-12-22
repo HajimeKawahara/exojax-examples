@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T06:01:02.990359Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "nh3_A": {
+      "unit": "1",
+      "value": 1.57899
+    },
+    "nh3_B": {
+      "unit": "1",
+      "value": 2.6917
+    },
+    "seam_A": {
+      "unit": "1",
+      "value": 0.006222
+    },
+    "seam_B": {
+      "unit": "1",
+      "value": 0.002971
+    }
+  },
+  "outputs": {
+    "commonNH_A.npz": "70d819c1d6ed6df642235eea0de8edcbcb3ac7cf594224170a4ac830b74ec90d",
+    "commonNH_B.npz": "28851c030d4b12a2f31482b19e9fa9b26587aaa7bdb909875f79c5f5df2ae2a9",
+    "commonNH_joint.csv": "8118b370fb8b82c15e2a978feb09eac83d9e0c1c05ec5e68ee462a35a2f870d2"
+  },
+  "start_sha256": "568632dd069f7e0a89d321c366a69ea9b4a856a66b77ca58b1f18b403fcbddc3",
+  "summary": "Joint fits with HITEMP methane over 3304 and 3286 control pixels give effective NH3 fractions of 1.58 and 2.69 ppm for A and B, with methane at 12.68 and 27.60 ppm. The templates cover over 3700 km/s on both sides. The grid disagreement near the join is at most 0.0063 in relative flux at -107 km/s, outside the tested interval. The effective abundances depend on the fixed temperature profile.",
+  "trial_id": "dd0baa61bde84348bee28e2b6128fab6"
+}

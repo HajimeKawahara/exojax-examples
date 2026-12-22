@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:56:03.486133Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "A_eight": {
+      "unit": "1",
+      "value": 0.006893
+    },
+    "A_highj": {
+      "unit": "1",
+      "value": 0.001174
+    },
+    "B_eight": {
+      "unit": "1",
+      "value": 0.012471
+    },
+    "B_highj": {
+      "unit": "1",
+      "value": 0.00191
+    }
+  },
+  "outputs": {
+    "kLab83_A.npz": "9e00bdc519ec15645a42b22e652e6a8da87bbaec19ca7c899b1df49c89c634a0",
+    "kLab83_B.npz": "0447c7472ccec588a4c4fe548795b67fc377aad57ba004d8ecde37a1e9b2bf0c",
+    "kLab83_controls.csv": "0b830ecaaa26854e6a3946540914efdbbf85f4df3b423d7c365601a14abafccc"
+  },
+  "start_sha256": "7e3de9306eb4e1cf10ad8b5514b830277d59260dcf1e1794bde081a49126194b",
+  "summary": "Both prior MM spectra and all local response arrays reproduce methLocal83 exactly. The eight precise methane lines change the rotating flux by at most 0.00689 and 0.01247 in A and B. The high-J NH3 line changes it by 0.00117 and 0.00191. Bounding both groups to their grid totals has no measurable effect.",
+  "trial_id": "235b5507785b447b8afd82c48aa41e36"
+}

@@ -1,0 +1,22 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:24:56.802644Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "transferred": {
+      "unit": "1",
+      "value": 60.0
+    }
+  },
+  "outputs": {
+    "wideK_B.csv": "cddb931525cc1e2a3bc5457f1ffd45fbc2cb19f062653d43b66da921f1985e0a"
+  },
+  "start_sha256": "20e569e51ab50ebfad84598121c70a2a2a9981510f50470b77430f9ce5a4b491",
+  "summary": "The A-prescribed m76 water reductions improve B on the reference but depend strongly on the direct background. At 2.08420 the empirical A shift for 376928 fails to improve B in the second extraction. Test other transitions before assigning individual states.",
+  "trial_id": "b0a4624746bc41e38bb2ac760ea6874e"
+}

@@ -1,0 +1,47 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:17:58.283079Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "common": {
+      "unit": "1",
+      "value": 22.0
+    },
+    "full": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "median_common": {
+      "unit": "1",
+      "value": 0.03301
+    },
+    "median_full": {
+      "unit": "1",
+      "value": 0.0337
+    },
+    "n": {
+      "unit": "1",
+      "value": 41.0
+    },
+    "spatial": {
+      "unit": "1",
+      "value": 21.0
+    }
+  },
+  "outputs": {
+    "nodFit81_fits.csv": "d1d9b7ef1f452f8b38b57c781d898c2a0d6666b522607c87d7ab90ada0150df2",
+    "nodFit81_profiles.csv": "c580d5611cd5a99b430934b79c2e6e1df02d79a392dff7c8b2cf4b8bee2cae86",
+    "nodFit81_scores.csv": "0e8a0995a911f0eb9fbfcc5d42d6fe317871e9f0a8dec70b04787d51db00962e"
+  },
+  "referenced_outputs": {
+    "nodFit81_profiles.csv": 1953696
+  },
+  "start_sha256": "1d509d8b7f2c45c37747731fbcda0d6a2157f7f28cbeb2a57956a413682895f6",
+  "summary": "Order 81. The common PSF scores reproduce exactly. For at least two central points at transmission 0.85 or higher, projected lab_pair gains are positive for 22, 21, 24 out of 41 using common, spatial and full nod calibrations. Median residuals are 0.03301, 0.03183, 0.0337. The pair changes the median center by 0.0124 to 0.0126. Calibration alters the component contrast and support remains modest.",
+  "trial_id": "78e47cc7880843f0b0aa35cad84cf53d"
+}

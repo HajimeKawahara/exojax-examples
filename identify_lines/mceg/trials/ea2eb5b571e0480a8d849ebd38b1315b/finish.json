@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T08:41:34.840788Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 1092.0
+    },
+    "max_rms": {
+      "unit": "1",
+      "value": 0.027278806267
+    },
+    "order": {
+      "unit": "1",
+      "value": 103.0
+    },
+    "variants": {
+      "unit": "1",
+      "value": 7.0
+    }
+  },
+  "outputs": {
+    "source103_A.npz": "d0db2a4ba42c8246e9c5a63be7f398648e02c4d7e9e8d37a127c5c468cc30cdd",
+    "source103_B.npz": "af336bc859b648cdd0e43f122ba657c7d795be10ece1f6d073e14230857f9c70",
+    "source103_controls.csv": "8ec2d74e02180319cbdb195a17bcffec36f00cae04d077d92f0c8391a413da30"
+  },
+  "start_sha256": "664840af83fd5f4fb066bf7d84be2f3cb083cab6c272a0c56e40600bd42e1600",
+  "summary": "Order 103 has positive spectra and increasing log wavelength for both components. The largest control RMS is 0.0273. 2 cloud and 0 H2S estimates are at the upper bound. Use these nuisance fits as sensitivity checks only.",
+  "trial_id": "ea2eb5b571e0480a8d849ebd38b1315b"
+}

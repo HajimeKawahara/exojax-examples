@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:16:08.150724Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "comparisons": {
+      "unit": "1",
+      "value": 92.0
+    },
+    "other": {
+      "unit": "1",
+      "value": 66.0
+    },
+    "robust_positive": {
+      "unit": "1",
+      "value": 13.0
+    }
+  },
+  "outputs": {
+    "newShort_predictions.csv": "150e2e48d7dbae41d70f3490d1fdd34676f5656d0c5fbcaa0eb71159819436b9"
+  },
+  "start_sha256": "f10517e0717c593933ac9169997fe639d25aeef2aa86699b90c3f477fb6a0943",
+  "summary": "Tested 92 paired site/method combinations, 66 outside reserved windows. 13 outside combinations have sensitivity at least one and over half clear pixels in both components with positive gains on both references in both. Both corrections predict 1.488422. Both signs also help at 1.508750, weakening the attribution there. Do not treat multiple methods as independent.",
+  "trial_id": "a9d3e3e0e1804a6db000734607b6565c"
+}

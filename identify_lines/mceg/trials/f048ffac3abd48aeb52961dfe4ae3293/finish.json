@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:08:04.163187Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "candidates": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "referred_bytes": {
+      "unit": "1",
+      "value": 14909760.0
+    },
+    "stars": {
+      "unit": "1",
+      "value": 30.0
+    },
+    "visits": {
+      "unit": "1",
+      "value": 30.0
+    }
+  },
+  "outputs": {
+    "apacheRV_orders.csv": "458f2a53236fce4eed067c13b82774ed694bd9a5daa21988ee5c7656aceb5663",
+    "apacheRV_rv.csv": "5671d955a88ddbce08dd9c6fe3fe23c9793daf7df8e83b31be798d4059acc59e"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "081c8dd417d21a282b4a178dcc01cda3a7f9ed851ab63de9247697ba050d61f4",
+  "summary": "Register all 30 visits independently. Retain for testing the 24 with mean correlation at least 0.15, five of ten orders within 5 km/s and a maximum leave-one-out shift of 2 km/s. TRAPPIST-1 has -53.31 km/s and ten agreeing orders. Treat the fitted rotation as an effective width with a lower grid floor.",
+  "trial_id": "f048ffac3abd48aeb52961dfe4ae3293"
+}

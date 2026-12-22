@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:32:17.511446Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "omission": {
+      "unit": "1",
+      "value": 0.0009293927315074275
+    },
+    "precision": {
+      "unit": "1",
+      "value": 2.4619391591563025e-09
+    },
+    "remesh": {
+      "unit": "1",
+      "value": 2.1471167736949184e-09
+    },
+    "revised": {
+      "unit": "1",
+      "value": 8.400571851345162e-05
+    },
+    "slab": {
+      "unit": "1",
+      "value": 79.0
+    }
+  },
+  "outputs": {
+    "tan79_A.npz": "ed14e07cf9dc448856f927921436c2554895adf8a3df043db44fc7bde464b042",
+    "tan79_B.npz": "1d717793c07b59a5b7217fc8ee876da6ff0fcb236667f53d7b44c0a7bb6c198a"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "bc2a037132ce8a1bee5fb9d8331b72d8750121e022c20cd2f44e88d717bac1aa",
+  "summary": "Reproduced the parent flux for both components and resolved AYT2 doublets by their upper degeneracies. Changing H2S widths across the entire order has a smaller effect than removing the gas. The two numerical checks are maximum flux differences.",
+  "trial_id": "0cb4fa244da245da88475833183a207d"
+}

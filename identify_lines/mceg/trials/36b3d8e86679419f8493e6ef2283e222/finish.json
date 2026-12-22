@@ -1,0 +1,56 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:58:28.456913Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "improved": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "individual": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "median_q": {
+      "unit": "1",
+      "value": 0.00017
+    },
+    "over_omit": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "over_reverse": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "over_strong": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "traces": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "wDual77_fits.csv": "17ec5014d6218935465431d8c09642cec63f5acf84187807c28c16c7bbaf8bdb",
+    "wDual77_profiles.csv": "b0939e882e2a933304d858e0edc9fd7450e04656fbb687e711961dac5a33a987",
+    "wDual77_scores.csv": "f55a1551afc2c77cabb7d9f9affa474f4f0d7c863b5a80017aa7b797613b9174"
+  },
+  "referenced_outputs": {
+    "wDual77_profiles.csv": 2028889,
+    "wDual77_scores.csv": 2014638
+  },
+  "start_sha256": "40aa33a97638ad068f92be836b48683e624d7eece562fb5f51b8c3e0a8be98b7",
+  "summary": "At transmission at least 0.85 with two pixels within 6 km/s of each position and the midpoint using the slit extraction, the fixed shift beats no shift on 9/14 daily medians (29/48 individual profiles), omission on 14 and the stronger unshifted line on 5. The expected displacement signal is very small.",
+  "trial_id": "36b3d8e86679419f8493e6ef2283e222"
+}

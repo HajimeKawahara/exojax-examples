@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:00:51.896331Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 30.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": 0.00060005323025
+    },
+    "psf": {
+      "unit": "1",
+      "value": 26.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dual86_fits.csv": "ca1f6c8a2eb4c5408c477b0e15ada3b91d4a29d7fb5fbc06db9eb84e96ce22a3",
+    "dual86_profiles.csv": "2e6c74f0f6f4267a0037d33c3988e80b901aaf1f44fe83ed07793182700a53fe",
+    "dual86_scores.csv": "0f440fd8139e972b4bbec329ee62f48aebba93a6cf4021ecc69a76a1833e920c"
+  },
+  "start_sha256": "27107647be8f910e4a1ded2765b79cc5023241f37acefa9f70f3249579400ce6",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 2.07405 no_co2 26/48 (6 A, 10/14 nights, 11 fixed), 30/48, 0.000600. 2.07405 no_ch4 48/48 (24 A, 14/14 nights, 13 fixed), 47/48, 0.0425. Only eight PSF cores survive the cut. Stellar CO2 is too weak. The methane change has the opposite sign from the median core and loses under fixed scoring.",
+  "trial_id": "bd896f153113435fb1813c65c67ff5ad"
+}

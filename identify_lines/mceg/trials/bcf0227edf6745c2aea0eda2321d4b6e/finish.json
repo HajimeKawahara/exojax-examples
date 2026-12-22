@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:24:04.893004Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "b_153842": {
+      "unit": "1",
+      "value": 15.3
+    },
+    "b_155114": {
+      "unit": "1",
+      "value": 27.8
+    },
+    "transferred": {
+      "unit": "1",
+      "value": 87.0
+    }
+  },
+  "outputs": {
+    "missing_B.csv": "919fbcac4d2c87dd0f0ae92f9dbbec18e7403e6d2615b3ff26778c6601a70118"
+  },
+  "start_sha256": "124d7462a150f98bd4b00d66147c5a227f0cef33766fb766717d10d25d13eb96",
+  "summary": "All 87 A choices were evaluated on B. W2024 identifier moves for 198257 and 351569 transfer. State 401393 improves both extractions on the published reference but worsens the B direct prediction. Strong empirical shifts at 1.56890 and 1.742305 transfer despite disagreement with W2024.",
+  "trial_id": "bcf0227edf6745c2aea0eda2321d4b6e"
+}

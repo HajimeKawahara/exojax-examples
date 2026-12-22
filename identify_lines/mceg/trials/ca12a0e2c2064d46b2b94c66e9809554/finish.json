@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:18:46.960320Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "co_lines": {
+      "unit": "1",
+      "value": 64.0
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "op104.txt": "15783d7e73ec00866a7b25e94f154ce9930e4cf584bd408712b71ca2e905b0df",
+    "op104_A104.npz": "c4dda487d1069240f5e4891fa9694367a0fa5801f9caa6b45641e73e8759e204",
+    "op104_B104.npz": "e8175309c6fe9b32e591d07d1431dc9dd2d6678ac9479e8a6658031381e92745"
+  },
+  "start_sha256": "313675b9324d8ddd8c2db19651b40c4c2cf40dd1080229e0349762819b3c7e84",
+  "summary": "Computed finite nonnegative CIA, H2O and CO optical depths for 2 component/order pairs. ExoMol definition defaults cover high J beyond the broadening tables. No core flux used.",
+  "trial_id": "ca12a0e2c2064d46b2b94c66e9809554"
+}

@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:26:12.938049Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "lines": {
+      "unit": "1",
+      "value": 30.0
+    },
+    "positive": {
+      "unit": "1",
+      "value": 23.0
+    },
+    "rejected": {
+      "unit": "1",
+      "value": 19.0
+    }
+  },
+  "outputs": {
+    "neighbor_lines.csv": "47f294eb94ca5f5a86a6ba9dcbf7f10d2d8eb0e8034db42e427e2ebc69aa04fd",
+    "neighbor_records.csv": "9e6716164e6247e8199dd673131c36d88f6327a08ff56b44350ee1d33d4da5ff"
+  },
+  "start_sha256": "fa3c251fe62f1e70eeb4a3c443d67f3b9ba4f675d387b6af009ab2cd56ab22d4",
+  "summary": "Thirty distinct lines and 42 direct signed entries, 23 positive. Three para (021) J=18 states with Ka=2,3,4 occur in the 2.05458 blend and each has a single virtual W2024 link. None has an outside-band path. The separate H lines have strengths of 4.3 to 7.4e-23 at 1500 K.",
+  "trial_id": "fd8f10c0f643437b9e0d269edddd76c3"
+}

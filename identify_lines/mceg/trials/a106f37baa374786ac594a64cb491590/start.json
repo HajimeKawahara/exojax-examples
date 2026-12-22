@@ -1,0 +1,89 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u inventory.py atomic atomic",
+  "expected_outputs": [
+    "atomic_counts.csv",
+    "atomic_limits.csv",
+    "atomic.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/atomCo.npz": "4c7337d3017deed91a6389d8acf7b745c2361c3b4b3675c33bd01d8673e413e0",
+    "data/atomCr.npz": "6278ea2909404f1c2536db9a726d0add9ec11950695f06bd164184cff36b3580",
+    "data/atomFe.npz": "dcee2ae7f197544c0dedbed8c47db33040c41d2b7e0d47f83fc9e73dc169c869",
+    "data/atomKurucz.npz": "2bc569758db95d4ccf163e99723f5c92e167ead776adacb92dc87bc5e44f050c",
+    "data/atomKuruczMore.npz": "cd56a586d73b6fc00d884d4a19471951b81b4e4b433b6e7b6f465b36063242f2",
+    "data/atomMn.npz": "299c387cf6e8aa8762fbe349c0c500b32b2b8ae0f140fe58ab05ca74b1f408e7",
+    "data/atomNIST.npz": "465aff1c4f117f7b2d31b604661350c0cb6d528283a78ad7a8f5e9526be39d29",
+    "data/atomTi.npz": "8ea897ee04a5a8fdf3fcb546f40ee1e7608f67cec0c6f3d9440d3273d3df53ea",
+    "data/atomV.npz": "b04b4b2044a4ff996bc79b85368c1770c2722d5dd7fdfb7e1a3f852597e25d80",
+    "inventory.py": "0c3206383d3f55527667f0ba3cea7af22185a0285c9c10ce14dac409269e993a",
+    "mceg/evidence/gas_abundances.csv": "65efed4cad3854a5acdf4b511fcaca58dd801bd72da9e8facc917433be7c8a5e",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "38b84283efd2f0d0c9966013b760d6d39ec83086efc55e561387b2a8f99e03e3",
+      "trial_id": "fa7d88c76c5d419c8d4add54509108e6"
+    },
+    {
+      "finish_sha256": "80ba82feb2af2a5fbff2fc3ee0e97aaf19f1b369775f5baab3f932a1148c9bf3",
+      "trial_id": "7d9d0209057d4ed1afea43d123a7a5a8"
+    },
+    {
+      "finish_sha256": "cd35164b38ec533fad19c7c3465a9ff9266f4a737af3051f732f9f44a7a9ac93",
+      "trial_id": "3ccfc3c2abb3475bb65537669c703c00"
+    },
+    {
+      "finish_sha256": "eba0eaf02a428414e8d466f78a5c5d45596002ea40e7835a8fb884831b929782",
+      "trial_id": "69618930b71d4274a2b3a1e94ee1ad0e"
+    },
+    {
+      "finish_sha256": "4365f92db6b0a7d7cab4fa71076b47d849d1c4ca26922a6cd9ee740c70e869a4",
+      "trial_id": "fcc0933857794f12b054c1c51fc40e2c"
+    },
+    {
+      "finish_sha256": "86d79661e721b98963adb977c94e77f2fd19cdea8200718ca862b04b5c33da3e",
+      "trial_id": "5652074e99824be49f52e2384bc14e29"
+    },
+    {
+      "finish_sha256": "e514753cc9ed667d0fcbfbfbc777c7f29ed57df3fa4e29de2d283431d9370e57",
+      "trial_id": "0bc228448b3644a7ad6011413c81e53d"
+    },
+    {
+      "finish_sha256": "7c9b37f8c06839c814bdad156672496bb2652ef2a764ab4ea3788bba4f10f6c3",
+      "trial_id": "059e923f0b4f4e069520c22da1e4f70e"
+    },
+    {
+      "finish_sha256": "630f5e5738877b7796e55842d0f097279993a254b1bfda71d932c4089c5d6459",
+      "trial_id": "2f5d53cd0dde4d7dbf78a8e686bf8b89"
+    },
+    {
+      "finish_sha256": "a0d1460772e0b38aaa2e2014e6d7173742ac817b49d58ee82ab0aae0782824ad",
+      "trial_id": "35962519859445139bb78251261af14d"
+    },
+    {
+      "finish_sha256": "38fd0b74cbad4a3e21198450eaf5d47b26911fdb95e3e2f571151487b8f01826",
+      "trial_id": "d67ee6783d014bf2825fb4adbaf62ece"
+    }
+  ],
+  "scope": "Apply the same temperature, column and chemistry tests to ExoAtom NIST and Kurucz neutral species independently. Only inventories with transitions in the interval enter this comparison. Recompute thermal line strengths at three temperatures. Sum nearby thin equivalent widths for a generous elemental budget and a separate FastChem rainout envelope. Record strongest nearby transitions separately from the 25 km/s core sums.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "mode": "atomic",
+    "numpy": "2.1.0",
+    "outer_kms": 65,
+    "python": "3.12.2",
+    "solar": 2,
+    "stress_bar": 10,
+    "window_kms": 25
+  },
+  "started_at": "2026-12-21T04:21:33.056880Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "a106f37baa374786ac594a64cb491590"
+}

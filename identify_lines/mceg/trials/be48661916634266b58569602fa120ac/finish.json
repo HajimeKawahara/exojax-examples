@@ -1,0 +1,23 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:53:08.612697Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "steps": {
+      "unit": "1",
+      "value": 15.0
+    }
+  },
+  "outputs": {
+    "nhStepMarch.csv": "49c28596d426c5666ffcdcdf31804aeb858ed69ecb28df14d8dd7352b8028449"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "c97d3917469e75f468d13aabefc7fc8e402e586a131342aa4774db1a8fb318fc",
+  "summary": "Profile on March with whitening from the original water widths. Compare with the revised-water whitening before interpreting the position profile.",
+  "trial_id": "be48661916634266b58569602fa120ac"
+}

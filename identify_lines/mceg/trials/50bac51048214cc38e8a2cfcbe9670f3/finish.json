@@ -1,0 +1,51 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:07:05.337524Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "fifth": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "first": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "fourth": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "second": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "shift_second": {
+      "unit": "1",
+      "value": 0.15
+    },
+    "third": {
+      "unit": "1",
+      "value": 11.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 5.0
+    }
+  },
+  "outputs": {
+    "rzStd_fits.csv": "3f7d4998f285d4bc9d5caef34d6794587b1449d93df94cf1db759eef9c626607",
+    "rzStd_samples.csv": "967f164feb73ca3c80962499ae31dab8ac78085799f26917cd9ed324d4f7f082",
+    "rzStd_scores.csv": "af23929cc01dc97d5933f9ff0cc1be99cf09a2e99c7cef4c6bac6c78f34e80ed"
+  },
+  "referenced_outputs": {
+    "rzStd_samples.csv": 1330631
+  },
+  "start_sha256": "13cdccdbff5f7345c9ad38745f45cf6a107d2f88f84cecab8aa008dda25c7b79",
+  "summary": "By star, the transferred opacity beats the POKAZATEL position in 13/17, 15/17, 11/16, 3/19 and 2/2 for upper levels in chain order. The summed gain for 444245 peaks at an offset 0.15 cm-1 relative to W2024. All five stars with sampled cores and interior fits prefer its shifted position. Weak higher members are blend sensitive and 491319 generally disagrees.",
+  "trial_id": "50bac51048214cc38e8a2cfcbe9670f3"
+}

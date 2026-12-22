@@ -1,0 +1,19 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "s110_samples.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/s110/s110_samples.csv'",
+    "s110_scores.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/s110/s110_scores.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T02:15:13.568163Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "start_sha256": "6af7628856f708a12065dfbf17e09b2803afaca6a95d454137190ca6e0b236c7",
+  "summary": "s110 command failed. See recorded output capture.",
+  "trial_id": "98d7badeb61f484c96cb91ac90e235c3"
+}

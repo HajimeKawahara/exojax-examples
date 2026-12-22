@@ -1,0 +1,104 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u transitions.py",
+  "expected_outputs": [
+    "transitions.csv",
+    "measurements.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "anchors.csv": "f9fa2512256850494db6134ca99d0d7a2dd9fe9f78674c8efc87e39618f79d59",
+    "anchors.py": "5aef82040c1d74298a73c86016df8230ca14744c9266bac4ac986c78a368bc94",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/1H2-16O__UCLH2O296.trans.bz2": "c15f9beefb56dd8691ecee847fd262a6a4df584cf1d03951b15548c352d98167",
+    "data/edges.dat": "312ad302a3c7b294d8fe67422ce2520506916cb2df399a598e5905dfcddf1e76",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/outside.dat": "dd920f1ceee0fb6753328d50af24d14c98a1902dbae06d22319caf19e9966f41",
+    "data/water40.npz": "4f73b6c9d7bdaeb541193c500982d48d4c599bc3201f37963dedcf7300631b8c",
+    "data/water41.npz": "d0718677615eebd21db1fae303f073e42a2be9061f1f8c16969ca5955b864b80",
+    "data/water42.npz": "2975a1e7a8727f950276124c531d58aa6c0cd2be912fca4472b6d8783b5046fe",
+    "data/water43.npz": "925a4691b4f2f1940994c0ab5193f94d424901510bee435654d5c8857a45fd0e",
+    "data/water44.npz": "5c26528fa52e2894e91b50fd25e01505b2ebb182c8d4d0bec694ce725b8646db",
+    "data/water45.npz": "2114231c1450dd15152ae606e1adb51e1ced30630b89f1ee92ed33fec1175932",
+    "data/water46.npz": "deb0212826c9586044477ab3e925d571ee7ffc4814364200291af76780118683",
+    "data/water47.npz": "dcd9cb7941a0e4b9ce2083debe0aacdcd17c9890fba8837d6a44f491b91a7cd2",
+    "data/water48.npz": "eb7cb2f3fca8eacfc0c04848eef9a02dc22c08e9c4cd85a76f6ddb3ceab801f2",
+    "data/water49.npz": "57b4ea82cd202a25c199cf7c3ffa50e0a699cab9dcf95802aceb639aa98365d5",
+    "data/water50.npz": "7193614ba1e449578275c60ff4c9536e268fb304eb63e9ff93caf0b93b7d8484",
+    "data/water51.npz": "76b655e241d981195766c4a5c475458693145c31dafc118becbde586684fcde7",
+    "data/water52.npz": "5eea1ce0e76b85b068047e09426c8aa61a6315b8634be45c2cf886fc420d5acd",
+    "data/water55.npz": "fb16dfca4255c9d6f4ca194363cef7a87ba15ffd7eb469f0677d362bfb9942b0",
+    "data/water56.npz": "824ae42dc4108c2ecd50a543775a0fdede1e3f1107be2f1cc7c150dbfa9d2525",
+    "data/water57.npz": "574bc735f850b5b50c7b661657f7eeab500e209a030e91f3d95fce6d92d38c90",
+    "data/water58.npz": "6e1f8fc9a854c601a9ca9dfd7749602f8078a0ee4f3ef9536c78b572b9167e4c",
+    "data/water59.npz": "467d5788b0c3907130015fb4e99fc24d0064e15b5979438c44efcc3c69616ee7",
+    "data/water60.npz": "be68db343a71ae16b7d389f6b332811f45886f9cf1e0f390d35756e29d2351dd",
+    "data/water61.npz": "a10e06d29180fc51b2a8ccd3b609e53faff7a2bae70527e91c9986d9e852ab4b",
+    "data/water62.npz": "2dba38f03c77d567cb3d63379965119cf3a4e23c2140e8aead99172cc3907ad8",
+    "data/water63.npz": "a139e94a4ffef39f92aae8948072b78350a466fdbcc09195c8aa068158324622",
+    "data/water64.npz": "51e61623e6d1d9be4980b3e5deb3b359b1cc4231f56a5e55adfb281fe067f5cb",
+    "data/water65.npz": "9f72f4840ad3f2c3019954be41d355ce5af566c10aed46e48beea8028fbb565f",
+    "data/water66.npz": "00a3a71f84bd238cc74db3ca331bc4053fe4b99f54004aa1b7fb527174ca7b8e",
+    "data/water67.npz": "42e1a2cda95331f9c92cf0f580bae971580b158ac4c4f113e3900bacb6dda803",
+    "mceg/evidence/ladder.csv": "14b2923684987c6b57b794ee443264d0fad9689a2511eb8900d1ec7d1b401924",
+    "mceg/evidence/network.csv": "e8a40f304f0b4152d44a6633a8224bfa3aff95f7a9286bd0ad307e489aef0a49",
+    "mceg/evidence/revisions.csv": "be8df79310dc87ccd27b82a28409fc80ebbc32df5ffb41448c136d1e091ec4da",
+    "mceg/evidence/ucl.csv": "e71c7b86cff8d5342694597bce469d2a959b38bac16b85d85f41420b92e3adfe",
+    "transitions.py": "838bf4c194c5fcf490c7a6349ec8ee2301ced5a06f2d3d9c6c2bb8c32eb22114",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "30573623a6041e8da004c7f8e999677e6876495250da7a5197dd9f9f28203782",
+      "trial_id": "60ea3b741773449fa03e2b17a10f7861"
+    },
+    {
+      "finish_sha256": "ceed9e0a7c20870d9609cd295a5fe1478e64504e4ef9a08f4b118cf7559a4460",
+      "trial_id": "5e538a436938477bb83cdd6617710fba"
+    },
+    {
+      "finish_sha256": "548a6aac14f1ac271441662070ac049f2a66b3e54065c21fb3b56eb79174c136",
+      "trial_id": "057eac7188454a25b7579dae26873569"
+    },
+    {
+      "finish_sha256": "b84c9bfe45147ba4b702bfff71eae77b1390e9ba4015f3a78ad8c7ebb854d9fc",
+      "trial_id": "71b59c5f19f64257910872d7038c6712"
+    },
+    {
+      "finish_sha256": "3fa1168182e820c7078fea53d544c3509cf4dcdeab8707c64ff815224556464c",
+      "trial_id": "b044aec885064ed4aa311a43c8832053"
+    },
+    {
+      "finish_sha256": "4c187574dacaf5b279324d5e4a7adfb4d496d17578c74f8c99c2002d0b933def",
+      "trial_id": "ed9731875b1948e1963f1b00247c47a5"
+    },
+    {
+      "finish_sha256": "a1734a74e4c228556a1f4aea0811a2d4ef5dc9e5c50dedf5c49a43ddd56905fe",
+      "trial_id": "2cbeceae766e42e2a8b8e5d90fd7ab1a"
+    },
+    {
+      "finish_sha256": "af1de3656b55cc36178d8e28663b1b2c984b3dd61aaf2fef156e28ee5866c616",
+      "trial_id": "1a2a7761851946bc8ee4c520edeff982"
+    },
+    {
+      "finish_sha256": "2a0f9fd1c8c9852eef5311c71ef2a755270c71c93a65ebd2e27effec865b6d22",
+      "trial_id": "40c14f09de9f486abfab48ea158e2925"
+    }
+  ],
+  "scope": "Trace the Table 4 and companion water proposals to both endpoint IDs, strengths, label conflicts, alternative energies and W2024 assignments. Include signed rejected measurements. Keep UCL column four for diagnosis only.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "ref_column": "diagnostic only",
+    "temperature_K": 1500
+  },
+  "started_at": "2026-12-21T02:12:03.361861Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "cbd53b5c43ce40aba06ce75bef1ece28"
+}

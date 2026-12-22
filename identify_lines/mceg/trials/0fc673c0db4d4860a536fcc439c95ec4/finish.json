@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:50:21.844994Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "current_ma": {
+      "unit": "1",
+      "value": 8249.0
+    },
+    "initial_changed": {
+      "unit": "1",
+      "value": 8248.0
+    },
+    "old_changed": {
+      "unit": "1",
+      "value": 8555.0
+    },
+    "old_shift_gt01": {
+      "unit": "1",
+      "value": 2408.0
+    }
+  },
+  "outputs": {
+    "coyute.npz": "7f07c765d2cdad3b481de71fad77781de4a1eaa2d7df9afb2ab6434cacc0c09f",
+    "coyute_levels.csv": "aee3d3bcaba3e23bbd217e03d7bf57840e0523fff96de13cb2ad2b40d2d4953e",
+    "coyute_versions.csv": "d836763b7c1412e176789a5b99e16c14cae42579f40cf0f76bfe0006d330b304"
+  },
+  "start_sha256": "16f731889b3cf9c864cc33c6394d631b1c5e584ee46d235c1a2fa858cbb14fa5",
+  "summary": "Each pair of tables agrees on all 5,095,730 IDs, J, weight, parity, symmetry and block counter. Initial energies equal the current theoretical column. Approximate K changed in 346 cases relative to v1. Relative to the July 2020 release, 8,555 energies change, including 359 now theoretical.",
+  "trial_id": "0fc673c0db4d4860a536fcc439c95ec4"
+}

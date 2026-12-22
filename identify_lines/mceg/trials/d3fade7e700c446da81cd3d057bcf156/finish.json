@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:50:33.205737Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "gain_A": {
+      "unit": "1",
+      "value": 19.58
+    },
+    "gain_B": {
+      "unit": "1",
+      "value": 12.63
+    }
+  },
+  "outputs": {
+    "testTwin_fixed.csv": "569616085086722548649f3875c2d7dd5415555d78ac97f8d80ab409ba229dd6",
+    "testTwin_samples.csv": "8144b93af35e9e9b41df148e9a3b13c96a1e35c52197e4302f8469fbaa405812",
+    "testTwin_scans.csv": "b8b5d80895174e67b87fcc0b01b98f57fa5f2f68e9c96c3b44552610ea649234"
+  },
+  "start_sha256": "1c92db2dbbf8bab8114cd03a4e437541f7791dac3c94410bae626bb270d2b6e7",
+  "summary": "Supersedes order 113 of testHiJ. The first site declaration omitted 209863, so evaluate() dropped its shift even though the sampled doublet included it. Both stars and T6 actually share the same strength cutoff. Explicitly listing both partners gives +19.58/+12.63 on A/B for the empirical doublet. The W2024 predictions remain near zero.",
+  "trial_id": "d3fade7e700c446da81cd3d057bcf156"
+}

@@ -1,0 +1,67 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u k_heads.py head77 column77 77",
+  "expected_outputs": [
+    "head77_A.npz",
+    "head77_B.npz",
+    "head77_fits.csv",
+    "head77_samples.csv",
+    "head77_scores.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "anchors.csv": "f9fa2512256850494db6134ca99d0d7a2dd9fe9f78674c8efc87e39618f79d59",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/Luhman16A_m77_dataandbestfitmodel.dat": "4ae73723f937a0d858af2560da606fb2473a9bbf5de56c73c88cc858e7f53a51",
+    "data/Luhman16B_m77_dataandbestfitmodel.dat": "13149cec102c18922e92d7592c042e4155fc4ddf712fa8a8418ae8eda5241903",
+    "data/column77_A.npz": "8e69eb5ae1f639088fdc58d1e455a40338987c6e514312d7246925cbc6a1097e",
+    "data/column77_B.npz": "4d1535fe29690579ee78e988d5ffc8544e7da1d35e6a45fdabb9216c21fd173b",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626",
+    "k_heads.py": "8ba89671ca020dafa2a5a4792db94f37a70b72775efde8a61411d244a26078c3",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "e6284398ebd2c710eaf35ff2f407a51dd4dd8950f9dc843012d45ea0d8a15dcf",
+      "trial_id": "3e6c76ad8eeb4e78af79a5d03f050e76"
+    },
+    {
+      "finish_sha256": "2b5ff5a43502b2cb6d548c8bdc713b4c2823bea1c17daa36a75d60428a9fcf39",
+      "trial_id": "ba04e59aa9c34b97a9646a252062cac7"
+    },
+    {
+      "finish_sha256": "92ab9f92394d028e36921192efe6bf35d9242e3801d3750d64ca970c4a6c8926",
+      "trial_id": "b5ea96bc9fb54e338ed41eab4be13659"
+    },
+    {
+      "finish_sha256": "f2a21a689db3679c7508639015c8c5a295960107346d0a699be2242f3b793917",
+      "trial_id": "97f6783e3b3445c88187b52ecda7866a"
+    }
+  ],
+  "scope": "Integrate ExoJAX emergent intensities over the projected rotating disk. Assess line width, high-J CO, isotope, methane, ammonia, limb darkening and water alternatives on the native atlas pixels. Apply only a continuum, velocity and optional contrast learned outside the target regions.",
+  "settings": {
+    "angles": 12,
+    "azimuth": 256,
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "guard_kms": 110,
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "order": 77,
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T06:30:25.552818Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "6b4f543030fa4da89aa27c802d88470b"
+}

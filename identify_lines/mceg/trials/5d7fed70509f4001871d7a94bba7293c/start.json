@@ -1,0 +1,114 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u contrast.py ctCOAll 0 76/methLocal76,condMM/2.34465,2.34201 77/methLocal77,condMM/2.32392,2.32248 78/methLocal78,condMM/2.29393,2.29338 79/kHot79/2.25475,2.24378",
+  "expected_outputs": [
+    "ctCOAll.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "contrast.py": "51bd6660aed125fd30f2faa6fc0864509bf61370844da1999e1a1d09bfab2836",
+    "data/Luhman16A_m76_dataandbestfitmodel.dat": "a708f849d9d908d0943454d4d62eae5ff12bf90a9b8f0215bc0fca9ecb1626de",
+    "data/Luhman16A_m77_dataandbestfitmodel.dat": "4ae73723f937a0d858af2560da606fb2473a9bbf5de56c73c88cc858e7f53a51",
+    "data/Luhman16A_m78_dataandbestfitmodel.dat": "2337a03fdf030137e2d9748d02b757492d139d12c6fdf73afd2250fe6bdf7d73",
+    "data/Luhman16A_m79_dataandbestfitmodel.dat": "20008c6d03675309f155603e475c1070d08ba0ff96b31f8aa22c396e02c11926",
+    "data/Luhman16B_m76_dataandbestfitmodel.dat": "f2b772fcdae0ffd8e7bde01734b4802352a0fa4ae3ff3dedf87e1e47c57864a1",
+    "data/Luhman16B_m77_dataandbestfitmodel.dat": "13149cec102c18922e92d7592c042e4155fc4ddf712fa8a8418ae8eda5241903",
+    "data/Luhman16B_m78_dataandbestfitmodel.dat": "9f755768e90d77ab82e78dff99c49a2577a8b889fb7f2fed9fbe84ff267df000",
+    "data/Luhman16B_m79_dataandbestfitmodel.dat": "0792067954d498064c98dc01b6a1a5007d0e763f7474c958fab44e3ab980ffce",
+    "data/condMM_A.npz": "29d222c1ce64aab2645ee1cb6cf9d2aa8c4045f38770917bda46d40475fb32e9",
+    "data/condMM_B.npz": "a3dde21ee6286751382a2042e8cbdd0a3c543a4460e8d3b99ee037ac37afeaa2",
+    "data/each_epoch_spectra.zip": "16977a56576039a1ac69c4991ca68f40455fcf426ea8c6322589100ef77ea03f",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/hitran/CH4.json": "680127524c69d6f71e2b8db42647e044ffee6395096b4b0429c5398216a0e020",
+    "data/hitran/CH4.par": "60fc5c96e7acf336b61dfcffdc20a7b675f9e83a2bc7c6fbe8981661561e8172",
+    "data/hitran/CO.json": "25af61038a53eae73cb453eb6bed5b25723ea204b5948efbdf569c45deccf4a5",
+    "data/hitran/CO.par": "94927450fbfebd6ccb05528fc58a254c875d0464c8225f323249c8c18225f775",
+    "data/hitran/CO2.json": "f3182a057c7c43d51e6faa8b3ce28264c6d90a0316382c7b24217d314423a410",
+    "data/hitran/CO2.par": "23d1508f42885d8c9c68d1a2fb5965763cd85cfcbe3ab2f850c8b1d24a71d1a5",
+    "data/hitran/H2O.json": "12779e6e517ddfaccd554ef9a39e8fb59f207c4def4778b3c6cee175694deef7",
+    "data/hitran/H2O.par": "bb4b0ada6a3df37ffdb88febb7cdbcb1ee2ff8cdb328f3773cbf32b6fd1ac03a",
+    "data/hitran/N2O.json": "3fb77398525fd1739f8f7ef17f104007cb12dc8f78f24c30f01b318650b94914",
+    "data/hitran/N2O.par": "e49afc18be051131ecf17201a08476f8ff08b1b2472e7c3c3c95d60b7afa8308",
+    "data/hitran/O2.json": "8b5129c63c276008014f675f8007e537dbb0b13abb46757f5166b0d4ca134ecc",
+    "data/hitran/O2.par": "5f55e014fffd9e38edb70cb54b4bd6b1b07ff84d6ade35602d6d48636573be66",
+    "data/hitran/O3.json": "b5258541ef38860d16f876d76a71d6ff7f6a551f08dac7e4dc1e535ead8e214e",
+    "data/hitran/O3.par": "4594b6f1326f5f81b59dda4c5950f40e269c394ddb29e69176e7259934cb4980",
+    "data/hitran/standard_atmosphere.json": "51d94a2f018f971e4e5f70fed7c808d431a1a6940d3ae92f81437a3d103683cf",
+    "data/hitran/standard_atmosphere.npz": "ba1291629264bf6841dd646f2ed146b434f87944adaa211b879969afce43dc02",
+    "data/kHot79_A.npz": "dec1c9bf4ff4c08267f00d457124e4a81a6253d04be90e943e2ef3a22cf44488",
+    "data/kHot79_B.npz": "b6546d1195faff407842080627f65ba655900f4c2fd5da92911f2c65d2ad6c8d",
+    "data/methLocal76_A.npz": "348227a7e88ca843c787f7f041917a5827b69358663722857c84f4e13735ef7f",
+    "data/methLocal76_B.npz": "404837c65d46bd910b82f457dbddcd95a436697450e0829901d7e043973520e5",
+    "data/methLocal77_A.npz": "e9177a16948a2aa195227e7af62ceac7dcb340f707d29a41efbd5dbb5a4225d9",
+    "data/methLocal77_B.npz": "22f502a27c50aa6c4c5a3ab5f9d4d6b26914a428c39fccda2d9b558c7997498a",
+    "data/methLocal78_A.npz": "7365c38cf5176e0d81496be9c86b5d5a1a862c740110d892ae300d2d9150815c",
+    "data/methLocal78_B.npz": "f8173018d1fdaad159775691c39e370756448409138ce46f59d81b1f9be82551",
+    "epochs.py": "67ec35361fa87aeb96b1340ddf306ea02146908be8d8c63b37d1b612f2b59443",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "08a6c8b49eb270b89267e2f85120fd39efc53f4a861173aea80ae97c981fb65d",
+      "trial_id": "b7b779bdcc5345e6bbee46d8a83d1a82"
+    },
+    {
+      "finish_sha256": "e350d42937cd84e5f0346cb1ce42e18a6c1186de98d221233d392460662223ba",
+      "trial_id": "1a03c8bed6a743d9b88a89e61fe46e46"
+    },
+    {
+      "finish_sha256": "9418b18e554c13a62425bfb11e8a6de4f5bd1030f80cc304f1562495b522edd9",
+      "trial_id": "78ea0a372723412faf2424c3953ce20b"
+    },
+    {
+      "finish_sha256": "5a2ab4fee9decc6ccf60f6f341b464f17ae8f26e1943289f831023147726076f",
+      "trial_id": "20fd57650a04445882c824ff59bd65c1"
+    },
+    {
+      "finish_sha256": "2971a4092b14466feb83097d955916626535c4b95362fa94526fe3e6df366b3d",
+      "trial_id": "789d2a9d123342c4a20ce4211029eba8"
+    }
+  ],
+  "referenced_inputs": {
+    "data/condMM_A.npz": 2115304,
+    "data/condMM_B.npz": 2118754,
+    "data/each_epoch_spectra.zip": 448999931,
+    "data/hitran/CH4.par": 21483357,
+    "data/hitran/CO2.par": 20135948,
+    "data/hitran/H2O.par": 10693781,
+    "data/hitran/N2O.par": 16878435,
+    "data/hitran/O3.par": 5681529,
+    "data/kHot79_A.npz": 2586226,
+    "data/kHot79_B.npz": 2543122,
+    "data/methLocal76_A.npz": 2447322,
+    "data/methLocal76_B.npz": 2404386,
+    "data/methLocal77_A.npz": 2615074,
+    "data/methLocal77_B.npz": 2479810,
+    "data/methLocal78_A.npz": 2039394,
+    "data/methLocal78_B.npz": 1869442
+  },
+  "scope": "Compare simultaneous A/B log ratios to fixed differential shifts of the published order models. Retain every transmission for a stress test and measure the median per date without resampling the fluxes.",
+  "settings": {
+    "backend": "CPU float64",
+    "core_kms": 7,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "transmission": "0",
+    "velocity_half_kms": 55
+  },
+  "started_at": "2026-12-21T14:45:00.306620Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "5d7fed70509f4001871d7a94bba7293c"
+}

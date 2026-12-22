@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:25:00.512790Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "eight_A": {
+      "unit": "1",
+      "value": -0.002276
+    },
+    "eight_B": {
+      "unit": "1",
+      "value": -0.00692
+    },
+    "highj_B": {
+      "unit": "1",
+      "value": -0.000928
+    }
+  },
+  "outputs": {
+    "gasSteam_A.npz": "5a2863f7bf1725939840ed0d7b278922f49f631ccab86c662a4126def130312c",
+    "gasSteam_B.npz": "350c5a8913c9f43dfd000ad2823f69d6b9669ec6c0104b3e680effa6d3d8a6a8"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "af079a06107ea67ab324122927e13d25f7db47e1a963834fb6073beab4c46ca9",
+  "summary": "In the common disk model the extra half-column of eight methane lines reaches -0.00228 in A and -0.00692 in B. Doubling three hot water lines reaches -0.00528 and -0.00294, agreeing with the original 48-layer test. An extra half-column of the high-J NH3 line stays below 0.001 in absolute response.",
+  "trial_id": "72e1f7e102704085b71ccb6754b1cf5d"
+}

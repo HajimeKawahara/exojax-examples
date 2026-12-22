@@ -1,0 +1,52 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 10 taskset --cpu-list 14-18 python -u torch_water.py 46",
+  "expected_outputs": [
+    "torch46_lines.csv",
+    "torch46_peaks.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/1H2-16O__POKAZATEL__04600-04700.trans.bz2": "9882521c0610d36baec508b388d1d41657b0d53b2d95e468ac40cfd4099d6c85",
+    "data/S0022285206000646-mmc1.txt": "bb86342e594d50c99b48f15c0f79017759facedff3a3607d2d85d47006586c9c",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "torch_water.py": "b5099e1c8501c3550f21dc67163b651ce0ec474438ca0da96ad302c36bba7f71",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "69c6ccaabdd6ffe56baea63f29ac0fb070afb46c969cdf6f70d89ebd8802c455",
+      "trial_id": "670660807b00463f9b2c8ee1761e54a0"
+    },
+    {
+      "finish_sha256": "967f13d062aac2b9e39d6d0fa1fe373cc10c3c5bec269e464a6be00880c2af59",
+      "trial_id": "89d3d85aa20f4f5f9c6916cf3e8b56e0"
+    }
+  ],
+  "referenced_inputs": {
+    "data/1H2-16O__POKAZATEL__04600-04700.trans.bz2": 372916161,
+    "data/S0022285206000646-mmc1.txt": 1137543,
+    "data/levels.npz": 16650480
+  },
+  "scope": "Compare Zobov et al. (2006) emission heights to thin LTE predictions using nearby assigned water peaks for the relative scale. Changes at the target are sensitivities. DOI 10.1016/j.jms.2006.03.001",
+  "settings": {
+    "backend": "CPU float64",
+    "block": 46,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "sigma_max": 0.04,
+    "sigma_min": 0.02,
+    "temperature_max": 3300,
+    "temperature_min": 2700
+  },
+  "started_at": "2026-12-21T17:08:13.399462Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "21173ebf1b3f435f938700615d15e9bc"
+}

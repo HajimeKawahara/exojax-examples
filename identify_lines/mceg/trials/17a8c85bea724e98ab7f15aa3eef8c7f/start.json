@@ -1,0 +1,80 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u nonwater.py",
+  "expected_outputs": [
+    "carrier_matrix.csv",
+    "carrier_sites.csv",
+    "carrier_paired.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "mceg/evidence/atomNIST_coverage.csv": "b3b8d517e8a4479c21c9f2e64bafa968e2d30fc01c5e79cc64b02042b9bdfdfb",
+    "mceg/evidence/atomic_counts.csv": "4c8ff1bf2d6f6b894c8d62320c0900193fb7b9203189ebd3da71efa1800845e9",
+    "mceg/evidence/atomic_limits.csv": "f68c306fd06437e8de7c58f2d619b148255b6cde4dd44abe8a132a62ab900ffd",
+    "mceg/evidence/carrierFirst.csv": "73d8e4640b2503b230aa236f9c60facc564e2f0e2eb4ea6cbf88bdead3a0577f",
+    "mceg/evidence/carrierMore.csv": "a8e4b23d830d29dba84159ae1f6d17db5688447d7835ac19a6fe1c6bdcc8a7ac",
+    "mceg/evidence/fullRest_counts.csv": "9269556174656ba8216b3a04e1b6677784fc1b69ac0a4f0b9055f4045e021394",
+    "mceg/evidence/fullRest_limits.csv": "9f28c291987ed09be9a52f7ce705e9abd9e4a2ec46e64d5d1e1ce9c2ae1d038e",
+    "mceg/evidence/fullSmall_counts.csv": "691d32cc554c8ca2f5632abf5be160631cb66b6a4d1bda6020187f575ffc7cd9",
+    "mceg/evidence/fullSmall_limits.csv": "39a1d795750f8d84ed4d9ac9361e2553dbff801f2fce01512ef5b2f9fc755386",
+    "mceg/evidence/hotLines_counts.csv": "4b1f4cd1e674c0646b47ec2675beeea7b7e5af99873b8c3083135f7931edf52b",
+    "mceg/evidence/hotLines_limits.csv": "7dd6eb24f920122f7773d0ceaadaa57c5b6f2aeab7bbaac3660f47cc80af34aa",
+    "mceg/evidence/hrLast_counts.csv": "1d8d3910f2712bbe2bf8dd67777ed083f034993c6e7c0cec969ab5c8c1d07277",
+    "mceg/evidence/hrLast_limits.csv": "e7fb5c1566357c2ba3b6a0d606d1cb4339f8bf0ab48c8cf9c6d1963f46dfb9d1",
+    "mceg/evidence/hrMinor_counts.csv": "893c3b269358330455ebbc9a0ec52b1ad11cea23db5c31ff1a7b59699887e139",
+    "mceg/evidence/hrMinor_limits.csv": "b852aa3b93c5656cb43104c098055226e65e9549f3a9ba5329af962151cc7ba2",
+    "mceg/evidence/hrPrimary_counts.csv": "099e09e4cc9206517ae491c7185491324429be6cbab13bf8f42f86908f8076f0",
+    "mceg/evidence/hrPrimary_limits.csv": "0f547d69b5724d4566fe31ac052c819696a7ef66891ebd48f5fe5f42ab60315d",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "mceg/evidence/rrResolved_scores.csv": "8070b393332396fd2edf79f88b1d404ee4f6063940b51a962fee12721e4d1834",
+    "mceg/evidence/rrSingles_scores.csv": "599dc059673e6e782af6113d7b36f078dc8becca303af0d26d84ce1449c1049b",
+    "mceg/evidence/shape_eso.csv": "71b7a2d1dcd4b92705fa2932ab52bebaaa13e542f276429d31b6f721d7ea9afc",
+    "mceg/evidence/sky_gases.csv": "ae7019ea66254df208075232d5025739cf68b49b2ded396f83820f2bde8c8dc1",
+    "nonwater.py": "3b7984fd5ea5c40a461e9987cc3e0fde633fbf5ab9168f4419865395f693a757"
+  },
+  "parents": [
+    {
+      "finish_sha256": "1f0a2ab3e422bed6c8bdb63e56765ac7170d29536f74b2d044c255dc97eba31c",
+      "trial_id": "9f3c966aea394e67950e9a2aaa005aea"
+    },
+    {
+      "finish_sha256": "5ce40127b1cc03ac5f9cb52f8c03b25a1bc3bae84cbb9462bf73d1c6a2aef08b",
+      "trial_id": "cb9065b3680a4466846e1027b27d3bcb"
+    },
+    {
+      "finish_sha256": "6fe8a0f10f33b93c08d69dd32dc20100a1b55555dd202993affacd6563408f76",
+      "trial_id": "0947cc37d7794459a67bd23343363397"
+    },
+    {
+      "finish_sha256": "1413a30ee8cf94e940d5862f20c32cea9e5e5db7229d895d25eaa41290e10157",
+      "trial_id": "7893d547daf64f56ba6acfcfab408675"
+    },
+    {
+      "finish_sha256": "f1a54b7a15f39ec27f242f4e911627ca37e3a8cb74c3aa1651271653faa6be28",
+      "trial_id": "cf903c7fb58a4400a9487ac5550cdff8"
+    },
+    {
+      "finish_sha256": "6b40789f24a4c381f5d1776650aeb1dd4d9a3adf64d922606dfb87c552979637",
+      "trial_id": "488310a0622949e09a4a9e31a93c33ec"
+    },
+    {
+      "finish_sha256": "cd35164b38ec533fad19c7c3465a9ff9266f4a737af3051f732f9f44a7a9ac93",
+      "trial_id": "3ccfc3c2abb3475bb65537669c703c00"
+    }
+  ],
+  "scope": "Link every original open site to all inventoried non-water species, including null coverage. Compare the lesser A/B predictive gain at the same temperature and source before selecting any optimum.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "half_window": 50,
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "sites": 18,
+    "species": 97
+  },
+  "started_at": "2026-12-21T06:01:04.290864Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "17a8c85bea724e98ab7f15aa3eef8c7f"
+}

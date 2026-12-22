@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:56:39.992417Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 30.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 21.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": 0.02616657861
+    },
+    "psf": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 23.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dual77_fits.csv": "1b3634a6e2ef46b50e229a94230fe8ffa5890d12548038420be29f42cdc4ee98",
+    "dual77_profiles.csv": "a33ad0b400d752b676b5414fb9f71d8b86c946f91af90a1edd3fb01064b894fe",
+    "dual77_scores.csv": "388833ea5882f742bb949d90107206fd2a45004b0333957140a45edce3f2ada2"
+  },
+  "start_sha256": "d4a157174d9d50767546dc71f7d6eda7c2b6a89d6b2bfb3098f1f5d83aec3599",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 2.32248 mix 29/48 (23 A, 14/14 nights, 36 fixed), 30/48, 0.0262. 2.32248 no_ch4 31/48 (23 A, 10/14 nights, 0 fixed), 32/48, 0.300. 2.32392 no_ch4 5/48 (5 A, 1/14 nights, 0 fixed), 8/48, -1.51. 2.29393 mix 35/48 (16 A, 10/14 nights, 20 fixed), 37/48, 0.0106. The mixing response is small and differs between A and B. Only 29 PSF fits have central samples at the blue 3-1 head. The 2.29393 um center is close to zero at the low-response edge.",
+  "trial_id": "daee02e24d824ecb819d6dea79cb70c0"
+}

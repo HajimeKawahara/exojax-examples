@@ -1,0 +1,37 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:57:35.892342Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "A": {
+      "unit": "1",
+      "value": 197.78
+    },
+    "B": {
+      "unit": "1",
+      "value": 103.6
+    },
+    "direct_A": {
+      "unit": "1",
+      "value": 128.24
+    },
+    "direct_B": {
+      "unit": "1",
+      "value": 2.66
+    }
+  },
+  "outputs": {
+    "water73_fit.csv": "7b72a18f320fb80c9e7430bdbdd3a2ea51c6511b38e648755f25f29f999b798d",
+    "water73_profiles.csv": "62a74e6b87d747c4a8603ef1332490c3bf8c1cd92f177ed4b70bc315ca4cfe90",
+    "water73_scores.csv": "b871298e75f3da666e8b9fb68ad74f24b29a003102e810720e9117ce1602e5a4",
+    "water73_tests.csv": "362cd6978ba548d6e085ae9ff7095bc870879d20dd1bccd06deac0a3e827add8"
+  },
+  "start_sha256": "d3d6bdb4e43f27295062a3f883d787cf2ebe41c1e99da0521b9e9446de78c773",
+  "summary": "The fixed 395357 shift explains much of the positive 2.44152 um peak, with reference gains 197.78 and 103.60 but direct gains 128.24 and only 2.66. Check the lower level, nearby lines and CO before interpreting the improvement.",
+  "trial_id": "221f27ae3e154eb7805a2d334bc23aac"
+}

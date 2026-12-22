@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:57:27.722866Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 114.0
+    }
+  },
+  "outputs": {
+    "seqRest_fits.csv": "0cdca6ee06f0fbaf6e234c1f39f80b4ad96f6190d70037bbdb0cbc69f7064c21",
+    "seqRest_profiles.csv": "bae2c3f10d1555be236429e3b6f18af20cd97b54bab390b7acbcf74eb3244bd1",
+    "seqRest_scores.csv": "bb494656f10df9e83b2efb55bc869a352d234962ffdff32422f49f5b4f84fe81"
+  },
+  "referenced_outputs": {
+    "seqRest_profiles.csv": 1782066,
+    "seqRest_scores.csv": 1089898
+  },
+  "start_sha256": "e698a252088cb98e7b98ee3a4a5aa151679caaea47c3f226d1ca89e5d454a9eb",
+  "summary": "The water correction at 1.72719 improves 17/19 continuum comparisons and both reductions in the same 17. At 1.7097823 only 1 of 19 improve. At 1.69776 the alternative wins 14/19 and W2024 4/19 using unit blend uncertainties at transmission >=0.85. Order 106 has 9 of 38 fits at bounds and 25/38 velocity shifts above 3 km/s in absolute value.",
+  "trial_id": "4747461b621b4a809076ab11e6bb9945"
+}

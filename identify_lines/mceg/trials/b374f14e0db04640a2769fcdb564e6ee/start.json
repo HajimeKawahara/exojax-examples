@@ -1,0 +1,66 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python lab_transfer.py",
+  "expected_outputs": [
+    "lab_overlap.csv",
+    "lab_days.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "lab_transfer.py": "36480d07c1e7068a99c139c17e848932fda82fe9d0fabf2fcd4612d3f9bda2a0",
+    "mceg/evidence/rrLab81_profiles.csv": "a45cc26283dc7af3b7796d7a14c3c2939a9c2c55aa187abf5ee067afceabeafd",
+    "mceg/evidence/rrLab81_scores.csv": "0b1b131c3f34d34265d6c05ca18b4f1cbdfeb79f0599d65a1441014f7e99dd4a",
+    "mceg/evidence/rrLab82_profiles.csv": "7d96e59470d119248fdcd44770703fca0b48b0b419933117cf90472b08156533",
+    "mceg/evidence/rrLab82_scores.csv": "d2efd653977d34bba9e42776256e4e79af659faaed45a4a944a6e9723f720efa",
+    "mceg/evidence/rrSmooth81_profiles.csv": "2121eb9123cb11fb35040ceed43308837efea66dc64371ab439fb8afe16e8a15",
+    "mceg/evidence/rrSmooth81_scores.csv": "0d965a001f2ed8146915137c2c5b6d2761b22de205b968b977ab1d929a12b70f",
+    "mceg/evidence/rrSmooth82_profiles.csv": "ec311d5343b5c33f945dca07a2cf162679e29a4501497497e841e8cc151e9fe3",
+    "mceg/evidence/rrSmooth82_scores.csv": "397afa8856608d59d9f50ec28a58be19bed698f2dd4296d77960dee11c4301a2",
+    "mceg/evidence/rrStd81_profiles.csv": "2cdc83ee9e97ab65f1c9b11da04dfe3210026f8570e99133a985b5aa204fe490",
+    "mceg/evidence/rrStd81_scores.csv": "579279dd739ea7945109288777775344655aa6869b06c394c007e07edb98ad96",
+    "mceg/evidence/rrStd82_profiles.csv": "da4ce5342fa85effb044547b7958ede54371f4d4139d19352c1d967f4b483110",
+    "mceg/evidence/rrStd82_scores.csv": "e1d191f67c33c4e7d71230f9c232905bc7438090665b85f84d6cf3b9112cfe2c"
+  },
+  "parents": [
+    {
+      "finish_sha256": "9947ad859a4de842b9b3803421a9709a0b9bd2e7162491f6eaae1b6abdd690c6",
+      "trial_id": "ec29095ffd214c168de4961ff4b5734f"
+    },
+    {
+      "finish_sha256": "3dee31dd7af18db3b1772e61a350472ecaa2ba849c4a9f51005f1428171d8dc7",
+      "trial_id": "ea30563ab2b0454f9d70afedfec4333a"
+    },
+    {
+      "finish_sha256": "9866f0717784a3c727e9f02e7bd0fb0504a401bc3620f7411780b4d1b9cdc373",
+      "trial_id": "8c62233de4d444f1b84214ba441dcdb3"
+    },
+    {
+      "finish_sha256": "e2afe7d6ced1bf8d4c251533a54073ac41ff8b00f20e6223e1e082f6070e74ff",
+      "trial_id": "3d9bbfefe80b4d1c9893bfee2ec33a2b"
+    },
+    {
+      "finish_sha256": "c13d47a9aff5bd41703e1fcb5c675f7872e595cb371ef8bf77550b8eaa97c8e8",
+      "trial_id": "f0870885f78c49db9b02f8801a4edade"
+    },
+    {
+      "finish_sha256": "fdbab543fad408f8b0c4bba78d3f461789a4e98c7c5bceec6f9256a984ec4550",
+      "trial_id": "a6994fcab7b14d27a36802e2fe91a915"
+    }
+  ],
+  "scope": "Compare the overlapping orders on common velocity samples at matched transmission across three throughput calibrations. Summarize gains by civil date to avoid counting repeated traces as independent nights.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "max_gap_kms": 3,
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "range_kms": 48,
+    "scale": 1,
+    "step_kms": 2
+  },
+  "started_at": "2026-12-21T10:13:21.091038Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "b374f14e0db04640a2769fcdb564e6ee"
+}

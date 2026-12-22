@@ -1,0 +1,22 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:59:16.842047Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "verified": {
+      "unit": "1",
+      "value": 36.0
+    }
+  },
+  "outputs": {
+    "crowdBlue.csv": "ed108ba1a5dbbe619479179a1f4b8ee3761ed548ac5dfba637b0358d66cf1619"
+  },
+  "start_sha256": "0ea6c4264593edd778c032e6abf48341b05a759592fe838a82c251a1754b434a",
+  "summary": "All 36 zero-error comparisons reproduce the free-mode score within 1e-5. Both components retain positive gains at the widest line error scales for 198257 near 1.55114 and the 1.48459 blend, with weaker gains for 203869 in B. The sign does not determine approximate quantum labels.",
+  "trial_id": "930e3577487b4a71895d7665bfe88816"
+}

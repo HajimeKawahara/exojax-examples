@@ -1,0 +1,110 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python window_review.py bt2_disk.csv native rrWBand76 rrWBand77 rrWBand78 rrWBand79 rrWBand81 rrWBand82 rrWBand83 rrWBand86 rrWBand90 rrWBand92 esoWBand77 esoWBand79 esoWBand81 esoWBand83 esoWBand86 esoWBand92",
+  "expected_outputs": [
+    "bt2_disk.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "mceg/evidence/esoWBand77_scores.csv": "47aefb93588af0726b70610df7ce1a5a999b951706e8f089814c9793d7822c09",
+    "mceg/evidence/esoWBand79_scores.csv": "0b96aed049d79cf8095977e240b56ab927fc60d9d47db65ac5adbf747d680c80",
+    "mceg/evidence/esoWBand81_scores.csv": "023eab58ab5c3dc3d2e18b7a0c2f5f49316f2e88872959ac9c6b9747cff7bf72",
+    "mceg/evidence/esoWBand83_scores.csv": "9aedc027c5f6353ea9171ed539fa5dc095cabe9562dd38ee099fb59b3600a1a8",
+    "mceg/evidence/esoWBand86_scores.csv": "b50b50314fd059dcb0fc987358cde6a6d7babe8b9481455a1d6df510e1d0172d",
+    "mceg/evidence/esoWBand92_scores.csv": "5c1c0580154980655607a46138769d4416dd10894a3550ca846bf3483250038b",
+    "mceg/evidence/rrWBand76_scores.csv": "163ff3210986c5a590bcd23ad6758254f9245bad2610f966cd6ab400dbecbeff",
+    "mceg/evidence/rrWBand77_scores.csv": "b4591385c7020efcce6c5db7b36010c9a5512d2a1878022df3469230361bd631",
+    "mceg/evidence/rrWBand78_scores.csv": "490c6acfbba5f4a9d88048d0dd7c2c9a57a1b848672b1a8fe8fc5d9a59d11fbc",
+    "mceg/evidence/rrWBand79_scores.csv": "ed5ada02962c6ff7c83e515a8e8f4904db38281c7295e836ffb1d2c4115785b6",
+    "mceg/evidence/rrWBand81_scores.csv": "2ec066d0cc3fc56057c7c183fc62fdbf683cdc0356dffe179443ebba35d4f991",
+    "mceg/evidence/rrWBand82_scores.csv": "d29c7af2f5be39476c94e1d4ed682f9eaee8d64f491dda1599865d717752b400",
+    "mceg/evidence/rrWBand83_scores.csv": "39a7bad927b7b3b4f4019c61eb90cbf10aac6178da318a439d62cefa14fe2cff",
+    "mceg/evidence/rrWBand86_scores.csv": "e09b4a6756b6105e3bcae3e4a6d63ba5f8eb0135b079bba7eeace9adf005f4dd",
+    "mceg/evidence/rrWBand90_scores.csv": "4199357b377a797139aaa4228c0443e6e16b1c6ea9d7295fb0e7d1edf9347587",
+    "mceg/evidence/rrWBand92_scores.csv": "7e0a2b2d37ef94ef6ffc57100d8df3f96dd0c4dd796ec60cebda4fe73ab5122a",
+    "window_review.py": "9e03053e2affd1805878fe25af0a14fe149904e8e103a81e0585678c6061d993"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "eb534173d9aef0022147e88e4808f779aa5449858a38b8059aa9b2e72581dd75",
+      "trial_id": "5ae69e3d65c24a908d56174d6a76a734"
+    },
+    {
+      "finish_sha256": "708c38f4ebf5f8a34fe017b439becdeeee13d5dae373852639a54f389344901c",
+      "trial_id": "84dcb3291fc64b4bb2d8be112487e9e3"
+    },
+    {
+      "finish_sha256": "b8d4099d7081f800643a39b19f0a23c4a84da22dca2d06a803a4a4fdc7caa342",
+      "trial_id": "4b33714540c74ab48b9467bd00d90523"
+    },
+    {
+      "finish_sha256": "77a4179ba455b9f54b13c454ec36d64f55987d3864cb1f545b2cf87a8d95177a",
+      "trial_id": "cda4033ed9d34edbaceeb2c6ac1b91e0"
+    },
+    {
+      "finish_sha256": "00205370668d98ad47d91bceaa9f9858b9d240f345e9c0f3b024bb94de7231f4",
+      "trial_id": "326348181f874bf096ce95d4d341063f"
+    },
+    {
+      "finish_sha256": "82f233637b14943463f65e136a0086a58ccbf571a5753d24c32f8c6893ba31c7",
+      "trial_id": "77d888d2df784117b9f8defbfe494a6e"
+    },
+    {
+      "finish_sha256": "53933b88490f44b1a2ef88a666ea07873ae65773eb9b8264d4606c07709200a8",
+      "trial_id": "e4a97299c5ab4cb290bd335d40d6bd4f"
+    },
+    {
+      "finish_sha256": "c327adcb8a54dd5595c120e0a860372bc7879cc0cce2d4c9d3f0dcea2b6e8250",
+      "trial_id": "07c8b5d7881143e6a0fe0eddcc5ba2d8"
+    },
+    {
+      "finish_sha256": "324e098e1fe49cafb5cceb3118013f0e21779059ec842b6c4c84f3f6764e2c16",
+      "trial_id": "548bddb89d9f467a8877f0a2a457ca3c"
+    },
+    {
+      "finish_sha256": "7b0c3a6ae55899f950af56c2ba789088da26e7149e99967dc53ade14e3384427",
+      "trial_id": "814f92b65acf4c7883a9ca65bce269db"
+    },
+    {
+      "finish_sha256": "b63edceb4a50fe5ae78418150f2b91a0d27e261ddee2a2d7662fe868dd32e77d",
+      "trial_id": "c7512e6f46c742c4807997cd2ef0a66a"
+    },
+    {
+      "finish_sha256": "b934adae06c4d57f9f2369dbc126e8fd1414653c0bc25c6a6b68632e149be9e3",
+      "trial_id": "1eea51a18f484336a98283421d95c7fb"
+    },
+    {
+      "finish_sha256": "9ec6350d34a528b875767c8beb19198cc6126258d7f84ca0b3a319257b40d4be",
+      "trial_id": "3119b38145594ff58e0c4fd2ee540352"
+    },
+    {
+      "finish_sha256": "283345a8afe5edef56269481c4d5ce9644d317eff459cc274c715bf3a887ea36",
+      "trial_id": "121f6fab8f014dd184c2d1e2d6ce05ee"
+    },
+    {
+      "finish_sha256": "10a292aecda2842f096aad0c5a0b950d2d86da16260576f18e7d5c7db18c367a",
+      "trial_id": "1938c55a56284f6284de133aef20abc3"
+    },
+    {
+      "finish_sha256": "1f6731d911dee9ba88ce0f2f7ba4890a3de064f8b45d81e526ffb613f7f1f28e",
+      "trial_id": "d89cf7745c4645069857a9f284a28a0d"
+    }
+  ],
+  "referenced_inputs": {},
+  "scope": "Reassess all K-band regions with the transferred water widths and the same blend controls. Compare paired shifts at 2.32248 and 2.07405 and NH3 omission at 2.18466. Ignore off-site proposals without measurable norm.",
+  "settings": {
+    "backend": "CPU float64",
+    "core": 2,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "median": "paired scores before grouping",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "reference": "native"
+  },
+  "started_at": "2026-12-21T21:52:36.050792Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "80888c6372ca412cbabe4620b44db156"
+}

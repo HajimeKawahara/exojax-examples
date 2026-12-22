@@ -1,0 +1,23 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T00:07:34.312478Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "segments": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "cold_velocity.csv": "e34997c6c5bfb27940bc9a4a1405e25821bab52a2101bd20328683a93ab66cbc"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "2c066130e07177466361162648fd05f5c73509392b271bcdcca8514b2d4f1e2e",
+  "summary": "Diagnostic only. The CH4 and NH3 terms were scaled in mixing ratios despite per-ppm grids. Results nearly match water alone. Supersede by fitting with ppm multipliers before using any velocity.",
+  "trial_id": "2c0ca49b1dc441c9ba107916e61e40fe"
+}

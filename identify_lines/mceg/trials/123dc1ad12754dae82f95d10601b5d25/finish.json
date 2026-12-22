@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:57:28.803565Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 152.0
+    },
+    "nh_pair_all": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "seqK_fits.csv": "6dece10a1e76c91586945bd13d9fd99a84a91364947034c32c0fbd60b804e10c",
+    "seqK_profiles.csv": "1a519a678fe182a9f2df0fe4b3526b5cd2691ba5b28e4a6895c9a17d04a4d006",
+    "seqK_scores.csv": "48936f5d3a6d41301c39b846cf125db1c21fc87afd882a73eddd3d74104e1fd7"
+  },
+  "referenced_outputs": {
+    "seqK_profiles.csv": 2744567,
+    "seqK_scores.csv": 1638973
+  },
+  "start_sha256": "d8d615f6a4669ff5772404d89cf64a3f6a8c7dcab5466ef57b04e7eee9bc16d3",
+  "summary": "At 2.18466 the current NH3 pair beats the older positions in 14/19 projected continuum and 14/19 standard comparisons for order 81. For order 82 the same counts are 10 and 14. Eight favor current in all four tests and two always favor old, with no fit bounds in these orders. Omitting NH3 at 2.14736 improves only 1 of 19 projected comparisons but all fixed cases. A common 1 ppm column is approximate.",
+  "trial_id": "123dc1ad12754dae82f95d10601b5d25"
+}

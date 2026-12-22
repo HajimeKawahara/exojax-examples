@@ -1,0 +1,38 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:18:09.182226Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "median_separation": {
+      "unit": "1",
+      "value": 12.864
+    },
+    "nights": {
+      "unit": "1",
+      "value": 11.0
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "traces": {
+      "unit": "1",
+      "value": 208.0
+    }
+  },
+  "outputs": {
+    "classicPilot.csv": "63456e5b77f0821ee4f85345cfe717889caa2ebfb2b95f151e4de003b7aca932",
+    "classicPilot.npz": "6a55f83780c91d9af39bce2d7b770449afa848d385e3d7485496eb0c394e2693"
+  },
+  "referenced_outputs": {
+    "classicPilot.npz": 6053423
+  },
+  "start_sha256": "eeaefec426e4fd36efdfc715859cae7db02785468897eb685c5c48d2934e715a",
+  "summary": "All five FITS HDUs pass original byte and data checks in 26 science and 33 associated flats. The 208 spatial trace spectra have median fitted separation 12.86 pixels, median width 5.44 pixels and median nominal S/N 19.6. Some profiles fail in poor seeing. Screen controls and profile diagnostics before line tests.",
+  "trial_id": "e9fc4f3d87534614aeb63016eebabbbd"
+}

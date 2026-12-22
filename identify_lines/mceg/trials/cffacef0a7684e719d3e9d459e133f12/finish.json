@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:49:41.744498Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "fits": {
+      "unit": "1",
+      "value": 51.0
+    },
+    "minimum_rms_202351": {
+      "unit": "1",
+      "value": 0.01384
+    },
+    "minimum_rms_244152": {
+      "unit": "1",
+      "value": 0.05082
+    },
+    "nights": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "transfer_fits.csv": "fde7423301707fc46b8b21bb108969080a0de7426ee1b0bdcfb682d6e5c3e740",
+    "transfer_samples.csv": "a559f117df1ecb4bfc8a719f185eb3f69eb9dad24bb953bb9a26b242c9d556da",
+    "transfer_scores.csv": "48a567dc4c77250d8f08e32810c04d14536aacea1ea79686cc25958941580d73"
+  },
+  "start_sha256": "6cc5f2ad14f5c536153831a335544bd8193209583717b767d6ef1241756c0131",
+  "summary": "The HF control and positive m76 cores recur. With free off-target contrast the fixed predictions at 2.44152, 2.09493, 2.08698, 2.08420 and 2.02351 reduce RMS and detrended RMS at both standard-flux cuts in both epochs. 1.995506 favors link642, 2.003437 is unavailable. These checks reuse the calibrated IGRINS reference and have no separate A/B extraction. At 2.25475 the large IGRINS peak fails to recur. Exclude 2.16681 due to standard hydrogen and treat m77 scaling as approximate.",
+  "trial_id": "cffacef0a7684e719d3e9d459e133f12"
+}

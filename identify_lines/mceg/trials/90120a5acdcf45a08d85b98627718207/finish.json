@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:56:05.126439Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "deficitA": {
+      "unit": "1",
+      "value": 0.04
+    },
+    "ppmNH3_A": {
+      "unit": "1",
+      "value": 0.66434
+    },
+    "ppmNH3_B": {
+      "unit": "1",
+      "value": 1.70375
+    }
+  },
+  "outputs": {
+    "trHITEMP83_fits.csv": "eb649c815bd6236e832bfb6ce84648f95025aaf724724fa87e6fb71361898e6b",
+    "trHITEMP83_samples.csv": "0e02b67f3e9f40d1450b7161056ecbc87ac5b93174bd3b2a84c396adeeb2262d",
+    "trHITEMP83_tests.csv": "8003a6b4422ef18db7cebd5007af3fbda165d441e3ffb3805169be6b5eb4d57b"
+  },
+  "start_sha256": "66914fe6608e47ce62429313fb06c3f4d1b32a98e69132611013e3ec0806ed9d",
+  "summary": "The independent model also leaves a deficit of 0.040 in A at 2.14736 micron with essentially no corresponding absorption in B. The full NH3 contribution in A is 0.004, with a negligible change from the precise subset. Both cloud parameters reach the bound.",
+  "trial_id": "90120a5acdcf45a08d85b98627718207"
+}

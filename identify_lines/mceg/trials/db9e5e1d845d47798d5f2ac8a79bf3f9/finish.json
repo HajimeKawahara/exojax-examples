@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:05:40.444699Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "common_step": {
+      "unit": "1",
+      "value": 27.0
+    },
+    "error_at_fixed": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "flux_at_fixed": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "snr_at_fixed": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "test_dates": {
+      "unit": "1",
+      "value": 17.0
+    },
+    "test_epochs": {
+      "unit": "1",
+      "value": 51.0
+    }
+  },
+  "outputs": {
+    "edge_columns.csv": "5e3c68d881a8188b9bb601d7869beb4fa4d0a2123dc1f1e46ce526db4e48eaaa",
+    "edge_motion.csv": "acbdd6b5440ab68d082344df77b8ef0c3f1682239cbbfa222fc7f0eb9aeaa466"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "44960e931e604bd7a2cfefe78ca358cf7cb7a11aad488b02d9153a5a97a8e83d",
+  "summary": "Transfer the differential order templates from 42 linked to 51 later exposures with equal weight by date. On columns 1973 to 1998, S/N transfers better at fixed column than stellar velocity on 15/17 dates (median RMS 0.134 vs 0.175), error on 12/17, flux only 10/17 (0.153 vs 0.144). The largest absolute S/N step in 1975 to 1992 falls in 1980 to 1982 on 27/29 dates. The fixed detector contribution is clear in S/N. The broader flux anomaly cannot be wholly assigned to it. These intervals are retrospective.",
+  "trial_id": "db9e5e1d845d47798d5f2ac8a79bf3f9"
+}

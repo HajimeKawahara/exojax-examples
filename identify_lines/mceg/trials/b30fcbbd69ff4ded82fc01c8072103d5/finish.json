@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:22:53.185611Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "lines": {
+      "unit": "1",
+      "value": 22.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 10125.0
+    },
+    "temperatures": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "osH_fits.csv": "28d55828eb24f4d06e01196daa181f21555fa95e931c6960ce73fa2a44acc331",
+    "osH_profiles.csv": "aa7e4950a1744b1b0c5d4fa0469a311ac12cc810107873905dbfd6000e126181",
+    "osH_scores.csv": "362524627da23097625972b3853ec7b808d6732e86b2b6b0fb344c33f23b0959"
+  },
+  "referenced_outputs": {
+    "osH_scores.csv": 2028378
+  },
+  "start_sha256": "95ae7e902b9ccb1c4af42aba168f7cb345057ce94a6b379aa185efc5832e3891",
+  "summary": "In the 1992 atlas, 289313 to 258019 peaks at +0.32 and 276896 to 245893 peaks at -0.14 in all three scans. The -0.24 prediction from 351571 helps relative to the old H position but loses to omission. A stronger feature appears at +0.34. The 5693 line of 282830 peaks at -0.14. Reprocessed umbral spectra can share data. Temperatures use the same pixels.",
+  "trial_id": "b30fcbbd69ff4ded82fc01c8072103d5"
+}

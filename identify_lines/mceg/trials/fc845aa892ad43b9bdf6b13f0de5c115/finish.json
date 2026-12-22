@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:43:51.133447Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 7956.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 11.0
+    }
+  },
+  "outputs": {
+    "ctH.csv": "47b66ac714cf4548e82f31ba63fa26d29f6d27668607ad796097665b99e0a6f2"
+  },
+  "referenced_outputs": {
+    "ctH.csv": 1186332
+  },
+  "start_sha256": "1c538276c8176c73974c7aaa783d8a7a9ef983eb29e1329296dad1eea9c5238a",
+  "summary": "Log ratio of A to B on simultaneous samples with only the published models interpolated. The 289313 and 153353 changes improve 25/29 and 26/29 dates. At 1.75665 um only 1/6 dates at 0.65 improve for 282830, none eligible at 0.85. The edge field measures distance to the raw extraction boundary. Nonfinite inputs are rejected before fitting.",
+  "trial_id": "fc845aa892ad43b9bdf6b13f0de5c115"
+}

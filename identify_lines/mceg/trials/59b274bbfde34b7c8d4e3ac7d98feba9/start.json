@@ -1,0 +1,77 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 12 taskset --cpu-list 8-15 python -u sulfide_pressure.py tan86 86 depth86 grad86",
+  "expected_outputs": [
+    "tan86_A.npz",
+    "tan86_B.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.def": "c2cfadbe2b9fac47fcf8314687ed2552c022a49ff3d47994f291918349243ce9",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.pf": "786beaca5627d4f318324983de8bc8104a2f11d33890657260adc610374910a3",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.states.bz2": "52cf071aee6af131bcf2dc950434e7e7b4756cdaf893a4a0e5fcb91d9b4cda13",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.states.h5": "22057b42358f0c862385f046dea6b2db402221b90858eeff268d37d09921f119",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__03000-04000.trans.bz2": "187d6f348b9b4f21d04c336aad2256084f44b07504ab4d9fb1112f37b450d555",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__04000-05000.trans.bz2": "4b40502dedeef27af1127726f6049745562e12b1240f4a22a4206b75ffb17207",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__04000-05000.trans.h5": "b26fb92057bad228a66de15928a1cb0a2f7683a0d777a88f31c342d09a3e4321",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__05000-06000.trans.bz2": "f6c85f5ffea587150341c3fa31c9073d946378774fb3cc4b8f17d5e72dc89750",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-32S__AYT2.pf": "786beaca5627d4f318324983de8bc8104a2f11d33890657260adc610374910a3",
+    "data/1H2-32S__AYT2.states.bz2": "52cf071aee6af131bcf2dc950434e7e7b4756cdaf893a4a0e5fcb91d9b4cda13",
+    "data/aytK.npz": "0d01f2b79d68ad0b402d2485b317c07af6c14a2817840239c9dc878209bda405",
+    "data/depth86_A_layers.npz": "075b641501c41bfe0a20059b3d24c6e788b1b9535d4f953c9cfc72b877ffcb2e",
+    "data/depth86_B_layers.npz": "ff0c52238201f915630359fbf203f0081239f29e556e98adef9c7cc52059339f",
+    "data/grad86_A.npz": "661c39d58dcdc310daddbddfc15dd0d18dd2f1b80a33d66f53a9847ab02b53f4",
+    "data/grad86_B.npz": "e13d89788fbf21705199a89f5156187c70a6851cb571c381974af3bfae4d46e5",
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626",
+    "mceg/evidence/sulfide_links.csv": "e3fa2c64d6434b112a15d33ac5c81dbb65c6fb8d6eb4b941178028e61a810e36",
+    "sulfide_law.py": "f148647249164d23822edfe276ee09ec755de26c91292a0282d12d9cefe5d32e",
+    "sulfide_pressure.py": "a28523ea78156a81d939a4a6664da259f83d7c671b62fd08d868851b74f8d2ef",
+    "sulfide_profiles.py": "3eb0e6c80ebe4e9778a060f14c28f8a87ca69796d81981dbee5a43a0a2b98b95",
+    "sulfur.py": "5d6486e8bda4e95189e43d287c4f62ec60be3e6ad378686f5f752b4fd0024f97",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "368cbb7a21ec8f4b679780849280706f844bfcfba3654aeeabf08a5c76300235",
+      "trial_id": "08f802774ed14fa1bb661dccbe0291ac"
+    },
+    {
+      "finish_sha256": "2d4e7270ec7de9d6a715d6d6e67e960e9e3eed09e63740f6218cc27db7c9a1a9",
+      "trial_id": "d291909ae3474794bc2c2b58d35de021"
+    },
+    {
+      "finish_sha256": "011e595d41fa55974d9f1563cdd5dc88e9172902958d3559047cb4bfec6ab696",
+      "trial_id": "de9acd3e6ee44ccd8fcc761108c7adbb"
+    }
+  ],
+  "referenced_inputs": {
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.states.bz2": 3290381,
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.states.h5": 1626323,
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__04000-05000.trans.bz2": 3298032,
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__04000-05000.trans.h5": 21757487,
+    "data/1H2-32S__AYT2.states.bz2": 3290381,
+    "data/aytK.npz": 17619194,
+    "data/depth86_A_layers.npz": 3538435,
+    "data/depth86_B_layers.npz": 3544316
+  },
+  "scope": "Change H2S pressure broadening throughout the 48-layer calculation. Check the low-J prescription, the MODIT width grid, abundance and omissions for slab 86.",
+  "settings": {
+    "backend": "CPU float64",
+    "bins": 48,
+    "check": 80,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "h2": 0.85,
+    "he": 0.15,
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "slab": 86
+  },
+  "started_at": "2026-12-21T21:30:34.670662Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "59b274bbfde34b7c8d4e3ac7d98feba9"
+}

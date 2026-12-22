@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:18:45.714937Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "core_transfer": {
+      "unit": "1",
+      "value": 0.005918
+    },
+    "max_joint_core": {
+      "unit": "1",
+      "value": 0.001304365
+    },
+    "sites": {
+      "unit": "1",
+      "value": 11.0
+    }
+  },
+  "outputs": {
+    "methane_hybrid.csv": "fc24e69446178418e89e4ae9ae2165d4b5c68c696c483d87e8ce2400a5d2e7d6"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "cd17c04e8566b297d1d5b469eed00a0c870de9a8b79fd6d8c8c30b053391af6f",
+  "summary": "Eleven sites have common-pixel comparisons. The strict main-isotope exchange improves 17/17 dates and 8/8 traces at 2.34201 but by only +0.000126 and +0.000167 in the core. New minus old minor isotopes helps none on either the MM or HITEMP major background. Transferred water widths still help 17/17 and 7/8.",
+  "trial_id": "481d03fa56544389953d8166a6c6724c"
+}

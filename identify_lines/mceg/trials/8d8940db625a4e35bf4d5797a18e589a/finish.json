@@ -1,0 +1,19 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "nh_projected.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/nhShape/nh_projected.csv'",
+    "nh_shape.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/nhShape/nh_shape.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T08:12:00.402821Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "start_sha256": "1eef776150393bd00dbf6bb754cd7264b1ec30de3156a01091cbf04af7e50dfb",
+  "summary": "nhShape command failed. See recorded output capture.",
+  "trial_id": "8d8940db625a4e35bf4d5797a18e589a"
+}

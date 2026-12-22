@@ -1,0 +1,53 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u alternatives.py A",
+  "expected_outputs": [
+    "alternative_A.csv",
+    "shortlist.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "alternatives.py": "0b5981adb155f0dad46b8241e6de0202f8c4423fbbc6254af73620d97390cdd3",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/Luhman16A_m118_dataandbestfitmodel.dat": "6eff87feb6c9ff970f5ce9fe225d50f54f28f82db96a400c252993ca67e86883",
+    "data/Luhman16A_m120_dataandbestfitmodel.dat": "f143809377d88bcca5e04c0bb7f7a0873316b926585a3ed15600575cded1ebd5",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/op_A118.npz": "cff9b3e828c1a628b25fc1a371f74bbad0858ab55d8ffc3d244a533faefd8382",
+    "data/op_A120.npz": "b853584e4679be5b172659396afdbd476c9a9ff35f1b869c464c60e690ef4395",
+    "data/water65.npz": "9f72f4840ad3f2c3019954be41d355ce5af566c10aed46e48beea8028fbb565f",
+    "data/water66.npz": "00a3a71f84bd238cc74db3ca331bc4053fe4b99f54004aa1b7fb527174ca7b8e",
+    "data/water67.npz": "42e1a2cda95331f9c92cf0f580bae971580b158ac4c4f113e3900bacb6dda803",
+    "mceg/evidence/pilot_lines.csv": "07e29bda23bbbb21aa027dd93b2e6ff5efe84bc03b96d8d070096738283c9c15",
+    "mceg/evidence/pilot_linked.csv": "70d388ee715f0339aa7a71246e9f2dc44135d0383df28cfc5de19947e5dec7d0",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "pilot.py": "f74218bd8ec2f0eb4be854ecc17a36de2d88ad21c04f6eaac5b32a793fef5a91",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parent": {
+    "finish_sha256": "275c9f32bdb8efd82fea6b12823775a99b316854738de2b7add6f5d44b8ad208",
+    "trial_id": "625e2f30a62742a18a3ad5c0835bce95"
+  },
+  "scope": "Probe single H2O line positions, strengths and pressure widths on A. Rank all responses with OrthRAMP and freeze the best fixed nonlinear response per category by correlated core gain. Unconstrained shifts here are diagnostics, not laboratory assignments.",
+  "settings": {
+    "backend": "CPU float64",
+    "cutoff_cm": 2e-24,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "per_line": 21,
+    "python": "3.12.2",
+    "velocity_kms": 35
+  },
+  "started_at": "2026-12-20T23:36:23.614875Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "b040826920b94b5ebfd01570b7815b3f"
+}

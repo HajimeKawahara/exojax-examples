@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:11:42.313976Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "A_core": {
+      "unit": "1",
+      "value": -0.02745
+    },
+    "reference_worse": {
+      "unit": "1",
+      "value": 93.0
+    },
+    "remainder_difference_limit": {
+      "unit": "1",
+      "value": 2.5e-05
+    },
+    "single10_improve": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "fehM13_profiles.csv": "1f7d3153d9d2804f1825aca56655b4401897468aeba1d213d42a03c3e46c5f09",
+    "fehM13_scores.csv": "8abb6181267a64604523e628ba622b03c9098058901a7b28e7d1af15fc4a29cc"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "29e1ddbdbbde103ae9d8b6b382c57e365fd4539f6d49eec1308e46e28bc367fd",
+  "summary": "Modify E-A strengths before MODIT with MM methane. At 1300 K the largest log-profile change versus the earlier floor treatment is below 0.000025. The nearest line at tenfold strength improves 3/19 comparison stars. A changes by less than 0.0024 for a core residual of -0.02745. Strengthening the entire local group worsens A and B and all 19 comparison stars.",
+  "trial_id": "1a7e1954d0044af387f1474559cbd7fc"
+}

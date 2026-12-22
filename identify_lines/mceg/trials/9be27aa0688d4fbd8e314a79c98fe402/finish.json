@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:53:14.996456Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "orders": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "lK_79.npz": "7ed044a5d3386d55defe820c29a1373126dda66012cb58fa5a3179adb3c3a212",
+    "lK_81.npz": "a6441b666d32b0419ef53f5b2ff0867ca040c59fd200315f82a94eaa31288ee2",
+    "lK_82.npz": "37098fe70ce8940c8cd3cbf50d1a35640a22b2d7207c1ed9201306eb45ff2a07",
+    "lK_83.npz": "01e928df79ab82255f22c427ddb5b67f4f212bbbed64886444872c9e8aaedf49"
+  },
+  "referenced_outputs": {
+    "lK_79.npz": 2313920,
+    "lK_81.npz": 1396841,
+    "lK_82.npz": 2320407,
+    "lK_83.npz": 1248807
+  },
+  "start_sha256": "c9ad63792da8f6e22e410bf0cdea743390ca68401ac7781a0f181aa146ea88fe",
+  "summary": "All four order grids have positive spectra. Restoring the older measured-pair prediction at 1 ppm ammonia gives peak unsmoothed changes of 0.0794 in order 81 and 0.0793 in 82. The same velocity shifts will be tested on every L dwarf.",
+  "trial_id": "9be27aa0688d4fbd8e314a79c98fe402"
+}

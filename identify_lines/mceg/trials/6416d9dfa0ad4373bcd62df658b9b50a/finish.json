@@ -1,0 +1,45 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:14:50.352892Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "control_pairs": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "count1": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "gain1": {
+      "unit": "1",
+      "value": -0.030950090865
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 352.0
+    },
+    "wins1": {
+      "unit": "1",
+      "value": 0.0
+    }
+  },
+  "outputs": {
+    "esoLimit86_fits.csv": "104c5e4815cc12623523c63a5a242d99a7a64795a03497343b472da811ef2023",
+    "esoLimit86_profiles.csv": "1628cf7a7e88e36744cfe32f49db23fc6f232ff34f3121de97a19cada5d5c159",
+    "esoLimit86_scores.csv": "11ef9469d31d19e0c86327bf2111ede20868c1aae45fd2bb66a77f378680ac58"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "a1009b7d7d1780c3e7c49e8ac979480f06c33b3dee8276400ce7b237143fb930",
+  "summary": "Native column log ratios. Count exposures for CRIRES+ and dates within each IGRINS sample. Restrict to radius 50 km/s and transmission 0.85 except at 1.94519 (0.65). Zero denotes the original model. crires 2.07405 revert vs native_bound10 gives 0/4 positive, median -0.031.",
+  "trial_id": "6416d9dfa0ad4373bcd62df658b9b50a"
+}

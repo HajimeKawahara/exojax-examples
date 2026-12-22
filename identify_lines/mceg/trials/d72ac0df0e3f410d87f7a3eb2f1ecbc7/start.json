@@ -1,0 +1,161 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u water276_review.py",
+  "expected_outputs": [
+    "water276_transfer.csv",
+    "water276_blend.csv",
+    "water276.pdf"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "frequency_review.py": "fc38c2e394e6847b63798f367327e4a00740a52a90e1a554111572424966a2f2",
+    "mceg/evidence/dualW276_scores.csv": "2d658a74b88b305b5b526460071cff11b2525c4a1376e15bb004cf177df737c3",
+    "mceg/evidence/esoW276_profiles.csv": "4af59191a3ff6409ba43d8186cfe640ff5edcc1223bf8c264a324352ddcc79d2",
+    "mceg/evidence/esoW276_scores.csv": "778a4b0a4a34cbad3089bf7ccb0decf8a2b48f6fb648b65d875d122fb28718fb",
+    "mceg/evidence/freqH_lines.csv": "bd434bbdf26c102427a462972ab7f525f05ad75b7585a5bcd7a25bf001c8f5b3",
+    "mceg/evidence/freqH_scores.csv": "077087691262b2d0fba8e281e7b814a78334c22ae93c67250a961bfcee46a1ab",
+    "mceg/evidence/freqK_lines.csv": "974caeb6ce1fe091b7015352f8d5b10193e0ed9dd83ef93d3a0c677445023e93",
+    "mceg/evidence/freqK_scores.csv": "e301588b9e8a2d0ffa16e8313f9309b23147d8ead5b399d68940ccc4cfa5aeef",
+    "mceg/evidence/osCenter_profiles.csv": "57592c8149237b1c7b313355988549b4482727269020123582a96cb0adc40d29",
+    "mceg/evidence/osCenter_scores.csv": "f217cda4f3c986565898d244ba840bd30a590664db6a7f35bfc931652eb2fc69",
+    "mceg/evidence/osH_profiles.csv": "aa7e4950a1744b1b0c5d4fa0469a311ac12cc810107873905dbfd6000e126181",
+    "mceg/evidence/osH_scores.csv": "362524627da23097625972b3853ec7b808d6732e86b2b6b0fb344c33f23b0959",
+    "mceg/evidence/rrW276_profiles.csv": "9f81a77e74bbcc34576b374c35aa7689e449f5e69e1e03430da7275d08291de3",
+    "mceg/evidence/rrW276_scores.csv": "63f77875811ac2efd9ee35b4797d6300add6ab08ae3afc75d1e3849d693f9fad",
+    "mceg/evidence/stdW276_scores.csv": "ce0b676ef53798ffc0d7baa213e7f6d87d26faeb0be05f530590fe8c8c1190dd",
+    "mceg/evidence/wDual101_profiles.csv": "ad8ab3317c073364dda0c3f13952327bdaaaefde929e70f33ac5e26bc8a8314b",
+    "mceg/evidence/wDual101_scores.csv": "0b5a150db39426e901dad7b63dd511a7f806aa40255c6905bafb6f3daf256da9",
+    "mceg/evidence/wDual72_profiles.csv": "7dc0f82b58ce635257bb1d835ed28e3a12f719c64285d879a54a88f8e0aef35b",
+    "mceg/evidence/wDual72_scores.csv": "9e1c9d9a4c69bad06c64ee3995eebf58cdb7aed9253eb6886700f470f02da7df",
+    "mceg/evidence/wDual77_profiles.csv": "b0939e882e2a933304d858e0edc9fd7450e04656fbb687e711961dac5a33a987",
+    "mceg/evidence/wDual77_scores.csv": "f55a1551afc2c77cabb7d9f9affa474f4f0d7c863b5a80017aa7b797613b9174",
+    "mceg/evidence/wDual86_profiles.csv": "977cf58565ca7289f34b421a64712fcf67c220a5986f3af1912b365c56412631",
+    "mceg/evidence/wDual86_scores.csv": "2fa553fb77557b4c458fe23397d2463b78cbb01c5e7e459534b49849a07edd9a",
+    "mceg/evidence/wDualT101_profiles.csv": "d1ec5e3c2097c3f54a1dac6d101ec02a08eb1453a8212ab86e4c67d60f1c41d4",
+    "mceg/evidence/wDualT101_scores.csv": "d8dc19d91c9e8852ccc8ebdda7a33477d9837ccac40a98cde1f11082b266da9f",
+    "mceg/evidence/wRR101_profiles.csv": "fecee58d094b23c3bd0494cff1a361cf1bed825db055b8ff2843277de388df0b",
+    "mceg/evidence/wRR101_scores.csv": "e1a0029899401654aff76923171dbb9f370ff4ebe63dcffed726d0f42b648b30",
+    "mceg/evidence/wRR72_profiles.csv": "c54c879d1ddfe6d2504835c40979a25bd2da3d45a518fa873558970a7c5cd047",
+    "mceg/evidence/wRR72_scores.csv": "d912cd5ffc26f334e8d4295305901567ac8d8fbea3b8122b3be73682af78e4f4",
+    "mceg/evidence/wRR77_profiles.csv": "0618e58c0604f814bae8103deab8a9dbf5f0e8022237ba7297816c635fdc5b56",
+    "mceg/evidence/wRR77_scores.csv": "5bd06de85324742003b3b071c36b8e7816d11df8bbe6aafa54ace680f8266d15",
+    "mceg/evidence/wRR86_profiles.csv": "eb20e1c59d87a6bfe2d22b133155a3abde9deb1c026dce8e6b8541da5c80e85e",
+    "mceg/evidence/wRR86_scores.csv": "f8537aea6392e2a408e6802e4d8322bcf5ea186e869d3eb668f99d21f525248b",
+    "mceg/evidence/wRRT101_profiles.csv": "242b2860fbbf46e3d88a4bdb6243ff564dbd777ba77be78ad0cb73424ca1ad77",
+    "mceg/evidence/wRRT101_scores.csv": "a8c2c6dca7abd2eed374bf69844bf808e413e0e385786ff19f1dde823240bac9",
+    "water276_review.py": "4a332474029f0bec2089afc3940cd248249a44ebe1c2ce9d466ef33c0479ce47"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "68c1e9c5e1d70c2a13762107ab504fdf2cf291440a098888a7566804c947c16a",
+      "trial_id": "aefee5720ba64cf89dff27602ebe42a7"
+    },
+    {
+      "finish_sha256": "656c84c4963639f01c6dbc714b3445e6fb734085f4e917356b7e49b4dc5a256a",
+      "trial_id": "b30fcbbd69ff4ded82fc01c8072103d5"
+    },
+    {
+      "finish_sha256": "86a7d700a9a2e169103558891e3b28c98c923a316bd407f02ba3482f289e654b",
+      "trial_id": "daea7f2d40c34253a1cac773ee2dd07a"
+    },
+    {
+      "finish_sha256": "d4883f164a44a16ebb5a217aa52db114a850fa67160bfe1601a559995442d55d",
+      "trial_id": "9046f35f9802449ea954702b8064db9b"
+    },
+    {
+      "finish_sha256": "bcbc0260778a2f51d06d2ee2974c97b3943125429918e4313dd81929f28e41cb",
+      "trial_id": "d7da6e72130c4e648bde32330354e9f2"
+    },
+    {
+      "finish_sha256": "1b2c9c3af0258df2abd2ff342054ffec518b5421737b7e367a2fc13af1464020",
+      "trial_id": "719788450d824095b7fccde1bd162521"
+    },
+    {
+      "finish_sha256": "295263937f3c64036a498c59f9b65973ee05fe42018c3df39a68acfaf4ae691b",
+      "trial_id": "7c104bad448e4290ab1583f57a4da4d5"
+    },
+    {
+      "finish_sha256": "328d439e0e8a13e000925f855adba37d49208ffc819cd47c9c48ec46ccc48514",
+      "trial_id": "0c5d7f34a6ff4f0290c158ede3acd9de"
+    },
+    {
+      "finish_sha256": "30065bc3cda4db6f96bed2cbf2e286ca76fd4373d900c48d5b84328bf38abca2",
+      "trial_id": "f3e16d97790f4a69bfa63ec32b1bea0b"
+    },
+    {
+      "finish_sha256": "905c1d763dd358fb39db56157c0a8c76821eaae73ce8a30a3d540f99ff07d6d3",
+      "trial_id": "bc81e12150d844cbb6ae96ee7ea501c4"
+    },
+    {
+      "finish_sha256": "0af0bd2a5e2de5abc4629c8df735c2be49c00ef6a50ca4c2248f8eecda564652",
+      "trial_id": "36b3d8e86679419f8493e6ef2283e222"
+    },
+    {
+      "finish_sha256": "a95b6a02730a80addb7228bf83c036238290914e24787bd2bafce7933872e4d0",
+      "trial_id": "04891df1849d4c11bb76709fb375bb7e"
+    },
+    {
+      "finish_sha256": "7fe137c51035345f21682825960378f136efbc62c7e52a33b2ded4562a47a20a",
+      "trial_id": "806739830cd946e5beb3bef03f3ce26d"
+    },
+    {
+      "finish_sha256": "de38cc10de2e265d8eed44fe6d449e2ff05215082a81452160088025342a3588",
+      "trial_id": "3c5303c5cc8d4c37a2884f862d478833"
+    },
+    {
+      "finish_sha256": "ee73ccd9ebefee8892e9ac7aeee6866ca2645fa358e699f88632ddcd5a69b795",
+      "trial_id": "fd03d76957164c75a4d85a5747e28feb"
+    },
+    {
+      "finish_sha256": "1a0c44972364625a479be926c3f40cee1e65a8ff5b6618a537d19d7df23e4858",
+      "trial_id": "5b2d3bf7ad8345f2bd332e1058e2cf4d"
+    },
+    {
+      "finish_sha256": "04c12a1b45cf02f0931c0cb13f9a9db1279dd3966e42b663f73508c87b35a614",
+      "trial_id": "ed0e6039367648c4baf85fbd7dd75676"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/dualW276_scores.csv": 1839399,
+    "mceg/evidence/freqH_scores.csv": 1790017,
+    "mceg/evidence/freqK_scores.csv": 2037802,
+    "mceg/evidence/osH_scores.csv": 2028378,
+    "mceg/evidence/rrW276_scores.csv": 1177541,
+    "mceg/evidence/stdW276_scores.csv": 1173034,
+    "mceg/evidence/wDual101_profiles.csv": 2294211,
+    "mceg/evidence/wDual101_scores.csv": 1912968,
+    "mceg/evidence/wDual72_profiles.csv": 2160807,
+    "mceg/evidence/wDual72_scores.csv": 1734544,
+    "mceg/evidence/wDual77_profiles.csv": 2028889,
+    "mceg/evidence/wDual77_scores.csv": 2014638,
+    "mceg/evidence/wDual86_profiles.csv": 2135298,
+    "mceg/evidence/wDual86_scores.csv": 1731982,
+    "mceg/evidence/wDualT101_profiles.csv": 2294176,
+    "mceg/evidence/wDualT101_scores.csv": 1912784,
+    "mceg/evidence/wRR101_profiles.csv": 1367917,
+    "mceg/evidence/wRR101_scores.csv": 1223912,
+    "mceg/evidence/wRR72_profiles.csv": 1274730,
+    "mceg/evidence/wRR77_profiles.csv": 1207096,
+    "mceg/evidence/wRR77_scores.csv": 1176233,
+    "mceg/evidence/wRR86_profiles.csv": 1323569,
+    "mceg/evidence/wRR86_scores.csv": 1095954,
+    "mceg/evidence/wRRT101_profiles.csv": 1367962,
+    "mceg/evidence/wRRT101_scores.csv": 1223619
+  },
+  "scope": "Carry the fixed umbral displacement through the stellar comparison and two IGRINS extractions. Require coverage at both positions for a direct comparison. Separately compare water and the overlapping sulfide quartet in the updated atmosphere.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "reference": 2.07405,
+    "shift": -0.14,
+    "threshold": 0.85
+  },
+  "started_at": "2026-12-21T21:00:57.923704Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "d72ac0df0e3f410d87f7a3eb2f1ecbc7"
+}

@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:40:42.532547Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "finite81": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "finite82": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "finite_both": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "free_both": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "nights": {
+      "unit": "1",
+      "value": 10.0
+    }
+  },
+  "outputs": {
+    "verifyCalSpring.csv": "594ed6e05627884b716db4e5fa26461dfaad8b9f268e4ccea6ad26430d9dab84"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "201b54d6bab5a58cac918c4953cdc54e8653117c5ec422691cf387e43ad2891c",
+  "summary": "At 0.85 with a different standard and finite calibration uncertainty the position change improves order 81 on 3/10 dates, 82 on 10/10 and both on 3/10. With free calibration shapes both improve on 1/10. The fixed and quadratic scores use the earlier six-line baseline. The alternative includes the two laboratory strength ratios.",
+  "trial_id": "87382d6acebd4979a071c4211bca19d6"
+}

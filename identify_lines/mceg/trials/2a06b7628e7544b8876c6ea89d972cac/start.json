@@ -1,0 +1,87 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 11 taskset --cpu-list 16-19 python -u paired_science.py esoContrast92 waterBand92 82 1.94519 far,opposite,mixture,drop,inside,none",
+  "expected_outputs": [
+    "esoContrast92_profiles.csv",
+    "esoContrast92_scores.csv",
+    "esoContrast92_fits.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "ammonia_family.py": "dfb152f1702f970776d9b0b964559d8afad165d1c3a00f40867ad0cc4f22c8c8",
+    "ammonia_transfer.py": "9e7d5950cb7d460fb67872541fa8093c7f9fa99b36b62aac977514a598efd4d8",
+    "anchors.csv": "f9fa2512256850494db6134ca99d0d7a2dd9fe9f78674c8efc87e39618f79d59",
+    "anchors.py": "5aef82040c1d74298a73c86016df8230ca14744c9266bac4ac986c78a368bc94",
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "crowding.py": "ea8661ef42f8cc0b2cfa159193961e41b0fde2497422decb2362cb1de2fb9a3c",
+    "data/eso_split.npz": "1b93c31ab57540b8596fb3ac911c88623e166dd0e62c373c75dde0ff92bac851",
+    "data/hitran/CH4.par": "60fc5c96e7acf336b61dfcffdc20a7b675f9e83a2bc7c6fbe8981661561e8172",
+    "data/hitran/CO.par": "94927450fbfebd6ccb05528fc58a254c875d0464c8225f323249c8c18225f775",
+    "data/hitran/CO2.par": "23d1508f42885d8c9c68d1a2fb5965763cd85cfcbe3ab2f850c8b1d24a71d1a5",
+    "data/hitran/H2O.par": "bb4b0ada6a3df37ffdb88febb7cdbcb1ee2ff8cdb328f3773cbf32b6fd1ac03a",
+    "data/hitran/N2O.par": "e49afc18be051131ecf17201a08476f8ff08b1b2472e7c3c3c95d60b7afa8308",
+    "data/hitran/O2.par": "5f55e014fffd9e38edb70cb54b4bd6b1b07ff84d6ade35602d6d48636573be66",
+    "data/hitran/O3.par": "4594b6f1326f5f81b59dda4c5950f40e269c394ddb29e69176e7259934cb4980",
+    "data/hitran/standard_atmosphere.npz": "ba1291629264bf6841dd646f2ed146b434f87944adaa211b879969afce43dc02",
+    "data/waterBand92_A.npz": "65fdab04bd86935cd469876cdae3d41010dcbe447396e9748a43fa290c072df5",
+    "data/waterBand92_B.npz": "855e046983c8639d18fbd0fbf31e6859c794fac4905f78426f759f324bf6eddd",
+    "eso_register.py": "f1be44190cd1b302717d1ab4d71c6c3c5975c75eacfc7e3206314135bae6134a",
+    "eso_science.py": "715fa48a0843f9c8cf90d8b732b3be79e7c870f4cceb50e704c2e675bdecde04",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hotparts.py": "65469680f47438c83f1ad967e88a25cfacc04f639ddb287f7d2b96325b6f71ab",
+    "joint.py": "8a82a5b389bb32e3cc00dfa966bbe3333cfd06cae328039f1b6e7c8169817c02",
+    "mceg/evidence/eso_id.csv": "6d515b3d9065ca9471a13e4c86987ac3b12661e6614025bd28207c08e8ee1373",
+    "mceg/evidence/eso_lsf.csv": "b2e337285f356626c4219cae9eb97017ad83e253e1a4687282d80b8dd27931b2",
+    "mceg/evidence/eso_split.csv": "c1df69aa75b38ef4cdb6daee1a3cad04661eccac2c4f80bbaa7fa3725e5b014e",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "paired_science.py": "cf41af82ae9262f9d409c9fce148618d36e7c7f6af521a3aa36bde041dfe97be",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "rr_branch.py": "e6f454c2ab5e832585eab35fcbe2f981318c92aba8bea47bc5dc221410496906",
+    "rr_lsf.py": "24b0d3de3977ad22a6129b175b4d48017a7147c15c4f2143efe2459efd287208",
+    "rr_register.py": "d337b1b5a8a75351d6e627012e5ccb5bf3749aa2c1698356a1b7d534e3304732",
+    "rr_science.py": "980e079c1c59b2e0f6b96528462808914e8ebfce63dd7c9e635949ed9ae89197",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "trace_fit.py": "7af3efacdab7467b2da78a784228df9c88113c48e652dbf53b0c398678ba55bc",
+    "trace_opacity.py": "615ed768b6e511213030c3c4e0ff78e0fda4321d19f3b8f1265889af6454d984",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "b8ed9c9c3ac285bad95fc27b81d6e04689ca9fe54671048bc3b5712491ea9cb3",
+      "trial_id": "546aee31949a4d8caafe8cb9b138e503"
+    },
+    {
+      "finish_sha256": "1f6731d911dee9ba88ce0f2f7ba4890a3de064f8b45d81e526ffb613f7f1f28e",
+      "trial_id": "d89cf7745c4645069857a9f284a28a0d"
+    }
+  ],
+  "referenced_inputs": {
+    "data/eso_split.npz": 10966619,
+    "data/hitran/CH4.par": 21483357,
+    "data/hitran/CO2.par": 20135948,
+    "data/hitran/H2O.par": 10693781,
+    "data/hitran/N2O.par": 16878435,
+    "data/hitran/O3.par": 5681529
+  },
+  "scope": "Compare predicted log flux ratios against the paired traces on native columns. Keep non-simultaneous observations separate. Use the smaller model transmission and test the same two radii.",
+  "settings": {
+    "backend": "CPU float64",
+    "component": "A/B",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "radii": "50,85",
+    "transmission": "0.18,0.35,0.65,0.85",
+    "variants": "far,opposite,mixture,drop,inside,none"
+  },
+  "started_at": "2026-12-21T22:07:04.872730Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "2a06b7628e7544b8876c6ea89d972cac"
+}

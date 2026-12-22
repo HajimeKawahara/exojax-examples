@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:08:45.932420Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "alternate": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "native": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "qualified": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "rrBound86_fits.csv": "a761e92983a47cd22d9473690370be781113f06579c1b962508cc6ce3aef6875",
+    "rrBound86_profiles.csv": "717fc5a716108489cccecdfe37dd7802536c33ac266968a36356b275fe520b1b",
+    "rrBound86_scores.csv": "5e17a561ac3f7aa9925afae7bae722b88f72aa2bd4a044a87c1e7745d7324996"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "82544beb3d76b92d02562397a5f009790c8ab58f4d3228749a100b3b0b807a7c",
+  "summary": "Keeping the four lines is preferred on 6/6 dates at fixed water strength or with 3 percent compensation. Allowing a single ten percent water adjustment without H2S leaves 0/6 in the alternative width case and 1/6 in the native case. This test does not exclude an actual H2S contribution.",
+  "trial_id": "b604aafc890f4ffbae7e8f454a90756e"
+}

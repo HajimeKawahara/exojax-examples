@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:04:13.934050Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "acrossA": {
+      "unit": "1",
+      "value": 0.404634
+    },
+    "acrossB": {
+      "unit": "1",
+      "value": 0.319748
+    },
+    "positive": {
+      "unit": "1",
+      "value": 12.0
+    }
+  },
+  "outputs": {
+    "co2_earth.csv": "3c99e1ebec422b7870d87d3787923a23a6151b4320a02ade8cfa4fc41bb78abf",
+    "co2_earth_profiles.csv": "4029de31f1f6da52d1d0ec6c19812d40be07bfcf17ecfb6121c91f4dc854dffd"
+  },
+  "start_sha256": "6025d2da2c4b10b88952b6ee5e06f9034247f2c9a4657b1ab11ef5686bd2fb01",
+  "summary": "With the P lines aligned in the terrestrial frame, eight lines in the other component explain 40 and 32 percent of P(38)e night-to-night changes under square-root strength scaling. All 12 cross-component settings give positive R2 and the stellar registration fails. Median core predictions vary and do not reproduce the full static residual.",
+  "trial_id": "a5f1628979e8485080fcd36361aed68e"
+}

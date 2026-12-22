@@ -1,0 +1,83 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u t6_trace.py opacity 82 t6Gas82",
+  "expected_outputs": [
+    "t6Gas82.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "ammonia.py": "23426b779eb05d0f548c8b1a8c4101b020d9268aaa2b5316fffffed990319357",
+    "anchors.py": "5aef82040c1d74298a73c86016df8230ca14744c9266bac4ac986c78a368bc94",
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "crowding.py": "ea8661ef42f8cc0b2cfa159193961e41b0fde2497422decb2362cb1de2fb9a3c",
+    "data/12C-16O__H2.broad": "5077a3b1f01f7bc39aaefe7ce6870f1aff53fe0dd25268137e7fdbd59146ca06",
+    "data/12C-16O__He.broad": "d5c321e2dd33769e4865f99eb95c8a1748f03e3c4d420aaf5d99a25be81057d3",
+    "data/12C-16O__Li2015.def": "5b851c0a8b7defa6b957327b310ef2e9aaad629f230083a8442f0784c80e68be",
+    "data/12C-16O__Li2015.pf": "0a6c56318875a4cf6bfc7f8aa9b5609865025c922bf0ccf42f6b017c1ed29b43",
+    "data/12C-16O__Li2015.states.bz2": "13af2d92a1e462232a5d8eda96c24a5099f57ed7685b03ce3628d277656f2fdc",
+    "data/12C-16O__Li2015.trans.bz2": "20a9aa869fdede362300a26f818bad21130f1f2b73f477d38b2d39d8bb361410",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/H2-H2_2011.cia": "14f56ff889a474402136be721fcc286921a1b47ce5f7c3dff90af2d4c74b20e5",
+    "data/H2-He_2011.cia": "4f0eb9cd69a1c383f53a1431495bae0c01a30a41cc1b8433c2d726763ff45431",
+    "data/Luhman16A_m82_dataandbestfitmodel.dat": "4af4ebce4559431910ab6a10071989c6e1d9051ab3fb0ece4b0b3a6e25da12bb",
+    "data/Luhman16B_m82_dataandbestfitmodel.dat": "159dc6b83b9ed20f03c4813a791c3d70914001fb160e0993c039db714cbe76cd",
+    "data/NH3_45.npz": "820d3f22d330961d74fe947d38843767f0e724cfbbe6dd02a7108fbd9f7a3d6f",
+    "data/NH3_46.npz": "3aa7e5c108e452eb83edd01816801ebf2b897dd4111fb611766b51c38187422f",
+    "data/coyute.npz": "7f07c765d2cdad3b481de71fad77781de4a1eaa2d7df9afb2ab6434cacc0c09f",
+    "data/exomol/14N-1H3__CoYuTe.pf": "671bcb85a59500feaee1898f49c64e590c5cb0bbe565b12bf00df0e460627b68",
+    "data/exomol/14N-1H3__H2.broad": "7124fd73993c736542ded26a1b0eeb7ae07792c453947686e6125c073675e8bb",
+    "data/exomol/14N-1H3__He.broad": "f2d86928b26821bf341da02b18fb6cf6ab704d370678a4e31eeb9e5037d59150",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/methane.npz": "582f3d72b45886e9ee847a095cd69ce1a921c52a0a503e035c4a0583fb634f4e",
+    "data/op_A82.npz": "017bf6fd5f7283013e2df5222147f99c127d7ed7c61ff41e804751d2aa6f8635",
+    "data/op_B82.npz": "179b8d9c479800632d5f5f5c0e86ce653793a65e840aa8781908c01775a9f83d",
+    "data/water45.npz": "2114231c1450dd15152ae606e1adb51e1ced30630b89f1ee92ed33fec1175932",
+    "data/water46.npz": "deb0212826c9586044477ab3e925d571ee7ffc4814364200291af76780118683",
+    "family.py": "639cefbac8ca44bbd14a2164d441ac85ca1b704e6dbec68ad7a58de9a31afce2",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hotparts.py": "66900dfe61f2dfb22f66c1535c14e07c9b76138c61fba742a6959cb70c429011",
+    "joint.py": "8a82a5b389bb32e3cc00dfa966bbe3333cfd06cae328039f1b6e7c8169817c02",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "t6.py": "07544c467c6d18d2f09e1244bc44b8ed42bcbd7cbabe5f54b3f53930a16aac88",
+    "t6_trace.py": "6226adf8661ef1a75bcde508ff678846430251f1f71a145c61065a11e8aa6bf3",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "trace_fit.py": "513a9608d4d08c366f2b2cc4e8708515b59ce38fa92f64de857102ae6d33c6ea",
+    "trace_opacity.py": "f6d2a2659a3a85238c99f6671026564a16599d3853e85a686207d0e41486fe62",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "a46983b4dffdef31a88af0ae27647d35444fcf0942ff7696c63285ff71f15b15",
+      "trial_id": "0fc673c0db4d4860a536fcc439c95ec4"
+    },
+    {
+      "finish_sha256": "7e14e8800b903b1d2466ba019c19b347ba8ec1cd2ee3f9ea231a9f002617dcfd",
+      "trial_id": "5bbf59986d1f4116a326f7f519f30e6d"
+    }
+  ],
+  "scope": "Build the T6 gas opacities for NH3 catalogue changes at fixed molecular data and temperature profile.",
+  "settings": {
+    "T1bar": 1050,
+    "atm": "H2O,CO,CIA,HITEMP methane,CoYuTe",
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "order": 82,
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T04:58:07.944376Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "1c4afaf1a81f409a85a9ea3cbd5afa67"
+}

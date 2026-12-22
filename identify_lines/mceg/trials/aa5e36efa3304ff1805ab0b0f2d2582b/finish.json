@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T07:59:04.678560Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "fixed85": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "fixed95": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "offsets": {
+      "unit": "1",
+      "value": 142.0
+    },
+    "ties_or_better85": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "ties_or_better95": {
+      "unit": "1",
+      "value": 0.0
+    }
+  },
+  "outputs": {
+    "esoNullHT_offsets.csv": "da9223266e1575b59cc9ac92cfa4b2a591b4c1cb03d2376c077ce9dfd2ef42b1",
+    "esoNullHT_paired.csv": "65a0ab3cb21a721d21f085ca568662d588344b009efc9a612ed2ee8c0538072e"
+  },
+  "start_sha256": "bac029432485573e8fc72487f987b7e0408d0bbb3af76df4233f37c5f5e1e169",
+  "summary": "Replacing MM methane by HITEMP leaves the six-line test ahead of all 142 same-chip translated placements by the minimum projected gain across A and B. Four placements meet the raw gain at each cut. The overlapping placements are a diagnostic on one night.",
+  "trial_id": "aa5e36efa3304ff1805ab0b0f2d2582b"
+}

@@ -1,0 +1,51 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:23:21.092398Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "positive_trend": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "positive_w24": {
+      "unit": "1",
+      "value": 27.0
+    },
+    "reverse_trend": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "reverse_w24": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "sensitive_trend": {
+      "unit": "1",
+      "value": 65.0
+    },
+    "sensitive_w24": {
+      "unit": "1",
+      "value": 51.0
+    },
+    "unlisted": {
+      "unit": "1",
+      "value": 325.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 413.0
+    }
+  },
+  "outputs": {
+    "outside.csv": "0ab5d4b702eb62e522ddca3b10259ec2afb2c7381a520acec3377295221142cd",
+    "outside_counts.csv": "d52244a4b47df65cce0b9f03e70838d518b3de51329e01aa509d5e5aaef3c745"
+  },
+  "start_sha256": "032ca2a4025f5c4f4d997630764481216bf6137a972dd406fd79a7d9097e4f54",
+  "summary": "All 46 orders represented. Of 413 planned windows, 325 are outside the exclusion list without earlier family levels. Among sensitive paired tests with at least half of each mask clear, the two atlas gains are positive at 27/51 W2024 sites vs 5/51 reversed and 24/65 trend sites vs 4/65 reversed. Respectively 24 and 21 also improve the direct fits and beat reversed changes. Methods and repeated levels overlap. No false-alarm probabilities.",
+  "trial_id": "38e273a2e6384a759ae07cd85f0594b3"
+}

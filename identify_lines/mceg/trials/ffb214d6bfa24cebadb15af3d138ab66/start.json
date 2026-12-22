@@ -1,0 +1,48 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u ritz.py",
+  "expected_outputs": [
+    "outside.dat",
+    "edges.dat"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/W2024.zip": "8739a8d2bb057f3089148e95ba5f0deb9bc1ad8fae415e8c84f2b60ebd4be5bf",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/marvel.pdf": "e5b94540eb2d8c376e4205e8cc9f221d59de7155b3e164aec13ccc68c3afb1a5",
+    "mceg/evidence/network.csv": "e8a40f304f0b4152d44a6633a8224bfa3aff95f7a9286bd0ad307e489aef0a49",
+    "ritz.py": "4bad0dd624c68180ef3b3627b9d462920a8ae086483ecb33049bac74c8e46ea3",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "967f13d062aac2b9e39d6d0fa1fe373cc10c3c5bec269e464a6be00880c2af59",
+      "trial_id": "89d3d85aa20f4f5f9c6916cf3e8b56e0"
+    },
+    {
+      "finish_sha256": "e94ab7b6b8546c91efc4067fa42014af70347c327fb481f54be2da4dc299efb1",
+      "trial_id": "c2d1b5d0025540c1a65f0ab76c00d1ea"
+    },
+    {
+      "finish_sha256": "a6aa7b840a18cd90d6dab0d61fba48f5616bab955e7b1b7b3297136ef3484ada",
+      "trial_id": "1d704d1c894545bea398ff10022350ac"
+    }
+  ],
+  "scope": "Check Ritz combinations after excluding the entire 4000-6800 cm^-1 range. Use W2024 assignment and acceptance flags. Remove virtual and appended transitions and flagged blends. Minimize summed squared maximum(input, adjusted) uncertainties per spin species. A stricter graph removes hot and unresolved doublet tags. The weights and assignments themselves still depend on W2024.",
+  "settings": {
+    "backend": "CPU float64",
+    "cut_uncertainty_cm_1": 0.05,
+    "exclude_high": 6800,
+    "exclude_low": 4000,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T01:14:17.008383Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "ffb214d6bfa24cebadb15af3d138ab66"
+}

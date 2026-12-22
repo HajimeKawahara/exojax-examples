@@ -1,0 +1,59 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 12 taskset --cpu-list 55-60 python -u branch_exact.py exact79 79",
+  "expected_outputs": [
+    "exact79_A.npz",
+    "exact79_B.npz",
+    "exact79_lines.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "branch_exact.py": "5138abcb89ffde1f288152dcd8122b22b0f03fbaa6266a0d2691617ce90ffc9a",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/depth79_A_layers.npz": "7e2d63301f3ae106d8223f2a11bdd3416ab25251fd1af3675ec5a2b0a31a4203",
+    "data/depth79_B_layers.npz": "76ee60f3069e8a296087c5864003feb01975134fcf40d52718e6e7ba53b3a565",
+    "data/grad79MM_A.npz": "815c2fc9291c8b88e72c3e9782f7118887d0c9315035bdca603ec18cade03321",
+    "data/grad79MM_B.npz": "4cd829fc7b0206150a734e8f4959caec818eb93fe08e0d11a535ba8b8fc14950",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/water44.npz": "5c26528fa52e2894e91b50fd25e01505b2ebb182c8d4d0bec694ce725b8646db",
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626",
+    "mceg/evidence/strength_days.csv": "f466d25c6b799314f1bff3933481c428cd66efc0e75af1530eebc6607869c968",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "da01f213ea1cd14183caab0a8ddcc189a5791e38ea7f045f43881cc9415812fa",
+      "trial_id": "82666de25cb040a6b40fc51c1c031208"
+    },
+    {
+      "finish_sha256": "1f39de7736d14ae908ba7158b695f47634afcabc40946808a8f8e67516ce2d96",
+      "trial_id": "5370f4a7c85548c99e5b974fdabefab7"
+    }
+  ],
+  "referenced_inputs": {
+    "data/depth79_A_layers.npz": 3841005,
+    "data/depth79_B_layers.npz": 3846106,
+    "data/levels.npz": 16650480,
+    "data/water44.npz": 5236420
+  },
+  "scope": "Recompute intensity and pressure changes in the layer opacities before disk integration. Extend the order 76 prediction to higher J without tuning.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "layers": 48,
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "order": 79,
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T17:00:23.550706Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "aeb33fae60044acf9cabea3bab558ee8"
+}

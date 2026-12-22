@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:29:01.789224Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.63909962435
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrGrad82_fits.csv": "ec0372c54d955d06ee9a3b1b39b23bf127cdfa6d62324828462d16f4e1d41c7a",
+    "rrGrad82_profiles.csv": "93c4faa0b68c65c48a55480fe557c41a80b390004b31bfc78de3beb256a51852",
+    "rrGrad82_scores.csv": "e66795931f004cc158d4eb8060ad0d2dfe67709c90408f45840ffa0ec5a17615"
+  },
+  "start_sha256": "deeef94a7fcff78f588768999c30f2d9050670439c8138c18c7391fe1cb37d5c",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.16681 no_ch4 42/56 (16/20 nights), 30 and 0.639. 2.16681 no_nh3 8/56 (0/20 nights), 37 and -0.642. 2.18466 no_ch4 13/56 (2/20 nights), 13 and -0.0930. The methane omission in the Br gamma wing is sensitive to the observing season. Test for a continuum or standard origin on matched exposures.",
+  "trial_id": "bf75d1f6f7d540208b13ab76a72b16e1"
+}

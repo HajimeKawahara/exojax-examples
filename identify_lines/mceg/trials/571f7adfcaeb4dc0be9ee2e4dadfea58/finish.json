@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:06:01.737332Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "repeated": {
+      "unit": "1",
+      "value": 1842.0
+    },
+    "scores": {
+      "unit": "1",
+      "value": 5040.0
+    },
+    "temperatures": {
+      "unit": "1",
+      "value": 7.0
+    }
+  },
+  "outputs": {
+    "hot_lab_lines.csv": "bdff3ce5128a7070079f5ed1e7b1d8da1ad4193de19464ae2ab1686830fac1ae",
+    "hot_lab_scores.csv": "0adb34160866ded032729a228887d37163352b48f1f9dd63567a1496b96b5a98"
+  },
+  "start_sha256": "d4c998dbaddd7b3d23b05dd965fa8f1eb3de1d03febd4c0741eb28b7773aafee",
+  "summary": "First comparison over seven laboratory temperatures. There are 1842 repeated non-H intensities within 0.01 cm^-1. At sigma 0.12 the median control correlation of the grouped lists is 0.849 for MM and 0.870 for the retained HITEMP. This preliminary binning clips revised frequencies at nominal 100 cm^-1 block boundaries. Supersede these estimates with a shared grid before interpretation.",
+  "trial_id": "571f7adfcaeb4dc0be9ee2e4dadfea58"
+}

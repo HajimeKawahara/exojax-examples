@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:44:56.638889Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 448.0
+    },
+    "targets": {
+      "unit": "1",
+      "value": 36.0
+    },
+    "targets_4": {
+      "unit": "1",
+      "value": 0.0
+    }
+  },
+  "outputs": {
+    "umbra50_fits.csv": "6458fa684471b9be57f2b4cc69532a25802549fce17db9e57af972e6e9007c0b",
+    "umbra50_targets.csv": "971d06154ff475e7530ef155d14b3c375a0c29a23987bbe3cfe7540e7b0f237f",
+    "umbra50_tests.csv": "7d301bb7ad7aa05bd9edcbda6343676189ce7980b23e938de8eaba1ed797e8d5"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "9aff2e528e5c3094bdf9ed85e2e52e09d7798a4403be763e74cef556157529ca",
+  "summary": "36 target and 448 control comparisons over the two FTS spectra, three temperatures and two absorption models, with 0 target comparisons in spectrum 4. The central region is unavailable in spectrum 4 and one control fit reaches a bound.",
+  "trial_id": "f65e7ac80660441db3844f1e57b85042"
+}

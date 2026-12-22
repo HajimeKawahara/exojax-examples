@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:23:21.335059Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "common_core_missing": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "open_sites": {
+      "unit": "1",
+      "value": 18.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 90.0
+    },
+    "targets": {
+      "unit": "1",
+      "value": 20.0
+    }
+  },
+  "outputs": {
+    "nod_summary.csv": "aa20b5ce8f00ae20f35de2f6fc67990cb2ae2598400f467b6f0e30916b4d5f5d",
+    "nod_summary.pdf": "efdf4fcb23c9482dfd0d7b7c1755914c28f35fe4db683aab1c04c3a649db9f84"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "3cf69783742a593b6991337fd70a9b42ede282e4b18eb25301136e4264c2112f",
+  "summary": "Calibration summary across all 18 original regions plus H2S at 1.98139 and the water 289313 pair. All 90 rows reproduce the prior CSV byte for byte. The figure includes all negative date values. The 2.07405, 1.94519 and 1.75665 comparisons lack a core common to all three calibrations. The latter has at most one usable core under the shared standard.",
+  "trial_id": "d48cb00218ea4e5b9e80dfe4c8d1377b"
+}

@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:02:45.289591Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "free": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "prior": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "qualified_prior": {
+      "unit": "1",
+      "value": 20.0
+    }
+  },
+  "outputs": {
+    "stdHold90_fits.csv": "44b3cdf5e1c7d051d1d0494fc887b523bf3fef3e5f949bbafe9c5944b86e2191",
+    "stdHold90_profiles.csv": "e74f620f4094cc7a1d75d5154c151a3ca0e0d1e84932328ba32ee291dfea025c",
+    "stdHold90_scores.csv": "7fde38272ee8ade616276d888d9f1a15c1d9a1bc7102ee56f47b81ccfbcbe44d"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "af72d011a090148f067cc60f304e5e3b8d8fffede821888fc5dd9df7a598809e",
+  "summary": "With the alternative standard all 20 dates favor the seven lines at transmission 0.85 for each tested abundance with 10 percent water priors. Freeing the six water intensities leaves 15/20 and fraction 0.00131. Reverting water widths helps on 17/20.",
+  "trial_id": "9ffc2146eda248d69342c6c6e4bfce17"
+}

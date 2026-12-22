@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:36:39.240455Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "profiles": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "width2": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "width3": {
+      "unit": "1",
+      "value": 44.0
+    }
+  },
+  "outputs": {
+    "dualBranch76_fits.csv": "6a2799e728b9cb39aeea4ecbdff8c92433d4207c3a1b82737b02663163451884",
+    "dualBranch76_profiles.csv": "b1878824b9930329ef17deefcf53dba3513bda3d762806841d861907ac4d8d0d",
+    "dualBranch76_scores.csv": "74512305e1e63cb6567339f0086ecc949f3b356d723d5c0c6eaa5fff58046222"
+  },
+  "referenced_outputs": {
+    "dualBranch76_profiles.csv": 8499810,
+    "dualBranch76_scores.csv": 7265390
+  },
+  "start_sha256": "ea957a56a7e9923d8eadac995f981df3a6ad37787db6c0179afc15b21c5d1d91",
+  "summary": "For the rrSlit 2018 dual spectra the strength and width transfers each improve 44/48 at 2.34201. At 2.34465 the respective counts are 30 and 24 or 37 and 33 for the group. The full-profile counts include partial cores.",
+  "trial_id": "44a070230a694c5e975bbf89a28dc823"
+}

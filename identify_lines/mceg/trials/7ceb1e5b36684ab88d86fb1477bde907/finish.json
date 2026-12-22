@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:47:58.607422Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "companions": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "selected": {
+      "unit": "1",
+      "value": 7.0
+    }
+  },
+  "outputs": {
+    "kprior_lines.csv": "7b72a2e288c8aa89c38c2fb000ebf0fa3a6c90f50fe8401610facd5e52ffb932",
+    "kprior_linked.csv": "7d6fafeaea352a5f6ff665ba0a09b29f1260e0d55351a722511c0a6ba38c1c23"
+  },
+  "start_sha256": "482713e2de3488b781f3ff827f27fe703f4296da288bf846a943fa7c37aceb82",
+  "summary": "Seven shifted transitions pass the K screen. Crucially, the same upper state 198288 connects the 2.08698 um feature to a strong H-band line at 1.48451608 um near Table 4 1.48459, and a weaker line at 1.56016961 um. Freeze the -0.2418256403 cm^-1 energy correction for all. The 1.48459 spectrum is a separate transition within the same published selection. Do not use it for ranking.",
+  "trial_id": "7ceb1e5b36684ab88d86fb1477bde907"
+}

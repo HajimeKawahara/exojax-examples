@@ -1,0 +1,34 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:28:06.792217Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "accepted": {
+      "unit": "1",
+      "value": 185.0
+    },
+    "drift": {
+      "unit": "1",
+      "value": 10.51
+    },
+    "median_ratio": {
+      "unit": "1",
+      "value": 1.054
+    }
+  },
+  "outputs": {
+    "classicStrips.csv": "74e638ee63dc520f32da9c34ea7c82cd43c0e517dce5a5b8c62c28653fd4438d",
+    "classicStrips.npz": "fee081fed888d462403160bbebaab2b06a9addf57b1ea2d3dace749d97e51bb2"
+  },
+  "referenced_outputs": {
+    "classicStrips.npz": 6111680
+  },
+  "start_sha256": "8b444b40dce94d377a1258a661a756daaad5f253bab1d5b350be81f659c78b12",
+  "summary": "Allowing the broad spatial profile bins to include all wavelengths independently gives 10.51 rows of drift and flux ratio 1.054 at chip 4. The source amplitudes remain free per bin. All 208 trace spectra are retained and 185 pass the same filter.",
+  "trial_id": "8571b01e95f74643b02cc2ea0e29ac1c"
+}

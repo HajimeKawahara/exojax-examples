@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:59:39.038150Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "kept": {
+      "unit": "1",
+      "value": 5840813.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 45439311.0
+    },
+    "lost1300": {
+      "unit": "1",
+      "value": 0.004590128501
+    },
+    "lost1800": {
+      "unit": "1",
+      "value": 0.02280583647
+    }
+  },
+  "outputs": {
+    "NH3_41.npz": "efbd63544edb9db21bae5acfe113bbcd52ef24fdc845e7ad507ea19a1c0093f8",
+    "NH3_41_cut.csv": "ac7be6534dd6e43026b95fa665bf406c3b676102a7a39f6197abe5aa5da99c33",
+    "NH3_41_weak.npz": "8874d948279ffaa282ef38732a37c5fea0a46e34e073b8a3c5d397f1c0e9c486"
+  },
+  "start_sha256": "d4e9d947672d757e36b90212662baad42eb72e1c924167d582cf5020c510aede",
+  "summary": "NH3 4100 to 4200 cm^-1. The multi-temperature cut retains 5840813 of 45439311 transitions and 99.54 percent of the integrated strength at 1300 K, 97.72 percent at 1800 K.",
+  "trial_id": "8542e368bf7e41318001e0f6856c4508"
+}

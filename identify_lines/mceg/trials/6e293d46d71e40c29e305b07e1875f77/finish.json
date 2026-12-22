@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T06:41:23.075796Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "ok": {
+      "unit": "1",
+      "value": 476.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 496.0
+    },
+    "standards": {
+      "unit": "1",
+      "value": 31.0
+    }
+  },
+  "outputs": {
+    "instSky.csv": "bfcf5f1fca090f83ee043565e7f8e8629bca651fcb5ac1bc6d1aae02b6e487ee"
+  },
+  "start_sha256": "4146272e96d10856e8a56879e8749e5438a7c314210b8d7c253a354ecc99d838",
+  "summary": "The full-order inferred R in 2018 is about 42000 to 45500. In m92 five full orders fail quality cuts. Each file uses 31 different standards or standard visits. This is an effective instrumental Gaussian conditional on a finite terrestrial linewidth. The coadd is a separate reduction.",
+  "trial_id": "6e293d46d71e40c29e305b07e1875f77"
+}

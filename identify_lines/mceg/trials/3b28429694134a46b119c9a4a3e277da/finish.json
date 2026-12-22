@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:16:57.299993Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "ppm25_A": {
+      "unit": "1",
+      "value": 0.772
+    },
+    "ppm25_B": {
+      "unit": "1",
+      "value": -0.193
+    }
+  },
+  "outputs": {
+    "sEnd_samples.csv": "7746c637b710e4073e9beae08561860f7a749c13024f8431464d873dba45796e",
+    "sEnd_scores.csv": "f1d97e8463fe3a8c45ef16720a2b800916da39b0e354f55397653260329b291b"
+  },
+  "start_sha256": "c1c78974022d54387ea813fca14dfbd149cdedbdafee861cbfc418746a9e2da8",
+  "summary": "At 1.62739 um 25 ppm H2S gains 0.77 in A and loses 0.19 in B. The control choice 90 ppm loses 0.18 and 10.94. Even at the known 1.6264 site the fiducial 90 ppm worsens B. This does not support one transferable abundance.",
+  "trial_id": "3b28429694134a46b119c9a4a3e277da"
+}

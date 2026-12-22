@@ -1,0 +1,22 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:28:55.967208Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "max_relative_norm": {
+      "unit": "1",
+      "value": 7.47674e-06
+    }
+  },
+  "outputs": {
+    "opacity_check.csv": "ad357d342141781f0472fc54f9ef02c1e3431d47e21a105998dbb12a8e6f74af"
+  },
+  "start_sha256": "dc8592eac58044c18a985f1d142870d8db1c89f262f3cbf4d817df4a2ccc36ce",
+  "summary": "The norm of the difference is 4.31-7.48 ppm of the OpaDirect cross section on the matched small H2-only selection at 0.03, 1, and 10 bar. This tests the kernel and state lookup, not line truncation or astronomical accuracy.",
+  "trial_id": "e94fa183792e4012b6a02a8148897708"
+}

@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T06:59:01.174986Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "added": {
+      "unit": "1",
+      "value": 6829.0
+    },
+    "changed": {
+      "unit": "1",
+      "value": 30025.0
+    },
+    "dropped": {
+      "unit": "1",
+      "value": 87.0
+    },
+    "max_abs": {
+      "unit": "1",
+      "value": 9.817546
+    },
+    "states": {
+      "unit": "1",
+      "value": 9155208.0
+    }
+  },
+  "outputs": {
+    "mm_levels.csv": "45302602db6c0f77963e90cf241bd674d31993b44dacadecfe1ae35dcd4ae41b",
+    "mm_rel.npz": "9d7ac7304847f7a61b76f139608337fcbc58f4e500ed7225f1cb4eb8247cf86b",
+    "mm_versions.csv": "71de4cc82669a6624f7a17713b6ab2a53aed5fc13abcb1371d5e6947fae337c4"
+  },
+  "start_sha256": "f6a2e0851a886dd9895a8a7d7ee5d7b75c0a358ea7b9a5e04ab30580a98b90a7",
+  "summary": "All 9,155,208 MM state numbers, statistical weights, J, total symmetry, polyad, subindices and calculated energies match. The adopted energies of 30,025 levels change between the 2024 and 2026 releases. 6,829 gain and 87 lose a MARVEL assignment. Maximum absolute displacement 9.817546 cm^-1. Audit block crossings before comparing predicted positions.",
+  "trial_id": "134afe3388434c1894c3d5a9fe731245"
+}

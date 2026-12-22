@@ -1,0 +1,207 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u results.py",
+  "expected_outputs": [
+    "identifications.csv",
+    "predictions.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "alternatives.py": "0efa8fff51319353166d0ae3decee3890c229b1d3313812558c731b123cf087e",
+    "assessment.csv": "953d9e051622df310a3478de9e2201b2353a56d5444fd2c2f746a53159a30103",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "explore.py": "deec7b2a94e847710701f20a972e429d5963fe2c725982b9c50f7364de65d4fd",
+    "mceg/evidence/ayt.csv": "c618d9f8e0a9e49b761090844b5ed5ddf055cdad866dcc299ca33258b15e22f2",
+    "mceg/evidence/coverage.csv": "0b6a8f333ce22f224ffa11cb5fbc0169d807f46b4289de2627978a22a9bc56e8",
+    "mceg/evidence/crowdBlue.csv": "ed108ba1a5dbbe619479179a1f4b8ee3761ed548ac5dfba637b0358d66cf1619",
+    "mceg/evidence/crowdEdge.csv": "4309c9b0b2985279cb5e62da3ba465fff3e971aad81aa8dd25481933f7f3d20d",
+    "mceg/evidence/crowdLast.csv": "03e10d12060aa78ed438ee260c0d9eee07906278511a765732becf51651e37f9",
+    "mceg/evidence/crowdNew.csv": "64ca61df16feb5a069e116e5873b343678f33c835581edc4f8c741c74b476bc0",
+    "mceg/evidence/crowdOther.csv": "3fec55a5927307990dfa196164d748270875c22a11f7a44574240d656cad522a",
+    "mceg/evidence/crowdPairs.csv": "f3700069ced8478bb3d60fbc1a087c496d8ea9c7aa585f19886b970e42a15082",
+    "mceg/evidence/crowdSpin.csv": "e30fa517c70a8c891cbfae93930c29e9f0a9f5152f3b1069bf5423fda558f9bc",
+    "mceg/evidence/crowdWeak.csv": "99c01425c796322e1c7ddbd0670ac1a605e691fa5578be3da77cf460f58c980a",
+    "mceg/evidence/neighbor_lines.csv": "47f294eb94ca5f5a86a6ba9dcbf7f10d2d8eb0e8034db42e427e2ebc69aa04fd",
+    "mceg/evidence/nightEdge.csv": "a9aeb9243688a492bc0aadec9b0a782307b51bf4e9bf12871f068bc36b5fa914",
+    "mceg/evidence/nightLast.csv": "917bdb334eb969eb2bb28d91f927f0606d379507c4bed856fc12415d869d3b5c",
+    "mceg/evidence/nightNearby.csv": "5a103700d024996cc60b336b29c20837023834aa03f13e5b3a302a5579ae7269",
+    "mceg/evidence/nightOther.csv": "24a94c3377011f1678e4f45f6e9dbd6ba66c08f48fcfdc829271f27cf8056b8b",
+    "mceg/evidence/nightRev.csv": "c0a6a67acb0dce2075b417ab78cf705cd8b86467b2d41359d2d6d7bcacebf483",
+    "mceg/evidence/nightStars.csv": "d9ca5b7a84ec244d9dc287403f2d6d161a0a8c20289634134379e7d64eebd933",
+    "mceg/evidence/pinChecks_orth.csv": "c245d33f1f29fcdfc3f54a9f638174a8cb376f1f3393f97f49ad470978509cb7",
+    "mceg/evidence/pinEdge_orth.csv": "1157742b721725ccd2646c5293c056f3cd489e6fcc0ba720a8553e3bca22eadd",
+    "mceg/evidence/pinEnd_fixed.csv": "827bf43964e1a90c9eda9643394c8025f78c14f371aaa3f8cff002b7a8477cfa",
+    "mceg/evidence/pinFinal_orth.csv": "14a64d16357451a9080c4e134bf9473fe2ef7fc28daf5172f286bd5240d326f5",
+    "mceg/evidence/pinH_fixed.csv": "399960865544fc6e73e41726797ce7ebc032b42fdad7276503316ed84a41a2e3",
+    "mceg/evidence/pinK_fixed.csv": "8afa70aaffb835bb9f7e84a6af7856e55c73abbab0c9576d058bd6d28dc594a3",
+    "mceg/evidence/pinLink_fixed.csv": "bd6658e745dfd1d234753f0188aafbb0633f2889ee2fe76c5a58ed5c0a20c203",
+    "mceg/evidence/pinMore_fixed.csv": "5c6cb28d9a6743fe70f47d7ab66a8d0c2a709142ebb88dceb06158182bfb0da8",
+    "mceg/evidence/pinNearby_orth.csv": "c3cb843b5003eb593655a3a6c2171ce2ce5f0b088224aaf04219185278c8fe6a",
+    "mceg/evidence/pinNew_fixed.csv": "43454f0261e96b339c06f15b3eb93fb3d8d11bf2bf49f5eb9969c6c6b2a8f6df",
+    "mceg/evidence/pinOther_orth.csv": "80ddca7e8b884d39b518c31388c6475ab27fccf04bd210ff2d4ccf3ab31b3d13",
+    "mceg/evidence/pinRev_fixed.csv": "66b57356b8f08b4022196a53ab97ca9dd64ef50168fbc533898074473e09b92e",
+    "mceg/evidence/pinSpin_fixed.csv": "03678a91601852054834d1197ae2f69582a9f658b258351281095789373f3964",
+    "mceg/evidence/pinWeak_fixed.csv": "bc86ef5701d004e5d03c4533cad82e88a7027dacc6af1c5d91eace7f933e9b6f",
+    "mceg/evidence/s90_scores.csv": "f841016b866eee3a62cc54f618bc8918e2645c43124e5a7ab94d465f5e2e41fd",
+    "mceg/evidence/signs.csv": "f700faa33d78a8c22d52e1acf16af3d539894df1cf3c7c7903545b83bbc509ce",
+    "mceg/evidence/t6pinEnd_scores.csv": "c7653dd1ae6e1379cf78502f75085ad6d9db561836079718f5a474bf0d840d6e",
+    "mceg/evidence/t6pinH_scores.csv": "80348daf972959b48bd0386261fa4d0469a492e96456f7ff0ca7a5c747505f7a",
+    "mceg/evidence/t6pinK_scores.csv": "781a3666571c07cc9b41ddcdc66599bef9350b7c41614f7f5f6dca515c2c5649",
+    "mceg/evidence/t6pinLink_scores.csv": "ce9488d870daf8beb6ac50af75a7b8ccd60990ce760398872ed94cd18d3668e5",
+    "mceg/evidence/t6pinMore_scores.csv": "f3752319de2e5cada92c6e70ebd52e817017a5ea182a81dcf9fc7264cabea0bc",
+    "mceg/evidence/t6pinNew_scores.csv": "610224c73f3a0ce3974bd534faf4475c1ac1f9e1e97ee84612c778bf821189ca",
+    "mceg/evidence/t6pinRev_scores.csv": "f8f50a5bd1d1c9108aca1cd367ef312d7710fa189accaa80686f5eb54454d169",
+    "mceg/evidence/t6pinSpin_scores.csv": "4ef451b8ae7119fc6d05188e3e576ae6977472eee1ff4e28593c9977540af3a9",
+    "mceg/evidence/t6pinWeak_scores.csv": "b904d8674f110aa4fb048428b16cf7076caf03cc5b1c7882fa9e58c47d2969d1",
+    "mceg/evidence/transitions.csv": "4cae80531839fdb1ac8f9079a74ff3f94d473af00464e3fedd2325171e96636b",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "pilot.py": "f74218bd8ec2f0eb4be854ecc17a36de2d88ad21c04f6eaac5b32a793fef5a91",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "results.py": "dda1c5abfe7b4000745658f38da215e5a5282b7fa6c39dc4ad18b9b6267c0566",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "22459f4452c6d88c7bb8e313fdf3e8ac5cb2ce2022fced3cdf959a36da7e65b7",
+      "trial_id": "fd8f10c0f643437b9e0d269edddd76c3"
+    },
+    {
+      "finish_sha256": "c9dda6fa5476bdd5460c4fa296a2efe7c09f1035493c2175ae2c0e7a6b5afba4",
+      "trial_id": "ae89930d527842fa832fa16b28a3cde6"
+    },
+    {
+      "finish_sha256": "03ecdb731c479d44b30714e9fcecc860042e40fa1edd020bdc3b34c171304ad6",
+      "trial_id": "e71522ccd0e44df1a731c0d41d5a4925"
+    },
+    {
+      "finish_sha256": "04cf9b77409c1353242ba2ae0de937ba05ebd3e115b063336c4644d7d3d4cb99",
+      "trial_id": "38e273a2e6384a759ae07cd85f0594b3"
+    },
+    {
+      "finish_sha256": "e9e6c870ec49ad3be88438549a257851430546ba1c15b770a3b242053ce6acb9",
+      "trial_id": "c4cefde7ecd64b069387792cc21b9a24"
+    },
+    {
+      "finish_sha256": "4395333c6c2446fde9224d4acb81013b662611d7953d121b5c902f06d7b97650",
+      "trial_id": "764bd52ae0594c67ae34f81fa30a72e2"
+    },
+    {
+      "finish_sha256": "830c7321b1a3234b43e2b737a591dc5a6813061402fa7fbc57492e5fa60547e4",
+      "trial_id": "053e0eafcc3a4bcba9246f02f8465e2e"
+    },
+    {
+      "finish_sha256": "d5f6a5a06023e090c51c9b22237d4dfbe4b7a2a446960449325a4e179ecd4d10",
+      "trial_id": "d5b95eac904845c6b50ea40881e8abbe"
+    },
+    {
+      "finish_sha256": "e4138743c2b60536d7c3c589864078fe8a7513927153899c17047137ab523b12",
+      "trial_id": "e9bbb99a1a674e9c8c459d29c5d17671"
+    },
+    {
+      "finish_sha256": "0cdc54ea8f7bc8621b5e3ddabdcd18d09b6327be862abfd3278d904f87d9d791",
+      "trial_id": "360a08064c9b458485e7ea9bad870f87"
+    },
+    {
+      "finish_sha256": "8f070ef38457c57218d981899ae84fd47ab01b68ce57d29533f2da2350903bfe",
+      "trial_id": "6c209f7000aa453bb3b1bfc266fe130b"
+    },
+    {
+      "finish_sha256": "312533fb81862a5b9c067707e123e28f95d3c2fb6b4c5ce2b3f03c93e1c2c5cd",
+      "trial_id": "fc56730f31bb4d13a232ced05932b504"
+    },
+    {
+      "finish_sha256": "f5dce155a0b1c185344460280abfb6da10eba7209fce4e2012ae37b423c80a68",
+      "trial_id": "5dc81c52c4694c6b96cdcac812b602c7"
+    },
+    {
+      "finish_sha256": "4827b2f02c33a2e45834df593efe58aa6f2f5747c5d2384439d26285bdba1304",
+      "trial_id": "b559f176f2914d8ba1855c3ba842f48f"
+    },
+    {
+      "finish_sha256": "ee180133681a0e63d73865d5acd2dd71a6216f140e4ca54381f23c48fa1faa25",
+      "trial_id": "d9d0bd11381e4f7590c425a1239c4e21"
+    },
+    {
+      "finish_sha256": "6db2ece3b5983c29206e03ece37250c70efee0f2ce8c2ed27c043f9ada689947",
+      "trial_id": "93df02bfe6b74e1486f7af12061f9fb1"
+    },
+    {
+      "finish_sha256": "875fab37647ae4c0374700283f62dbef3057eb0edcdbe542783888f60947dd9d",
+      "trial_id": "1a9b0f9ac7044832adcab3ff506f2cae"
+    },
+    {
+      "finish_sha256": "136781703a1205d06d1f0b618f173faef0cc9208cea7f4dd559ec417b830137f",
+      "trial_id": "a84b1c4fdde540328fef9ab1064d1787"
+    },
+    {
+      "finish_sha256": "244638e4096e48229352bac30aa9cbba088813309e8c6e97d8bce740a1faf21d",
+      "trial_id": "9eb88878ecc5424fa32d37fed0272a86"
+    },
+    {
+      "finish_sha256": "030b233280e50873a654fa67a89f58840ab7d22f23b31cefd1f5d576e353591a",
+      "trial_id": "a9c2490cd5214c34840880f749ff6f96"
+    },
+    {
+      "finish_sha256": "63e54cb98efb5824a4f9cc0ca6e0c0bb19c55ffee94ff8d3ff5a35adb6a64897",
+      "trial_id": "609dd5c954914866b095146ee20ff037"
+    },
+    {
+      "finish_sha256": "ac191211ecd74953db50beaf42b89ff4f838f70ef882fd547bc57c9edede1beb",
+      "trial_id": "9c8542a37bed4875b0d576035bad4500"
+    },
+    {
+      "finish_sha256": "d876bb325f7a925592c5138052067083ee9da696714923281b3d1eb4d0add96c",
+      "trial_id": "930e3577487b4a71895d7665bfe88816"
+    },
+    {
+      "finish_sha256": "606840d35932d0307f86c6ac9686b6c14fa442892115153d8d006239e21e76cb",
+      "trial_id": "8975f75e0ec0436db21ae4ec54112525"
+    },
+    {
+      "finish_sha256": "8e8022f1e7c08553cae324a60d068aca926522bec0b1d265e19e5ae15e1efdfc",
+      "trial_id": "eca7b192bcd344f58f2d24a36452d363"
+    },
+    {
+      "finish_sha256": "82eefd88e06b615f3060235501a15610ba48ec5731acf61ac096b21e482df764",
+      "trial_id": "9d9759f851064e93a66db4544f431511"
+    },
+    {
+      "finish_sha256": "932eea49381da8107325d1ff61ae206b7b6bc7ed76f5b48e562084c8cbbc7496",
+      "trial_id": "8c06b61387fe4f7fa1c992402faa4948"
+    },
+    {
+      "finish_sha256": "220221fd6f00f0a436a55b1638b6525eb027416266dbc2a81b08e4edb613a989",
+      "trial_id": "5825ab54349342eea489a1bcc6765dc4"
+    },
+    {
+      "finish_sha256": "e26a547d530bab25c19a84ba768fc231b1855b135147c05793ad13e04fa11959",
+      "trial_id": "a385a7c4632e47ff8edbd9680c0c61eb"
+    },
+    {
+      "finish_sha256": "0dc6b82abe6a229aaaef769cda7277ab7cf172c0efe23c99d14ad7194bfee3c0",
+      "trial_id": "eeef91bbb4fb4f71bec436a6e23bafbf"
+    },
+    {
+      "finish_sha256": "854e4d570884b101ff3d70d3091679954ae04fa35e22a355bcd799cc6590d465",
+      "trial_id": "d3320bdce6594488b3ac659311d30adb"
+    }
+  ],
+  "scope": "Synthesize Table 4 in original order. Preserve each reported flag, group overlapping lobes, attach both-object fixed, direct, neighbor and temperature diagnostics. Check water gains independently against the stored Gaussian OrthRAMP scores. Tiers are qualitative judgments using external information as well as these observations.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "rows": 45,
+    "sites": 40,
+    "sulfide_ppm": 25
+  },
+  "started_at": "2026-12-21T02:37:06.757721Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "9b4c9f1238544e719c2602c20e0848df"
+}

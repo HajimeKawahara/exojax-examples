@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:12:40.341412Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "constant_median25": {
+      "unit": "1",
+      "value": 0.09642
+    },
+    "tests": {
+      "unit": "1",
+      "value": 720.0
+    },
+    "trend_J40": {
+      "unit": "1",
+      "value": 0.14225
+    },
+    "trend_median25": {
+      "unit": "1",
+      "value": 0.05951
+    }
+  },
+  "outputs": {
+    "co_extrapolation.csv": "de6b6f0f86191534270ce9486073b142b4058d6523505853fb7ead86e20aa8ac"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "6952f06830132f3e3ca10ebe5b6b0d0e14ab7abc913d56a3f1862585f922eb35",
+  "summary": "For downward steps 1-16 at T >= 200 K an eight-J log rate trend reduces the median normalized absolute shape error relative to last-J rates from 0.0964 to 0.0595 at J<=25, 0.0664 to 0.0256 at J<=30 and 0.0304 to 0.0098 at J<=35. At J=40 with only J<=25 available the median is 0.142. Use both shapes as sensitivities. Neither is a direct measurement of coherence transfer.",
+  "trial_id": "2bdff06657f04d1f99bd9b03f4b11609"
+}

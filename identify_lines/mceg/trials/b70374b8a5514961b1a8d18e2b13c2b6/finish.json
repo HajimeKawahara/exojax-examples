@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:36:42.917897Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "coMix5": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "profiles": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "weak2": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "weak3": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "weak4": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "weak5": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "esoBranch_fits.csv": "4ce5156cfac3c1e6c0d91ec845721316fbd4696d14507f84cffcf29aed6e2050",
+    "esoBranch_profiles.csv": "063508307f8381cae95bb6befc711af2e25dc8fb2c37c0f22ded4562a40d888c",
+    "esoBranch_scores.csv": "efdca49836444afd438b05ee4c21476daad4543a9bc1a89bf2cbdd2ea6db996f"
+  },
+  "referenced_outputs": {
+    "esoBranch_profiles.csv": 12607163,
+    "esoBranch_scores.csv": 6087083
+  },
+  "start_sha256": "d661ff233e6af9576466cc5a6da721ad5dfb9d9aae2cf2cc5b0764387ed580a9",
+  "summary": "The 192 common CRIRES+ dual scores reproduce. At measured resolution, weakening the leading water lines helps 1, 7, 4 and 1 of 8 profiles for regions 2 through 5. At 2.32248 CO mixing helps 7/8 and predicts +0.00199 versus +0.02970. The independent water and CO intensity changes predict +0.00203 and +0.00019.",
+  "trial_id": "b70374b8a5514961b1a8d18e2b13c2b6"
+}

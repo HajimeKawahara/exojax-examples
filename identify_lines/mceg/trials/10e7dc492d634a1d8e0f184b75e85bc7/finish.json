@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:55:57.587860Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "control_pairs": {
+      "unit": "1",
+      "value": 22.0
+    },
+    "control_rows": {
+      "unit": "1",
+      "value": 678.0
+    },
+    "improved": {
+      "unit": "1",
+      "value": 651.0
+    },
+    "target_rows": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "usable_pairs": {
+      "unit": "1",
+      "value": 19.0
+    }
+  },
+  "outputs": {
+    "bt2_blends.csv": "4b43a11869441f605530723d9756f10511288d9624be2041d118c3ecd044740d"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "7cd3d340d7bd3a913ad4dc54b54c0fdc52db8f9d5a3b1c6cfd5a7b1fe486d6d8",
+  "summary": "Of 330 control transitions in 22 lower and upper J pairs, 678 line-temperature cases pass the low-pressure and blend tests. The estimated widths predict the 3 bar shape better in 651. Nineteen pairs have at least three distinct control transitions. Only eight target cases pass, so the experiment uses control medians. The J 21 to 20 group near 2.07405 lacks enough controls.",
+  "trial_id": "10e7dc492d634a1d8e0f184b75e85bc7"
+}

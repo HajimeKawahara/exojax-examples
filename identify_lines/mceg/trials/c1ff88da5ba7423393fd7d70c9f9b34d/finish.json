@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:45:57.151171Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "controls_positive": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "ka2_positive": {
+      "unit": "1",
+      "value": 20.0
+    }
+  },
+  "outputs": {
+    "rrScale78_fits.csv": "984c3f4599ddca7518e410d4b024088edf39398a0a20f088f50d9928b56630ea",
+    "rrScale78_profiles.csv": "3d2c05d5a05c80fb0f69645a8cc661e52a8b131e75d545b71487f31730b25255",
+    "rrScale78_scores.csv": "29de21f185282bd8f0024bde35e45c26adb990c329422fb1e2875bfa7c6a75c8"
+  },
+  "referenced_outputs": {
+    "rrScale78_profiles.csv": 1613844
+  },
+  "start_sha256": "26c9b25326f9c2a1b0ecac1e46fb7bd31f24ad1644dae3f7e895e8acc3d50ccb",
+  "summary": "Two of three sites favor weakening the selected transitions on a majority of dates, including 2.29133 with 20/20 positive medians. The 2.287427 test improves on 1/20 dates. The 2.29133 lower state shares Ka and spin with 137511's lower state. This comparison was noticed after screening.",
+  "trial_id": "c1ff88da5ba7423393fd7d70c9f9b34d"
+}

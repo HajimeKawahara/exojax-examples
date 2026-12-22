@@ -1,0 +1,26 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:20:00.006560Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "outside": {
+      "unit": "1",
+      "value": 34.0
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 39.0
+    }
+  },
+  "outputs": {
+    "newMid_predictions.csv": "d8fc12c12dc921f226088aefd37cbe21750f149f7ef3b1004665dcc50322b425"
+  },
+  "start_sha256": "cf277809ec056d2c15a970aa03a0b0a816d9319e9445978a3d107b02e5194513",
+  "summary": "39 paired method tests including 34 outside. Among ten sensitive outside tests nine gain on A and B, eight on both baselines. The 1.711432 um ladder and W2024 proposals name the same transition. At 1.697681 um the 407770 and 450098 trend blend gains +6.47 and +2.47 but W2024 opposes the changes and B has low sensitivity.",
+  "trial_id": "5178e6e732e940a8ac6f38da1f5d7482"
+}

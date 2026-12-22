@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:19:12.299121Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 64.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.5090331771000001
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "esoRates_fits.csv": "b57d625e28a3640bae072d8466f9f6a970e55a420ab26dd3a05d8c5fa803d802",
+    "esoRates_profiles.csv": "a5b939f832973dd7bf198de5fe3a45d9d64a94e981d0f36239017f4b28dafc47",
+    "esoRates_scores.csv": "34b9a095e6ab2cee44761795a2c9d01ce91dfa3505f7744b5c16158b5eddba1f"
+  },
+  "referenced_outputs": {
+    "esoRates_profiles.csv": 17457677,
+    "esoRates_scores.csv": 9041186
+  },
+  "start_sha256": "41423fdeabc00db4554ec7b7f892c025b96ea15bc27da324aa5c11d24ed2d4d6",
+  "summary": "One CRIRES+ night, dual extraction at R=60000. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.32248 h2_switch 5/8, 8 and 0.509. 2.32392 h2_switch 1/8, 1 and -0.150. 2.34201 h2_switch 1/8, 0 and -0.172. 2.34465 h2_switch 8/8, 7 and 0.615. At 2.34465 the entire change comes from methane. At 2.32248 even the unscaled joint response has a median 0.0068 core versus 0.0309 observed.",
+  "trial_id": "c29267ffdf134d9c99e67ae2de1524f5"
+}

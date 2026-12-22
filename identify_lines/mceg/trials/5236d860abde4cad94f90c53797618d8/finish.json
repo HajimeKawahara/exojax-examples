@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:00:56.515007Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": -0.23588270249999999
+    },
+    "psf": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dualBr_fits.csv": "9b6e88dd6d51702e5bdb4a24ee33ab2de1cb6d37a795df3e44e5fa122af38d3f",
+    "dualBr_profiles.csv": "8fe0506e9d50378865684bbf3d010de1c96403c1489bb71d9e310b9ec6c38458",
+    "dualBr_scores.csv": "6518ca2ded21590d78e368b206dcd4a0c2a27f9657e84a7638a4155a5e330199"
+  },
+  "start_sha256": "03f80d4e50556bcd159dde829c323352686e9df4be65ed902911788f02874c3c",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 2.16681 no_ch4 10/48 (3 A, 2/14 nights, 23 fixed), 8/48, -0.236. Removing methane in the Br gamma neighborhood loses on both components. A throughput error remains plausible.",
+  "trial_id": "5236d860abde4cad94f90c53797618d8"
+}

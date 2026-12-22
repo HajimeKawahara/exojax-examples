@@ -1,0 +1,63 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u hotlines.py 39 40 41 42 43 137 138 44 130 47 117 54 55 111 112 56 113 57 58 59 60 61 62 63 135 64 65 66 67 68 69 118 73 74 75 78 106 80 119 126 84 85 127 128 87 88 89 90 91 92 93 94 95 96 116 109 97 98 99 100 114 123 124 125 146 147 148 144 139 140 141 142 143 131 132 133 134 145 136",
+  "expected_outputs": [
+    "extraHits.npz",
+    "extraHits_counts.csv",
+    "extraHits_limits.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "absorbers.py": "b05e2241c3e918d84b4b86686e973eafccba9e10ff573b2639d221a1cab6185d",
+    "alternatives.py": "0efa8fff51319353166d0ae3decee3890c229b1d3313812558c731b123cf087e",
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/extra.par": "d116e809119f58a81d261e3d1a3d5692cbff494f68034d558d824cae72d2edce",
+    "data/headers/extra.par.http": "8f85e3bc060c36dbc26d8dd522a2b364eff05ebe9e2adf063b5d4ce608db319e",
+    "data/headers/hits0.http": "b2d4dd7835f10c39c23a9bd1b5d84fb6e701a65a48d8de959453e1e0328199b3",
+    "data/headers/hits1.http": "a00a8940c53732d357491548f895c3bb5c577cdf6114c860d116ba926a672851",
+    "data/headers/hits2.http": "d5451cd5eedd12f5e168a9b6c185bfe4602b4aba4301497910c53fae4aa4ed60",
+    "data/hits0.par": "5c2ac15da6a4df23fd28e70f36d2b42cf076cd93cdeec4ce5b318607f5cce181",
+    "data/hits1.par": "48bfb4fd97228d4f00b1576280b40b297450285dbf2dbc798187d83897f7c6d7",
+    "data/hits2.par": "2b483f0bc22ae1797c354f34552362110c8503f56abbd93edf52dafd725ee4ca",
+    "explore.py": "deec7b2a94e847710701f20a972e429d5963fe2c725982b9c50f7364de65d4fd",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hotlines.py": "71c337ccbb111109c4920c0fdd6c504d6c30c1ed3308633ab251c11952b7ace6",
+    "inventory.py": "3514d15c496de3d36c87a285dac8f3d06881a194d43a2ef6472da35066fd3948",
+    "mceg/evidence/gas_abundances.csv": "65efed4cad3854a5acdf4b511fcaca58dd801bd72da9e8facc917433be7c8a5e",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "pilot.py": "f74218bd8ec2f0eb4be854ecc17a36de2d88ad21c04f6eaac5b32a793fef5a91",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "0f8bf61bd98677cd38da7e06cc9ffd5cd503296734d22dc5aae73102e7b1387f",
+      "trial_id": "17a8c85bea724e98ab7f15aa3eef8c7f"
+    },
+    {
+      "finish_sha256": "1024cbb97eff0dce769d7026147afd27f8382fb16d177807834fba1842aea47c",
+      "trial_id": "d5dd2698d7934d888f073ac4807c261e"
+    }
+  ],
+  "scope": "Complete the non-water survey for the molecular entries in HAPI 1.2.2.3 outside the original HITRAN folders. Check each full record against a separate split request. Preserve empty responses and use TIPS 2017 for NO2.",
+  "settings": {
+    "api": "HAPI 1.2.2.3",
+    "backend": "CPU float64",
+    "checks": "https://hitran.org/lbl/api?iso_ids_list=39,40,41,42,43,137,138,44,130,47,117,54,55,111,112,56,113&numin=4050&numax=6800 https://hitran.org/lbl/api?iso_ids_list=59,60,61,62,63,135&numin=4050&numax=6800 https://hitran.org/lbl/api?iso_ids_list=57,58,64,65,66,67,68,69,118,73,74,75,78,106,80,119,126,84,85,127,128,87,88,89,90,91,92,93,94,95,96,116,109,97,98,99,100,114,123,124,125,146,147,148,144,139,140,141,142,143,131,132,133,134,145,136&numin=4050&numax=6800",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "temperature": "1000,1500,2000",
+    "url": "https://hitran.org/lbl/api?iso_ids_list=39,40,41,42,43,137,138,44,130,47,117,54,55,111,112,56,113,57,58,59,60,61,62,63,135,64,65,66,67,68,69,118,73,74,75,78,106,80,119,126,84,85,127,128,87,88,89,90,91,92,93,94,95,96,116,109,97,98,99,100,114,123,124,125,146,147,148,144,139,140,141,142,143,131,132,133,134,145,136&numin=4050&numax=6800"
+  },
+  "started_at": "2026-12-21T07:12:09.279471Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "e173ec238689485494689d5812785309"
+}

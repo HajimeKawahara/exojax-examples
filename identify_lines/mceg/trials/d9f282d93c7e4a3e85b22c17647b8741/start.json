@@ -1,0 +1,49 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u rr_orbit.py",
+  "expected_outputs": [
+    "rr_log.csv",
+    "rr_orbit.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "data/bedin2024.pdf": "8c4f7bf93dd0108ac1bdbd73c8071dccebbedd7a9eaead9c0b53850015daaf30",
+    "data/raw_log.csv": "88d5a48a914902bc3e55031a24b6add8fbf7234ab138ed84fd648fc8ccdf66e3",
+    "data/reduced_log.csv": "24675ce77e23139bf43309e4fcf9a9dc9487dae561697cee9d039516636a736a",
+    "data/rr_quality.html": "843e1631fcbc91fe8afa91bf86c16a563e157e266d4071873ba911330288191e",
+    "mceg/evidence/rrFeb_archive.csv": "6f9fd802bf5b190aa6f8234b12c293ddb6b9461861d6195d7ede4bcb853838b0",
+    "mceg/evidence/rrMarch_archive.csv": "d17e00b34ba11c854608ceba3793956420690d0f011812ce344e13bb69b0940b",
+    "mceg/evidence/rrMarch_templates.csv": "e02b53edb5cc792f357d579e65655cea6ba712bb7d26c23ee49e34e0f5bdf2ac",
+    "mceg/evidence/rrOuter_templates.csv": "e94e0c17f3de82e623a45630e41dd75d3ad08655bb250a81a0ca391a75108bdd",
+    "mceg/evidence/rrSpring_archive.csv": "d51b21a44c097e0270008f7e77fd05475faaaa05eb2b06a534a223e5e995aedb",
+    "rr_orbit.py": "b17d95dd65e6a2b7da2a7cc945b178094ca53b37e03c21bb1f46899711517693"
+  },
+  "parents": [
+    {
+      "finish_sha256": "71f79387d225bbbb5ec2eb8b1e45b49a086156526e0e61dd83a5d10af18b1886",
+      "trial_id": "1b97ad0cf35647a5b64f7c1ace975c46"
+    },
+    {
+      "finish_sha256": "934ce0fb05df75d769ef810e75cce7b2d01c3b113926f6ad03980fff59748fab",
+      "trial_id": "1f6e2692ae4f46bea34c85db81a43cf2"
+    },
+    {
+      "finish_sha256": "c81c0b6ee0589b989816c385c093262c04236b93a94c33f2a9015be2c6e57ae4",
+      "trial_id": "43ef82503e65455194b3d54c37c69f88"
+    }
+  ],
+  "scope": "Check standard associations, nod identities and airmass. Compare the relative pointing of spectral components with Bedin et al. 2024 Table 2 and the projected speed with control orders.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "frame": "B relative to A",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "paper": "10.1002/asna.20230158",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T05:54:20.005511Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "d9f282d93c7e4a3e85b22c17647b8741"
+}

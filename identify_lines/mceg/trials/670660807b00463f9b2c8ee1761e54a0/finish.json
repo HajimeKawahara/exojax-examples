@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:00:10.445437Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "lines": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "triple_A": {
+      "unit": "1",
+      "value": -0.00528
+    },
+    "triple_B": {
+      "unit": "1",
+      "value": -0.00294
+    }
+  },
+  "outputs": {
+    "exact83_A.npz": "a8ba59bb6647428a39574bda8a6ec951e31e0e85646a24b5aa63d115ba4ecc00",
+    "exact83_B.npz": "5c26f250c6d7c0d1eefa86475a2b4eb4b28a6a2a25921333102eb1f2214e289e",
+    "exact83_lines.csv": "dd3c1bfba532a7c9e784b7aa08f0c53ca6272341a2583d7d6191a74e8779586b"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "b8f080c2da30422fd3e16f776c7449ebd404a24e868620cf1624663c6a26f27e",
+  "summary": "The two higher-J predictions are smaller than at 137511. Doubling three hot water lines on the blue side of 2.14736 changes the disk flux by up to -0.00528 and -0.00294 in A and B, roughly half the effect of doubling the full local list.",
+  "trial_id": "670660807b00463f9b2c8ee1761e54a0"
+}

@@ -1,0 +1,75 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:17:22.097602Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "core1": {
+      "unit": "1",
+      "value": 0.00114836827825
+    },
+    "core2": {
+      "unit": "1",
+      "value": 0.0006826442991
+    },
+    "core3": {
+      "unit": "1",
+      "value": 0.00034100704384999996
+    },
+    "core4": {
+      "unit": "1",
+      "value": 0.00072380637395
+    },
+    "fits": {
+      "unit": "1",
+      "value": 64.0
+    },
+    "positive1": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "positive2": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "positive3": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "positive4": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "sites1": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "sites2": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "sites3": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "sites4": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "esoHybrid77_fits.csv": "e5db2869bb05d52f9d6398efdd96ca48773a740805b5069fa20ef39000c257ed",
+    "esoHybrid77_profiles.csv": "336f1963ec1d28bfe848068512ba54e395277763174f70e9b392c3c6c059d7d2",
+    "esoHybrid77_scores.csv": "31e27bcaefdcd10494935a515a2f5941699b2f833fc89ae6500dfb6a91c7f35e"
+  },
+  "referenced_outputs": {
+    "esoHybrid77_profiles.csv": 1326489
+  },
+  "start_sha256": "fd14ddb23c8d0b1e1b32242c530d69a08e28e93eb82ad4c3e84963b3614360a0",
+  "summary": "The joint prediction uses the fixed terrestrial minor fraction, strict main-line exchange and the native water widths. Require at least two central pixels. Compare to native MM on the same controls. At 2.32248 and cut 0.85, median change 0.0011, positive gain in 7/8 traces. At 2.32392 and cut 0.85, median change 0.00068, positive gain in 4/8 traces. At 2.34201 and cut 0.85, median change 0.00034, positive gain in 4/8 traces. At 2.34465 and cut 0.85, median change 0.00072, positive gain in 7/8 traces.",
+  "trial_id": "82375accf79c4517a80db2995ad727c5"
+}

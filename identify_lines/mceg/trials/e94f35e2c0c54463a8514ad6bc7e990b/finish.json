@@ -1,0 +1,43 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:20:20.000526Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "full": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "no_ch4": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "second_usable": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "spatial": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "nodFit79_fits.csv": "9f853afb190bcb8a37367e1b1501c71f8922fdbdbded6aa35a8eee2fd8e8f6dc",
+    "nodFit79_profiles.csv": "23a3e3a1b097ac5723e0a722d5e41430fe54f7783370b846b495683eec3c942f",
+    "nodFit79_scores.csv": "16c9a3c0637f38997a1453f8aadf76d8a5d4cb99d939d668b5b5d0cd63c61805"
+  },
+  "referenced_outputs": {
+    "nodFit79_profiles.csv": 4217304
+  },
+  "start_sha256": "711f6cdc49b2cc6a3483201abfed6ecddfa94bd769cd24490b00bde1732e25c6",
+  "summary": "Common throughput matches the parent PSF scores. At 2.24378 methane removal helps only 2, 2 and 1 of 42 profiles. The median predicted change exceeds 0.11. At 2.25475 both separate standard nods are usable for at least two central samples in just one profile per alternate correction. No conclusion from those alternate cores. Counts follow common, separation-scaled and full nod response in that order at transmission at least 0.85.",
+  "trial_id": "e94f35e2c0c54463a8514ad6bc7e990b"
+}

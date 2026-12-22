@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:46:57.395262Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "agrees_a": {
+      "unit": "1",
+      "value": 23.0
+    },
+    "agrees_b": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "both": {
+      "unit": "1",
+      "value": 21.0
+    },
+    "positive_pairs": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "squared_above": {
+      "unit": "1",
+      "value": 40.0
+    }
+  },
+  "outputs": {
+    "table_filter.csv": "e6adce99717a43d667189bf4eff23260bfa17dbba8845d63deb7b3be20124e3e"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "e74b73652c4f5615f2db17b2a3cb26887fe5704676ebc8294d464a8fce647ce9",
+  "summary": "The IP and rotation filter preserves positive centers in both components for all four discrepant absorption labels. At 2.34465, 2.34201 and 1.51877 even the smallest filtered residual within 30 km/s stays positive. Signs match 23/27 single-sign flags in A and 14/19 in B. A diagnostic order-standardized squared response exceeds three at 40/45 A centers and coincides with six consecutive samples for 21 rows. This does not reproduce all original selection choices.",
+  "trial_id": "6940f9471bbb45d784687312a681892a"
+}

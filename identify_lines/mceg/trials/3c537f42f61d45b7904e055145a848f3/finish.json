@@ -1,0 +1,43 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T07:47:10.242454Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "chips": {
+      "unit": "1",
+      "value": 19.0
+    },
+    "min_valid_science": {
+      "unit": "1",
+      "value": 2023.0
+    },
+    "science": {
+      "unit": "1",
+      "value": 152.0
+    },
+    "sep_arcsec": {
+      "unit": "1",
+      "value": 0.8185
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 190.0
+    },
+    "throw_arcsec": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "eso_split.csv": "c1df69aa75b38ef4cdb6daee1a3cad04661eccac2c4f80bbaa7fa3725e5b014e",
+    "eso_split.npz": "1b93c31ab57540b8596fb3ac911c88623e166dd0e62c373c75dde0ff92bac851"
+  },
+  "start_sha256": "38c061d667dce57b1b92d889e6d40dcb6184a00aa737e2efa019f28c83f3c267",
+  "summary": "All 19 chips yield four individual binary spectra for each trace plus two standards. Both nod pairs give a median separation close to 0.818 arcsec from the 4 arcsec throw. Median absolute etalon offset errors are 0.009 to 0.051 pixel. Chip 82 uses the partial static solution and has median S/N about 14 per pixel.",
+  "trial_id": "3c537f42f61d45b7904e055145a848f3"
+}

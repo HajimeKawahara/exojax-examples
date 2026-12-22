@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:50:37.519041Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "matched": {
+      "unit": "1",
+      "value": 2240.0
+    },
+    "profiles": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "sites": {
+      "unit": "1",
+      "value": 5.0
+    }
+  },
+  "outputs": {
+    "norm76_fits.csv": "ed78ae39a95f74bf0536e832a81775aa5222f566108b4d8ffab90c27011e9cb4",
+    "norm76_profiles.csv": "2de78829e672ae0311077396ab45c48d018c48b6d14e72c68238869b3e138973",
+    "norm76_scores.csv": "d5f3703964f7009f77ce79808649cd5e1733a295ed893ae66473427393557183"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "6e0e352f5e89cd1a2d6edbc14318abb19aee2b5c85c95f2f964c932a1935647f",
+  "summary": "All 2240 score and norm pairs from 5 covered sites and 56 profiles match the reference to within 5e-10. The compressed output contains projected cross-products for transfer between sites.",
+  "trial_id": "8a78c5beba7c4052a2d2cf161099710a"
+}

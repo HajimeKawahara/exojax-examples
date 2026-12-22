@@ -1,0 +1,41 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:17:12.208172Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "layers_bands": {
+      "unit": "1",
+      "value": 288.0
+    },
+    "max_raw_A": {
+      "unit": "1",
+      "value": 0.033376
+    },
+    "max_raw_B": {
+      "unit": "1",
+      "value": 0.025459
+    },
+    "prior_error": {
+      "unit": "1",
+      "value": 0.0
+    }
+  },
+  "outputs": {
+    "condRawH2_A.npz": "e3ca5f3d5d44cac806ca856d2ed8a7e66f098ad0ae8019e34fef5b5269533290",
+    "condRawH2_B.npz": "34b0997d8983f0b7959c362039b4eb90a64d9dac0ca6a85b401d30a174a8ce97",
+    "condRawH2_audit.csv": "4be5ab87a5fc3a04589cb19787f2ab32a7f7a6306c4b68c0aee3ab06f2624595",
+    "condRawH2_secondary.csv": "389afc8750310fc78a7d523f16cb2bfb8673e3b180dbb9f66b0fc906bfff9a0a"
+  },
+  "referenced_outputs": {
+    "condRawH2_A.npz": 2697257,
+    "condRawH2_B.npz": 2702976
+  },
+  "start_sha256": "7b4deaf8998035251a0b8efdd22cb7faf557c53faf848711cd9da49ad1cc62b5",
+  "summary": "All 288 layer and band rate matrices pass the positive-definite check. The largest normalized flux changes for the extreme unscaled H2 case are 0.0334 in A and 0.0255 in B. With MM they are 0.0361 and 0.0325. Previously computed arrays reproduce exactly. The high-J rates are extrapolations and population transfer need not preserve optical coherence.",
+  "trial_id": "0d14174172a84b7d8fa561637440ef36"
+}

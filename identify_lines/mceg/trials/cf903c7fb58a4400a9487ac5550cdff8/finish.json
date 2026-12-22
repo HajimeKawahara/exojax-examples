@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:26:44.570905Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "comparisons": {
+      "unit": "1",
+      "value": 52.0
+    },
+    "orders": {
+      "unit": "1",
+      "value": 18.0
+    }
+  },
+  "outputs": {
+    "shape_eso.csv": "71b7a2d1dcd4b92705fa2932ab52bebaaa13e542f276429d31b6f721d7ea9afc",
+    "shape_profiles.csv": "af71f8080784eed1a57fbf875ffa3af3c2c2ed3e72377ed4e6cd0ade79987953",
+    "shape_t6.csv": "a7188f9b2d477f7206b7e4f0e677b8408abe120d6c83c567c4ff0788075dd5d0"
+  },
+  "start_sha256": "9db0b49bd9cd9d49a60f5cf175521625d1eb31ef6a3d53d3521e19be4fb02b70",
+  "summary": "The T6 models favor the A and B stellar shapes at 2.18466 in m81, with upper-tail frequencies below 0.04 among translated controls. The overlap m82 is weaker. CRIRES+ at 85% standard flux gives mean stellar correlations of 0.97 at 2.34201, 0.94 at 2.24378 and -0.54 at 2.25475. Model choices and reductions of the same observations are correlated.",
+  "trial_id": "cf903c7fb58a4400a9487ac5550cdff8"
+}

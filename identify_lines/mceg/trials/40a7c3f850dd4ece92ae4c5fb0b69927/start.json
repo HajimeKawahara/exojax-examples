@@ -1,0 +1,80 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u dwarfs.py",
+  "expected_outputs": [
+    "dwarfs.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "anchors.csv": "f9fa2512256850494db6134ca99d0d7a2dd9fe9f78674c8efc87e39618f79d59",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/12C-16O__Li2015.pf": "0a6c56318875a4cf6bfc7f8aa9b5609865025c922bf0ccf42f6b017c1ed29b43",
+    "data/12C-16O__Li2015.states.bz2": "13af2d92a1e462232a5d8eda96c24a5099f57ed7685b03ce3628d277656f2fdc",
+    "data/12C-16O__Li2015.trans.bz2": "20a9aa869fdede362300a26f818bad21130f1f2b73f477d38b2d39d8bb361410",
+    "data/12C-17O__Li2015.pf": "b33a3df77a0fc54be9280670def22cc3cf3e615978cc8e4fd3d63d0b70bb9be2",
+    "data/12C-17O__Li2015.states.bz2": "9abf43e63afd984342b25402512e8135962d4354d6512edd5bf5a295be22cec9",
+    "data/12C-17O__Li2015.trans.bz2": "c19d8679e21123627b65c6f503930e2a0fe0387dc35a65c45b33f016f46c7e56",
+    "data/12C-18O__Li2015.pf": "94a73ee2089b0f7664fba910d5f18ae9f276a947abbd5a3459062ecdd3602ef6",
+    "data/12C-18O__Li2015.states.bz2": "809e2083c5839435ab60ec512da18532e6bf92598a3fb4e11bbf814a1412bd31",
+    "data/12C-18O__Li2015.trans.bz2": "09c0ad5533f1ec2d30706aceec4dbeb5cabdc652c5076525c9e9ac9759463d96",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/H_ADP.2025-08-30T12_59_56.553.fits": "e2e3e6e13f2fa1a056dac9fdf09c0d745fdf3460c606b44a086b30cdfa604652",
+    "data/H_ADP.2025-08-30T12_59_56.556.fits": "eb8ab04d0b62bb5c96989ad7a9ead0d851400052ffd3ad6c1c18bd528411475f",
+    "data/H_ADP.2025-12-19T17_55_03.952.fits": "aec156997f337d3675e279a169cd3d83a42a9a399f7d444fd5450ba49dd9fd65",
+    "data/H_ADP.2025-12-19T17_55_03.955.fits": "baad5684d8774f61a3dac3f9dc752fef3d202cde3156a2c1199eff85e54c2f81",
+    "data/J00067-075_NIR.fits": "80010bc12143f1a19fe5e5200fdc05944c68817ea71c5c0e37626544072a270b",
+    "data/J02530+168_NIR.fits": "45e1e25de9135eb12e2f14c79b7f32c3e69d9ec865cc98dd8baf06aa8610c0ff",
+    "data/J10564+070_NIR.fits": "1e2d6081b2e1842291975c3c04e707a130b650d837ebec66d6a3a883edc1762c",
+    "data/J17578+046_NIR.fits": "d43059545d870b216ad79386013f53b2e7e5c52c61bc10757e5ddac497e1d113",
+    "data/J23064-050_NIR.fits": "3720d1782be17874b64a44688826c2843a4234c55615357d86f3cd318a4ffa8a",
+    "data/eso_H.csv": "5fcb5ba317ad177e7e3ce193ec0b07ade60f92a7bf5db2ef847bdff36bb0d514",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/water55.npz": "fb16dfca4255c9d6f4ca194363cef7a87ba15ffd7eb469f0677d362bfb9942b0",
+    "data/water56.npz": "824ae42dc4108c2ecd50a543775a0fdede1e3f1107be2f1cc7c150dbfa9d2525",
+    "data/water57.npz": "574bc735f850b5b50c7b661657f7eeab500e209a030e91f3d95fce6d92d38c90",
+    "data/water58.npz": "6e1f8fc9a854c601a9ca9dfd7749602f8078a0ee4f3ef9536c78b572b9167e4c",
+    "data/water59.npz": "467d5788b0c3907130015fb4e99fc24d0064e15b5979438c44efcc3c69616ee7",
+    "data/water60.npz": "be68db343a71ae16b7d389f6b332811f45886f9cf1e0f390d35756e29d2351dd",
+    "data/water61.npz": "a10e06d29180fc51b2a8ccd3b609e53faff7a2bae70527e91c9986d9e852ab4b",
+    "data/water62.npz": "2dba38f03c77d567cb3d63379965119cf3a4e23c2140e8aead99172cc3907ad8",
+    "data/water63.npz": "a139e94a4ffef39f92aae8948072b78350a466fdbcc09195c8aa068158324622",
+    "data/water64.npz": "51e61623e6d1d9be4980b3e5deb3b359b1cc4231f56a5e55adfb281fe067f5cb",
+    "data/water65.npz": "9f72f4840ad3f2c3019954be41d355ce5af566c10aed46e48beea8028fbb565f",
+    "data/water66.npz": "00a3a71f84bd238cc74db3ca331bc4053fe4b99f54004aa1b7fb527174ca7b8e",
+    "data/water67.npz": "42e1a2cda95331f9c92cf0f580bae971580b158ac4c4f113e3900bacb6dda803",
+    "dwarfs.py": "eb9173386bb1caea19712318896457f6e9305c78035ede4099362893fedeccd4",
+    "neighbors.csv": "e200ecfb5a0d70c7fed4e9426f59d088bc177f35dadba4d9c7e20a4efd7a19ba",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "ed9c7cad2725b358fa2728a1d194a2f54de32000dd5031d41adde0fd5ff2daf2",
+      "trial_id": "0adb7ea9ff70498484ba2135e0ebcb14"
+    },
+    {
+      "finish_sha256": "4b738e8862b73492c92460b53f099ecac7091eef62e42e3b7bbb27763debdb6a",
+      "trial_id": "9b4c9f1238544e719c2602c20e0848df"
+    },
+    {
+      "finish_sha256": "aa4e8eb41c7bf84d539d0a8fcad7958633fa9b60c37f69975873152112ef8ad2",
+      "trial_id": "85b136be2e6a46028453cabfe0a2721c"
+    }
+  ],
+  "scope": "Register five public CARMENES near-IR templates and two nights of GJ 285 CRIRES+ spectra. Stack hot, well constrained water lines and CO separately, masking potential controls within 400 km/s of every target. Compare odd and even detector pieces. Velocities are grid offsets, not physical barycentric velocities.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "guard_kms": 400,
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "min_el": 1800,
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "template_K": 2600
+  },
+  "started_at": "2026-12-21T03:04:23.933867Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "40a7c3f850dd4ece92ae4c5fb0b69927"
+}

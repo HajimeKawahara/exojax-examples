@@ -1,0 +1,62 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u standards.py",
+  "expected_outputs": [
+    "standard_links.csv",
+    "standard_cores.csv",
+    "standard_subsets.csv",
+    "standard_profiles.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/Luhman16A_m79_dataandbestfitmodel.dat": "20008c6d03675309f155603e475c1070d08ba0ff96b31f8aa22c396e02c11926",
+    "data/Luhman16A_m81_dataandbestfitmodel.dat": "8be322cf72422dab18a70004c314e5e498ed31046c1df5fd93de8db67888acbd",
+    "data/Luhman16A_m82_dataandbestfitmodel.dat": "4af4ebce4559431910ab6a10071989c6e1d9051ab3fb0ece4b0b3a6e25da12bb",
+    "data/Luhman16A_m92_dataandbestfitmodel.dat": "5420bdcfccc5dc36342f7fde44c82caa2832d4022ad6e6d610664bceeaa44a64",
+    "data/Luhman16B_m79_dataandbestfitmodel.dat": "0792067954d498064c98dc01b6a1a5007d0e763f7474c958fab44e3ab980ffce",
+    "data/Luhman16B_m81_dataandbestfitmodel.dat": "e4562642cc10c4c74477a85abacac5e1df8f16e7169bcc241bf447cb5278bea7",
+    "data/Luhman16B_m82_dataandbestfitmodel.dat": "159dc6b83b9ed20f03c4813a791c3d70914001fb160e0993c039db714cbe76cd",
+    "data/Luhman16B_m92_dataandbestfitmodel.dat": "097be43fd58a66d80fd598f05ac4432be6eac6bb48175c112b6a72772ce5ca0f",
+    "data/each_epoch_spectra.zip": "16977a56576039a1ac69c4991ca68f40455fcf426ea8c6322589100ef77ea03f",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/raw_log.csv": "88d5a48a914902bc3e55031a24b6add8fbf7234ab138ed84fd648fc8ccdf66e3",
+    "data/reduced_log.csv": "24675ce77e23139bf43309e4fcf9a9dc9487dae561697cee9d039516636a736a",
+    "epochs.py": "67ec35361fa87aeb96b1340ddf306ea02146908be8d8c63b37d1b612f2b59443",
+    "frames.py": "d26db11fe76c8eca867ff93577ce5606c9632d1e3f7bb54436eb9718104fe3aa",
+    "mceg/evidence/rrSpring_archive.csv": "d51b21a44c097e0270008f7e77fd05475faaaa05eb2b06a534a223e5e995aedb",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "standards.py": "1293fc858087c6a8e0f9e8401a3231e6d3a4ab4ffb3aee20d82b8ad28cd8fe97",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f"
+  },
+  "parents": [
+    {
+      "finish_sha256": "b4a4048263c307562d184bac39f67fc93bd7002b5704f6a30b85aefcd17bbe40",
+      "trial_id": "38df636d76ca474ea51fd81d71fc7946"
+    },
+    {
+      "finish_sha256": "904837cd9082eceeefd1b2d4949355ce3a2b53f9d8b515c75e3c16eb567377cb",
+      "trial_id": "058fd628512549d5aa40567dcdce0271"
+    },
+    {
+      "finish_sha256": "94bd52dcb45075532f14940957e0ab4ef042e86cc0263ff4b27701aaead2c1c9",
+      "trial_id": "8f963cbec39241c8989322176eb7d606"
+    }
+  ],
+  "scope": "Cross-check all original filename, date and barycentric velocity associations. Compare the two standards excluded near Br gamma to the other observations, distinguishing known RRISA associations from time proximity.",
+  "settings": {
+    "backend": "CPU float64",
+    "bad": "HIP 53836, HIP 52407",
+    "epochs": 93,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "sites": 4
+  },
+  "started_at": "2026-12-21T05:39:18.753325Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "43ef82503e65455194b3d54c37c69f88"
+}

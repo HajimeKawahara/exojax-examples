@@ -1,0 +1,39 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python cell_shape.py cellCompare cellHit cellMM",
+  "expected_outputs": [
+    "cellCompare.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "cell_shape.py": "cad99b7009bedd86e34f0197ac667dd788ae4a96e92528ca77d237a529d6ba39",
+    "mceg/evidence/cellHit_profiles.csv": "1cd856bd36b965555f93b691736ce420a600815b66491d4f3e727b667f4e4657",
+    "mceg/evidence/cellMM_profiles.csv": "bf096f761ba9e522d0e754b4e62028ffd1f5a09016db93251505b3c4e2d032f5"
+  },
+  "parents": [
+    {
+      "finish_sha256": "7390423d29ed614d0bd0e5c3b87e5b7813967dea5c4f05e9470725cd207ce729",
+      "trial_id": "47d0960573db40568d9e013c2732d258"
+    },
+    {
+      "finish_sha256": "63c9b034d474f9fa16598feaf0c5f2f8a8475cd9cf17e5314419444ea773c662",
+      "trial_id": "df46dc8462454083b312d5b4ffc85311"
+    }
+  ],
+  "scope": "Contrast the methane optical depth at +22.5 km/s from 6144.809 cm^-1 against its flanks. Check the full shape after projecting smooth modes, with and without a 297 K subtraction. Both tests use the same eight gas cell spectra.",
+  "settings": {
+    "backend": "CPU float64",
+    "contrast": "8.5,22.5,36.5",
+    "energy": 1800,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "numpy": "2.1.0",
+    "projection": "0,1,2",
+    "python": "3.12.2",
+    "velocity": 50
+  },
+  "started_at": "2026-12-21T12:10:45.614363Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "6b64bf6d00d04af8be1a8c97c4854494"
+}

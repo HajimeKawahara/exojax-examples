@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:32:22.342939Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "clip_A": {
+      "unit": "1",
+      "value": 0.000422475
+    },
+    "clip_B": {
+      "unit": "1",
+      "value": 0.000284246
+    },
+    "groups": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 7.0
+    }
+  },
+  "outputs": {
+    "groups90_A.npz": "e89b7656158310708103f4e953381288cfe49a43c1ddeacbf68d660d4bc1492c",
+    "groups90_B.npz": "21ace6cc2b44f5fe7f1a3c6ff7ea87326f6891465d7703a952cb5b1e72aec0a4",
+    "groups90_column.csv": "d0545c5de88414970bf491c3ab4a019904b797c39c7895ec256108403c81137f"
+  },
+  "start_sha256": "fae0ade2967b045ff14cf350b96a29cda3de98dfdfafa666b9da86b03d849667",
+  "summary": "The base spectra are identical to grad90 for both components. Replacing the direct removal of seven AYT2 lines by a version capped at the available gridded total sulfur opacity changes the emergent flux by at most 0.000423 of peak for A and 0.000285 for B. The two spectral changes include the four strongest groups and a common abundance grid.",
+  "trial_id": "ed0f51f716c34c2f913e55432a854037"
+}

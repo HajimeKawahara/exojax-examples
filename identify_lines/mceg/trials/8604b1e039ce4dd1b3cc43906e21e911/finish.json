@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:48:38.492280Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "central": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "flux_a": {
+      "unit": "1",
+      "value": -0.0007
+    },
+    "flux_b": {
+      "unit": "1",
+      "value": -0.00079
+    },
+    "lines": {
+      "unit": "1",
+      "value": 9.0
+    }
+  },
+  "outputs": {
+    "coRevH_A.npz": "6d4b5dee4637a42c855305abe7a6c110ab14cb3060e8431822241e289c84c4da",
+    "coRevH_B.npz": "1f8ff81024818230bfb27ecdf378f6489e79c9efea7f74a99e157c3941df5314",
+    "coRevH_controls.csv": "46d3c2c828f451fd5a7cc573e42d1ae2cf67580d8037722685b74ff3f99e7b3d"
+  },
+  "referenced_outputs": {
+    "coRevH_A.npz": 2011852,
+    "coRevH_B.npz": 1976556
+  },
+  "start_sha256": "af3218b081ec17ae7c8fd47e426980069a22b4979ecc65ecdcdf601652d4a714",
+  "summary": "The order 110 fluxes reproduce the reference arrays exactly. Before instrumental sampling the full revision changes the center of 1.62739 by -0.00070 and -0.00079 with similar magnitudes using HITEMP. Most of the change is in the three line strengths.",
+  "trial_id": "8604b1e039ce4dd1b3cc43906e21e911"
+}

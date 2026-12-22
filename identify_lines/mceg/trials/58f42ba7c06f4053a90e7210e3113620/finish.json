@@ -1,0 +1,22 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:56:41.810439Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "transferred": {
+      "unit": "1",
+      "value": 17.0
+    }
+  },
+  "outputs": {
+    "wideCO_B.csv": "b57bb597134dfd5bdc4d1ef2cb508276c80c909a5a7aa65ef9625820093fa1c1"
+  },
+  "start_sha256": "ec85d1bbb67f377707ce202fffad6511687b156f772886728cc743dabd3c3d79",
+  "summary": "The selected water strength changes at 2.29393 and 2.24378 give +21 and +13 on B against the published baseline. The 2.25475 empirical shift fails to transfer. No positive network explanation.",
+  "trial_id": "58f42ba7c06f4053a90e7210e3113620"
+}

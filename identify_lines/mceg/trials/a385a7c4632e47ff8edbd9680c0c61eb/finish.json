@@ -1,0 +1,23 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:25:54.427568Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "sites": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "t6pinNew_profiles.csv": "a96fb6b0d287504a585cd21781655a00454755c363ca4f2a8eeb9f7b15a30ead",
+    "t6pinNew_scores.csv": "610224c73f3a0ce3974bd534faf4475c1ac1f9e1e97ee84612c778bf821189ca"
+  },
+  "start_sha256": "7466082763e2a980cf4082958b322a98dcd81e68cbcf6e2ee48625b95a727073",
+  "summary": "All additional m85,105,106 tests have absolute T6 gains below 0.5 against either temperature background. These wavelengths in the T6 dwarf are strongly influenced by CH4.",
+  "trial_id": "a385a7c4632e47ff8edbd9680c0c61eb"
+}

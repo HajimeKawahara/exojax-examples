@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:44:58.747323Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 596.0
+    },
+    "targets": {
+      "unit": "1",
+      "value": 246.0
+    },
+    "targets_4": {
+      "unit": "1",
+      "value": 108.0
+    }
+  },
+  "outputs": {
+    "umbra57_fits.csv": "63e4c65bf15485b9a75602094846094d1d5e22ee58e261fbf6c8b0978eca3225",
+    "umbra57_targets.csv": "e6175fcd1d675c5e618b62b5890fc58c38d41f2ed9fb29963c902305b4bdb7a7",
+    "umbra57_tests.csv": "5d95e39b43aa97193abfd388a56fa753d05a01c0d2f2e2ec04c9bf9edf7a9ea8"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "1f1de455ead465995216b5caee5f5db3374e1b0680a6e4eff8250753d1d68dcf",
+  "summary": "246 target and 596 control comparisons over the two FTS spectra, three temperatures and two absorption models, with 108 target comparisons in spectrum 4. The nearby line 227941 is favored in spectrum 4. The proposed 351571 shift needs a separate comparison.",
+  "trial_id": "1c8171ed28ff4b508d76b5d0d85f2504"
+}

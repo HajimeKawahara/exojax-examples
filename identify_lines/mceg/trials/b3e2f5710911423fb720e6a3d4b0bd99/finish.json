@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:39:16.045877Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "order": {
+      "unit": "1",
+      "value": 78.0
+    },
+    "peak": {
+      "unit": "1",
+      "value": 0.004653816877
+    },
+    "weak_error": {
+      "unit": "1",
+      "value": 0.0001277682158
+    }
+  },
+  "outputs": {
+    "traceMMfull_78_A.npz": "7d1efdca98e96a4fef541a0d12b9df355fc5f8595cc2e0a52f46bdefbbeb11ea",
+    "traceMMfull_78_B.npz": "6fe8570cdc4360e773f7bc3dc16f58d34ede8f55486319c553c3128f6b4fded8",
+    "traceMMfull_78_check.csv": "32788593860fbb2bfcb73ce7f8076d05790449ce21b4b9f7f8d2523a26eeccd7"
+  },
+  "start_sha256": "341aa4c03ad03feb13a3688159086608c9d4e121fd98aec122a36cc5233758c6",
+  "summary": "The integrated absolute interpolation error for the weak groups at 1430 K is 0.013 percent. In order 78 at 20 ppm the weak opacity changes the background flux by up to 0.00465. The precise and remaining opacities sum to the full result. The revised energies are used for both populations.",
+  "trial_id": "b3e2f5710911423fb720e6a3d4b0bd99"
+}

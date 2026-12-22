@@ -1,0 +1,22 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:58:54.421464Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "verified": {
+      "unit": "1",
+      "value": 38.0
+    }
+  },
+  "outputs": {
+    "crowdOther.csv": "3fec55a5927307990dfa196164d748270875c22a11f7a44574240d656cad522a"
+  },
+  "start_sha256": "544abcdbbe6cff9ac78a11016db6f7dc0333fedf3e1905a578aa146b9c95283d",
+  "summary": "The 38 null-scale checks match the free continuum scores within 1e-5. The linked 1.592589 line remains positive even at triple error scales. The 1.75064 and 1.995506 gains shrink markedly. 2.003437 is consistently negative. The 245991 companion at 1.771051 becomes insensitive.",
+  "trial_id": "a9c2490cd5214c34840880f749ff6f96"
+}

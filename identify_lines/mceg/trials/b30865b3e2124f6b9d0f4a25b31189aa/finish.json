@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:15:39.260806Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 2.496577694
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrCtrl117_fits.csv": "e066be22bf6346596c36d6bd9637ca607871bdb3386061e42cd70a0eba452e49",
+    "rrCtrl117_profiles.csv": "d55d82f6b5407703f66c242b8bbac7472d6a77c3965bde0566b315138af6afbc",
+    "rrCtrl117_scores.csv": "66a78defd831865636041cfeb52b79ab13b415368d312527259c5a39b7fb490d"
+  },
+  "start_sha256": "95e846ba9a3f1eab2b09d575e70ce0dd0ef02196b85248a60fc43b3f24e58f04",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 1.53842 w24 56/56 (20/20 nights), 56 and 2.50. The water shift helps both components in the resolved spectra. Five calibration parameters hit bounds.",
+  "trial_id": "b30865b3e2124f6b9d0f4a25b31189aa"
+}

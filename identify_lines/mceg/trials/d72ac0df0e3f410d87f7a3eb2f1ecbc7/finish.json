@@ -1,0 +1,20 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:01:30.138109Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {
+    "water276.pdf": "c103bcbcb5d9b0f60523dcc4f3e0007561074919c4586c47f4c77bbd972bdb9e",
+    "water276_blend.csv": "7301558abb1399202c9aad26a6c564122c6bfd6c47071b37f7c656e0e0e5bd7e",
+    "water276_transfer.csv": "8283474fe706af607e2ad33d3ec4f75774352ad24ceb82a42d55e6d8de6fa00f"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "13b8bd4c5d22a454f8b84f3d9933c08a2dd47168c48bce6b1044d6ef67885a87",
+  "summary": "The two quantitative tables agree byte for byte with check276. Superseded the draft visualization because it connected distant data across masked pixels.",
+  "trial_id": "d72ac0df0e3f410d87f7a3eb2f1ecbc7"
+}

@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:00:29.643178Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "flips": {
+      "unit": "1",
+      "value": 262144.0
+    },
+    "primary_windows": {
+      "unit": "1",
+      "value": 45.0
+    },
+    "repeat": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "stars": {
+      "unit": "1",
+      "value": 19.0
+    }
+  },
+  "outputs": {
+    "shared_peaks.csv": "ab89a20df05a8e20522cd44eeaf0a7e0ef328589dc8f1316fbb78780bdd78ad6"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "6f7a920e5e3355a7d20e8570d7a295acd29832457f1eed777a95079cf805f186",
+  "summary": "For the common fixed atmosphere, 24 of 45 eligible continuum windows pass the joint 19-star sign-flip check at 0.05, with both held-out scores positive. A second throughput fit agrees in sign and within 6 km/s for 23 of the 24. These are shared model residuals, not 24 line assignments. The peak at 1.62739 um has the opposite sign to Luhman A.",
+  "trial_id": "8fd9995871e24339b63f9d9b279d4218"
+}

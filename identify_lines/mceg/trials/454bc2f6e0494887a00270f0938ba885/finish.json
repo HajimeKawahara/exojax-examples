@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T00:12:56.478357Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "matched": {
+      "unit": "1",
+      "value": 63.0
+    },
+    "split_improved": {
+      "unit": "1",
+      "value": 17.0
+    }
+  },
+  "outputs": {
+    "directenergyT13.csv": "6bb4e3f19a1f43c7e1109d638dc474d535baaec35b757cac1f3dd0e355aa3462"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "97ed639b07c98863a6a83439a141c4923b1e184e875356985290f4ae41620a90",
+  "summary": "The 63 repeated scores have identical signs and the maximum absolute core change difference is below 1.1e-6. The mixed energies help both A and B profiles and 17/19 comparisons but make the A core brighter.",
+  "trial_id": "454bc2f6e0494887a00270f0938ba885"
+}

@@ -1,0 +1,90 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 11 taskset --cpu-list 16-19 python -u crires_seed.py classicSeed classicPilot",
+  "expected_outputs": [
+    "classicSeed.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "absorbers.py": "b05e2241c3e918d84b4b86686e973eafccba9e10ff573b2639d221a1cab6185d",
+    "alternatives.py": "0efa8fff51319353166d0ae3decee3890c229b1d3313812558c731b123cf087e",
+    "ammonia_family.py": "dfb152f1702f970776d9b0b964559d8afad165d1c3a00f40867ad0cc4f22c8c8",
+    "ammonia_transfer.py": "9e7d5950cb7d460fb67872541fa8093c7f9fa99b36b62aac977514a598efd4d8",
+    "anchors.py": "5aef82040c1d74298a73c86016df8230ca14744c9266bac4ac986c78a368bc94",
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "crires_seed.py": "dd509b5eca13c1639473e834fb5453be4f4ff159e236257596b0d259e8682b48",
+    "crowding.py": "ea8661ef42f8cc0b2cfa159193961e41b0fde2497422decb2362cb1de2fb9a3c",
+    "data/classicPilot.npz": "6a55f83780c91d9af39bce2d7b770449afa848d385e3d7485496eb0c394e2693",
+    "data/condRZ_A.npz": "a5be7524d7c3293499b78f359e1d2fbc6223e6fd71658f1df1c31e152f108554",
+    "data/condRZ_B.npz": "eab1ccc5bd778c3404fb2e695e00834144650badf3956da7e6e0f67a65e16bec",
+    "data/hitran/CH4.par": "60fc5c96e7acf336b61dfcffdc20a7b675f9e83a2bc7c6fbe8981661561e8172",
+    "data/hitran/CO.par": "94927450fbfebd6ccb05528fc58a254c875d0464c8225f323249c8c18225f775",
+    "data/hitran/CO2.par": "23d1508f42885d8c9c68d1a2fb5965763cd85cfcbe3ab2f850c8b1d24a71d1a5",
+    "data/hitran/H2O.par": "bb4b0ada6a3df37ffdb88febb7cdbcb1ee2ff8cdb328f3773cbf32b6fd1ac03a",
+    "data/hitran/N2O.par": "e49afc18be051131ecf17201a08476f8ff08b1b2472e7c3c3c95d60b7afa8308",
+    "data/hitran/O2.par": "5f55e014fffd9e38edb70cb54b4bd6b1b07ff84d6ade35602d6d48636573be66",
+    "data/hitran/O3.par": "4594b6f1326f5f81b59dda4c5950f40e269c394ddb29e69176e7259934cb4980",
+    "data/hitran/standard_atmosphere.npz": "ba1291629264bf6841dd646f2ed146b434f87944adaa211b879969afce43dc02",
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626",
+    "explore.py": "deec7b2a94e847710701f20a972e429d5963fe2c725982b9c50f7364de65d4fd",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hotparts.py": "65469680f47438c83f1ad967e88a25cfacc04f639ddb287f7d2b96325b6f71ab",
+    "joint.py": "8a82a5b389bb32e3cc00dfa966bbe3333cfd06cae328039f1b6e7c8169817c02",
+    "k_heads.py": "8ba89671ca020dafa2a5a4792db94f37a70b72775efde8a61411d244a26078c3",
+    "mceg/evidence/classicPilot.csv": "63456e5b77f0821ee4f85345cfe717889caa2ebfb2b95f151e4de003b7aca932",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "pilot.py": "f74218bd8ec2f0eb4be854ecc17a36de2d88ad21c04f6eaac5b32a793fef5a91",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "rr_flat.py": "a25183ef83ccc54965697769a2a9982403afca2ab28e282fa69ad8eedd1f80ad",
+    "rr_heads.py": "a4ae2e2f26d16d7b2edc4791bca97b5bca0ac5b31c9a95f45e0576e8f8578c96",
+    "rr_register.py": "d337b1b5a8a75351d6e627012e5ccb5bf3749aa2c1698356a1b7d534e3304732",
+    "rr_science.py": "980e079c1c59b2e0f6b96528462808914e8ebfce63dd7c9e635949ed9ae89197",
+    "sulfur.py": "5d6486e8bda4e95189e43d287c4f62ec60be3e6ad378686f5f752b4fd0024f97",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "trace_fit.py": "7af3efacdab7467b2da78a784228df9c88113c48e652dbf53b0c398678ba55bc",
+    "trace_opacity.py": "615ed768b6e511213030c3c4e0ff78e0fda4321d19f3b8f1265889af6454d984",
+    "volatiles.py": "a50baf2656725806ca21c9864b69a30ce5a987efbb999a8b9a689669cdd5445b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b",
+    "window_scores.py": "8b481ad5c8da421b93a8b8f87ecc1d130f30148afa1f510ad4411c80e5eecefb"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "a5f6dcc829be423763c3c252978c260c37d0bf7a3f462ed41fd7c1c0a4eb292b",
+      "trial_id": "e9fc4f3d87534614aeb63016eebabbbd"
+    },
+    {
+      "finish_sha256": "4b58d8e6c852d72e5d225c7b7784ca792d955b2d66bdd95653a41e517407a903",
+      "trial_id": "822bfda84cb94b39acb61d411be0dccf"
+    }
+  ],
+  "referenced_inputs": {
+    "data/classicPilot.npz": 6053423,
+    "data/condRZ_A.npz": 1935301,
+    "data/condRZ_B.npz": 1939639,
+    "data/hitran/CH4.par": 21483357,
+    "data/hitran/CO2.par": 20135948,
+    "data/hitran/H2O.par": 10693781,
+    "data/hitran/N2O.par": 16878435,
+    "data/hitran/O3.par": 5681529
+  },
+  "scope": "Measure broad velocity offsets per detector and per segment with telluric and combined reference models. Protect all Table 4 sites and the 2.303749 prediction.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "guard": 170,
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "parent": "classicPilot",
+    "python": "3.12.2",
+    "selection": "control PSF and SNR"
+  },
+  "started_at": "2026-12-21T22:19:26.041856Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "b9a4f9394d074d7b989d7e853547ad2e"
+}

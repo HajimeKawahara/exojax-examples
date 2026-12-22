@@ -1,0 +1,65 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 10 taskset --cpu-list 32-39 python -u bt2_width.py blends",
+  "expected_outputs": [
+    "bt2_blends.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "bt2_width.py": "9e5f0e8846b1a4e2f99a326eca3854c526338f0b62a8fd0378e054635e8a1031",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/bt203500.dat": "6f48ff199ffe39286dd04cf7070b330a35cae04b70c06c09d42bfe1943283ba1",
+    "data/bt204500.dat": "db75bdc8fc6db79509cc7a45024dc61e70e220a73f0ef72bd42306a34eee4520",
+    "data/bt205500.dat": "7b0b762c2462400a2dbb1358ae665181341f113c13e2b788fe2fc479fce0020c",
+    "data/bt2_grid.npz": "b99701fb0e6f1b1ff2e92df3f8e9d02855ad63d24d070ad23529b2fd18d0bea1",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "mceg/evidence/branch_open.csv": "a0b592b638a74035fe1895e5e120b9293adeab4a5f18f8042aa2705fa5a14c5b",
+    "mceg/evidence/exact76_lines.csv": "97b32832c881b9f83356fc7ff9e06ded4030db82022107011ced709fd3f3f5b0",
+    "mceg/evidence/exact79_lines.csv": "e3dd4b3821695b64147b63b7c02d5930d5b47f15d40758f5b2b8db5e149e8bc0",
+    "mceg/evidence/exact81_lines.csv": "e0b7ca10e3f272420549b2149c31e30d2c1b74c94921e716687447039afb36ca",
+    "mceg/evidence/exact83_lines.csv": "dd3c1bfba532a7c9e784b7aa08f0c53ca6272341a2583d7d6191a74e8779586b",
+    "mceg/evidence/jThirteen119_lines.csv": "514c3b0fe50980f3dfe2875328cd847590024729720a41884f22652520c6e828",
+    "mceg/evidence/jThirteen79_lines.csv": "4578fe17fd8d7bf53f6db44e918fbd51e140c4e4ff9d23bd50ba4ab4a178d400",
+    "mceg/evidence/wing_lines.csv": "b56b6b64f19dc83dc4b92b688ca8b62324884c297f11adf8e37d7e1cacb4d799",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "413a64a42ffbe75864d44a2dae7f7374f4ee377efab0086f851fe333a62786f3",
+      "trial_id": "26e6e9596d4f420f950b2c6e38982d9b"
+    },
+    {
+      "finish_sha256": "0fc5a76137e2dce42726b4bd729febf81fefb9f7e604f153390cd2d332736318",
+      "trial_id": "571a31982fa9428aa0b308cd9589e6a0"
+    }
+  ],
+  "referenced_inputs": {
+    "data/bt203500.dat": 2422421,
+    "data/bt204500.dat": 2259648,
+    "data/bt205500.dat": 2553846,
+    "data/bt2_grid.npz": 25084115,
+    "data/levels.npz": 16650480
+  },
+  "scope": "Test whether the R-branch width trend transfers to water surrounding six blends, including NH3, H2S and the Brackett delta region. Select controls outside Table 4 by predicted isolation.",
+  "settings": {
+    "backend": "CPU float64",
+    "control": "Top 15 per J pair, beyond 130 km/s in BT2",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "h2": 0.85,
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "pressure": "0.001 check, 0.600 and 1.500 train, 3.000 test",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T18:53:33.059559Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "10e7dc492d634a1d8e0f184b75e85bc7"
+}

@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:09:06.812588Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "lines": {
+      "unit": "1",
+      "value": 1140457.0
+    },
+    "lists": {
+      "unit": "1",
+      "value": 25.0
+    }
+  },
+  "outputs": {
+    "fullSmall.npz": "1d7735c21550e11a51b156836163feca7ac119e091bb56589f67d4e5bb92bef9",
+    "fullSmall_counts.csv": "691d32cc554c8ca2f5632abf5be160631cb66b6a4d1bda6020187f575ffc7cd9",
+    "fullSmall_limits.csv": "39a1d795750f8d84ed4d9ac9361e2553dbff801f2fce01512ef5b2f9fc755386"
+  },
+  "start_sha256": "e7440621f6182db3e71c316887b306bfea65c7ce2112b62d5dad19efbec29b17",
+  "summary": "The 25 full line lists give 1140457 in-band lines. KH has the largest rainout envelope among these metal hydrides. Several lists have substantial discrepancies between the supplied fourth field and the state differences. Keep them separate and check both before adopting positions.",
+  "trial_id": "033baf1f9354425a939b3fdd4d5d1f15"
+}

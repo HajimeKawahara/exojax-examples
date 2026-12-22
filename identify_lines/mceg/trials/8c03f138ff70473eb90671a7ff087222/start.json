@@ -1,0 +1,167 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u nod_review.py",
+  "expected_outputs": [
+    "nod_review.csv",
+    "nod_review.pdf"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "mceg/evidence/edge_repeat.csv": "44a7fd508bc18d49828dc5bb1172b4ac6abd4030b78c2a146eccf82a1b390cd7",
+    "mceg/evidence/nod76All_fits.csv": "79633f0335cf38350ce63f842563b678a85b0f85dec2c733dde667bd9bc5d0eb",
+    "mceg/evidence/nod76All_scores.csv": "b04f9b1a94ca9aba377a2f0c6bd0f794126df588b2c92bef8fe3d0c8833c24fe",
+    "mceg/evidence/nodExact76_fits.csv": "a27d43e58ba5d62bb694724579688132ae15db24dd6d082fa3de9454d01e0755",
+    "mceg/evidence/nodExact76_scores.csv": "0be8be08f2f945fbb9bc70a74b51cbfe48f059df6e68445b6d82243cc1379f82",
+    "mceg/evidence/nodFit100_fits.csv": "b831778af72bdfa267fc98db129c6bd822232ce0fa8be1079605ea25165890c5",
+    "mceg/evidence/nodFit100_scores.csv": "2c3c14f78717b126a106096a0e6dfa50cb4f84438608afc1c6780900c418ab0f",
+    "mceg/evidence/nodFit101_fits.csv": "af34327eb8dabaaaf868233c70e4ea5477a69d4fe0f75883f7e5cb0b90a8cd35",
+    "mceg/evidence/nodFit101_scores.csv": "83d7e6b61099fbed6dafc50191ac25aca77cd287ca6db8a723c4fb681e3c25c3",
+    "mceg/evidence/nodFit102_fits.csv": "b1274ecc82b98516668589ade45135c7ad67ffb9e03cc020161b3c8ee8f1dc1c",
+    "mceg/evidence/nodFit102_scores.csv": "2d9572f1e9f6ba42c335c18ddb1a0a93bada9da45ada8ccb4d615bc78f751a8f",
+    "mceg/evidence/nodFit103_fits.csv": "33bd5c56c39cbdedf415b7f1352a6b92f9ea8e42753ad64a4c6f2076fc870e9e",
+    "mceg/evidence/nodFit103_scores.csv": "f1e26727ec748bb5baef7a58050efee331f827cf499649c89b7e68cc24dea612",
+    "mceg/evidence/nodFit110_fits.csv": "98c9bcb629256f9088fb9056d42e92c3235796639edab14538b6f248b3b9d79e",
+    "mceg/evidence/nodFit110_scores.csv": "8171f7ffd2bc726f73cc6bf15d487803f06fbc1ab01c324cc08803d9b1d32d9c",
+    "mceg/evidence/nodFit118_fits.csv": "221c2ef1b374f8dd0dab119dcfdf26c97b26efa8fa8b9945d2aa30775baac9af",
+    "mceg/evidence/nodFit118_scores.csv": "1296b83ded065606c053316c190671a20aef8dd7b6c59b2c0a1a8120cf8897b9",
+    "mceg/evidence/nodFit119_fits.csv": "919532b714d37c6feab588dd70535441461dfb40af2e6f1a3e431619e5838a4e",
+    "mceg/evidence/nodFit119_scores.csv": "57073cfaa83d189d61f96490229901f387795fce5fb8d8aeae2f37d0ac7dead6",
+    "mceg/evidence/nodFit77_fits.csv": "74f9907fd75260a8216fa14d67628560452104447a6669eee742f8a825affdd1",
+    "mceg/evidence/nodFit77_scores.csv": "73b41a7a9f02c254c8ed12104444a40ff888110881899426a897aaf5304ac175",
+    "mceg/evidence/nodFit78_fits.csv": "9435c5938a332756d6d2e41566b2b88ba9ee61c8df86cc74432bb91a2a0f41bb",
+    "mceg/evidence/nodFit78_scores.csv": "89e7f965e807851b5a40e5b61758ff712b0b4ca8813f80c6df1f679a3dd9c6ee",
+    "mceg/evidence/nodFit79_fits.csv": "9f853afb190bcb8a37367e1b1501c71f8922fdbdbded6aa35a8eee2fd8e8f6dc",
+    "mceg/evidence/nodFit79_scores.csv": "16c9a3c0637f38997a1453f8aadf76d8a5d4cb99d939d668b5b5d0cd63c61805",
+    "mceg/evidence/nodFit81_fits.csv": "d1d9b7ef1f452f8b38b57c781d898c2a0d6666b522607c87d7ab90ada0150df2",
+    "mceg/evidence/nodFit81_scores.csv": "0e8a0995a911f0eb9fbfcc5d42d6fe317871e9f0a8dec70b04787d51db00962e",
+    "mceg/evidence/nodFit82_fits.csv": "b8eedb09ad4b6ce6cba7e0062cdc0815cf06596e1d9c2e867a2f7afd82e5d41d",
+    "mceg/evidence/nodFit82_scores.csv": "f806f7fdd54bae3dae6346ccebc90baee256e343dd35e50bcfcfb4249b202480",
+    "mceg/evidence/nodFit83_fits.csv": "f9a65c6001042c827b6b58f723777e97f3044beb895de23d501d3ac115b39ba2",
+    "mceg/evidence/nodFit83_scores.csv": "520691e36556c67d4a54e6ddc2ed33c055165e6a24f59e2054727662856e29f6",
+    "mceg/evidence/nodFit86_fits.csv": "0a79876b152983ed3d3f54094fca0e38f8846e70042ef59b186daab2d6fadff4",
+    "mceg/evidence/nodFit86_scores.csv": "20c297ada4b9039f50eca1030c384879d8c1f7f3c12bacf5c0b46ed9ae5b46af",
+    "mceg/evidence/nodFit90_fits.csv": "ecef68aff6e3015397a640950d95d244d78ea2687e63eae7f26974259e9fb241",
+    "mceg/evidence/nodFit90_scores.csv": "bd298fadb8865dec27abe2e5858a0d7bea248dbccab1dc4eeee0f64c3e9616bb",
+    "mceg/evidence/nodFit92b_fits.csv": "cb2af9fe53d7e2ad59ed5ef9c5e7c193295411fe655dc876080ba8df6967862d",
+    "mceg/evidence/nodFit92b_scores.csv": "745c715540a9a4775b119622a7771da1fc2bbb66cc90e34b6eaf54be04bc3ee9",
+    "mceg/evidence/nodFitBr_fits.csv": "22d97839e955523eb8d340cff65159d34a267212a28e61b08c8926e8bb4b7fa7",
+    "mceg/evidence/nodFitBr_scores.csv": "8fff31533c0f202ffe143d7c0d58171be47e923bc70bd56734450928663d4cb6",
+    "mceg/evidence/nodFitSpin_fits.csv": "67e1e14ef6bc8e2e154a913504ccd5eb0925b5bdb84f06ac86bce12c705af13d",
+    "mceg/evidence/nodFitSpin_scores.csv": "be2815f1adb935791688fe146d4f8f548a1cf4f6a005a2f3050cae8a1634f368",
+    "mceg/evidence/nodJ79_fits.csv": "73c107116f8b546c77ed00e6551c8a3df2a03d127301399441b606ef52025958",
+    "mceg/evidence/nodJ79_scores.csv": "3b6ef9f889f63244bd2608f84aa1b57d49f0ea115e8e5276bbfc5adc7f8b18bc",
+    "mceg/evidence/nod_contrast.csv": "a67a1d6b982d5b3baaa0129da458dc2a90dd1dda3dc554f9996acbd41349c37e",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "nod_review.py": "1880f59fc18ff6bad3a8556ca4b1448bd7a09dc94a2bf10d1a2b86ff422edd62"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "30475b9aeb6d672b58a3503011977133f0e2285eee2d9fc03a60fe3f3e77aa03",
+      "trial_id": "797637ad8ba8499792800a4967613d99"
+    },
+    {
+      "finish_sha256": "63176ad8f31d54a7253c6321d8d61927fb61b529dbd82369d91491a066c103c4",
+      "trial_id": "626a5befa0a943e18f3e7923a9a44d28"
+    },
+    {
+      "finish_sha256": "b5105be626259d7695f9f6c73825109f7e80f8303a6b990f35f0cf48fd3d1842",
+      "trial_id": "27c0c6d6ee9f42e8bc00d241a227acfb"
+    },
+    {
+      "finish_sha256": "fe59b03337e65c161809cbd14ca088728cbcec409b6dc3784108d14133565ce6",
+      "trial_id": "78e47cc7880843f0b0aa35cad84cf53d"
+    },
+    {
+      "finish_sha256": "74baa087a23f91368ea3be846f1df2e09e105b14aae478cd78a726c89fc729ce",
+      "trial_id": "c6d9a4fb138f4f2388e91d0b63a64e7d"
+    },
+    {
+      "finish_sha256": "fe6fdc387eeeffe104a9e72cc8ae2e5c44f13c5316dab36ef68d688fac41c98d",
+      "trial_id": "c89a45f0744f4e1bbaa22da9b9abd424"
+    },
+    {
+      "finish_sha256": "bf8376090da13cdd1dfff09d46fdef321c3b7b9d30778419f2d29af9888d5590",
+      "trial_id": "87de55d3268548918c3ca9e2416e7661"
+    },
+    {
+      "finish_sha256": "2356f478b78504eb3bfed0052628261ba742883e5f84b0f81c88ec20653a8242",
+      "trial_id": "85d4cecd3c834570ad0de04e65eeb6ff"
+    },
+    {
+      "finish_sha256": "1afa527e0987587fed8ee7efe951dea5824e5539e542d97d2859a8c7c65c70f6",
+      "trial_id": "8b136dc1fceb4555a48505cacbad793c"
+    },
+    {
+      "finish_sha256": "e92d9cb7f0adabaa236a8a8657778d80b822f3f633149bf1dc85e82225d011ff",
+      "trial_id": "db349ead29b54468a78ab4d24bc760f8"
+    },
+    {
+      "finish_sha256": "b49f7dbd2c0d19c84d5ca5c6cd160ff4b5d64012a1d612319ce5bb9465260904",
+      "trial_id": "7b6097dcfe604f97a5e4eaeadeeaa3ae"
+    },
+    {
+      "finish_sha256": "58ed1b486cd9f8324d505b10843d2724efa4e3ad6de7167fc6769b77766abc7b",
+      "trial_id": "e94f35e2c0c54463a8514ad6bc7e990b"
+    },
+    {
+      "finish_sha256": "597f329b50a5c4d9c51cfc544c9b5a9bb2776653f50fdc0c55936177a855dbd6",
+      "trial_id": "bcfb403a39ec4b90acb164b8d5c52c5b"
+    },
+    {
+      "finish_sha256": "b30e0d5bd0c3fae6da46c2a2422f9fd2179a80d9628d9779e9e3cd769fd8c094",
+      "trial_id": "04a3343cd83c4aecaf1f7b92f2161091"
+    },
+    {
+      "finish_sha256": "e5d9c4d3daeeb0ff202a6cda1c1a393bb08ad475c8abc33a333ab7ec8e85fc20",
+      "trial_id": "08613bbb352a43b59722118ed067aae2"
+    },
+    {
+      "finish_sha256": "2379aca8c7a964b99d6e190dc9b295b6d6e48ee91d1ffdd2bf254c844dd1828d",
+      "trial_id": "7d188fcc385b4c9f99c4ec83bc54840a"
+    },
+    {
+      "finish_sha256": "77fa399314774a5e7707a3eb9c4c07fca7298b8f6a9a6b94480fa259eed586ef",
+      "trial_id": "4a94973aeb4e44cfa53dd4f25c83ac66"
+    },
+    {
+      "finish_sha256": "da8882b746427cdcd8987ffa9a7617564883083fafdad2948a845da7c8cfa96c",
+      "trial_id": "3f2acb7bcf714c5d8791f92b5e17ad97"
+    },
+    {
+      "finish_sha256": "8922d8250800f6ad53ef74dfb0c024e453caa1a6ca0e18b416a2c988b2091511",
+      "trial_id": "a585dd147fbb49f29871112acc259075"
+    },
+    {
+      "finish_sha256": "9385d40f6f778562fbf6a2a4032d7f78ebba4302601570265ad46ef17e2432a5",
+      "trial_id": "0572dec89f2b40ccbe0dc550d7dfb039"
+    },
+    {
+      "finish_sha256": "b153f99d8069126edd512ec8c20f0fa1d76fa3bd4690c8de9f19a57cde6e681b",
+      "trial_id": "19e80550187a4e468cbdb6a372784461"
+    },
+    {
+      "finish_sha256": "e4cbf7555249d7b04cb1448812a039bdbfdaf5138c82b9bcd453f8ace7507d6b",
+      "trial_id": "28ba75806f4047c29fb4fc6d0b8a18ad"
+    },
+    {
+      "finish_sha256": "95ef556c9cf9f3e25ef2be17875eeafae31c0cb9e46209a2eb5297a5c550bf6b",
+      "trial_id": "23e09c9289bd47678ca2591fbdfd9ac8"
+    }
+  ],
+  "referenced_inputs": {},
+  "scope": "Report all calibration transfers with paired core support and bound diagnostics on the original 18 regions and two comparison sites.",
+  "settings": {
+    "backend": "CPU float64",
+    "core_samples": 2,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "transmission": 0.85
+  },
+  "started_at": "2026-12-21T18:22:42.692606Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "8c03f138ff70473eb90671a7ff087222"
+}

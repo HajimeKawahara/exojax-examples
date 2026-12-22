@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:10:54.334138Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "medianDifference": {
+      "unit": "1",
+      "value": 0.33
+    },
+    "repeat": {
+      "unit": "1",
+      "value": 74.0
+    },
+    "source": {
+      "unit": "1",
+      "value": 19.0
+    },
+    "within2": {
+      "unit": "1",
+      "value": 73.0
+    }
+  },
+  "outputs": {
+    "apacheCheck_orders.csv": "58018b6de897796dcb2ba20b87e511d766c42d490da0ce05467e8c3946d47755",
+    "apacheCheck_rv.csv": "9cdecbe1b1651a14abdbb0c4dc58d61f80fb77b00d6864a3622b0870eb41814f"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "3c153d476461ed6f9bffb56aa1b10cd259c3127f6d57eb3e44461011795c75a2",
+  "summary": "Of 74 reserved visits across 19 sources, 73 give velocities within 2 km/s of the first observation, with median absolute change 0.33 km/s. One observation differs by 16.89 km/s. Keep it out of a stable-star stack. Independent same-quality cuts retain 70, including the outlier.",
+  "trial_id": "8fc16df8ca8a4d67a358ccad69cb4820"
+}

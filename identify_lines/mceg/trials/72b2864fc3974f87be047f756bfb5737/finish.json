@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:49:49.705671Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "ka10_nights": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "ka10_positive": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "ka1_controls": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "ka1_positive": {
+      "unit": "1",
+      "value": 17.0
+    },
+    "sites": {
+      "unit": "1",
+      "value": 5.0
+    }
+  },
+  "outputs": {
+    "width_choices.csv": "d8c4966a7b1aee20f10e19be8a1f4054afd441d3a986f107bcd70ebfece1dfb2",
+    "width_days.csv": "848d7be49dc97896fc6d53c1a2d9f344482bdb1505e6f887622f0a2d09de7a25"
+  },
+  "start_sha256": "a52376e6841c5e5554b5ce9ff8c79c6e88f0acc0a14e37989be6757fe7936cd6",
+  "summary": "With all five sites and the CO 4-2 head excluded, training on other seasons and the same lower Ka favors smaller widths for the H pair. This improves only 4/20 held-out dates. It improves 2/17 at 2.34201 um, 0/20 at 2.34465 um, and selects no change at 2.32392 um. For 2.24378 um the transferred width improves 17/20 but uses only one control and gives a small median gain near 0.05. The shared K rule makes no positive prediction. No supported branch-wide change.",
+  "trial_id": "72b2864fc3974f87be047f756bfb5737"
+}

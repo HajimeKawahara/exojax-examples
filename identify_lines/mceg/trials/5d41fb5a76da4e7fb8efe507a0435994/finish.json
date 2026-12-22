@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:52:29.348485Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "reported": {
+      "unit": "1",
+      "value": 5938.0
+    },
+    "retained": {
+      "unit": "1",
+      "value": 440450.0
+    }
+  },
+  "outputs": {
+    "aytK.csv": "ff3ccbee7b327c28b6d3f5d0e38fd7529915461829f0f4ba4a7f388a1f35a1b4",
+    "aytK.npz": "0d01f2b79d68ad0b402d2485b317c07af6c14a2817840239c9dc878209bda405"
+  },
+  "start_sha256": "669d1b8df4cdd473fce3c0054fe15c0d87768d43c5004f14ea3bfdff6951285e",
+  "summary": "Selected 440450 transitions in the AYT2 interval, 5938 above the reporting cut. There is an H2S cluster about 6 to 16 km/s red of the masked 2.07405 site. At 2.44152 an added H2S core near -5 km/s would have the opposite sign to the observed central excess.",
+  "trial_id": "5d41fb5a76da4e7fb8efe507a0435994"
+}

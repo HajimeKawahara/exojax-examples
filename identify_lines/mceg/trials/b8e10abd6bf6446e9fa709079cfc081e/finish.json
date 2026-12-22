@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T03:19:06.186153Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "fits": {
+      "unit": "1",
+      "value": 165.0
+    },
+    "min_gain_178675": {
+      "unit": "1",
+      "value": 5.687
+    },
+    "scores": {
+      "unit": "1",
+      "value": 309.0
+    },
+    "stars": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "stellarExtra_fits.csv": "53b86de4ece8fadd8f359b27081494caf78698cc386a1df5e08840a2e391268e",
+    "stellarExtra_samples.csv": "37ba67e36e42720182ea4dead9d80ded9ef8a93889415d5d14ad9e6071b74718",
+    "stellarExtra_scores.csv": "1eed3aca8c3615dbaedf7edb86351768604df24e4842f1629acd5ca1c50b5aea"
+  },
+  "start_sha256": "c363642d780c40019e044fb7863c3186605f2d1c1905bc276642e3cd0e0a538d",
+  "summary": "All 165 fits converged in six selected CRIRES+ spectra. For the three covering 1.78675 the 289313 blend gains 5.69, 22.25 and 13.12. The two window centers are well separated from the deep terrestrial trough here. At 1.742305 all three other stars disfavor the fixed link642 change. All six disfavor the 1.52595 trend and favor 1.516945 and 1.52085. Coverage near 1.56890 is uneven.",
+  "trial_id": "b8e10abd6bf6446e9fa709079cfc081e"
+}

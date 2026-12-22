@@ -1,0 +1,43 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:04:32.014162Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "better": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "controls": {
+      "unit": "1",
+      "value": 81.0
+    },
+    "observed": {
+      "unit": "1",
+      "value": 0.0053
+    },
+    "original": {
+      "unit": "1",
+      "value": 0.00114
+    },
+    "other_better": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "shifted": {
+      "unit": "1",
+      "value": 0.00571
+    }
+  },
+  "outputs": {
+    "r22_torch.csv": "e0f337df4de5fde9742c33c533b4ae7b2176cd01318f4d7c022db39264dd240e"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "8af553d5e025a0ddd66202dc2514eea28d9f2fe520d509db3b82667c7b571d24",
+  "summary": "At 3000 K and a Gaussian sigma of 0.03 cm-1, 81 other water peaks predict 0.00114 with W2024 or 0.00571 after transfer at the 0.0053 peak, with the transfer closer in all nine tests. The linked 4340.8563 prediction improves proximity to the height of 4340.86812 in eight cases but that peak has code 99999. Neither 2775 nor 3244 gives a clean strength match. Nearest peaks can be distant and a missing catalog entry has no assigned upper limit.",
+  "trial_id": "7c55f36e5f084980a96ecfabcb538362"
+}

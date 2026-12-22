@@ -1,0 +1,42 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:18:04.308123Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "nights": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "ppm_limit": {
+      "unit": "1",
+      "value": 60.0
+    },
+    "projected_wins": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "standard_wins": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "strict_total": {
+      "unit": "1",
+      "value": 18.0
+    },
+    "strict_wins": {
+      "unit": "1",
+      "value": 15.0
+    }
+  },
+  "outputs": {
+    "sulfur_transfer.csv": "cf37943aaa8c498a34e0989bcfb5038758b30ff230c1abdd6d0c5757e2fee2d3"
+  },
+  "start_sha256": "dcd30b48da21b6cf1f7edd9801285df834a6bf9fec947f767109b8afa47805bc",
+  "summary": "With T >= 0.85, at least two center pixels and a common abundance selected on six or seven other windows outside each test year, all 20 daily medians improve over zero H2S in both calibrations. The median projected advantages are 5.37 and 7.10, and signs persist under the median instead of mean window rule. At T >= 0.95 the counts are 15/18 and 18/18. Later years select the grid ceiling of 60 ppm and typically do worse than the component-specific baseline. This establishes sensitivity to H2S but cannot determine a unique abundance or explain the whole residual.",
+  "trial_id": "c3aa611c2ca44c91a5f0402c8196e900"
+}

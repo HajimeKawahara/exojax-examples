@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:33:11.864789Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "orders": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "profiles_per_component": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "heatBand.csv": "b63c6336475f96fb9ae13a268e1792d033d26cc61f6e77a0279aca88b9c753be",
+    "heatBand.txt": "0d56284300bbcef7863354f3d13eb510748fac7e000776bdf79042ec11d1412f"
+  },
+  "start_sha256": "a9fcf27dbd00ba5ad48701d1438a269e120d8e8155a5bc5aa2d8d501101303e0",
+  "summary": "For the common 001 water branch a factor 0.5 in collisional width improves the atlas at 2.34465 across all six structures but always worsens the direct model. At 2.34201 the direct sign changes and the best controls worsen. This is a baseline-dependent discrepancy. No physical width revision follows.",
+  "trial_id": "c4cefde7ecd64b069387792cc21b9a24"
+}

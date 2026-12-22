@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:00:53.919425Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "components": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "max_error": {
+      "unit": "1",
+      "value": 0.0
+    }
+  },
+  "outputs": {
+    "btDepth92_A_layers.npz": "c6878c5da5dd31e95404f03c799830cd0d55ec4957492a193ccef7d91947924a",
+    "btDepth92_B_layers.npz": "3919f86449525881cc353289a2595cca407c7fc77997dabb35659632767b8cf0"
+  },
+  "referenced_outputs": {
+    "btDepth92_A_layers.npz": 3265303,
+    "btDepth92_B_layers.npz": 3266992
+  },
+  "start_sha256": "aac3a041a85577de01dc21a3a9b9ade135e91ffba99d16410fd4c1dd895774a9",
+  "summary": "Both 48-layer spectra and all gas omission responses in order 92 match the reference with zero maximum absolute difference. Two new layer grids are reference-only.",
+  "trial_id": "a49f445ca8444c01b3c50e8b67d66178"
+}

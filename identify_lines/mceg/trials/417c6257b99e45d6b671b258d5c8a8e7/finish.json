@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:27:10.626177Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": -0.11617644745
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 18.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrSeries79_fits.csv": "165262ddb897a3cd412aa56856fc36f2a65deafc3fc46123032851f63435dd3e",
+    "rrSeries79_profiles.csv": "8b79f13b71a74b3560466fac7819ab599e2777f2cbf75a4152e4f49044c6a382",
+    "rrSeries79_scores.csv": "62925253c7708e7a924aaff4fc4fea7461066883c9263d881393f07179d20050"
+  },
+  "start_sha256": "1166c152264eddb4fac95b8393685e6ac177de0f1b7443580a163fd197beb079",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.24378 width50 18/56 (3/20 nights), 18 and -0.116. 2.24378 width200 37/56 (16/20 nights), 35 and 0.118. 2.24378 strength70 22/56 (5/20 nights), 15 and -0.165. The stellar sensitivities include the selected K ladders. Use the other windows to select a change before assessing the target.",
+  "trial_id": "417c6257b99e45d6b671b258d5c8a8e7"
+}

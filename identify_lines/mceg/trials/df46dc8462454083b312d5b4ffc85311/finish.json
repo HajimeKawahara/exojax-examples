@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T12:10:44.922363Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "pure_rms_1000": {
+      "unit": "1",
+      "value": 0.0251
+    },
+    "warm_spectra": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "cellMM_fits.csv": "d54fdec7f3e6aac5bb3b516606b30f9e9f41ebfd1f5c3af8f25e5e62dc88ebae",
+    "cellMM_lines.csv": "b838629d90f356c37b449e3b1fe2a9e236f9f7807aade3cda0b251a15489b658",
+    "cellMM_profiles.csv": "bf096f761ba9e522d0e754b4e62028ffd1f5a09016db93251505b3c4e2d032f5"
+  },
+  "start_sha256": "47422f7fc715184adc9bedf77d1e94cb55da8a7c35465d98bccb6deca8d66500",
+  "summary": "At fixed HITEMP calibration MM retained lines reduce local RMS in both mixtures at 700 and 1000 K. At 1000 K pure methane RMS falls from 0.0390 to 0.0251 but the outside-window RMS rises from 0.0266 to 0.0352. The overprediction at the core persists. Check weak bins and line shape separately.",
+  "trial_id": "df46dc8462454083b312d5b4ffc85311"
+}

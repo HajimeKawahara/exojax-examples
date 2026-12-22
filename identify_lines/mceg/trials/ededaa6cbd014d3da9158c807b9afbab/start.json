@@ -1,0 +1,112 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u sequence.py",
+  "expected_outputs": [
+    "l_sequence.csv",
+    "feh_summary.csv",
+    "feh_profiles.pdf"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "mceg/evidence/fehM13_profiles.csv": "1f7d3153d9d2804f1825aca56655b4401897468aeba1d213d42a03c3e46c5f09",
+    "mceg/evidence/fehM13_scores.csv": "8abb6181267a64604523e628ba622b03c9098058901a7b28e7d1af15fc4a29cc",
+    "mceg/evidence/fehT13_scores.csv": "5186967458b0b5f5e0499bd8a344ce2d1b75363ef7bce5994cef05a6e1e2c44c",
+    "mceg/evidence/fehT15_scores.csv": "c6584f441c03c7a9d32198cad979fb816604897c389705d8d10a965b33b6c721",
+    "mceg/evidence/fehT18_scores.csv": "677bef63f84fd53fc48397fc442d89a539e6eea74fbf5594f0b7619d1d64c46d",
+    "mceg/evidence/feh_velocity.csv": "bbc2924cf3be93166d9761a5dd7af34a21d53559208a18857a8a395df9a5e213",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "mceg/evidence/seqBlue_fits.csv": "13b32ff057102481550d8d19bd8c71f6aff62764475e67d348a1227396204c24",
+    "mceg/evidence/seqBlue_scores.csv": "d43bae337b196bf9a0247bb21e68f1b8123f1edc6ca334fc9cdefdd83b9f95e8",
+    "mceg/evidence/seqCO_fits.csv": "91aa5dd2a64fc4d970db1a7e9436f3dff3ae793a85a3bb4726a558c4d1453938",
+    "mceg/evidence/seqCO_scores.csv": "e30f3c865c0412f6c864bb8bdfa240587172b7cd08873d43ef2d2411c4213dc9",
+    "mceg/evidence/seqFe_fits.csv": "28c11363108a8312ca76627f26daa106fb77c64df48f70cecba3f3ef365da329",
+    "mceg/evidence/seqFe_scores.csv": "40049a6e77c6ba9c31d600fff873e892262e0b1b5c99541e27746e292ab49a43",
+    "mceg/evidence/seqH_fits.csv": "a29de31499d431d6a4f2de4b1aa627c800887b1b18fce3ff0d3cd22570131ee3",
+    "mceg/evidence/seqH_scores.csv": "2c7afc3168f500a022958b694339454961ef4e93ede92a307aa624c31c88eacb",
+    "mceg/evidence/seqK_fits.csv": "6dece10a1e76c91586945bd13d9fd99a84a91364947034c32c0fbd60b804e10c",
+    "mceg/evidence/seqK_scores.csv": "48936f5d3a6d41301c39b846cf125db1c21fc87afd882a73eddd3d74104e1fd7",
+    "mceg/evidence/seqRest_fits.csv": "0cdca6ee06f0fbaf6e234c1f39f80b4ad96f6190d70037bbdb0cbc69f7064c21",
+    "mceg/evidence/seqRest_scores.csv": "bb494656f10df9e83b2efb55bc869a352d234962ffdff32422f49f5b4f84fe81",
+    "mceg/evidence/seqWater_fits.csv": "53b4dd0c028d9ec0ec8a387d812a4af24cee26f9f4ad7c94df0768099a9a7ac9",
+    "mceg/evidence/seqWater_scores.csv": "87e0a7ac1f07cec2acec50bed7585875e526d5b60a9b1a90166da22334a8f74e",
+    "sequence.py": "7c76cadd20631446f60b8e2d30ecc75567a580ade50bc49552f4605ee5bb4c25"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "a99941523c467df214651b4d9af6dd909032aa6b9db4f47feffa87bd75516b01",
+      "trial_id": "c46673370a234c6a84bede103fc1cb37"
+    },
+    {
+      "finish_sha256": "1a1111785d85ecb43fca06a4e81f6a5cfde5fc7c1d84a6c00cf068154644c277",
+      "trial_id": "904b64252b1b47c4a0e03bf69a4e1c8e"
+    },
+    {
+      "finish_sha256": "d7bfccad6e54a0cf1e576e2e72fddda67fd0cf0902c97fc444dc8a53d39384de",
+      "trial_id": "035d0b6e9bc347d6b90445f31aa10702"
+    },
+    {
+      "finish_sha256": "5cd18c65e5fe2019260c6c8cecac872d570a0f1c3b03bafb500e89e8503fe23d",
+      "trial_id": "81f2ec936d57411a85cc16a0e26076ba"
+    },
+    {
+      "finish_sha256": "49c70955c61aa34d4773aca8e0daaf3b6ab7dda444190abfd0365f551ab4e871",
+      "trial_id": "123dc1ad12754dae82f95d10601b5d25"
+    },
+    {
+      "finish_sha256": "910d050113fd765ff463441cb62336be8113774e8994831765968a6605d47c41",
+      "trial_id": "4747461b621b4a809076ab11e6bb9945"
+    },
+    {
+      "finish_sha256": "54125d1ae7e270c086275c2cd1ccb102f18851f194c93bc6c9ec1d1df7312dc2",
+      "trial_id": "27dfba8bbc9a48d3a74b920610916b3f"
+    },
+    {
+      "finish_sha256": "4ef2effa639ef70d40a06d9e5f659f7cc182158e898b5e7d6457b56cddc6f327",
+      "trial_id": "6c32e169b64d44978bde21b93ae6754a"
+    },
+    {
+      "finish_sha256": "7212cc939b1b23a89858a3169d35bd41c332e7900498f13305bc14daa913b72e",
+      "trial_id": "1a7e1954d0044af387f1474559cbd7fc"
+    },
+    {
+      "finish_sha256": "de9a553350045f99f43f5112a0a7ff1379dd3e2f3d382e3494ab85995b752b85",
+      "trial_id": "8932bfdd8d6b4b319553718196286f6b"
+    },
+    {
+      "finish_sha256": "5038d188865bf5933974ca1a98fd9f5cb80d7b8ed1a6debf268c8f3db43777c1",
+      "trial_id": "9cc97a5e037641e3bfb55d8d1e499fdc"
+    },
+    {
+      "finish_sha256": "b43994377788aef03c7651856eb53063f443d359648d6d4c8bf1f4b508a92472",
+      "trial_id": "5a6194a0c0d649d1a73ac2a8f715e404"
+    },
+    {
+      "finish_sha256": "cf91774bc33a272ff102a672125d4294c29fd590512a4dc22aed51b718c8fd3b",
+      "trial_id": "20d4af6055b64bd0a24af7943f1b216a"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/seqCO_scores.csv": 1675483,
+    "mceg/evidence/seqFe_scores.csv": 4979161,
+    "mceg/evidence/seqH_scores.csv": 6256111,
+    "mceg/evidence/seqK_scores.csv": 1638973,
+    "mceg/evidence/seqRest_scores.csv": 1089898,
+    "mceg/evidence/seqWater_scores.csv": 4484586
+  },
+  "scope": "Compare the two calibrations for 19 L-dwarf controls at unit nuisance scale and summarize nonlinear FeH controls across atmospheric assumptions. Use the difference from each control velocity in the interior check.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "minimum_q": "positive, and report q>=1",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "rv_check_kms": 3,
+    "unit": "object"
+  },
+  "started_at": "2026-12-21T14:14:55.641627Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "ededaa6cbd014d3da9158c807b9afbab"
+}

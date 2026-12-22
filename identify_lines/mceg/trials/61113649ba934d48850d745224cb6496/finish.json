@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:27:28.086662Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "nights": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "orders": {
+      "unit": "1",
+      "value": 46.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "standards": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "rr20.npz": "c73c903dbd9651a808ff3f359b675496c7e2241fb998816c8bda7af55b8ed1c4",
+    "rr20_archive.csv": "6f9fd802bf5b190aa6f8234b12c293ddb6b9461861d6195d7ede4bcb853838b0"
+  },
+  "start_sha256": "218ca9313b184aaeb71e5eae2fe3b4804da3f08f60ecc12ad54cd2c9e1ab33cc",
+  "summary": "Twelve RRISA exposures sampled across two nights and three standards in February 2020 pass the extraction identity in all 46 orders. All are labelled AB, so a mixture is needed. None is a 2018 exposure.",
+  "trial_id": "61113649ba934d48850d745224cb6496"
+}

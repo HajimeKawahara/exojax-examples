@@ -1,0 +1,95 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u ammonia_summary.py",
+  "expected_outputs": [
+    "ammonia_blaze.csv",
+    "ammonia_blaze.pdf"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "ammonia_summary.py": "9ab35c4a7512b8118bdf9d0ccc0f53068e9a08ff0b74919b325bcb4c54d69b6d",
+    "mceg/evidence/beamCalMarch.csv": "55423a1bbefeca73a69178c2210932043326a62ea701289b3a5e83f0493b835a",
+    "mceg/evidence/beamCalOuter.csv": "72e979806060425064d371613e5a7e52fecb337d48266d2effacea84be0a9e76",
+    "mceg/evidence/beamCalSlit.csv": "927fa5373654568a584bda966ba4c877e4501d869e82864769edab661e7d817c",
+    "mceg/evidence/beamCalSpring.csv": "a95f1164c92ca36f24c4f4d34acf9c92f7e946fc65427aea2c0e7eed70cac471",
+    "mceg/evidence/blazeMarch.csv": "4f825f70efc6c04707d3ba0f41fef4c985389133fb17d18ea116b1206c109dc0",
+    "mceg/evidence/blazeOuter.csv": "42467d487b28f80b94dcf503a0ea0a5003bc08b64b6c0911440b907910ef9f67",
+    "mceg/evidence/blazeSlit.csv": "6561350690c2b40df2170dbe7d2afea60bb7c9642452ca73100c2a73df52bd88",
+    "mceg/evidence/blazeSpring.csv": "bf0044cdf1b1c1d3334935fe5a6c8bcdf490205129c0bba63d01f7f3c0753e71",
+    "mceg/evidence/verifyCalMarch.csv": "12b16ebcfc22090bc3eee17476d79d4c03512ffa8f8b73abd531c7e77c84eacd",
+    "mceg/evidence/verifyCalOuter.csv": "61c863259448f3f98fb1483c8606834ffccdcc37ad9b1908abbcbf007a189352",
+    "mceg/evidence/verifyCalSlit.csv": "5034a473ddb72b0041c70fef46e47227552fd8af1497fd815380850167035c2e",
+    "mceg/evidence/verifyCalSpring.csv": "594ed6e05627884b716db4e5fa26461dfaad8b9f268e4ccea6ad26430d9dab84"
+  },
+  "max_object_bytes": 262144,
+  "parents": [
+    {
+      "finish_sha256": "6458629a9fc0c028b902d3c0765caa240c2aeccb3bfedc15b135491e2f595bd2",
+      "trial_id": "3dfeb0c8abe44b868a7ed4ad425cf6d1"
+    },
+    {
+      "finish_sha256": "3b10b6e04a8e193a82bcca01413a8c51de0d798e5947889d43d3cbd99a512d62",
+      "trial_id": "8cb5d8531e544f43acf90f94fedea803"
+    },
+    {
+      "finish_sha256": "ecac6816dc832ae7cdf077514eb24aa1bd4486efcfcda2ba99892fd58101fbcf",
+      "trial_id": "8cda5807aa2e4d8f9992a8a46244b165"
+    },
+    {
+      "finish_sha256": "f096bc2736c1271b695a04308438a04e71107efb9d00979ed6307289eb10f445",
+      "trial_id": "3aa0d6b94e044cc9a6ffcaffafd87340"
+    },
+    {
+      "finish_sha256": "0e2c1daa5337c8dbdb195f14dd0ee831f512d90944c4eea695302f0092576be4",
+      "trial_id": "87382d6acebd4979a071c4211bca19d6"
+    },
+    {
+      "finish_sha256": "13da752f083610c27d090b5f9a7cbdd769245c6e148defb13724af1aa4807e04",
+      "trial_id": "9030144c14dc425680da5b1fd7d8d420"
+    },
+    {
+      "finish_sha256": "e45f58c5622f40b887b6e2de7e84e36ac8bb7f8c9a5cc3aefc9a34c122f34eac",
+      "trial_id": "c101b78bb9a047a59e75eeaca92a826f"
+    },
+    {
+      "finish_sha256": "fff495abc62e3ca4ba153e1223c0279ac8b57eadf12d27f95b360456128990f0",
+      "trial_id": "de6e240245ac4528938e95c53dedafd9"
+    },
+    {
+      "finish_sha256": "457d9a7b82837e3b7b06fa7f48bb25295f8e9bf0e68461bed486f9505b79f75b",
+      "trial_id": "21c676fbe4a941edbd5d56783ad0354f"
+    },
+    {
+      "finish_sha256": "bcaa585db647c5d6d9a5b4b6d3598401bf13ebb7f8d97a2b612eba471f6f03d5",
+      "trial_id": "b2ba4158d52849129acc76acd5e7762e"
+    },
+    {
+      "finish_sha256": "df0bb6636c5df802e349659515acce4580c971698f0f7293ab00acddf9da5051",
+      "trial_id": "431349887e9a4e559a093cf70f30036d"
+    },
+    {
+      "finish_sha256": "f8396820d07df64a5e53457a1a34deec6c69f46cd33f1365cdf3cb8b311368cd",
+      "trial_id": "7e9ae51d4e9444b2bf6d69d5c3adf046"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/beamCalOuter.csv": 329955,
+    "mceg/evidence/beamCalSlit.csv": 523382,
+    "mceg/evidence/beamCalSpring.csv": 271121,
+    "mceg/evidence/blazeSlit.csv": 378600
+  },
+  "scope": "Verify the ordinary linear and quadratic gains, then compare the revised pair with the previous positions and complete omission. Count a night once for both IGRINS orders and keep re-extractions separate.",
+  "settings": {
+    "backend": "CPU float64",
+    "cuts": "0.65 0.85",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "unit": "one median per date in each order"
+  },
+  "started_at": "2026-12-21T23:41:46.408100Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "89432e0b013b4fed90a1da6317b02071"
+}

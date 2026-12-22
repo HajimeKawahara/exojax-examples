@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:44:16.809635Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "c17_A": {
+      "unit": "1",
+      "value": 0.001795
+    },
+    "c17_B": {
+      "unit": "1",
+      "value": 0.001646
+    },
+    "controls": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "weak_A": {
+      "unit": "1",
+      "value": 0.011848
+    },
+    "weak_B": {
+      "unit": "1",
+      "value": 0.009698
+    }
+  },
+  "outputs": {
+    "strength_controls.csv": "a5275dc0b3c40ed992b991680baf84ecbdad957717b171f92b8ddaea5103ecd4",
+    "waterScale_A.npz": "296b5e75d4251fa8d111377cdd12e4d3820922f3fd9588af971f7e444bb18a17",
+    "waterScale_B.npz": "aea1530d5abe963d2398f724967116d1587cf24a54e0f2f7ea49a14f5a6ee2d7"
+  },
+  "referenced_outputs": {
+    "waterScale_A.npz": 2262402,
+    "waterScale_B.npz": 2263633
+  },
+  "start_sha256": "4051ef131734e850e1471966d0bc44211100ff847c38716cadaf37d5a63b3981",
+  "summary": "13 control sites meet the selection for the 137511 test. Near 2.34201 the target response to a 10 percent weakening peaks at 0.01185 and 0.00970 in A and B, very close to all cool water. HITRAN and UCL A replacements give less than 0.002. Adding C-17O near R(20) at the stated ceilings peaks at 0.00180 and 0.00165 with the opposite sign.",
+  "trial_id": "61bc30b03d9c4ec4af9b643b7aee6f60"
+}

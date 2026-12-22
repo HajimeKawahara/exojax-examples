@@ -1,0 +1,62 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u ammonia_review.py",
+  "expected_outputs": [
+    "ammonia_overlap.csv",
+    "ammonia_sequence.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "ammonia_review.py": "a8aa1a33ffd8895d8c3fe7f60061cd0ad120c3314c5a4e14af565513977d44f7",
+    "mceg/evidence/pairMarch.csv": "ff5520e0a12ecffcfd25a9f436f461ef29d5f1304ef279d5d8f838a223034e0d",
+    "mceg/evidence/pairOuter.csv": "f5637c52d6ca4cdf97cfa1d69f7dd3ab290f266e9d96f916ff2e20c9df7be45a",
+    "mceg/evidence/pairSlit.csv": "491f5adfc9640f4cf780e9d83116433d5c7b6e7ef7715017eff477f2d8e39158",
+    "mceg/evidence/pairSpring.csv": "6a0473a68af1e0064983713c51929bc334232980fa1839a823aec71aacda3340",
+    "mceg/evidence/seqLab81.csv": "a8952a375b456ab1ec98610770db4fc90bd0d231441746eee777987ce1102f35",
+    "mceg/evidence/seqLab82.csv": "525bff1c51fb68694217be2b209286fda1c876f6d126cae448fe1066a0c3c315"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "a34c0bcb3eb8ba0904deb4d4b5acb26853cf889d12d73412c697dda258893b66",
+      "trial_id": "e90a52156f1643edbbb47f2c0fc3b87e"
+    },
+    {
+      "finish_sha256": "116056b732c2a8f8af02160d2636cff8311f4614a2870f0821c5c8f420affb4b",
+      "trial_id": "3fb1905f13d74c6facd26e6348d4f903"
+    },
+    {
+      "finish_sha256": "672ac15e160034e21f33a7f085b3f84b176fb50ce1764272fc875232135f043c",
+      "trial_id": "e06592c96c41422fbbac2c8ea214b545"
+    },
+    {
+      "finish_sha256": "9f1a89bf1718a948642b3a3d3db389b86f223f8b11b4b4fedfc55bc70d93af7b",
+      "trial_id": "9f301b59c42d422a819e646312ac4b42"
+    },
+    {
+      "finish_sha256": "9b82b2cce6a390e216d2bbc12e567bdb3676d324b7d6b1f1b88486f723cbc4aa",
+      "trial_id": "af8cc2c230904c9abdfb0bd003ee0ce9"
+    },
+    {
+      "finish_sha256": "dc7b1370289fb008ad28efe8ef2aa0d1656ca4040b03bc6c99636b73e520d21b",
+      "trial_id": "f67a55db6281421cb3ed781ea9db9c98"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/pairSlit.csv": 1167555
+  },
+  "scope": "Compare the sign of the ammonia score on common observations in both orders. Choose the throughput with minimum median off-site discrepancy per day. Check it on a distinct set of off-site velocities and keep the fixed methods.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "n_blue": 2,
+    "n_core": 2,
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T21:23:09.700439Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "67ab70f73595487e9917b8c946cf621d"
+}

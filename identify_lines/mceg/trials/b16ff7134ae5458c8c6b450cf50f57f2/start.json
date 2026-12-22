@@ -1,0 +1,61 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 12 taskset --cpu-list 0-4 python -u methane_hybrid.py audit",
+  "expected_outputs": [
+    "methane_coverage.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/hitran/CH4.par": "60fc5c96e7acf336b61dfcffdc20a7b675f9e83a2bc7c6fbe8981661561e8172",
+    "data/methane.npz": "582f3d72b45886e9ee847a095cd69ce1a921c52a0a503e035c4a0583fb634f4e",
+    "data/mmHits42.npz": "59864c1b28c63859f050713f29bfb9387e669ca18eeb9eb6297c4d53d07c9ec3",
+    "data/mmHits43.npz": "d88012a0d1cebb088fb2702567c46c3c259040ff34e9ef32853a9fbe12b920ed",
+    "data/mmHits45.npz": "6badf5ee9254ebc21166553ef5543b1204bb4c358938261ebbfaed5812a3b3dc",
+    "data/mmHitsH.npz": "ff91fb33311c0f152f00a30650646a0982753f5a22d71d01b0e95e241d4d9402",
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "methane_hybrid.py": "8d095626cf4993c798ae4d2471b1d58f52c6bf444ef5284d35c0dd4e1060e8fd",
+    "methane_match.py": "d63d410ea4f28a8cfe69525f5bafab3ce216a48322e0cbfc5b297efc1c9497b8",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "3092c59abdeb23b3e54a67c22dc5b6af854722a405ba248e793afae7bbeba43f",
+      "trial_id": "f5d9e782967d4040a161b88dfce994df"
+    },
+    {
+      "finish_sha256": "6acceadfc108e3cab66568dcfaa582280270f38d54937b30ccfece2db4708f5a",
+      "trial_id": "b687740a758f45e690f67eada6b9deae"
+    },
+    {
+      "finish_sha256": "72702801d7ae0a640514fc27dbcfd08eecca75845d847174cd14ebf4cca2e8f1",
+      "trial_id": "8d2fb05e065b404da7e8e9327329c207"
+    },
+    {
+      "finish_sha256": "f4c55eeb9f43db46f0ce5a8a64c3fe7b4603b4d9abf8a205681cc46bc4b7fe74",
+      "trial_id": "130e3016d14542cda3aa9ce87db77be6"
+    }
+  ],
+  "referenced_inputs": {
+    "data/hitran/CH4.par": 21483357,
+    "data/methane.npz": 333060576
+  },
+  "scope": "Measure HITRAN2024 assigned and unassigned methane, isotope strengths and contrasts to retained HITEMP and matched MM records within 35 km/s of all 18 sites.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "temperature_K": 1300,
+    "window_kms": 35
+  },
+  "started_at": "2026-12-21T21:54:19.742248Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "b16ff7134ae5458c8c6b450cf50f57f2"
+}

@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:03:29.386730Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "modes_A": {
+      "unit": "1",
+      "value": 85.0
+    },
+    "modes_B": {
+      "unit": "1",
+      "value": 85.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 102.0
+    },
+    "peak": {
+      "unit": "1",
+      "value": 1.1184919440965224e-05
+    }
+  },
+  "outputs": {
+    "local102_A.npz": "164fcaa9abe18714f936e83747260b0f7ee32a117c032b1be3976debc21adca7",
+    "local102_B.npz": "2f4d29aa5f67d08514f5686030b57e14050c2293adf00b58d762801a6c936827",
+    "local102_controls.csv": "09c85496d8c277274cd5fc2596ecb21888c0584cb6185ef84b075eef1ba6e667"
+  },
+  "start_sha256": "85d3c7bd45234c86ad22da8934cbd30c728603e683af83bf41da8e25380c56c1",
+  "summary": "Order 102 preserves 85 and 85 local response modes for A and B. Maximum normalized flux changes relative to source102 are 0.00000677 and 0.0000112. The contributing abundances and pressure widths are nuisance fits, and different components can have different calibration errors.",
+  "trial_id": "6caf1f127738413d84c475a77f3b25fd"
+}

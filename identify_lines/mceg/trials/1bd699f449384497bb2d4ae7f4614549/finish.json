@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:48:44.957053Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "median_HK": {
+      "unit": "1",
+      "value": 0.916442
+    },
+    "stars": {
+      "unit": "1",
+      "value": 19.0
+    }
+  },
+  "outputs": {
+    "analog_orders.csv": "34a7b7d1cde8e151ad65030fb59a535425a5efe65643308560bce61b37595a0f",
+    "analog_velocities.csv": "2f486ea01e476d311a748c3b3d5016e3dba18ce1f8c2b7abdef1f9c45cf3ac02"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "f0041cd718c1a04afc71e35741f6b734f08b1148d9f32987311d33ad105237cf",
+  "summary": "Individual orders show sharp CO and H2O peaks. The H-only and K-only median curves have peak velocities within 0.92 km/s in median and differ by up to 12.02 km/s. Combining unequal heights by a pointwise median of the correlation curves selects spurious maxima in weak H orders. Use the individual order measurements for a separate robust registration and retain these curves as a diagnostic.",
+  "trial_id": "1bd699f449384497bb2d4ae7f4614549"
+}

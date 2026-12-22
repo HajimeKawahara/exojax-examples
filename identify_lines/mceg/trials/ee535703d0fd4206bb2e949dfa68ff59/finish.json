@@ -1,0 +1,38 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:10:17.447050Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "border_matches": {
+      "unit": "1",
+      "value": 46.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 4009.0
+    },
+    "loose_matches": {
+      "unit": "1",
+      "value": 147.0
+    },
+    "maximum_clip_loss": {
+      "unit": "1",
+      "value": 1.594e-06
+    }
+  },
+  "outputs": {
+    "condHot_A.npz": "6edf6c8c7725d1e3935fdc58efc39e8d7fde501ecc636cd388463c141a41887c",
+    "condHot_B.npz": "c227badb878430905c2afde78022baae1f3e9c57d67fb242e02072b179cbf4e3",
+    "hot_offsets.csv": "a14023922aeefa1b6f3d5cfe5cc397f814d4773d703723bb798ad7c659c982cc",
+    "hot_opacity.csv": "dbe7073ab4669e2e65db04e228018eafb9bed165e5a68b9e29500ede7e2d4ebb",
+    "hot_strong.csv": "1169b42502abe73bd64a89f4de5c9a61ac81b1a56eb612b4129f620985ab09a0"
+  },
+  "start_sha256": "eb4e199da3d54959199c6baf6175666fbbcff807da36e4ff9f2836c808bbdf7e",
+  "summary": "Compute separate 48-layer response spectra for removing precise, uncertain, strong, weak and faint MM methane groups. Clipping from the separate MODIT meshes changes the flux by at most 1.60e-6. Repeated observed features within 0.01 cm^-1 coincide with 46/122 lines with uncertainties between 0.01 and 0.03, above all 40 translated counts (max 19). Of 1216 lines above 0.03, 147 coincide (control median 130, max 159). The 4305.9701 and 4305.8498 lines near 2.32248 match features in seven and six temperatures. These are frequencies of blends, not unique identifications.",
+  "trial_id": "ee535703d0fd4206bb2e949dfa68ff59"
+}

@@ -1,0 +1,47 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:18:02.512480Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "common": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "full": {
+      "unit": "1",
+      "value": 21.0
+    },
+    "median_common": {
+      "unit": "1",
+      "value": 0.02514
+    },
+    "median_full": {
+      "unit": "1",
+      "value": 0.02675
+    },
+    "n": {
+      "unit": "1",
+      "value": 35.0
+    },
+    "spatial": {
+      "unit": "1",
+      "value": 17.0
+    }
+  },
+  "outputs": {
+    "nodFit118_fits.csv": "221c2ef1b374f8dd0dab119dcfdf26c97b26efa8fa8b9945d2aa30775baac9af",
+    "nodFit118_profiles.csv": "63df5fb265688924be2a94d9016e13053483ba3b7153ed3b5c2a167d4bfab087",
+    "nodFit118_scores.csv": "1296b83ded065606c053316c190671a20aef8dd7b6c59b2c0a1a8120cf8897b9"
+  },
+  "referenced_outputs": {
+    "nodFit118_profiles.csv": 2878854
+  },
+  "start_sha256": "2e57819a6730a4dc6ec7835f7cd7c4a4375484cb36a8e6b819437c1619658793",
+  "summary": "Order 118. The common PSF scores reproduce exactly. For at least two central points at transmission 0.85 or higher, projected narrow gains are positive for 16, 17, 21 out of 35 using common, spatial and full nod calibrations. Median residuals are 0.02514, 0.02614, 0.02675. Removing NH3 helps 32, 30 and 31 profiles, with a median core change below 0.002. The water width test remains sensitive to the sky treatment.",
+  "trial_id": "85d4cecd3c834570ad0de04e65eeb6ff"
+}

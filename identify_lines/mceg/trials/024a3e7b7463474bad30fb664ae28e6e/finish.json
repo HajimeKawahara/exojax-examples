@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T06:30:04.698326Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "layers": {
+      "unit": "1",
+      "value": 36.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 78.0
+    }
+  },
+  "outputs": {
+    "column78_A.npz": "39a14f0d84080bc2602790079a8eca10577a189ada1da4ed259c463c6da6acb4",
+    "column78_B.npz": "644817db52e74bce0b1de6ac5852ac724920128a46c7e1a1e35af873d8205d80",
+    "column78_columns.csv": "e3c581b5bf1a4a9b7e28e4537ee0a02794aa93762abb86027c393cff7774de39"
+  },
+  "start_sha256": "fd7be86052a9e1f1a69de5e6eb8031bb511436d88a5e5023ada6efc404fb1586",
+  "summary": "Order 78 optical depths on both components are finite and nonnegative. High-J and water subsets are contained in the respective totals. Use the tabulated temperature and velocity as a sensitivity check with an anchored Gaussian cloud. Isotope widths use the major species.",
+  "trial_id": "024a3e7b7463474bad30fb664ae28e6e"
+}

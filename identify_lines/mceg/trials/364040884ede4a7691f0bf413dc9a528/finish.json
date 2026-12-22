@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T00:17:50.922145Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 3410.0
+    },
+    "core": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "pixels": {
+      "unit": "1",
+      "value": 45.0
+    },
+    "position_gain": {
+      "unit": "1",
+      "value": -0.15146
+    },
+    "position_q": {
+      "unit": "1",
+      "value": 0.06417
+    }
+  },
+  "outputs": {
+    "cold_offset.csv": "252e7d9986b5ba764fa67f3007db6a32091ded3e623a55993fa43f1659867529"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "2ade1619db0cce5cb629c9461ebc13ed34d55075c5de970fe60ad4723c02bcd2",
+  "summary": "With terrestrial offset fit on 1718 and 1692 off-site controls the best two segments prefer 3 ppm over 0 and 10 ppm. For the target segment the optimum is -4.59 km/s. The 0.85 cut leaves 45 samples but no central pixels. Revised minus earlier position gain is -0.151, q 0.064. A permissive 0.65 cut leaves two central pixels and reverses the gain. This is inconclusive.",
+  "trial_id": "364040884ede4a7691f0bf413dc9a528"
+}

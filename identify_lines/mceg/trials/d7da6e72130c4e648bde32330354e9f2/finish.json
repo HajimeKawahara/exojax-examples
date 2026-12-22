@@ -1,0 +1,47 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:30:37.418268Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "balanced": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "dates": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "low_cut_dates": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "low_cut_shift": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "quartet": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "shift": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "stdW276_fits.csv": "dc4a5ced0854aeb089e2a1eaa798039f28b873bdf9f44f76aa5664287aef97f8",
+    "stdW276_profiles.csv": "82de7ca7c8de8194dda12dd1387bba9dcbf058198f3b77a0ecdbf05058895286",
+    "stdW276_scores.csv": "ce0b676ef53798ffc0d7baa213e7f6d87d26faeb0be05f530590fe8c8c1190dd"
+  },
+  "referenced_outputs": {
+    "stdW276_scores.csv": 1173034
+  },
+  "start_sha256": "3a65cf1df41f684c7fdba32a6f0db2389e2d91da69a306c62c5b24c4d8fee309",
+  "summary": "After standard-star correction the shift and the quartet each gain on 6/6 dates at transmission 0.85. The balanced omission splits 3/6 and a full 0.65 cut gives 5/12 for the shift. At 0.95 the two 2020 dates have negligible negative gains.",
+  "trial_id": "d7da6e72130c4e648bde32330354e9f2"
+}

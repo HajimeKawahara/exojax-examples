@@ -1,0 +1,61 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u screen.py water73 73",
+  "expected_outputs": [
+    "water73_scores.csv",
+    "water73_profiles.csv",
+    "water73_tests.csv",
+    "water73_fit.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/Luhman16A_m73_dataandbestfitmodel.dat": "1fea4cd52263c1c0febb2e798c29703d6b6e6fb70c3dcc719736ea53cfcaa9bb",
+    "data/Luhman16B_m73_dataandbestfitmodel.dat": "4893632eef92d022b4b718f70b80bb34fefdacb85eddf15f88d3e28629b39ae0",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/op_A73.npz": "c62c95fb42dd2a0070ec7c3eea2f10bf89a59917d2dea6c751161a156f7f6088",
+    "data/op_B73.npz": "3335774bcd07cd669366241427e243a12a2fe3d2ab48cb48b85fbb0e042ae936",
+    "data/water40.npz": "4f73b6c9d7bdaeb541193c500982d48d4c599bc3201f37963dedcf7300631b8c",
+    "data/water41.npz": "d0718677615eebd21db1fae303f073e42a2be9061f1f8c16969ca5955b864b80",
+    "mceg/evidence/kprior_linked.csv": "7d6fafeaea352a5f6ff665ba0a09b29f1260e0d55351a722511c0a6ba38c1c23",
+    "mceg/evidence/pilot_linked.csv": "70d388ee715f0339aa7a71246e9f2dc44135d0383df28cfc5de19947e5dec7d0",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "screen.py": "6588acd1bc54ead11e7d32053844ea7547a770df0388fd442565627ec379a0f5",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "d30bf360ab3dfefc3702d87e7edbb60b2e76bece80a7f31477e031e45b2fcc2e",
+      "trial_id": "6c73e9138aa244099e62d5b5a1b74f92"
+    },
+    {
+      "finish_sha256": "c78daebfd07560ad127cbaf0cf02ae22eba3f793857e1032904b1c20394f9954",
+      "trial_id": "7ceb1e5b36684ab88d86fb1477bde907"
+    }
+  ],
+  "scope": "Test fixed W2024 state changes and their joint effect on Table 4 orders 73. Use the A OrthRAMP scores for comparison and hold all laboratory predictions fixed on B. No line-position fits.",
+  "settings": {
+    "backend": "CPU float64",
+    "core_kms": 50,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "guard_kms": 100,
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "min_pixels": 8,
+    "min_shift_cm_1": 0.03,
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T01:56:55.428119Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "221f27ae3e154eb7805a2d334bc23aac"
+}

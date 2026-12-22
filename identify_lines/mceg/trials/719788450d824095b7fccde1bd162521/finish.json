@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:30:38.428588Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "balanced": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "quartet": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "shift": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "traces": {
+      "unit": "1",
+      "value": 17.0
+    }
+  },
+  "outputs": {
+    "dualW276_fits.csv": "ca1f6c8a2eb4c5408c477b0e15ada3b91d4a29d7fb5fbc06db9eb84e96ce22a3",
+    "dualW276_profiles.csv": "ecec91df1687a1f8007a20ca7d59d6f3a196287d25ba5ce60316bef9b2922595",
+    "dualW276_scores.csv": "2d658a74b88b305b5b526460071cff11b2525c4a1376e15bb004cf177df737c3"
+  },
+  "referenced_outputs": {
+    "dualW276_profiles.csv": 1505554,
+    "dualW276_scores.csv": 1839399
+  },
+  "start_sha256": "94f93818a3620edebf2744194a2db705ded92db188e07897a6a06cf16c4c12a5",
+  "summary": "The split 2018 spectra supply no two-pixel core at 0.85. At 0.65 the shift wins on 5/17 rrSlit traces, loses to omission on none, and keeping the quartet with the move wins 14/17 or 5/17 against the balanced alternative. Traces include repeats.",
+  "trial_id": "719788450d824095b7fccde1bd162521"
+}

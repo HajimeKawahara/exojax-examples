@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:02:40.936802Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "free": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "prior": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "qualified_prior": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "rrHold86_fits.csv": "a761e92983a47cd22d9473690370be781113f06579c1b962508cc6ce3aef6875",
+    "rrHold86_profiles.csv": "bc2f9a67ea41f37e86645118efcc62ed76923d8532cd35d2d3ded5b38c96c328",
+    "rrHold86_scores.csv": "2fd24e17bc94dc95d03257ed3eab72fa4c8b15e71077c75cd06a9c43494dcc70"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "9b0040e992db4e06020f14d9f3fa99f3f063536bb709417a43cface266810ccc",
+  "summary": "At T >= 0.85 with two central pixels, 6/6 date medians favor four H2S lines even with 10 percent priors on six water intensities. Freeing them gives only 2/6 with median retained fraction 0.00277. The centers are all from later observations.",
+  "trial_id": "bb3753bd22a945ada0fe1e3bb399c4f3"
+}

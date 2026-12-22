@@ -1,0 +1,29 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:18:48.249297Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bin_fraction": {
+      "unit": "1",
+      "value": 0.01863
+    },
+    "individual": {
+      "unit": "1",
+      "value": 27719.0
+    }
+  },
+  "outputs": {
+    "spot40.npz": "d55f2a5596d7a98315bd040959f67c3d88829b8b3faa3db90ddebddf72389655"
+  },
+  "referenced_outputs": {
+    "spot40.npz": 1084625
+  },
+  "start_sha256": "4fd29a92ec6efef7eba168679652ffab1698630e6adc5e0a9ad68b314526c2fc",
+  "summary": "The compact 4000 cm-1 interval keeps 27719 individual transitions and deposits 1.86 percent of the retained strength at 3000 K on a fine grid. The three deposit checks conserve strength within 1e-10.",
+  "trial_id": "808f2252ea1a4e4583eed18613612949"
+}

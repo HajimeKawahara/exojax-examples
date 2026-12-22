@@ -1,0 +1,22 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:08:55.461224Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "matched": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "wide106_B.csv": "4b9729148504bd85b8ad65b25107411ec978c214705393268c26018273a959d9"
+  },
+  "start_sha256": "457e96e55a17e23d91bc3565476aef71bda2385898032fa5f838b000e1f8d456",
+  "summary": "Four matched tests. B disfavors the A-selected strength gain. A free -0.3 cm^-1 shift of 450098 to 419898 gives +6.32 A and +3.93 B, with no secure position prediction.",
+  "trial_id": "7ff979192fb34606aa95afbf1c65294d"
+}

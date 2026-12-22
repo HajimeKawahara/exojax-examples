@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:51:50.492285Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "open_regions": {
+      "unit": "1",
+      "value": 18.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 1337.0
+    }
+  },
+  "outputs": {
+    "contrast_nights.csv": "1a3ef2745e81259a5c0b1965cdf0ae1a30cd0bba9ea11a525f676f6a064bd98d",
+    "ratios.pdf": "2c05fc7c549a0cfcef2a0d58fd0ced36cfc22e729cb71b6d09548eb0c7591687"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "79f5fbe04eea6a4ec9352f5b27340a6c5be02203c739534b3439d04daaf5568f",
+  "summary": "The detector outlier is annotated separately for each mask. The 1337 aggregated rows are byte-identical to contrastReview.",
+  "trial_id": "ee175f396e8c4edca69bb1477bbfb340"
+}

@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T06:31:24.265380Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "control_rms_a": {
+      "unit": "1",
+      "value": 0.0146
+    },
+    "control_rms_b": {
+      "unit": "1",
+      "value": 0.0191
+    }
+  },
+  "outputs": {
+    "head77_A.npz": "17bb32ca3349fbfdacb4feda81a9d771134e34bb48b30db5423128c0c7f37cce",
+    "head77_B.npz": "3cdbdde5acb79b5d920f0529a4decae1d908f24742e1e77fa0ce0f048c583e20",
+    "head77_fits.csv": "1d8d0b11cfa508f2863649a2baa1227586c7df1ff7b680a9107060ba47c37a58",
+    "head77_samples.csv": "eebe3d112563d2bb1626d7a4e45e94e6209444db193a79c30ec366d430ea83a9",
+    "head77_scores.csv": "d3da1be2853aef231be0f0f7890dd61aedd8276b0f0b58f50076e7607039d4c3"
+  },
+  "start_sha256": "6ab5c96d0caefc459c6f506db46f0aee13334f6b7a01f95d12b22a02fd31e143",
+  "summary": "The atlas rotation at free contrast is preferred on the controls. With it the central residual at 2.32248 um falls to +0.024 and near zero. The +53 km/s control is weak. Halving high-J CO worsens the projected 3-1 head in both components. The overlapping 2.29393 um B order edge remains unreliable.",
+  "trial_id": "6b4f543030fa4da89aa27c802d88470b"
+}

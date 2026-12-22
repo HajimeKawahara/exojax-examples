@@ -1,0 +1,26 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:00:20.721812Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "grid": {
+      "unit": "1",
+      "value": 5182.0
+    },
+    "layers": {
+      "unit": "1",
+      "value": 24.0
+    }
+  },
+  "outputs": {
+    "t6Gas82.npz": "286dbbc524ba0ed6336b4004a10cec90708edf34eb71b90fecd2a1c37ea0fc94"
+  },
+  "start_sha256": "e114c246a4caf46c79a95dff18290902664186ff12db53462576dd26ea433b16",
+  "summary": "The three CoYuTe alternatives and HITEMP methane are finite and nonnegative on the common 24 by 5182 T6 grid in the overlap order.",
+  "trial_id": "1c4afaf1a81f409a85a9ea3cbd5afa67"
+}

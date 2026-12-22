@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:51:26.523583Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "apodizations": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "bounds_offset": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "days": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "targets": {
+      "unit": "1",
+      "value": 19.0
+    }
+  },
+  "outputs": {
+    "nh_hot_fit.csv": "90c05fb21062d091e646fa3335570537f058dcec00a14c7f8d40de32626b021e",
+    "nh_hot_profiles.csv": "eed1c8792bb4b847a7036543e1aeca41080a5cc0b7cdadbbe4a2f8d25a96c675"
+  },
+  "start_sha256": "61b82c067bef2eb3589519f72e3b679f33b18e72ad994f153e6f9b68323a795a",
+  "summary": "Both days and both apodizations prefer current over older CoYuTe positions on unseen controls. All four reach the lower offset bound and boxcar reaches the widest grid values. The pair at 2.18466 appears in the other laboratory spectra. Expand the offset grid and use precise lines for the instrument calibration before interpreting individual features.",
+  "trial_id": "8e3b33730e54418dac018441dbeb7316"
+}

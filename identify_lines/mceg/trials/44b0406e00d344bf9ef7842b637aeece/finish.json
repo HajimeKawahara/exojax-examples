@@ -1,0 +1,51 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T08:29:02.629733Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "change_A": {
+      "unit": "1",
+      "value": 0.01186
+    },
+    "change_B": {
+      "unit": "1",
+      "value": 0.011332
+    },
+    "heads": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 78.0
+    },
+    "projected_A": {
+      "unit": "1",
+      "value": 1.3166
+    },
+    "projected_B": {
+      "unit": "1",
+      "value": 0.4171
+    },
+    "radius": {
+      "unit": "1",
+      "value": 0.367816
+    }
+  },
+  "outputs": {
+    "mixCO78_A.npz": "d03e4519667030a2ccc92fd77f16b14da67b663742d99fe2c9eda140b4da8210",
+    "mixCO78_B.npz": "4d9ac10de5676e236ef6cb3d7caa1e824f695b50853fb5affc05d6e2ae029b17",
+    "mixCO78_fits.csv": "801342079fbe0f5269b7de21a4d741a34748ee76d2ccdfcca446234742bc4358",
+    "mixCO78_rates.csv": "9ced80d09ddbab1ce5fe14d4886c8e9e9d549cc28f2529c16e3f5ae495289cf5",
+    "mixCO78_samples.csv": "25f945231250cf1fd48fc64bfe5fd997d05b69e114e3cd1bd8b17a838477cbb9",
+    "mixCO78_scores.csv": "2acd7a202d59778d421222452ad632fbc80dbcbf8f5f05b7dd0dee8c4be54196"
+  },
+  "start_sha256": "ed4ba452a6cda4c342e586f34457c92640cd0c6606d490b835ad3c2a83b5a795",
+  "summary": "The two reference rotation profiles reproduce head78. Diagonal Voigt, positive damping, conserved strength and the direct Doppler average of the inverse matrix agree. A CO self-collision proxy yields projected gains 1.3166 and 0.4171 at the blue flank in order 78 with free contrast. The central changes 0.01186 and 0.011332 are smaller than the offsets. The H2 and He transfer rates remain unmeasured in this test.",
+  "trial_id": "44b0406e00d344bf9ef7842b637aeece"
+}

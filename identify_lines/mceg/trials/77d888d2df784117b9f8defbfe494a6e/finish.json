@@ -1,0 +1,49 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:50:28.267573Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "core1": {
+      "unit": "1",
+      "value": 0.0003245534512
+    },
+    "core2": {
+      "unit": "1",
+      "value": 0.00012108437645
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "positive1": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "positive2": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "sites1": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "sites2": {
+      "unit": "1",
+      "value": 20.0
+    }
+  },
+  "outputs": {
+    "rrWBand82_fits.csv": "6fc0870dab262ef3caaf33a08c7ebcdc4aa6d8aedebe0f1813fc2001468dc15e",
+    "rrWBand82_profiles.csv": "1a99ac391bd9b97be24b5b212e20e6f1ea190050accce1bd883c769e0453012f",
+    "rrWBand82_scores.csv": "d29c7af2f5be39476c94e1d4ed682f9eaee8d64f491dda1599865d717752b400"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "99b48b9006980da13c3279bfdb4cbce0bbbe0284a5090b2bbe4066d33617c81c",
+  "summary": "Water widths transferred across the 100 cm-1 exclusion. With two core samples per exposure, report civil-date medians. At 2.16681 and cut 0.85, median change 0.00032, positive gain in 8/20 dates. At 2.18466 and cut 0.85, median change 0.00012, positive gain in 0/20 dates.",
+  "trial_id": "77d888d2df784117b9f8defbfe494a6e"
+}

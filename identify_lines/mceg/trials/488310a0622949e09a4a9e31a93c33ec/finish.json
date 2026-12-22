@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:31:31.635562Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "CO2_A": {
+      "unit": "1",
+      "value": 0.43
+    },
+    "CO2_B": {
+      "unit": "1",
+      "value": 0.405
+    },
+    "max_difference": {
+      "unit": "1",
+      "value": 0.0045
+    },
+    "permutations": {
+      "unit": "1",
+      "value": 99.0
+    }
+  },
+  "outputs": {
+    "sky_gases.csv": "ae7019ea66254df208075232d5025739cf68b49b2ded396f83820f2bde8c8dc1",
+    "sky_profiles.csv": "6e2baab858aacc41152b668bcd3325c07db8bea2cfd7dd839bf53f20afcfb20e"
+  },
+  "start_sha256": "02f82f65dbbd00be34f817f45015aac515311d226b6c206809095887e7a4175f",
+  "summary": "On unseen components 2.07405 variability is dominated by terrestrial CO2 (A 0.430 and B 0.405 reductions in explained fraction on omission). At 1.94519 both H2O and CO2 matter. All four observed night-mean tests exceed all 99 permutations. The mean A core at 2.07405 and both 1.94519 cores require additional causes. The gas reconstruction agrees with the tiled field to 0.0045 or better.",
+  "trial_id": "488310a0622949e09a4a9e31a93c33ec"
+}

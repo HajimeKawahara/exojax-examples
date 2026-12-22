@@ -1,0 +1,37 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:33:41.717364Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "retained_bytes": {
+      "unit": "1",
+      "value": 110588429.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 12288.0
+    },
+    "source_bytes": {
+      "unit": "1",
+      "value": 603293779.0
+    }
+  },
+  "outputs": {
+    "lamp_2018.csv": "9e37a1f6bf0fd51bf385decd88a9acb6796790595b14e413fab63689fc19d158"
+  },
+  "referenced_outputs": {
+    "lamp_2018.csv": 1508221
+  },
+  "start_sha256": "4a5831d4d276ead7c50d5de07f7e717cedbac72bd2d1a12ac7ecea37c363a1e4",
+  "summary": "Three K-band flat profiles on both orders. Relative scatter is at most 3.02 percent on detector pixels 1940 to 2015 in order 82. Throughput near pixel 1978 ranges from 0.530 to 0.557.",
+  "trial_id": "76b7f9d1f7764d94a325eba7d2fc2687"
+}

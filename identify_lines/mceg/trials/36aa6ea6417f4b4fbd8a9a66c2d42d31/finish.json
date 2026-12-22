@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:43:47.084549Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 9504.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "ctCO.csv": "62f212906ba71407d9de962423ffa0636988e31f7479abd93d547de3df59a880"
+  },
+  "referenced_outputs": {
+    "ctCO.csv": 1391696
+  },
+  "start_sha256": "0038dba1ba27ceb54bf42a98a3e59dd1ce47352b005a806cd807c0a65d0731e0",
+  "summary": "Log ratio of A to B on simultaneous samples with only the published models interpolated. The HITEMP-to-MM substitution has small projected norm. At 2.24378 um CH4 removal improves 6/29 dates for the strict cut but 2.25475 um is dominated by known B artifacts. The edge field measures distance to the raw extraction boundary. Nonfinite inputs are rejected before fitting.",
+  "trial_id": "36aa6ea6417f4b4fbd8a9a66c2d42d31"
+}

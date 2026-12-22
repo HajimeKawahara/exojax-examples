@@ -1,0 +1,51 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T08:14:39.456179Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "fixed85": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fixed95": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "gain85": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "gain95": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "phases": {
+      "unit": "1",
+      "value": 44.0
+    },
+    "placements": {
+      "unit": "1",
+      "value": 142.0
+    },
+    "z85": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "z95": {
+      "unit": "1",
+      "value": 0.0
+    }
+  },
+  "outputs": {
+    "pairNull_offsets.csv": "c2afcd7947c39d3027db1e06ed38bd5b956cfe6d19d2cf314eaca80e913f0f23",
+    "pairNull_paired.csv": "05a49bb293b4a40e48f6730b3541f2cb9eb92e8a7423c81ad6ab0fe06b5f9a29"
+  },
+  "start_sha256": "1e122f86085cdcb8b3f0bab445ff0bc4377661c2e094e4bf94ae5fac4fa767ec",
+  "summary": "Only the two leading shifts on CRIRES+ chip 53. Of 142 translations the counts tying or exceeding the smaller component median at T >= 0.85 and 0.95 are 0 and 0 for fixed-amplitude projected gain, 0 and 0 for standardized score, and 0 and 0 without local projection. The target and translated window share the masked calibration. Adjacent placements overlap and the counts are descriptive.",
+  "trial_id": "4a99da6a810245cdb59e8b35727c6278"
+}

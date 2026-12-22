@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:04:29.535925Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.09788968793
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 40.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrSwitch77_fits.csv": "582a20bb6cfd91bb9c85bafbc48d20c11426c0a0b8af31b9aea51957388ee4ab",
+    "rrSwitch77_profiles.csv": "a7cab6ed9da23afff6afe1d5bc709c94fe6d4bf5fcad9db29ea2a413d005ce4a",
+    "rrSwitch77_scores.csv": "67caf062bd014f37074107a36f6b7890313d997f9f8de7bb54979152f0dd90b3"
+  },
+  "start_sha256": "b4a959c9b8f575d10e9c7bed3f7526b8cf6c910bcc57801cccc0e103fb1614b7",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.32248 switch 40/56 (13/20 nights), 26 and 0.0979. 2.32248 mix_switch 35/56 (14/20 nights), 26 and 0.0976. 2.32392 switch 38/56 (13/20 nights), 28 and 0.0434. 2.323068 switch 25/56 (7/20 nights), 12 and -0.0235. Neither the fixed nor the projected comparison supports a general replacement across this head.",
+  "trial_id": "6bda8576c51e4acdb299dc2429478e3f"
+}

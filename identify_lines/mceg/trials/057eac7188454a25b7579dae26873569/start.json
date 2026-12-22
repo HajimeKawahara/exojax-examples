@@ -1,0 +1,55 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u ucl.py > ucl.txt",
+  "expected_outputs": [
+    "ucl.txt",
+    "ucl.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/1H2-16O__POKAZATEL.states.bz2": "72e9067baa46884ec7811be329d5e7710adc17f37ad60f8235df3b5ccfdac092",
+    "data/1H2-16O__POKAZATEL__04800-04900.trans.bz2": "d18be90cf09824567b6f45eba63741e67a0c5548f85c00c942075764ccacb6c1",
+    "data/1H2-16O__POKAZATEL__05500-05600.trans.bz2": "67819e17e1739b8ebe8d5a211f12ebbf3b808ffe5b980597c668084d9fdf96ec",
+    "data/1H2-16O__UCLH2O296.states.bz2": "0c0261745053a25b08be02dc933d7a17f460142c9ee4be67c5ebf3cb7ce227b0",
+    "data/1H2-16O__UCLH2O296.trans.bz2": "c15f9beefb56dd8691ecee847fd262a6a4df584cf1d03951b15548c352d98167",
+    "data/W2024.zip": "8739a8d2bb057f3089148e95ba5f0deb9bc1ad8fae415e8c84f2b60ebd4be5bf",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/water48.npz": "eb7cb2f3fca8eacfc0c04848eef9a02dc22c08e9c4cd85a76f6ddb3ceab801f2",
+    "data/water55.npz": "fb16dfca4255c9d6f4ca194363cef7a87ba15ffd7eb469f0677d362bfb9942b0",
+    "mceg/evidence/network.csv": "e8a40f304f0b4152d44a6633a8224bfa3aff95f7a9286bd0ad307e489aef0a49",
+    "notes/w2024_289313.md": "4bd0d7bc22dedbfedec027634f7079d7a282605d24d1d9cb3d0dfec8199ae8db",
+    "ucl.py": "f00edf14f393077b259ab1da0139dac4fd818dcbe8e5a70dc2ef645bbb800fcd",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "c2f1f0e5ab8e451cb130212f7fab70269c04f531de9514b1382c5bdb95890062",
+      "trial_id": "e8a3cdc22c2d4bbdb2763533ce5aa7bc"
+    },
+    {
+      "finish_sha256": "e94ab7b6b8546c91efc4067fa42014af70347c327fb481f54be2da4dc299efb1",
+      "trial_id": "c2d1b5d0025540c1a65f0ab76c00d1ea"
+    },
+    {
+      "finish_sha256": "3fa1168182e820c7078fea53d544c3509cf4dcdeab8707c64ff815224556464c",
+      "trial_id": "b044aec885064ed4aa311a43c8832053"
+    }
+  ],
+  "scope": "Check every SHA-256 in the 289313 handoff. Verify the two raw POKAZATEL records, UCLH2O296 six-label and symmetry crosswalk, adopted frequencies and optional fourth column. Use all UCLH2O296 frequencies to reconstruct reference-only differences for diagnosis. Never substitute them for the adopted energies.",
+  "settings": {
+    "backend": "CPU float64",
+    "cycle_atol": 5e-06,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "position_atol": 1e-06,
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T01:39:43.067521Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "057eac7188454a25b7579dae26873569"
+}

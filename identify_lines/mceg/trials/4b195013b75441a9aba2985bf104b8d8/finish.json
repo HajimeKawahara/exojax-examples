@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T00:33:10.556728Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "digest_matches": {
+      "unit": "1",
+      "value": 32.0
+    },
+    "numerical_matches": {
+      "unit": "1",
+      "value": 33.0
+    },
+    "products": {
+      "unit": "1",
+      "value": 33.0
+    },
+    "sources": {
+      "unit": "1",
+      "value": 20.0
+    }
+  },
+  "outputs": {
+    "reproducibility.csv": "93334ea36bd7b4f6043c203def4d86496085d49321ee15c36e195d472b9301bb"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "14ff4ebcaca3e41b29e6e9f4e89a51e7c9d1111fc2eea71ef56f2770b9aa1e93",
+  "summary": "All 33 checked products from 20 trials reproduce. SHA-256 matches for 32 products. The 2 by 34 groups90_column.csv differs only by column order. Matching labels gives exact values. Both H2S arrays reproduce byte for byte. The supplied handoff CSV is a reference, excluded from the product count.",
+  "trial_id": "4b195013b75441a9aba2985bf104b8d8"
+}

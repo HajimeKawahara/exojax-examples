@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:04:33.803613Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "lines": {
+      "unit": "1",
+      "value": 568387.0
+    },
+    "near": {
+      "unit": "1",
+      "value": 7312.0
+    }
+  },
+  "outputs": {
+    "atomTi.npz": "8ea897ee04a5a8fdf3fcb546f40ee1e7608f67cec0c6f3d9440d3273d3df53ea",
+    "atomTi_coverage.csv": "0df7c49341ad6f5b88acc2a78014aba1d9beead69ee9f18496ed23c233738a72",
+    "atomTi_near.csv": "3095226099b6089c17ead40cb618c33c0b0d866d7e7fc6fc5ab2385edee32ae2"
+  },
+  "start_sha256": "08c2b89ec8464e303d07b7d4e76715b01a2ff9be4fe3c99ed23670c895af19d4",
+  "summary": "Among 568387 Ti I lines the strongest near any target is at +17.64 km/s from 2.34465. A second from the same lower level lies 62.40 km/s redward of 1.51877. Line strength depends on depletion and both cores have positive observed residuals.",
+  "trial_id": "0bc228448b3644a7ad6011413c81e53d"
+}

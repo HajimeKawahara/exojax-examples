@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:00:58.058860Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 47.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": 2.34616974
+    },
+    "psf": {
+      "unit": "1",
+      "value": 47.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dual102_fits.csv": "3ab19e805a779125b6886078495757488ef5fa4a0469ea7d194f9fa3b6c48b0e",
+    "dual102_profiles.csv": "f2da6d7b144988945544e1ba6dfea14cf6c86fbccaf19cefe754efa073b6cf1d",
+    "dual102_scores.csv": "587549232f6e49013f8353f4c8ea7f6fb72c0c87b3fca2d48e1872c1ddf2fd99"
+  },
+  "start_sha256": "32aa48b3ce19a0ae8d229e7e891dae3eee5786bb709936395f0524d3f57f801b",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 1.75064 alternative 47/48 (24 A, 14/14 nights, 44 fixed), 47/48, 2.35. 1.75665 virtual 37/48 (23 A, 11/14 nights, 40 fixed), 37/48, 0.942. 1.75665 w24 37/48 (23 A, 11/14 nights, 40 fixed), 37/48, 0.935. Strong support for the alternative at 1.75064. Only five PSF cores survive at 1.75665 and the two proposals yield similar changes.",
+  "trial_id": "fa254803af0b4acabe7029d07bb7373b"
+}

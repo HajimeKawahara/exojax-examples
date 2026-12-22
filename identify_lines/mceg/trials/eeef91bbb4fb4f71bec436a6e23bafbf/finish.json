@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:00:27.321068Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "T1000": {
+      "unit": "1",
+      "value": 0.8
+    },
+    "T1100": {
+      "unit": "1",
+      "value": 1.99
+    }
+  },
+  "outputs": {
+    "t6pinMore_profiles.csv": "6c9f2e9071ebe6b3c1215f704ac98b79fe6e39358021f137545275f9d69e810a",
+    "t6pinMore_scores.csv": "f3752319de2e5cada92c6e70ebd52e817017a5ea182a81dcf9fc7264cabea0bc"
+  },
+  "start_sha256": "260a6879b183c356cdd02614da4888dc298a5205b081397d8f5bdc8a4b1d6095",
+  "summary": "The T6 shape test is weakly positive at 2.44152. Gains are at most two and other companions are insensitive. The T6 comparisons do not establish these assignments.",
+  "trial_id": "eeef91bbb4fb4f71bec436a6e23bafbf"
+}

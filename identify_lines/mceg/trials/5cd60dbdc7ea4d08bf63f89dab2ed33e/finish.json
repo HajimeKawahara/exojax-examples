@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:05:35.012579Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "median_snr": {
+      "unit": "1",
+      "value": 34.295
+    },
+    "repeat": {
+      "unit": "1",
+      "value": 117.0
+    },
+    "targets": {
+      "unit": "1",
+      "value": 30.0
+    },
+    "visits": {
+      "unit": "1",
+      "value": 147.0
+    }
+  },
+  "outputs": {
+    "apogee_visits.csv": "f5d20b9518fc7df9f5e5cafeb70f5799ae95d1ec748782510e49220a283fc76a"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "4213998c87b87201392106f220386530a7126d4af23da20170c13bc899dea8a7",
+  "summary": "No DR19 or DR20 allspec entries in the search box around Luhman 16. The DR17 secondary sample has 147 visits for 30 faint nearby sources. All have catalog speed magnitudes above 111 km/s. Require independent spectral registration before using these observations.",
+  "trial_id": "5cd60dbdc7ea4d08bf63f89dab2ed33e"
+}

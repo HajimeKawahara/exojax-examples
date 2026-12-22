@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:23:30.388618Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "chosen": {
+      "unit": "1",
+      "value": 60.0
+    },
+    "tested": {
+      "unit": "1",
+      "value": 1734.0
+    }
+  },
+  "outputs": {
+    "wideK_A.csv": "d51d5e0cbbf3926029bd2afcdcdea8dc0c301cd20b89e824ec5363b3a682348a",
+    "wideK_chosen.csv": "90663cba03ea888ff89248dd0bd906f647d481782d3c99893f9cdf042b501efc"
+  },
+  "start_sha256": "8b818581d2c029d5ce3018487441dabb0620b20edeae50fa8c3d587ba338a6ef",
+  "summary": "Both m76 centers favor reductions in water strength or width over a displaced line. The 116964 shift improves 2.08420 in both order extractions. Lock the proposals for transfer.",
+  "trial_id": "50d12b5a55f0409ba9200fcbe837ed6a"
+}

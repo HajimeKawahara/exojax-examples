@@ -1,0 +1,49 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python ammonia_lab.py",
+  "expected_outputs": [
+    "lab_lines.csv",
+    "lab_checks.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "ammonia_lab.py": "575ae1b7dfd5d50467c8fae990444811d4e647379123572aaef17a1a317ae1f0",
+    "data/S002240732100354X-mmc1.txt": "07807e2c172549ea8931b837e824c198527f02a30f0cf83bc9035085067f85df",
+    "data/S0022407321004532-mmc1.txt": "d3846221b89346cd7d28881cf4b32a33be71a6f1bb3d4ae32508d7cfd4a0f943",
+    "data/Smola-mmc1.txt": "7600dca11912a13323d67ce984f43a445aca67d93864377c2e3367a06a7f9cf9",
+    "data/Smola-mmc2.txt": "7f100b3bdd15e676900200e653e2b5b2f7523eac92f09920e425125ed4cd3e05",
+    "mceg/evidence/ammonia_branch.csv": "f995ae7834135fd5d01467279e0ba28b94b2bd75f0c12d6f5cb2045660767199",
+    "mceg/evidence/coyute_levels.csv": "aee3d3bcaba3e23bbd217e03d7bf57840e0523fff96de13cb2ad2b40d2d4953e"
+  },
+  "parents": [
+    {
+      "finish_sha256": "3e42314c4204d1cb692231cbaa062d24b5be30507c48d12ba58eb812bd1ec514",
+      "trial_id": "f7f04b1217a94594b9a3273e45d6769d"
+    },
+    {
+      "finish_sha256": "a46983b4dffdef31a88af0ae27647d35444fcf0942ff7696c63285ff71f15b15",
+      "trial_id": "0fc673c0db4d4860a536fcc439c95ec4"
+    },
+    {
+      "finish_sha256": "89b3765811158cf4c299d1f55a3b042723397f7ffb3219bff804ee41f07ea76b",
+      "trial_id": "85580a41730a49ef95e9219f79717163"
+    }
+  ],
+  "scope": "Compare six revised 14NH3 transitions to the Cacciani et al. 2022 direct table. Predict them independently of their fitted upper energies using raw off-window FTIR and laser transitions and measured ground-state differences from the Smola et al. 2025 network.",
+  "settings": {
+    "backend": "CPU float64",
+    "band": "nu2+nu3",
+    "branch": "R",
+    "excluded_cm": "4575-4579",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "isotopologue": "14NH3",
+    "jax": "0.10.0",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "uncertainty": "ground-state paths only"
+  },
+  "started_at": "2026-12-21T09:57:59.699409Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "ead7e6c1e99f48e48ee500fbcf9d5d94"
+}

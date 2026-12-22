@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T07:16:15.908330Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "comparisons": {
+      "unit": "1",
+      "value": 8910.0
+    },
+    "max_chem": {
+      "unit": "1",
+      "value": 1.8968277
+    },
+    "max_isotope": {
+      "unit": "1",
+      "value": 1.5989168
+    },
+    "templates": {
+      "unit": "1",
+      "value": 165.0
+    }
+  },
+  "outputs": {
+    "expanded_best.csv": "43eda790eee726c27b2801179b3fcbfc37430d3c4889c2d301d2cff36ee08e72",
+    "expanded_isotopes.csv": "cd62de501a3c62d26cb09beba0b027df3beb8bdb740a8f1ab6bb5d70286ae6cf"
+  },
+  "start_sha256": "1311e2e248afa64ae7f3466b1db5cc66f488a41f7cf0fd277d6bf36ba6314cdd",
+  "summary": "With A-only cases honored, 12C-17O2 at 2.07405 gives +2.941 before isotope constraints and less than 0.0001 after applying the isotope fraction. Of 8,910 source, temperature and site tests, the largest gain is 1.599 with the isotope limit and 1.897 with rainout where available. The HD+ gain of 0.164 drops below 6e-36 with the ion chemistry cap.",
+  "trial_id": "d7b7bd7df812493596eacc797b4051d0"
+}

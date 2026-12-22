@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:02:44.325996Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "free": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "prior": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "qualified_prior": {
+      "unit": "1",
+      "value": 20.0
+    }
+  },
+  "outputs": {
+    "rrHold90_fits.csv": "1673715f99ec10f63e55522ade12fda5cbd4bd44eda4157345880d63608f3d2a",
+    "rrHold90_profiles.csv": "bb40e1ad40db49c68a3da953cbecc46bd30aad383dc203abe7d10e99452578ad",
+    "rrHold90_scores.csv": "9beaccb9ee56506691559ad74fb17d0a25a7e01c8a3411bfb6a7072d6a2d65eb"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "3d8320115203f90c93f504fbeb4391043387417324c995338afb20354fbe2406",
+  "summary": "All 20 date medians at 0.85 favor retaining seven H2S lines at the nominal abundance and at 25, 35, 45 and 60 ppm with 10 percent priors on six water intensities. Free intensities leave 12/20 and median squared fraction 0.00148. Reverting the water widths helps all 20.",
+  "trial_id": "524a65dc40d4421aa5998146d3f46807"
+}

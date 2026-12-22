@@ -1,0 +1,79 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u frequency_review.py",
+  "expected_outputs": [
+    "frequency_controls.csv",
+    "frequency_stars.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "frequency_review.py": "fc38c2e394e6847b63798f367327e4a00740a52a90e1a554111572424966a2f2",
+    "mceg/evidence/freqA_lines.csv": "f880cc436a70b3116185fa105d5567a776451d97ce3e278aa8686530492b6273",
+    "mceg/evidence/freqA_scores.csv": "9e997f57ec7e73237ad9a5a3174a7053c96424cfe37bc57b5b1252010fa7d217",
+    "mceg/evidence/freqB_lines.csv": "7dd74ddb4c34e081cf513715f68423c6a8994b88187cb4833a3d7165c8896028",
+    "mceg/evidence/freqB_scores.csv": "5f5cf7ee0e208a0218340e1cc3b5cbdf5fae3bcd5a0ce984c7f1994b0fa128af",
+    "mceg/evidence/freqC_lines.csv": "a838223fbcaefeef5c1d3814ab7022022f9930d07aad4f267c1445d26cd49a2f",
+    "mceg/evidence/freqC_scores.csv": "93ba0ab29b3f1d066d161d64ee3aed6d57cb4cb9349ab285490dd6bf78c4d2bd",
+    "mceg/evidence/freqH_lines.csv": "bd434bbdf26c102427a462972ab7f525f05ad75b7585a5bcd7a25bf001c8f5b3",
+    "mceg/evidence/freqH_scores.csv": "077087691262b2d0fba8e281e7b814a78334c22ae93c67250a961bfcee46a1ab",
+    "mceg/evidence/freqK_lines.csv": "974caeb6ce1fe091b7015352f8d5b10193e0ed9dd83ef93d3a0c677445023e93",
+    "mceg/evidence/freqK_scores.csv": "e301588b9e8a2d0ffa16e8313f9309b23147d8ead5b399d68940ccc4cfa5aeef",
+    "mceg/evidence/freqR_lines.csv": "41b704c770e6eacd20635c0a70e430e3597f27398b4d0aca4d021fb7c36ac722",
+    "mceg/evidence/freqR_scores.csv": "dfc5f8ee8b9d46cb219d4977a39fcf48e77150f25682fce51a39f83cc810ae96",
+    "mceg/evidence/freqS_lines.csv": "877d29d6a891cde183f1014650a9c1271d550abde072af81512660d3bce758ec",
+    "mceg/evidence/freqS_scores.csv": "77348e59fecb143b63133f63f2a34da8a5331c6d56b37539e4f5032d0a96f2de"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "140844e8fb71faa187b1b38aabce60a86e616d5c6f6f010ea11e4185aa9e2027",
+      "trial_id": "05381f9042ba45758d81325cec6e0a0f"
+    },
+    {
+      "finish_sha256": "903e3c2a1c08ffe211afe83f11b4f1aed59e8e638dff7a89b573249ad5b557c8",
+      "trial_id": "8cdd1f16cce941729fd16796c48cfc09"
+    },
+    {
+      "finish_sha256": "b20cacb465f94b0986aeefbeb3bd456a8c1693694a60df9c073c2fa988188ea2",
+      "trial_id": "5c9eb12c86a346bd9532859226661ecc"
+    },
+    {
+      "finish_sha256": "1f95ac1948dc8556a6c15b1aaa11a69160c3bfbc5c69f8b8144f93b4460f8b3b",
+      "trial_id": "c92c53cc58bd4a0ebf503b6510349400"
+    },
+    {
+      "finish_sha256": "91e08c1b61327687f98598c487b16bc24f74c1a02719bb220b0fc9bd3f046b22",
+      "trial_id": "cb3ea0c558a94ea997631a3a344ac475"
+    },
+    {
+      "finish_sha256": "cc9a83cb7afae91f48918f2517d810411120114ff656c1504e00660da260460b",
+      "trial_id": "b1b04890af0a497c88991ed7d20d637f"
+    },
+    {
+      "finish_sha256": "220b662995d973c595b19b357e60ff06a92b318746bc1992cb62db023d20cecb",
+      "trial_id": "e81df8e570c443189d09b78d01f00d0b"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/freqB_scores.csv": 1782618,
+    "mceg/evidence/freqH_scores.csv": 1790017,
+    "mceg/evidence/freqK_scores.csv": 2037802,
+    "mceg/evidence/freqR_scores.csv": 1519905,
+    "mceg/evidence/freqS_scores.csv": 1805543
+  },
+  "scope": "Compare the fixed displacements to nearby well connected lines. Merge repeated exposures by object, retain two pixels around both frequencies and check pooled maxima after dropping each object in turn.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "half_width": 3,
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "min_stars": 4,
+    "numpy": "2.1.0",
+    "pixels": 2,
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T20:59:40.183194Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "aefee5720ba64cf89dff27602ebe42a7"
+}

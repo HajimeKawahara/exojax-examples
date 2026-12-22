@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:23:20.112658Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "best_pair_other": {
+      "unit": "1",
+      "value": 0.3
+    },
+    "scores": {
+      "unit": "1",
+      "value": 10824.0
+    },
+    "templates": {
+      "unit": "1",
+      "value": 82.0
+    }
+  },
+  "outputs": {
+    "carrierMore.csv": "a8e4b23d830d29dba84159ae1f6d17db5688447d7835ac19a6fe1c6bdcc8a7ac"
+  },
+  "start_sha256": "4c946ef86cd858169666ac86435803fcd952d4d225386c70d520ed6df8e2d95d",
+  "summary": "All 10824 scores for 82 additional active templates are finite. The best common gain from another order is below 0.30. A local 27Al18O match at 2.24378 needs a fraction of at least 0.00259 of the full two-solar Al inventory even if all oxygen were 18O. FastChem yields at most 2.52e-15 for the entire AlO molecule in rainout.",
+  "trial_id": "cb9065b3680a4466846e1027b27d3bcb"
+}

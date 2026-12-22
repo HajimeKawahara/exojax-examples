@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:03:21.449518Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "files": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 117.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "upDual117_fits.csv": "4242da3bbc7ce8e7531a77cf9a90146f55b66f620534624858125f29ce3d5799",
+    "upDual117_profiles.csv": "c5235fc40c237664ee02306e58fed97e237fe11484c1245bdc32fe0675d1fd3b",
+    "upDual117_scores.csv": "aaed8bce5f1d978186c14fcd9104fa67baa286fe4af986f55e68a13f9c2c6794"
+  },
+  "referenced_outputs": {
+    "upDual117_profiles.csv": 2145274,
+    "upDual117_scores.csv": 1999813
+  },
+  "start_sha256": "298c0d7c83a2bea22300cc5472b0a353d309695870a7209b3ecc7dbeb90c1bad",
+  "summary": "The 1.532814 um companion improves 41/48 PSF extractions but wins only 16/48 against all old strength and position controls. Counts refer to the midpoint relative to the corrected lower level at transmission 0.85 and unit nuisance scale. The extractions are correlated.",
+  "trial_id": "d2603798b7d04d30a2b6d2e802ec315b"
+}

@@ -1,0 +1,36 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u sulfur.py",
+  "expected_outputs": [
+    "ayt.npz",
+    "ayt.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "data/1H2-32S__AYT2.def": "c2cfadbe2b9fac47fcf8314687ed2552c022a49ff3d47994f291918349243ce9",
+    "data/1H2-32S__AYT2.pf": "786beaca5627d4f318324983de8bc8104a2f11d33890657260adc610374910a3",
+    "data/1H2-32S__AYT2.states.bz2": "52cf071aee6af131bcf2dc950434e7e7b4756cdaf893a4a0e5fcb91d9b4cda13",
+    "data/1H2-32S__AYT2__05000-06000.trans.bz2": "8eb01bfa5aeeb5fba667c02c80253b705ef086392a90c1413c1902b73f20e4b9",
+    "data/1H2-32S__AYT2__06000-07000.trans.bz2": "a2faab82a5f34679dbd10eaaff8083d83d6f9f74383e8cc644eb48cca1c81fc5",
+    "sulfur.py": "bc4633f90e3a7bceedb9db79c14137bdcd0b69fc567340b06a53582788db58f8",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parent": {
+    "finish_sha256": "96cf3f49c817d0436115e4375191452bb0f50fc21206d207f94138dd7b9bd74a",
+    "trial_id": "907d3500dde5487f999d2b0bbd74ae3b"
+  },
+  "scope": "Select H2S AYT2 transitions at 1300 K for 5000-7000 cm^-1. List the strong transitions and their adoptions to check whether the section 4.2.7 line at 1.9815 can be the Table 4 residual.",
+  "settings": {
+    "backend": "CPU float64",
+    "cut_cm": 1e-27,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "report_cm": 1e-24
+  },
+  "started_at": "2026-12-21T00:49:27.461703Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "0f9e0a0e32694ecf9aa3c9036cbf6088"
+}

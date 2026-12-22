@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:43:51.954232Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.0086981326175
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 37.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrBlue77_fits.csv": "96d13fc3f50f960a484ed50b01d2048507c6f92c12d21f1123bccfc9a0a8ff09",
+    "rrBlue77_profiles.csv": "dd19854c98d8bbbdf864a003e645c398c65014f81c5233f712d796945b735434",
+    "rrBlue77_scores.csv": "4c86753bdbe99bb7e4eb60a3dec52b657692380de436bc129a3be6918342d587"
+  },
+  "start_sha256": "29913a297fc03a83adaaa226bb41074aecce28fdfbe86580b9ebd6aacf672d9b",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.29393 mix 37/56 (18/20 nights), 22 and 0.00870. 2.29393 no_ch4 15/56 (2/20 nights), 28 and -0.423. The A0V throughput uses the unsmoothed transmission model. The extra coverage reaches 2.29393 um only. The core sign at this edge differs from order 78.",
+  "trial_id": "e04aad4d83b04f1dad14b8877e616e42"
+}

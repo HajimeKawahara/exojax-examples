@@ -1,0 +1,43 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:14:00.186186Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "continuum_both": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "files": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "later_dates": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "nights": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "primary_both": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "smoothed_both": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "lab_days.csv": "e029a6c51fe927e89ece679c2bf0befbcdf4eb1dc22cf143ece53f32f7272093",
+    "lab_overlap.csv": "36a864075c8b15bd6baf0a50e45fe7fd36bfc9f26f3cd0ca2abd7e868ebca3c9"
+  },
+  "start_sha256": "3a2f8427a34a02eb58eb20c52ab7cad31148b88c7db78102c9e2adceb1b1ec85",
+  "summary": "At T >= 0.85, the median RMS mismatch between simultaneous order residuals in 2018 falls from 0.379 to 0.047 with the measured standard. The corresponding 2021 values are 0.018 and 0.029. In 2020 and 2021 the laboratory change helps both orders on 5/6 dates with the standard, 3/6 with a smoothed response, and 1/6 with the original continuum. Detector edges, transmission masks and calibration treatment matter.",
+  "trial_id": "b374f14e0db04640a2769fcdb564e6ee"
+}

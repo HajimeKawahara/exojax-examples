@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:42:40.779389Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "different": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "levels": {
+      "unit": "1",
+      "value": 17720.0
+    },
+    "reference_levels": {
+      "unit": "1",
+      "value": 98093.0
+    },
+    "transitions": {
+      "unit": "1",
+      "value": 477397.0
+    }
+  },
+  "outputs": {
+    "ucl.csv": "e71c7b86cff8d5342694597bce469d2a959b38bac16b85d85f41420b92e3adfe",
+    "ucl.txt": "b85327c9a58af570c8972535ef5431cff6b8e2ac0db9d9a6b277d9c59082e508"
+  },
+  "start_sha256": "efa6dd88694436a1feeb172d8b7af12b6cd83452708b2215b63c521cfdbcea86",
+  "summary": "All four archived SHA-256 hashes and both raw three-column POKAZATEL records verified. UCLH2O296 adopted 349405 to 305605 gives 5596.917008. Its fourth column is 5596.943109. The 349405 to 375605 transition is absent. All 477397 optional frequencies close to 0.000005 cm^-1 over 98093 nodes. Only 20 of 17720 matched levels differ from W2024 by more than 0.0001 cm^-1 in adopted energy, including 116964. Reference differences are diagnostic only.",
+  "trial_id": "057eac7188454a25b7579dae26873569"
+}

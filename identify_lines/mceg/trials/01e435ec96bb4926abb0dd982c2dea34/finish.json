@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:00:24.390478Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "matched_visits": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "max_core_difference": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "median_psf118": {
+      "unit": "1",
+      "value": 0.106269
+    },
+    "median_psf119": {
+      "unit": "1",
+      "value": 0.128738
+    },
+    "orders": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "airglow_slit.csv": "936b79f46030e5e5a506e25ea5d0e24ff42126c140117babfdf41ec93a841040",
+    "airglow_tests.csv": "bae905245369d5ea849d8f5dd2782f44b68ce1f6eb75803fbd3ac72769ab02ac"
+  },
+  "start_sha256": "92327c71c2f8fddca0bc84e8f62ec1bd822247f3bfe55747df75b8112c4e5012",
+  "summary": "The off-source 15187 A doublet peaks within 0.07 km/s of its catalog midpoint in the two orders. At transmission >=0.85 it falls about 37 km/s blueward of 1.51877. On 13 common visits the median peak statistic drops from 1.056 and 0.962 in the published extraction to 0.106 and 0.129 after a two-trace fit. Near 1.78081 the doublet is about 30 km/s to the red with no peak pixels at this cut. Masking +/-16 km/s around OH changes neither core in any extraction. Sky affects adjacent pixels and neither coincidence identifies the centers.",
+  "trial_id": "01e435ec96bb4926abb0dd982c2dea34"
+}

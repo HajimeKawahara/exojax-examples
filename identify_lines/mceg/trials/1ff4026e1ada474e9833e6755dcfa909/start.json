@@ -1,0 +1,134 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 12 taskset --cpu-list 9-14 python -u offset_k.py",
+  "expected_outputs": [
+    "offset_k.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "analog_archive.py": "c4ec9b22daaa33b4c966824c3479cd437b7d9355f83671a59bf80ab90585025a",
+    "analog_velocity.py": "2c5fe59b351a5f028b9fcac3fba88c080d5b27a95d8359c714146eafb7434dce",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/Luhman16A_m76_dataandbestfitmodel.dat": "a708f849d9d908d0943454d4d62eae5ff12bf90a9b8f0215bc0fca9ecb1626de",
+    "data/Luhman16A_m77_dataandbestfitmodel.dat": "4ae73723f937a0d858af2560da606fb2473a9bbf5de56c73c88cc858e7f53a51",
+    "data/Luhman16A_m78_dataandbestfitmodel.dat": "2337a03fdf030137e2d9748d02b757492d139d12c6fdf73afd2250fe6bdf7d73",
+    "data/Luhman16A_m79_dataandbestfitmodel.dat": "20008c6d03675309f155603e475c1070d08ba0ff96b31f8aa22c396e02c11926",
+    "data/Luhman16B_m76_dataandbestfitmodel.dat": "f2b772fcdae0ffd8e7bde01734b4802352a0fa4ae3ff3dedf87e1e47c57864a1",
+    "data/Luhman16B_m77_dataandbestfitmodel.dat": "13149cec102c18922e92d7592c042e4155fc4ddf712fa8a8418ae8eda5241903",
+    "data/Luhman16B_m78_dataandbestfitmodel.dat": "9f755768e90d77ab82e78dff99c49a2577a8b889fb7f2fed9fbe84ff267df000",
+    "data/Luhman16B_m79_dataandbestfitmodel.dat": "0792067954d498064c98dc01b6a1a5007d0e763f7474c958fab44e3ab980ffce",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "mceg/evidence/dualHot76_fits.csv": "6a2799e728b9cb39aeea4ecbdff8c92433d4207c3a1b82737b02663163451884",
+    "mceg/evidence/dualHot76_profiles.csv": "5ad692396167ac219a514ecabe808e1399b63387c43d6bd429103071c67f672e",
+    "mceg/evidence/dualHot77_fits.csv": "b85c7c78e4a35e372a84ca794c3c1a4a4cb0b5510f7ddf5a9e0d7122cec8f2bc",
+    "mceg/evidence/dualHot77_profiles.csv": "412aefceef05bf6c3b22c9915c636b338f7a32bbfd00a20159fc01c5da74b656",
+    "mceg/evidence/dualHot78_fits.csv": "8365c57539e396153f5b03549a2dc334df795279b7a3b4b8082ca5b1b2d1c212",
+    "mceg/evidence/dualHot78_profiles.csv": "4f422936ad45a70454c6c164384aadf2d7cc6407d5b351490a1578363ad3a9d0",
+    "mceg/evidence/dualLabK79_fits.csv": "4dde44cd79ef6f17fcc645ce87b13bedee7207ae2bb67c9334b9adfcbd6da8d0",
+    "mceg/evidence/dualLabK79_profiles.csv": "325c4614957ae824ce91fed50cb29904370d1772d9b7921555f636783c4ec702",
+    "mceg/evidence/esoExtent_fits.csv": "4ce5156cfac3c1e6c0d91ec845721316fbd4696d14507f84cffcf29aed6e2050",
+    "mceg/evidence/esoExtent_profiles.csv": "f39dd0fd970b984f04057dc5d8e71ae64263d2a9a4ad66258efc875aa79c014b",
+    "mceg/evidence/esoHotNH79_fits.csv": "6b9b0192a20d4547e691dc73624c804de2c4e9dc76fde19a3820af18180fd805",
+    "mceg/evidence/esoHotNH79_profiles.csv": "c7e5600e859ceaded160a525bb3b75ebe8620c814edc882d6b738d7d0ec7f465",
+    "mceg/evidence/nearMask79_fits.csv": "2eecb85e83bcf92e6108917fb039959782245eb7961a179b3e50d04fdad6e8fb",
+    "mceg/evidence/nearMask79_profiles.csv": "a1b39ce8747d0f643888cd9b2d366d212636560e6e0c176125252f7aba9a578f",
+    "mceg/evidence/rowCut79_fits.csv": "e6948a2d2344013f9fea83a579d3e8278c5b2a5a21c1c84029f0f88e828b2cdd",
+    "mceg/evidence/rowCut79_profiles.csv": "bead2a70a9c495e6c6a498845d60a5c57c6a058ed6a242525020cd7886cca22d",
+    "mceg/evidence/rrHot76_fits.csv": "92afa8e6bb671fac5ded4c5ad3045e7554480f81706de8e6457ae4871333e221",
+    "mceg/evidence/rrHot76_profiles.csv": "6afcb69032904a5625768e17cff807ae141d1735f909ca5c181829285061a8d6",
+    "mceg/evidence/rrHot77_fits.csv": "219bbd074922686ef28c08ad95f2cc6849709159d45b2412cc61b38ba7ecc5f0",
+    "mceg/evidence/rrHot77_profiles.csv": "51c589e1440d84b5b759fa2c5cf6c3cc5da27d119b6237ba126afcfd0b8edf28",
+    "mceg/evidence/rrHot78_fits.csv": "f42d1115406a99a3252d25b36012a8b391401acf87a454fb25c95416c055d8a2",
+    "mceg/evidence/rrHot78_profiles.csv": "2d520300dc6cadac18940ded34595807e55c1586d4036cccfb547500b9456fdd",
+    "mceg/evidence/rrLabK79_fits.csv": "c3e828920d6527c2158aaf60d372930057d2119bff82491a15acf4ce575b7676",
+    "mceg/evidence/rrLabK79_profiles.csv": "b97d20b207022c16d2cfc2d78de83d54e622cd83d05a744611fe3902aeb8013f",
+    "mceg/evidence/shared_peaks.csv": "ab89a20df05a8e20522cd44eeaf0a7e0ef328589dc8f1316fbb78780bdd78ad6",
+    "offset_k.py": "f761a969dd6db8dc61f6309b330f45b1b81e5257775efbb2fa0d5c2f11b305d6",
+    "offset_test.py": "3dd4b386dcc8f3f94f13d525b5361ead1939548b90ec34c48e267f23e2cff15e",
+    "rrisa.py": "218419089ffaa26f6ba4ae6f233621d65c7c814167c90d1d69c07a3e40f36cfe"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "fb0135c9523a0bb5eb415f204309184f7fef9e71ebd9e371647206aec948dba4",
+      "trial_id": "22c813ca17f8440c8d4e0863391e5b77"
+    },
+    {
+      "finish_sha256": "fc1f723fca6e1414c600b2b2e00f67913c92f63a2db5795484aab6cdb4b59f20",
+      "trial_id": "b58c47d5bb5b424eba872948635cec41"
+    },
+    {
+      "finish_sha256": "c04220960dab9e5b0c59cd2cafdba700c61c3d93a1f39a5072946bbd1af5ad62",
+      "trial_id": "6a9ab2a211724a67b8eee995538617ba"
+    },
+    {
+      "finish_sha256": "86103e3c7cc766995b012cb8e378822dabfc061c8e8ff9cbc9d2026a69c0818f",
+      "trial_id": "6fe77d05c978461cb1c9bc986397520c"
+    },
+    {
+      "finish_sha256": "9bfc79c746b32867b7c2c9a5c5cc447571e4c99f3fae02f0b31160e918f6920f",
+      "trial_id": "59a6823b4dfb4adaa5e2f1a26b95726a"
+    },
+    {
+      "finish_sha256": "ae4ff41f62b74e08d2a18d3100a368a3a061d51e1b1b559b959d973b11d4cd73",
+      "trial_id": "6e67feeb05ca428e9b3870fbffbc079a"
+    },
+    {
+      "finish_sha256": "a156f0fc9799fae4ccf7d021d47af0dec6b702197337bb4ddbdb73f4b10e25aa",
+      "trial_id": "3ef9c01daae245abbb8a1ed0ed35605f"
+    },
+    {
+      "finish_sha256": "f0f27812c816e551eee7b6ad75344d320cdda64cfac1611b9878264e627c1d52",
+      "trial_id": "a303d0e697db49a4a20306b962970b07"
+    },
+    {
+      "finish_sha256": "d1d0d04847fe0a085289533010b6abf7f02ac044514117fb5d90be21cce1fa9a",
+      "trial_id": "1d9031accbde4f3aa910f8e96ece52fa"
+    },
+    {
+      "finish_sha256": "31b29a0601c1f3314cc2f84087d39f78052fcdb62f6f3021fffe913635f63016",
+      "trial_id": "2f043c2dc0f445b7bbf5282e5e5b15fb"
+    },
+    {
+      "finish_sha256": "dc03910a2a77e5f578e2273724bc4098fac2e5ebd25c4be25029a4ad6430cfe2",
+      "trial_id": "373ba6a185d9479c93834d347a837cb2"
+    },
+    {
+      "finish_sha256": "4c69c5d06fbfa3ba0534d7213b842a2f6c17c7bc9fb70412291311b67558d0b6",
+      "trial_id": "bcbb6da2ed3d4c7f85a96ace37079b21"
+    },
+    {
+      "finish_sha256": "4e65d3f401ef24c94b98396fa036b01b827adbc13de0fa49e043dbe71b211763",
+      "trial_id": "b60483ee8f504d7091f2d16fc971e9a6"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/dualHot76_profiles.csv": 8184717,
+    "mceg/evidence/dualHot77_profiles.csv": 8355198,
+    "mceg/evidence/dualHot78_profiles.csv": 4512809,
+    "mceg/evidence/dualLabK79_profiles.csv": 2727262,
+    "mceg/evidence/esoExtent_profiles.csv": 10612733,
+    "mceg/evidence/esoHotNH79_profiles.csv": 2073191,
+    "mceg/evidence/nearMask79_profiles.csv": 1366936,
+    "mceg/evidence/rowCut79_profiles.csv": 1364842,
+    "mceg/evidence/rrHot76_profiles.csv": 6266932,
+    "mceg/evidence/rrHot77_profiles.csv": 7535204,
+    "mceg/evidence/rrHot78_profiles.csv": 5162807,
+    "mceg/evidence/rrLabK79_profiles.csv": 1614242
+  },
+  "scope": "Transfer K offsets frozen on the other L dwarfs to the resolved spectra. Compare the original and mirror templates and allow a free central residual.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "min_support": 0.7,
+    "min_transmission": 0.85,
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T16:23:40.392614Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "1ff4026e1ada474e9833e6755dcfa909"
+}

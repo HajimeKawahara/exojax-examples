@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T03:20:27.058642Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "drop_gain_A_289313": {
+      "unit": "1",
+      "value": 244.28
+    },
+    "drop_gain_B_289313": {
+      "unit": "1",
+      "value": 124.39
+    },
+    "scores": {
+      "unit": "1",
+      "value": 324.0
+    }
+  },
+  "outputs": {
+    "omitH.csv": "382662832d0e01bad8aa4c93eb912b15be67bbb827020d1ff236212a54a4511c"
+  },
+  "start_sha256": "3f64a7679da8c4550fe1d7b791eefc15944fad2f0c64f580e091999a02183eb7",
+  "summary": "Relative to suppressing only the named line after the blend update, 289313 gains 244.28/124.39 in A/B. Its new position also beats the original at optimized nonnegative shape scales. This holds for 1.742305 on the Luhman coadds but not both 1.75064 windows. At 1.79740 only 148216 has clear two-component evidence for the new absorption against omission.",
+  "trial_id": "706a2e7de4a34778bc85da651fab16a8"
+}

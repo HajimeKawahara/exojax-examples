@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:00:54.226917Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "components": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "peak_strength": {
+      "unit": "1",
+      "value": 0.002837
+    },
+    "variants": {
+      "unit": "1",
+      "value": 10.0
+    }
+  },
+  "outputs": {
+    "labModel_A.npz": "7b6194931f263907c103f86795684dabd711aee1888df78c7d2f22c9557a6542",
+    "labModel_B.npz": "07393f388f74bb59da7958075db82a1c2b833fcf1ebaa9cedd9b9d1c536719ec"
+  },
+  "start_sha256": "fab651aeb7b5b63f94fc7e35a32cddb1c2673c58f2c20be1d2ce9d3c98f27988",
+  "summary": "At fixed columns the direct positions differ in normalized flux by less than 0.000005 from the current predictions. The off-window combination differences give less than 0.000102. The FTIR strength ratios change the predictions by up to 0.00284 and agree within 0.000053 with adopting HITRAN A values and positions. The ratios are a sensitivity experiment at the modeled atmospheric temperatures.",
+  "trial_id": "17ad369388194ff1bf22af2438f04f77"
+}

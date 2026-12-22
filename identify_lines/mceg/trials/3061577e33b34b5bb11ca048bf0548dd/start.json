@@ -1,0 +1,92 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u edge_pairs.py",
+  "expected_outputs": [
+    "edge_trace.csv",
+    "edge_day.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "edge_pairs.py": "e60a36bfb17c2506f12e81915760431af06da421c15e5e601082afe49ab0d260",
+    "lab_transfer.py": "36480d07c1e7068a99c139c17e848932fda82fe9d0fabf2fcd4612d3f9bda2a0",
+    "mceg/evidence/rrBlue77_profiles.csv": "dd19854c98d8bbbdf864a003e645c398c65014f81c5233f712d796945b735434",
+    "mceg/evidence/rrBlue78_profiles.csv": "f7ae826d8edced7af88af4807ed1096a1fe87d5fcc67c75267708f81918bc7c7",
+    "mceg/evidence/rrBlur77_profiles.csv": "cd6ab1502e2bbd3a5debc8362da7ca48ed7dfbe113af07d6856d33125ddc0ff6",
+    "mceg/evidence/rrBlur78_profiles.csv": "fd72d4c716fccc5131b651ad93466b11ed6acf8afaf59f0ccb1d844159df7e61",
+    "mceg/evidence/rrEdge100_profiles.csv": "a86839b8899419aebee2d0698ba8ef83f7fd34eceb11f860b8b35667d7aaf31b",
+    "mceg/evidence/rrEdge101_profiles.csv": "a3f905bc0ee6597a71c3f05b09cdde50623eff6f8248b7a499dd69f7d385bb27",
+    "mceg/evidence/rrEdge118_profiles.csv": "36c719b4ac6eefa3f7fe429f6aecbf07df4a5df4e9857861c4928666a97a654e",
+    "mceg/evidence/rrEdge119_profiles.csv": "df9c99707aba07eb9c4b23297c70f586bb284552f387caf946c340a026816710",
+    "mceg/evidence/rrFlux118_profiles.csv": "e924255fa18a8c61f132ced715ba1b11287cb755d70f990c3adb4e6ff1df20e1",
+    "mceg/evidence/rrSeam100_profiles.csv": "4c6c90dea708081c37e99d75c6a8eac4b11f04f79c7be40cf566def28535cbdf",
+    "mceg/evidence/rrSeam101_profiles.csv": "e1ef66876cf204cfae1f9051a915c6bfc33f24a592f5535f7219d3d34865a045",
+    "mceg/evidence/rrSeam119_profiles.csv": "9cd5b397d19a60d0442fc8d6b00ab54a60cb8be635b8d9c07af3fb31f770bf4d"
+  },
+  "parents": [
+    {
+      "finish_sha256": "01390a9ffc94a66b12cca3f3cbffabde9705d833652e8ecd400274a562eb2a54",
+      "trial_id": "e04aad4d83b04f1dad14b8877e616e42"
+    },
+    {
+      "finish_sha256": "745ea50c9438978dc8d91060991037eee32559fa56c3a674fbef4456d6ad047a",
+      "trial_id": "920919c5fadf491e95921cd478ce4cae"
+    },
+    {
+      "finish_sha256": "3a501c281445759f6a72bf6a96b26acb9065d555e05351665194d44a3fc26d8a",
+      "trial_id": "ea7dd651a33c4a37880e351efbcc52e1"
+    },
+    {
+      "finish_sha256": "8cd4fc5fa650cbbcc73c6c55b6402c605fc3cd1e1361a79ff03f5b537c8bd421",
+      "trial_id": "c9bd8bff386d4e03b03cd9bd09e96bf6"
+    },
+    {
+      "finish_sha256": "c22cbe690917cd3432753dd140fceae33b3cad106a00eb607cd02fe4dd4c944a",
+      "trial_id": "61ebabe71d574a09b52a320743f30940"
+    },
+    {
+      "finish_sha256": "dd7375fa4c53bd2ab087c506b6447703efbeb8fc41d45f559f7e9aad312fd64d",
+      "trial_id": "fcf1466fc3e34080b031be739164e390"
+    },
+    {
+      "finish_sha256": "abc31c6c458be7c418091bd9752b3e88d28a258613e2ee01ef743e0b473d444d",
+      "trial_id": "fd6b7f357e054bfe817fbea756568feb"
+    },
+    {
+      "finish_sha256": "228a693bf194f3ff188142cf4fb65a7acf3b853ff247ef56258b55b832c0cecf",
+      "trial_id": "735d9747563f41ff885bb8c296e848f6"
+    },
+    {
+      "finish_sha256": "10d04de94955a23b37dfd3a0df1cc95124289b5e5d140d28ca91f6755a998df1",
+      "trial_id": "86040b25ed27405091a43b06ee233f07"
+    },
+    {
+      "finish_sha256": "b181b5f8c24de9ca97cb924f0f920262012a545d1053724f6ded8913021706a7",
+      "trial_id": "9d2c51d2b6da470abc8d013e90c44756"
+    },
+    {
+      "finish_sha256": "39b0ebd478b3ece2da11a576ee3ca865d6052803008b50fa887d63191bb7b9c2",
+      "trial_id": "e169db96940b4fe991f287a7f106a6cf"
+    },
+    {
+      "finish_sha256": "b5f91c7e872b7434d411499360bf0a0fa9c778ddfcbc96c8b0cfdd4c4e98467b",
+      "trial_id": "dc87aefa093d43e794b895c235fc7c50"
+    }
+  ],
+  "scope": "Compare three pairs of order edges on simultaneous traces and the same valid velocities under both calibrations. Track the central offset separately from a local two-sided linear baseline and the full RMS difference. Report equal-night medians.",
+  "settings": {
+    "backend": "CPU float64",
+    "central": 6,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "minimum": 2,
+    "numpy": "2.1.0",
+    "outer": 48,
+    "python": "3.12.2",
+    "shoulder": 30,
+    "step": 2
+  },
+  "started_at": "2026-12-21T10:43:58.167650Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "3061577e33b34b5bb11ca048bf0548dd"
+}

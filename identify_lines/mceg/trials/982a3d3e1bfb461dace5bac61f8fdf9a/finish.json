@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:40:50.506632Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "cos4": {
+      "unit": "1",
+      "value": 0.8887
+    },
+    "cos5": {
+      "unit": "1",
+      "value": 0.9811
+    },
+    "reference": {
+      "unit": "1",
+      "value": 384.0
+    }
+  },
+  "outputs": {
+    "esoSeparate_fits.csv": "fd1c30ac553360c67bd28c2f4e2c1364c446fd996875e57bea70e3c9b6d8bb86",
+    "esoSeparate_profiles.csv": "609877040968260d64aeb9b01a30180574ce2d48548659143b4f4b86cfaf9844",
+    "esoSeparate_scores.csv": "3604277be1db90db392ca98dff3c5702627f9af200f05ccbf47f2a73251372a8"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "19cec23eba04f9c34833a0c213f35989185d434cb1705feba1d35756306181fe",
+  "summary": "The 384 CRIRES+ projections reproduce at measured resolution. The water and CO line weakening cosines are 0.889 at 2.32392 and 0.981 at 2.32248. With CO and methane free, water retains 0.0175 and 0.0025 of the squared norm. At 2.34201 the water transfer helps 7/8 with methane free.",
+  "trial_id": "982a3d3e1bfb461dace5bac61f8fdf9a"
+}

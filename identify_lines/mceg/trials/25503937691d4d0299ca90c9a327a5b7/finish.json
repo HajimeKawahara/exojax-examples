@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:44:59.811532Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 894.0
+    },
+    "targets": {
+      "unit": "1",
+      "value": 246.0
+    },
+    "targets_4": {
+      "unit": "1",
+      "value": 108.0
+    }
+  },
+  "outputs": {
+    "umbra65_fits.csv": "e5853ecad8883f08a10a1d45201684937cb7f2dca2a6d828a14612e44f38c300",
+    "umbra65_targets.csv": "a6be4f89b927af381f1bb61e5f5823246506216ef60d4beab07dfa3fe85b376b",
+    "umbra65_tests.csv": "371bbfe1191747d2f00646ec06a1da0ba1b951b440aa83768eb627b955472536"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "b3c61eeef7adcbeb700733770f1f4e145f365c9b791e4be6ccb7f1ec254bff5d",
+  "summary": "246 target and 894 control comparisons over the two FTS spectra, three temperatures and two absorption models, with 108 target comparisons in spectrum 4. The assigned 153353 line is a position control. Stronger competing blends affect region 37.",
+  "trial_id": "25503937691d4d0299ca90c9a327a5b7"
+}

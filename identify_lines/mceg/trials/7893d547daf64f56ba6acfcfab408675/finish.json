@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:33:06.856494Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "fits": {
+      "unit": "1",
+      "value": 282.0
+    },
+    "nh3_81": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "nh3_82": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "orders": {
+      "unit": "1",
+      "value": 36.0
+    },
+    "sites": {
+      "unit": "1",
+      "value": 64.0
+    },
+    "w_175665": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "rrSingles_fits.csv": "65f50e56f2ee95a8ea3e5743200063745f79e049eedfb779a42322a973512fee",
+    "rrSingles_profiles.csv": "55af4b00debc50b51dc7ccdcecf065b3c8c4f87dcc9ec4d439c2107d2f39be33",
+    "rrSingles_scores.csv": "599dc059673e6e782af6113d7b36f078dc8becca303af0d26d84ce1449c1049b"
+  },
+  "start_sha256": "29b4682ba47a20572c9939b4fe5b56e2e0e8720202bcc6c088f57f78e1abf0a5",
+  "summary": "Using the spectral matches from 13 control orders, the fixed six-line update improves 8/8 order 81 and 7/8 order 82 projections with the 0.85 cut. W2024 improves 8/8 for 1.75665 and at 0.65 for 1.78675, but not reliably in K for 289313. The 2.25475 spikes do not recur. Only two order 92 fits pass, with poor throughput. Shared references limit attribution.",
+  "trial_id": "7893d547daf64f56ba6acfcfab408675"
+}

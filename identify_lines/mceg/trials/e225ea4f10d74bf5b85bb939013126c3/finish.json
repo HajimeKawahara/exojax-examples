@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:05:51.619487Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "comparisons": {
+      "unit": "1",
+      "value": 60.0
+    },
+    "sites": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "temperatures": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "companion_t6.csv": "2bcd6fa8c3ec6c3167a699af46fdaa98ce9159b2576101d5bda39bc76e4f76db"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "8077dad5e0e0595a6de4484b889c6e634b7b840d2f12392f3d5e08007b5b19e6",
+  "summary": "The T6 projected increment at 1.73535 um changes sign when MM replaces HITEMP. It is +0.20 and +0.29 for HITEMP, -0.17 and -0.07 for MM at 1000 and 1100 K. Other sites use water patches and all proposed norms are below 0.09. This comparison lacks discriminating power.",
+  "trial_id": "e225ea4f10d74bf5b85bb939013126c3"
+}

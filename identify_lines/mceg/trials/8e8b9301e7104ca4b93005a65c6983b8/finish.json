@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:01:39.623410Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "local": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "triple": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "esoExact83_fits.csv": "31a5d21918e93283eb579f0276b3bb030524b274fe38f1dad648fd2e08e81a78",
+    "esoExact83_profiles.csv": "70b7f2312260e9678bd55357f8aca5a0f2a41b98a9e43eed5162e3bd80567bd7",
+    "esoExact83_scores.csv": "c23b200296bbfb43afb47e7a6fca39be1ca46fca4e04b90f306f534c86843749"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "35b3dce7ec63ba5a365b7d64f4eb47cd79bde6d460bbe9aa08b04d4431bdf5c0",
+  "summary": "Doubling the three water contributors helps 6/8 dual extractions from a single CRIRES+ visit near 2.14736. Only 4/8 narrow extractions improve. The median central residual is positive despite the negative response.",
+  "trial_id": "8e8b9301e7104ca4b93005a65c6983b8"
+}

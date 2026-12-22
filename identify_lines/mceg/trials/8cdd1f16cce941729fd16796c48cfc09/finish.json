@@ -1,0 +1,42 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:51:49.375128Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "over_omit": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "peak": {
+      "unit": "1",
+      "value": -0.14
+    },
+    "stars": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "wins": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "freqB_lines.csv": "7dd74ddb4c34e081cf513715f68423c6a8994b88187cb4833a3d7165c8896028",
+    "freqB_scores.csv": "5f5cf7ee0e208a0218340e1cc3b5cbdf5fae3bcd5a0ce984c7f1994b0fa128af"
+  },
+  "referenced_outputs": {
+    "freqB_scores.csv": 1782618
+  },
+  "start_sha256": "ad964f9897c6205ac09c558e3d4f870cafbd76de1daedbd7d1894f45f94b351a",
+  "summary": "With coverage at both positions the -0.168055 cm-1 shift for 282830 beats the unchanged and omitted profiles for all eight narrow sources. The summed scan peaks at -0.14 and the control median at +0.02. Two of 15 controls with at least four sources favor the imposed change in the median, neither by as much.",
+  "trial_id": "8cdd1f16cce941729fd16796c48cfc09"
+}

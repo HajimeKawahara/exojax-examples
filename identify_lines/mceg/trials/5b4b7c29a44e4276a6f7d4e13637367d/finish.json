@@ -1,0 +1,73 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:20:40.701264Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "control": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "core": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "narrow": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "omit": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "positive": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "residual": {
+      "unit": "1",
+      "value": 0.03486
+    },
+    "shift": {
+      "unit": "1",
+      "value": 23.0
+    },
+    "stars": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "strict": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "temp": {
+      "unit": "1",
+      "value": 2100.0
+    },
+    "unique": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "visits": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "weaker": {
+      "unit": "1",
+      "value": 5.0
+    }
+  },
+  "outputs": {
+    "apB21.csv": "dbf3fd572a165ae7d4f4eb9e48bb23c11386c3021105749c70d942f2aa3ceba4"
+  },
+  "referenced_outputs": {
+    "apB21.csv": 378238
+  },
+  "start_sha256": "2240be7564c9bc4c1b0499ba4da9424808afceb697be0f1d5e18fa59d44e67fc",
+  "summary": "At 2100 K at 1 bar, 10 stars cover the target on 10 of 24 fitted visits with two core pixels. The shift of 153353 helps in 23 of 24 control windows. Narrowing the 1.51877 um doublet helps on 7 visits, removing it helps on 2. These are comparative tests. Visits and overlapping windows are correlated.",
+  "trial_id": "5b4b7c29a44e4276a6f7d4e13637367d"
+}

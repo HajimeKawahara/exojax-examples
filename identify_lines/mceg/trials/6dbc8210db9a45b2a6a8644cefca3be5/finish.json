@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T08:41:37.269738Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 1277.0
+    },
+    "max_rms": {
+      "unit": "1",
+      "value": 0.059747724904
+    },
+    "order": {
+      "unit": "1",
+      "value": 101.0
+    },
+    "variants": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "source101_A.npz": "446b260bdd0ad303bd8e179dd12eab05efc1f81b782395de9392a62a0cea73d7",
+    "source101_B.npz": "ac63808d370de4918732ee54d3d7ad2d71ba8225df7f3868c66bf4590a6abc8d",
+    "source101_controls.csv": "242cf88ac3881823dc5bf2c032e1bdfc6f1b65b326e94c67e5db7b004515d9c2"
+  },
+  "start_sha256": "16ca4dbdc2ff46282f7b43aba63193a6b39e85b964c748c2b132f97f378e22e1",
+  "summary": "Order 101 has positive spectra and increasing log wavelength for both components. The largest control RMS is 0.0597. 1 cloud and 0 H2S estimates are at the upper bound. Use these nuisance fits as sensitivity checks only.",
+  "trial_id": "6dbc8210db9a45b2a6a8644cefca3be5"
+}

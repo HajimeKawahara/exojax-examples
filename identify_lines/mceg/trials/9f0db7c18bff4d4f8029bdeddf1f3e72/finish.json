@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T12:07:37.748198Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "fixed_A": {
+      "unit": "1",
+      "value": -0.0057
+    },
+    "near_A": {
+      "unit": "1",
+      "value": -0.0013
+    },
+    "near_A110": {
+      "unit": "1",
+      "value": -0.0212
+    },
+    "positive": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "test_nights": {
+      "unit": "1",
+      "value": 12.0
+    }
+  },
+  "outputs": {
+    "slit_test.csv": "88011819dae74f9cf35c20400221d57b37d235bb3bc27338c55df188db65c17b",
+    "slit_test.pdf": "02cb76663da6e7b6893ddd8b1394977ad1bc447dd6acf257dad3f5a57431d389"
+  },
+  "start_sha256": "bdd7a528d0d6b6feabdbb294f0e68f4dc65237f805638919b48a75cba4120f9b",
+  "summary": "After holding out both discovery dates, both spatial masks reduce the A deficit at 2.14736 on all 12 test nights. On common samples, the median of nightly central residuals goes from -0.0222 to -0.0013 around invalid pixels and from -0.0186 to -0.0057 for the fixed cut. Median near-mask wing change is +0.0002. At 1.62739 the A deficit persists. At 2.25475 the excess grows in both components, so the comparison cannot repair that window.",
+  "trial_id": "9f0db7c18bff4d4f8029bdeddf1f3e72"
+}

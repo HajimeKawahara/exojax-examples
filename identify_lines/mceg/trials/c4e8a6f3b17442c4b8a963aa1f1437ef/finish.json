@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:22:16.149336Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "options": {
+      "unit": "1",
+      "value": 199.0
+    },
+    "selected": {
+      "unit": "1",
+      "value": 5.0
+    }
+  },
+  "outputs": {
+    "wide90_A.csv": "1ef4d11c2102583b61aa84eceb037618615a83633bbe1763f0dda5594563f506",
+    "wide90_chosen.csv": "afe44ba620b218349bc63c3dab5bb1743033782640df9ff9f0e140d210aa02a0"
+  },
+  "start_sha256": "49062b9237e3c8b18578c84402920ab62446c3f349f835e93a98a26c1de5ee77",
+  "summary": "Of 199 alternatives, the best A-only water strength (16189 to 22774 multiplied by two) gives +25.19. The BT2 shift gives +18.6. Transfer the five winners before comparing H2S.",
+  "trial_id": "c4e8a6f3b17442c4b8a963aa1f1437ef"
+}

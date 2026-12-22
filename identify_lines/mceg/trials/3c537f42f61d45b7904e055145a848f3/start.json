@@ -1,0 +1,56 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u eso_split.py",
+  "expected_outputs": [
+    "eso_split.csv",
+    "eso_split.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/ADP.2026-10-05T14_34_13.001.fits": "d72f99a5cea517e6954d3f71c290161d10c6fc0f3b9c29cafb2863a836ad5c00",
+    "data/ADP.2026-10-05T14_34_13.019.fits": "94c58036121429efd40e5af7350895466da7aa3898aa423b9085c51bab8963bf",
+    "data/eso_raw/CRIRE.2023-01-02T07_35_15.770.fits.Z": "afee03a6a12872000ca33fd1080055faa60732bfea931b31842519d3397ac973",
+    "data/eso_raw/CRIRE.2023-01-02T07_36_18.516.fits.Z": "7898e437a603a56cdd7aef7ed9b81b6f051ebb4c580c046f6f9b0b8a20c261ce",
+    "data/eso_raw/CRIRE.2023-01-02T07_43_37.036.fits.Z": "be88512a26ec9627274f29b4a443292660ddace52789c78d1ded1342b2e1e774",
+    "data/eso_raw/CRIRE.2023-01-02T07_48_54.581.fits.Z": "400f51ebca9b81cd3cdd03edce86bd44a49ce4af06730f33ddf47f6034350d9f",
+    "data/eso_raw/CRIRE.2023-01-02T07_53_58.157.fits.Z": "9fcc743e7b830c1390490d9205ff6530e3db15a17fe30b0f17945ee7ce26ec87",
+    "data/eso_raw/CRIRE.2023-01-02T07_59_18.900.fits.Z": "c93604129e1e530f3fd3b0452c8e46cd2a503f05dd11a2fa41eac2dcbff97c6e",
+    "data/eso_raw/CRIRE.2023-01-02T09_13_33.306.fits.Z": "3a387c95d1ad10f51a498e31af596e3327d8ec6a6ab7717885a6688ba4c72d7e",
+    "data/eso_raw/CRIRE.2023-01-02T09_13_42.982.fits.Z": "96a3d83c8f9983b1039d962dc74cebbc237d1789d1723dc718bd145100bfb51e",
+    "data/eso_raw/CRIRE.2023-01-02T09_13_52.660.fits.Z": "3b05684110550abb5d76271c301341705d8cccf6c04b35a0914e0e4fa16e1b7a",
+    "data/eso_raw/CRIRE.2023-01-02T09_19_47.391.fits.Z": "c4c06f15ced984e1337a4fc70d37d6c8cdeee8f3447f5557bc9d49022417b2a4",
+    "data/eso_raw/CRIRE.2023-01-02T09_30_54.773.fits.Z": "72828c780723fa8046e0b9d131e829058bc472bd1892e0899ee4a7cd08199c71",
+    "data/eso_raw/CRIRE.2023-01-02T09_31_07.504.fits.Z": "c5c7abe9c03d8ef349f322b5e335835d415e63d70eb29610e68ed438fa5745b0",
+    "data/eso_raw/CRIRE.2023-01-02T09_31_20.249.fits.Z": "5b0dac3260179290eba08d4a3ac1e6898f0502333197158f49b29597db901fcd",
+    "data/eso_raw/M.CRIRES.2023-12-11T09_10_54.270.fits": "0967951f3f536d05be007c779074146870976190a3d84098439ecefe27655f2e",
+    "data/eso_raw/M.CRIRES.2024-01-19T14_29_36.073.fits": "e1b441cf868f6a3c096d209f1b81390befa0da31efcfb2110cf1b8ae00f17641",
+    "data/eso_raw/master.xml": "1f50c008ba581628b949d2d2341dcec60c6510ea0e20d96861203a080d81d562",
+    "eso.py": "a85a13e016fb93e734b16302281ef92b4fd4c8bea46e7a9133d5540cdcfa7761",
+    "eso_split.py": "ac33991956e6384240bacfb9c5d58095727f9466cbbc72f9893aec9c063a4425",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542"
+  },
+  "parent": {
+    "finish_sha256": "8c7c8760ff0d924aeed9d586c430c1acf44a4132899fc58594ac4aae451d9098",
+    "trial_id": "55c7f6aa31ba482e88d65b9022911682"
+  },
+  "scope": "Extract the two traces separately in the 2023 Jan 2 CRIRES+ ABBA sequence. Use the calibration association for the lamp, dark, detector response, etalon and nominal trace. Compare a double Moffat fit with a narrow aperture. Include the partial order near Br delta.",
+  "settings": {
+    "FPET": true,
+    "backend": "CPU float64",
+    "chips": 19,
+    "detectors": 3,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "programme": "110.23RW.002",
+    "python": "3.12.2",
+    "sequence": "ABBA",
+    "standard": "HD 93563",
+    "trace": "Moffat"
+  },
+  "started_at": "2026-12-21T07:46:09.757559Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "3c537f42f61d45b7904e055145a848f3"
+}

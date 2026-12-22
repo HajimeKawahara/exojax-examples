@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:58:57.440323Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 23.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": -0.0037112431559999997
+    },
+    "psf": {
+      "unit": "1",
+      "value": 19.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dualLabK79_fits.csv": "4dde44cd79ef6f17fcc645ce87b13bedee7207ae2bb67c9334b9adfcbd6da8d0",
+    "dualLabK79_profiles.csv": "325c4614957ae824ce91fed50cb29904370d1772d9b7921555f636783c4ec702",
+    "dualLabK79_scores.csv": "4a547a62fc0a67fa1f16d9852e77476278ec8b6c80c6e271c07caa82be6ca0f4"
+  },
+  "start_sha256": "ef8ae6d23bfaa036a2de24fddbd3161e5b519828a07142684c0de22b6fb6344d",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 2.24378 no_nh_other 19/48 (2 A, 6/14 nights, 48 fixed), 23/48, -0.00371. 2.24378 no_nh_precise 20/48 (1 A, 1/14 nights, 48 fixed), 23/48, -0.0231. 2.25475 no_nh_other 35/48 (21 A, 13/14 nights, 43 fixed), 37/48, 0.0696. The 2018 intensity excess does not require removing uncertain ammonia. At 2.25475 the response is small compared to the residual and the detector samples have known issues.",
+  "trial_id": "1d9031accbde4f3aa910f8e96ece52fa"
+}

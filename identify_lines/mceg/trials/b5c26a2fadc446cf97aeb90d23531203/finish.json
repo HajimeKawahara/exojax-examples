@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T12:54:27.029718Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "intensity_ratio": {
+      "unit": "1",
+      "value": 0.881672
+    },
+    "ortho": {
+      "unit": "1",
+      "value": -0.130056
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "para": {
+      "unit": "1",
+      "value": -0.01991
+    }
+  },
+  "outputs": {
+    "spin_prior.csv": "7094958e528cd16fa0f5abd0627c187862e9313d2988f07350aa55fdc9ff892b"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "7ab3b73844dbf195dd512bac7c2690a2d82b21e38eb524fea4a5c79d4dc8a554",
+  "summary": "The 2025 list reassigns 6662.605486 and leaves 7045.043786 unlabelled. Its fitted strength is 0.882 of the sum of both UCL predictions. A blended first moment with the calculated splitting gives ortho and para offsets of -0.130056 and -0.019910 cm^-1. These are sensitivity predictions. The 2026 state list retains the older ortho energy and a computed para value.",
+  "trial_id": "b5c26a2fadc446cf97aeb90d23531203"
+}

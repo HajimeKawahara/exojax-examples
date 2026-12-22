@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:08:48.576677Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "alternate": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "native": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "qualified": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "esoBound86_fits.csv": "2f89b85fc697565ee1d08f930f24e361c9483de4f54f6d3105fd50e2c4988996",
+    "esoBound86_profiles.csv": "3028b6f688dcc041716e336bdf7695e33285e5712305fb94e07e79ba5e3c1a63",
+    "esoBound86_scores.csv": "a6100778747eabe73c00926249a3236f9284c8540b247a47e7103d460fbe246b"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "f6fd7e949bc47c0b9a96edcae4828e19cf82a330a348e42eb4fd35f2fc2df102",
+  "summary": "The 2.07405 group improves 8/8 dual CRIRES+ traces for unchanged water or a 3 percent adjustment, and 3/8 against ten percent compensation under both width prescriptions.",
+  "trial_id": "cca74ea78be84f94bd9baf8ec451d98a"
+}

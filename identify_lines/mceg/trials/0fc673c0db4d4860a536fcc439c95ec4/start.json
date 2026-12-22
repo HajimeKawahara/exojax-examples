@@ -1,0 +1,39 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u coyute.py",
+  "expected_outputs": [
+    "coyute.npz",
+    "coyute_levels.csv",
+    "coyute_versions.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "coyute.py": "4e910d40a3fbaaaaac2b88836ceaffd528dcba87a2f59be245b102c7672a4c09",
+    "data/CoYuTe.html": "be245acfc95a00b7cbd3fbd9b4086a360bc47b490991ed454b1be3479dfada7f",
+    "data/exomol/14N-1H3__CoYuTe.states.bz2": "7b78c105512546f087060dd41ac7a72e61e79a9b49b97276a9779921564fc877",
+    "data/exomol/14N-1H3__CoYuTe_20200730.states.bz2": "9911c822ed1dbbb127245b0a45a34f6923ecacf15cdca7ee5ef2451d530c181b",
+    "data/exomol/14N-1H3__CoYuTe_v1.states.bz2": "0213f4d30ed9a3bad66c7952202ab78f1980efdb8e31391810cb589605ee29e9",
+    "hotparts.py": "66900dfe61f2dfb22f66c1535c14e07c9b76138c61fba742a6959cb70c429011",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parent": {
+    "finish_sha256": "ad7c62c3e657eefbe3278310e4cdf9570d12e5d89963cc6674af932c29e03d92",
+    "trial_id": "27eca7b7f8e541a2ba26441d565c717e"
+  },
+  "scope": "Align the initial, 2020 and current CoYuTe state tables using all 5,095,730 IDs. Check J, spin degeneracy, parity, symmetry and block number before transferring any transition.",
+  "settings": {
+    "backend": "CPU float64",
+    "current": "Smola 2025",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "gas": "14NH3",
+    "initial": "v1",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "old": "20200730",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T04:48:27.729064Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "0fc673c0db4d4860a536fcc439c95ec4"
+}

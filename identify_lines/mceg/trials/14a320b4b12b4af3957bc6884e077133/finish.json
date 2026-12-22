@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:44:58.222823Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 462.0
+    },
+    "targets": {
+      "unit": "1",
+      "value": 60.0
+    },
+    "targets_4": {
+      "unit": "1",
+      "value": 12.0
+    }
+  },
+  "outputs": {
+    "umbra56_fits.csv": "02c7265244bdf841b2e9cb967c999cfa24b216bccc3b03d1685346975ff08588",
+    "umbra56_targets.csv": "ee5f30c44eda146bf8f7844468bfaa01beda832f0be36c82e6970eb87ac40525",
+    "umbra56_tests.csv": "a003b994902814c5ae8c9d7536a69e28134076ce650d99c8226f95c9f7ae9f08"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "5096a7b0e184c350c872bc63850819660ad4165f84361ae1f228d39b7b2cc231",
+  "summary": "60 target and 462 control comparisons over the two FTS spectra, three temperatures and two absorption models, with 12 target comparisons in spectrum 4. In spectrum 4 the neighboring 426246 line is favored. Terrestrial masking limits the shifted 282830 center.",
+  "trial_id": "14a320b4b12b4af3957bc6884e077133"
+}

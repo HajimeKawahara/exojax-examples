@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:55:11.270291Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "curves": {
+      "unit": "1",
+      "value": 360.0
+    },
+    "empty_core": {
+      "unit": "1",
+      "value": 36.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 50.0
+    }
+  },
+  "outputs": {
+    "uKmid.csv": "51d050df50d59feefbf612df0e2c53abde72c788747ac11b6277c47bcf811d16"
+  },
+  "referenced_outputs": {
+    "uKmid.csv": 1665017
+  },
+  "start_sha256": "40bff4ed7f06f8939945aa74715f23f643b802a5c142b7185810bfcd59ffc8f5",
+  "summary": "Complete shift and deletion comparisons for 50 transition/order pairs. Exclude 36 curves without central support from predictive tests. Zero shift reproduces the baseline.",
+  "trial_id": "7fda67725e9b42a492576f39289ca59b"
+}

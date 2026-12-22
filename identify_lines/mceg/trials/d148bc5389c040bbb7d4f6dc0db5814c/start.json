@@ -1,0 +1,121 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u hot_ammonia.py",
+  "expected_outputs": [
+    "nh_anchor_fit.csv",
+    "nh_anchor_profiles.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/NH3_40.npz": "bd8335d18d2fd607a4c46cfcf8d99206e3487bb6ced629bf01a13a3ed8143d06",
+    "data/NH3_40_weak.npz": "f9284e5d3bc574a2917bff0ad9eefe07f3e9f2c9adfc9ec32743bd052d7b0c9f",
+    "data/NH3_41.npz": "efbd63544edb9db21bae5acfe113bbcd52ef24fdc845e7ad507ea19a1c0093f8",
+    "data/NH3_41_weak.npz": "8874d948279ffaa282ef38732a37c5fea0a46e34e073b8a3c5d397f1c0e9c486",
+    "data/NH3_42.npz": "7d7d99f30c7dbef905b24a200fa650842409b8f563b0a608d9467e8f4fccc6a0",
+    "data/NH3_42_weak.npz": "68b237e0fbd5689f3260f98dd7f7e377b5c1f524da10df29794d6a7ff63488df",
+    "data/NH3_43.npz": "da8440d2d3bf80eadcbf4f9b42085726b235b777679c87e4a5ebf5e761641a42",
+    "data/NH3_43_weak.npz": "8b3be8b66540ed30d715f3ea5f7cd6247c5a22863fe7d3537c6b1a6891753829",
+    "data/NH3_44.npz": "25eeace177aac21cb38c86492fe80b57826c468df088e11670482c596f19a170",
+    "data/NH3_44_weak.npz": "5d9cb9e7cf0aa4110f0bad810ec1a3c61fda8f99a3fc056391023f7ba1b26d87",
+    "data/NH3_45.npz": "820d3f22d330961d74fe947d38843767f0e724cfbbe6dd02a7108fbd9f7a3d6f",
+    "data/NH3_45_weak.npz": "6d9662f5197d487421114adfdeadd22c51a0d6c781f2a7bd201f262862400da5",
+    "data/NH3_46.npz": "3aa7e5c108e452eb83edd01816801ebf2b897dd4111fb611766b51c38187422f",
+    "data/NH3_46_weak.npz": "6e1c3ac2691082d1d610ae939163cdd853ef545447465cafe4d1d479227fb57f",
+    "data/NH3_47.npz": "364a2727ec8b78a581e2545df9417621b105aaaff4ba67064492d55fae740b7a",
+    "data/NH3_47_weak.npz": "4e0004dc11bb967d69a3a8b7fcc8e33559356c74db4840e122fb7cdac47fd0e3",
+    "data/NH3_48.npz": "ff6f880af1438dab5e7c20e3aa891401f6ac24049f8ecaee69f76dfd679699c6",
+    "data/NH3_48_weak.npz": "cfbaeffcd358567f37065002f92bf8ebffab0fcbcc2d95cf00c0226c3cf1fac0",
+    "data/NH3_49.npz": "c541e8205208c2f68cd947ace1528010bef1990497b6e2cfb2d4480d1048c2aa",
+    "data/NH3_49_weak.npz": "ffcdb9b26a345d93065ca7b15cc99243cc44daddeb66e660b5b20e014d04a6b7",
+    "data/NH3_50.npz": "3c00d8920e2926b4718cea8b2c56af8de2aa55cca1c10c25a342d2799750d272",
+    "data/NH3_50_weak.npz": "713d587fd5b8c95b89f9555bad64898d76473781c6316698e3dc8b8dffbea8f8",
+    "data/NH3_51.npz": "82a6b7ca8e93eb2851702d5c8138ff4c07914466eef0e4aa8729f11b5cea367a",
+    "data/NH3_51_weak.npz": "556477c44047f4162c3b2595eb802a183e8955537071d996e08218a7ad820e3e",
+    "data/S0022407316306173-mmc1.zip": "2ce8f18d0ea9acfb81ec1163689e0f856a993672481d4ca721e18d9a728ea1f4",
+    "data/coyute.npz": "7f07c765d2cdad3b481de71fad77781de4a1eaa2d7df9afb2ab6434cacc0c09f",
+    "data/exomol/14N-1H3__CoYuTe.pf": "671bcb85a59500feaee1898f49c64e590c5cb0bbe565b12bf00df0e460627b68",
+    "hot_ammonia.py": "f205f6d39a5e4ba7fd9c52ec45a3d39d245cfe6517e86d8f7c88350a3fa547fe",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "f56f873db32e355c0cea0bdf7a6c3dee0bbee5092a80d21699b2db848f5cd0d4",
+      "trial_id": "8e3b33730e54418dac018441dbeb7316"
+    },
+    {
+      "finish_sha256": "a46983b4dffdef31a88af0ae27647d35444fcf0942ff7696c63285ff71f15b15",
+      "trial_id": "0fc673c0db4d4860a536fcc439c95ec4"
+    },
+    {
+      "finish_sha256": "b8db4130d02b1a9d53e7447fcaaedbe2c0aeab08b0ecc5f3b6f9c81c3c735f4d",
+      "trial_id": "abd7b5455a554bfab3b3e0689285a2fd"
+    },
+    {
+      "finish_sha256": "92f23b6257b58c54f37aa43e879fd0f5f971272f852d1d3f531767cae2d3db22",
+      "trial_id": "8542e368bf7e41318001e0f6856c4508"
+    },
+    {
+      "finish_sha256": "a99d0c3f98e460490053f349e00b2dd14f16cb562ea37654ad1691ae4f7fb974",
+      "trial_id": "215746844f6f446f97566b7b4e721332"
+    },
+    {
+      "finish_sha256": "f38d9373a60cbc3b8f71a2f91acddfd9b4d5cf0dd8724f3908885c2602dfc490",
+      "trial_id": "b432be6758ff415da3371e9c8e3e397f"
+    },
+    {
+      "finish_sha256": "93c73269b28c1d313a62d7d0cf6a34c6f9fc79598f6cd4b8bd9f59a88995d638",
+      "trial_id": "ea8741cb54954df8b3991a0f3bb36547"
+    },
+    {
+      "finish_sha256": "20cd4e98fe487deadd70ffaaff02c16449e121bd870c4442af966bf0e1c345c1",
+      "trial_id": "fae6bb64490a4d1b8adc283a92656e9e"
+    },
+    {
+      "finish_sha256": "ccf369cb8a19f72fe20dc25991bd92dab8603bfd53c41aaf86f045c0f76646eb",
+      "trial_id": "d9fd031d74984f8fae92294521a649fd"
+    },
+    {
+      "finish_sha256": "defcd258a3ba1041779d9e02b596276278346aad2be1ddb2776856bcaac4a1ad",
+      "trial_id": "6e9a6b4f33634421ae959ba66bb10995"
+    },
+    {
+      "finish_sha256": "15872da29f1b23e41f4f9b98da773bb13964e67ac94c32b4c484195607ed1a3c",
+      "trial_id": "dda3804a66414380850d10793ecdfcef"
+    },
+    {
+      "finish_sha256": "513f692973a8358a57e2e83959f7a88ebffaffd1c478a46b5518d6843f8727bf",
+      "trial_id": "026b7852ea59464fb92b9e18726232c9"
+    },
+    {
+      "finish_sha256": "bef9911218203a2222599550fb485256e3e5e19950b5ec3eb0e4c94129716fa0",
+      "trial_id": "afa8469651b54491badcb2cdcc0b846d"
+    },
+    {
+      "finish_sha256": "dac5cdf6299e660d1a0c197be24155f379a86e68f38c6164d49b5a0d38e8cef7",
+      "trial_id": "f13e7edc919a4258981950206269b308"
+    }
+  ],
+  "scope": "Predict the Barton et al. ammonia spectra at 1300 K from CoYuTe. Keep both days and both apodizations. Fit effective line shape, shift and scale on the transitions with uncertainties up to 0.01 cm^-1, including weak background. Allow a wider grid of offsets and effective widths. Reserve alternating control blocks and mask 19 K-band targets from calibration. Compare current and older energies on identical strong transitions plus the full weak bins.",
+  "settings": {
+    "NH3": 0.0994,
+    "archive": "https://ars.els-cdn.com/content/image/1-s2.0-S0022407316306173-mmc1.zip",
+    "backend": "CPU float64",
+    "doi": "10.1016/j.jqsrt.2016.11.009",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "filter_cm1": 0.65,
+    "guard_cm1": 2.5,
+    "jax": "0.10.0",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "numpy": "2.1.0",
+    "path_cm": 53.8,
+    "precise_cm1": 0.01,
+    "python": "3.12.2",
+    "temperature": 1300
+  },
+  "started_at": "2026-12-21T11:51:55.611340Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "d148bc5389c040bbb7d4f6dc0db5814c"
+}

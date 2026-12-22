@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:54:31.060986Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "comparison_weaker": {
+      "unit": "1",
+      "value": 17.0
+    },
+    "lower_energy_min": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 21.0
+    }
+  },
+  "outputs": {
+    "energyT13.csv": "ebaa41f00f2818bea158cafef6b6ebf940114d3fad705a48ee00430c76b74e7c"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "ae47c71178d27ef13260650356475a2a53800513b755c6fb5170d42434705115",
+  "summary": "Reproduced all original target proposals in 21 spectra. The layerwise envelope changes the A core by 2% of the residual for the central line, 14.2% for the four-line group. The high-energy group improves 17 of 19 L dwarf comparisons.",
+  "trial_id": "f1f5f64764be4de7897c765537f70f92"
+}

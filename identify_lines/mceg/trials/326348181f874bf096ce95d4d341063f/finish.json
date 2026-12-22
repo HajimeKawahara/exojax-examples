@@ -1,0 +1,37 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:50:26.766884Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "core1": {
+      "unit": "1",
+      "value": 0.00012218822635
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "positive1": {
+      "unit": "1",
+      "value": 11.0
+    },
+    "sites1": {
+      "unit": "1",
+      "value": 20.0
+    }
+  },
+  "outputs": {
+    "rrWBand81_fits.csv": "ea25ee7ef473a4d764f7d6b32dab364595779166dce0856da468a32abd03034c",
+    "rrWBand81_profiles.csv": "3fcfcab2eec5f6f0ae2af5e713802ef2e8d9818afef47db5701fb43c96a0080e",
+    "rrWBand81_scores.csv": "2ec066d0cc3fc56057c7c183fc62fdbf683cdc0356dffe179443ebba35d4f991"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "ca6ccc81c80b4016d81eca717b08630b700ea99ea910cf1f4d0ddb3e948333ef",
+  "summary": "Water widths transferred across the 100 cm-1 exclusion. With two core samples per exposure, report civil-date medians. At 2.18466 and cut 0.85, median change 0.00012, positive gain in 11/20 dates.",
+  "trial_id": "326348181f874bf096ce95d4d341063f"
+}

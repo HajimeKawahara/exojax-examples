@@ -1,0 +1,34 @@
+{
+  "command": "JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 python check_atlas.py hf > hf.csv",
+  "expected_outputs": [
+    "hf.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/Luhman16A_m75_dataandbestfitmodel.dat": "c1d50730ba52bf4c1378c63a28d84ca298c718371146612ebb1706beeb39cd7f",
+    "data/Luhman16B_m75_dataandbestfitmodel.dat": "0d4297dfa9f597ea5a22a2de2b3dea076a82e7a77bf5b8cb5562ba753637d9e1",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b"
+  },
+  "revision": "exojax-examples 8556bdb76ac07dd7e1d8a3cba68cf7eaf3fbbb86 with new inputs pinned below",
+  "scope": "Test the two Figure 18 HF positions on the order 75 coadds before applying a Doppler correction to Table 4.",
+  "settings": {
+    "comparison": "Require higher nonnegative OrthRAMP gain at the published order RV than at zero for both lines in each component.",
+    "dataset": "10.7910/DVN/TKY3KC v1.0, four files checked against Dataverse MD5",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "hf": "ExoMol 1H-19F Coxon-Hajig 20191005, wavenumbers transcribed in check_atlas.py",
+    "hf_trans_bz2_sha256": "484c4d906dab7093c533825c7a84c80445b55b002f50cbf43f4ebdc8b47ad87f",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "noise": "Independent reported errors with 0.016 (A) and 0.014 (B) in quadrature",
+    "numpy": "2.1.0",
+    "paper": "10.1093/mnras/staf487",
+    "python": "3.12.2",
+    "requested_record": "10.5281/zenodo.15001025"
+  },
+  "started_at": "2026-12-20T22:26:20.895888Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "acbe9103a63a492fad0c5765e8e05d5b"
+}

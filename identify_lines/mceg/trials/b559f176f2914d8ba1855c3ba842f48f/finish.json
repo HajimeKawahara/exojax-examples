@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:46:07.947163Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "disjoint_103": {
+      "unit": "1",
+      "value": 19.0
+    },
+    "disjoint_114": {
+      "unit": "1",
+      "value": 25.0
+    },
+    "translations_103": {
+      "unit": "1",
+      "value": 811.0
+    },
+    "translations_114": {
+      "unit": "1",
+      "value": 1099.0
+    },
+    "verified": {
+      "unit": "1",
+      "value": 52.0
+    }
+  },
+  "outputs": {
+    "pinChecks_null.csv": "760f9fe54a5cde4bd61ce4b97c525f23991be0e2cb9c7fcbfc405403fa6f1f7b",
+    "pinChecks_orth.csv": "c245d33f1f29fcdfc3f54a9f638174a8cb376f1f3393f97f49ad470978509cb7"
+  },
+  "start_sha256": "f29d565b243551838063d7e9629cc7d696b4c202b6bed1ed6e5c3e0db5676286",
+  "summary": "OrthRAMP Gaussian checks match all 52 anchored scores. The 1.56890 and 1.742305 um predictions remain positive in both stars with arbitrary local continuum and velocity modes. Neither is exceeded at translated locations. There are only 25 and 19 disjoint control offsets, respectively. At 2.003437 the linked prediction fails.",
+  "trial_id": "b559f176f2914d8ba1855c3ba842f48f"
+}

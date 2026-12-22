@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:02:46.295790Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "peak_q": {
+      "unit": "1",
+      "value": 3.97219762325e-05
+    },
+    "peak_width": {
+      "unit": "1",
+      "value": 4.2389298085e-06
+    },
+    "targets": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "rPress81_fits.csv": "951cc593f73cd7303afafffb018e3d9e943731eea98efc496eb7ddbd4f801454",
+    "rPress81_profiles.csv": "5abbc579a79d6fa0a89b559a860d3ecb5c8c50abb4d751ff9227444b5dceb556",
+    "rPress81_scores.csv": "e58a93b95615625ceeef7df018d0549d9088606544a48a487f0dcc4de44dfb4e"
+  },
+  "referenced_outputs": {
+    "rPress81_profiles.csv": 1095297
+  },
+  "start_sha256": "89e33911ea753d723d8fdbf948891511c2410b5425006c5d796d289b882a8878",
+  "summary": "At 0.85 transmission the largest absolute median core change for width and pressure shift transfers is 4.239e-6. At 2.18466 um a 25 percent reduction improves 10/20 daily medians (center change 0.00539, residual 0.01004). The width prescriptions use the 3.3 micron band.",
+  "trial_id": "e43cded94bf54502af53fb963c63d3c0"
+}

@@ -1,0 +1,81 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u trace_fit.py trMMfull82 82 MMfull",
+  "expected_outputs": [
+    "trMMfull82_fits.csv",
+    "trMMfull82_samples.csv",
+    "trMMfull82_tests.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "anchors.py": "5aef82040c1d74298a73c86016df8230ca14744c9266bac4ac986c78a368bc94",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "crowding.py": "ea8661ef42f8cc0b2cfa159193961e41b0fde2497422decb2362cb1de2fb9a3c",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/Luhman16A_m82_dataandbestfitmodel.dat": "4af4ebce4559431910ab6a10071989c6e1d9051ab3fb0ece4b0b3a6e25da12bb",
+    "data/Luhman16B_m82_dataandbestfitmodel.dat": "159dc6b83b9ed20f03c4813a791c3d70914001fb160e0993c039db714cbe76cd",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/hitran/CH4.par": "60fc5c96e7acf336b61dfcffdc20a7b675f9e83a2bc7c6fbe8981661561e8172",
+    "data/hitran/CO.par": "94927450fbfebd6ccb05528fc58a254c875d0464c8225f323249c8c18225f775",
+    "data/hitran/CO2.par": "23d1508f42885d8c9c68d1a2fb5965763cd85cfcbe3ab2f850c8b1d24a71d1a5",
+    "data/hitran/H2O.par": "bb4b0ada6a3df37ffdb88febb7cdbcb1ee2ff8cdb328f3773cbf32b6fd1ac03a",
+    "data/hitran/N2O.par": "e49afc18be051131ecf17201a08476f8ff08b1b2472e7c3c3c95d60b7afa8308",
+    "data/hitran/O2.par": "5f55e014fffd9e38edb70cb54b4bd6b1b07ff84d6ade35602d6d48636573be66",
+    "data/hitran/O3.par": "4594b6f1326f5f81b59dda4c5950f40e269c394ddb29e69176e7259934cb4980",
+    "data/hitran/standard_atmosphere.npz": "ba1291629264bf6841dd646f2ed146b434f87944adaa211b879969afce43dc02",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/native.npz": "b3e8f7e403110aa4346ca6ea21a8bc6aa772af99199dd1f74383634d1ac7562b",
+    "data/op_A82.npz": "017bf6fd5f7283013e2df5222147f99c127d7ed7c61ff41e804751d2aa6f8635",
+    "data/op_B82.npz": "179b8d9c479800632d5f5f5c0e86ce653793a65e840aa8781908c01775a9f83d",
+    "data/traceMMfull_82_A.npz": "d27849db31e3147c2bb56c2bfd67468fd469719152f20e203ca3825156fd0207",
+    "data/traceMMfull_82_B.npz": "bd6c532176057ce8a640417cb91e698d744cf3a34f872460efba7008a45ad105",
+    "data/traceNH3_82_A.npz": "e654fbc917ae4321d1df48df3ea04bdd69f15c90b2953a61c87cc8851aff9ad2",
+    "data/traceNH3_82_B.npz": "11baebaba604710264ce4378c9df3a8e42267c046ce6b0c56a19495287d7e62f",
+    "data/water45.npz": "2114231c1450dd15152ae606e1adb51e1ced30630b89f1ee92ed33fec1175932",
+    "data/water46.npz": "deb0212826c9586044477ab3e925d571ee7ffc4814364200291af76780118683",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "joint.py": "8a82a5b389bb32e3cc00dfa966bbe3333cfd06cae328039f1b6e7c8169817c02",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "trace_fit.py": "7af3efacdab7467b2da78a784228df9c88113c48e652dbf53b0c398678ba55bc",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "7e14e8800b903b1d2466ba019c19b347ba8ec1cd2ee3f9ea231a9f002617dcfd",
+      "trial_id": "5bbf59986d1f4116a326f7f519f30e6d"
+    },
+    {
+      "finish_sha256": "2e0b90da91576368573ddd3df546610f151c341e013507e731617e0d68f67636",
+      "trial_id": "a8b8ad9272514a11a668536457d97f3b"
+    },
+    {
+      "finish_sha256": "ff7cc787ff1e4052ebeff0b14dc0b3f0fc092b2dc04c85241dfb36cb10092490",
+      "trial_id": "3efed8b6e9c441659e30ab3d350eb0eb"
+    }
+  ],
+  "scope": "Refit the ExoJAX atmosphere of both components outside Table 4. Measure the held-out effect of omitting NH3 and CH4 and separate uncertain positions where available.",
+  "settings": {
+    "backend": "CPU float64",
+    "ch4_ppm_prior": 20,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "methane": "MMfull",
+    "nh3_ppm_prior": 2,
+    "numpy": "2.1.0",
+    "order": 82,
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T07:40:11.177865Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "e218576904df45878b49c18b7183f324"
+}

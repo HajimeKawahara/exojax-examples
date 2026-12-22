@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T03:56:14.048797Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "components": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "night_windows": {
+      "unit": "1",
+      "value": 1508.0
+    },
+    "nights": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 52.0
+    }
+  },
+  "outputs": {
+    "frame_nights.csv": "181af44a1072908f4536276e1ce25a17cd3a6da383c776d105dc61f410a27116",
+    "frames.csv": "ec469dbb6118486976aecb79ca6f26428bde3015a19c39f7e2c44f86948c11ea",
+    "native.npz": "b3e8f7e403110aa4346ca6ea21a8bc6aa772af99199dd1f74383634d1ac7562b"
+  },
+  "start_sha256": "6544adc058fb86ed510ce2f81c862d26bbfc040e4fb907ab462b9b4cb8a9b44d",
+  "summary": "All 52 component windows permit 29 nights of comparisons. Held-out mean absolute errors at 2.25475 um in B fall from 0.299 in stellar coordinates to 0.223 in the terrestrial frame and 0.203 at native sample indices. A has a much smaller effect. The two stellar components favor the stellar template at 2.29338 and all four water controls. This is a frame test and has no unique chemical assignment.",
+  "trial_id": "3efed8b6e9c441659e30ab3d350eb0eb"
+}

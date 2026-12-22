@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:04:32.685034Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 64.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.41332383819999996
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "esoSwitch_fits.csv": "b57d625e28a3640bae072d8466f9f6a970e55a420ab26dd3a05d8c5fa803d802",
+    "esoSwitch_profiles.csv": "c9b24f6c9ae7e6a08e874f8a3a282f1edc414ff1c717b3f4953bc0f8c4c56ed8",
+    "esoSwitch_scores.csv": "e7cc2132d94189f15d09792072a6c9743604ffe667c795b87da7ce0f4be542e6"
+  },
+  "start_sha256": "ca45cb0b55358039fd82f0bbaa0fe70b88f4605a2b4a939025ec114c97bba1e9",
+  "summary": "One CRIRES+ night, dual extraction at R=60000. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.32248 switch 5/8, 8 and 0.413. 2.32248 mix_switch 5/8, 8 and 0.497. 2.32392 switch 2/8, 1 and -0.102. 2.34201 switch 1/8, 0 and -0.172. 2.34465 switch 8/8, 7 and 0.615. The two methane lists differ little in flux at 2.32248. The sign at 2.34465 transfers from some IGRINS spectra but the core is small on this baseline.",
+  "trial_id": "cfb83e3894b24000b167e82012a75aa9"
+}

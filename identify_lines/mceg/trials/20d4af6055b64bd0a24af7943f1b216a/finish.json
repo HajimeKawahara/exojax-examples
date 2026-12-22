@@ -1,0 +1,25 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:14:41.729635Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "groups": {
+      "unit": "1",
+      "value": 1072.0
+    }
+  },
+  "outputs": {
+    "feh_summary.csv": "a22c63179fe87037cf10996a441e6f4c35cb52158912463f647d1f1380f2d015",
+    "feh_test.pdf": "11cf46c2683089e22aeae91dba83aec14913ae523969b9bfa0d6c65c21bb5cca",
+    "sequence.csv": "36bba31efab0c63e00ea29c04861ca593763b7afaa0a629eb9855db1c9ea4cdb"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "354786366b9211a86e94848fbcb2691d91a7211808c5eb348822a886825be3f6",
+  "summary": "Diagnostic only. Full coverage of the 18 windows, but interior and interior_both incorrectly use absolute radial velocity rather than the difference from the control velocity. The plot has duplicate legend entries. Supersede with a corrected aggregation.",
+  "trial_id": "20d4af6055b64bd0a24af7943f1b216a"
+}

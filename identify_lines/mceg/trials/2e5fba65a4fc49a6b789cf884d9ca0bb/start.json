@@ -1,0 +1,61 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u k_crires.py criHeads head",
+  "expected_outputs": [
+    "criHeads_fits.csv",
+    "criHeads_scores.csv",
+    "criHeads_samples.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "anchors.csv": "f9fa2512256850494db6134ca99d0d7a2dd9fe9f78674c8efc87e39618f79d59",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/head76_A.npz": "01debd7bf5412f9307237d93b66874b0e8f5ec1e9bb5b7a5b1bc8a16dd0737b4",
+    "data/head76_B.npz": "1e45aa625b35ccf593925638e4b2dec5f3325f68bd895482af4f492037801114",
+    "data/head77_A.npz": "17bb32ca3349fbfdacb4feda81a9d771134e34bb48b30db5423128c0c7f37cce",
+    "data/head77_B.npz": "3cdbdde5acb79b5d920f0529a4decae1d908f24742e1e77fa0ce0f048c583e20",
+    "data/head78_A.npz": "8369a26c26d97fc080873ac35f9b818f4c06def7c4cde7b37cfc79595e224994",
+    "data/head78_B.npz": "a21e335a68e385a09166b9ef63c46e7bc4c5fcabfd34db77b143fbb9bfef77a9",
+    "data/luh16B_spectrum_model.dat": "3d4ed5a229f217a6ca726eafcbbea9fff3c10dc4eb86d8e0cfc5623c922ed86e",
+    "data/luhman16a_spectra_detector1.csv": "6e99451185c61e1e6935bbbdd5d4bd9470dd8225ab6f59566d2b368381a6150f",
+    "data/luhman16b_spectra.csv": "838006cc0d8376eae24c6e8be8efd9eccf0292d5e9a7cf87ef360a1d707d0616",
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626",
+    "k_crires.py": "95281a417f32a9620edc531f5b8a21d9e0fc272933a3bf41184f60752d82cef8",
+    "k_heads.py": "8ba89671ca020dafa2a5a4792db94f37a70b72775efde8a61411d244a26078c3",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "ab5bb423b5004952f117fd053d542b84510d9adba732fbf8f13f6021d7f35dfd",
+      "trial_id": "a0279e570e884bfb8baca4826f39d1d9"
+    },
+    {
+      "finish_sha256": "bd28c335af61c1d4c26818c38f73bf38068fa7dd99eeddf3692a5472b46ccb05",
+      "trial_id": "6b4f543030fa4da89aa27c802d88470b"
+    },
+    {
+      "finish_sha256": "094e7efd19e976e7278ff3e57a1a8beca82509af34c3b14fb2e2ecb136bf6710",
+      "trial_id": "dc45acf844974dc199b0074c089eb6d5"
+    }
+  ],
+  "scope": "Apply the same K-band atmosphere to the separate A and B detectors of the CRIRES sample. Refit velocity, contrast and continuum on protected controls for three instrumental widths. The transferred literature parameters use these observations.",
+  "settings": {
+    "R": "80000,100000,120000",
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "guard": 110,
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "orders": "A78 B76-78",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T06:54:36.872989Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "2e5fba65a4fc49a6b789cf884d9ca0bb"
+}

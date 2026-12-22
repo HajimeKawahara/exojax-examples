@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:14:59.232228Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "cells": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "core1000_mix": {
+      "unit": "1",
+      "value": -0.00996
+    },
+    "core1000_pure": {
+      "unit": "1",
+      "value": -0.01916
+    },
+    "duplicates": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "cellHit_fits.csv": "8cdc5b0b1fe015676f7402d511632a6bbc3956523f7f92cb781ec5445d3e6e1e",
+    "cellHit_lines.csv": "dca7f92efa2e2fd3e8284bb7bca7528cbd2261633ceccb083a6fd698017d52c9",
+    "cellHit_profiles.csv": "1cd856bd36b965555f93b691736ce420a600815b66491d4f3e727b667f4e4657"
+  },
+  "start_sha256": "125fc18cce5189a4daac9105dc13a4c3d3b44453f1362776feae7684f1aabd6b",
+  "summary": "All eight public gas cell files match the Git blob hashes. Four files contain two identical scans, each used once. At 1000 K the HITEMP prediction overestimates optical depth at the center by 0.019 in pure methane and 0.010 in the H2-He cell with degree two. Both values grow with degree five. Residuals are larger at +20 to +25 km/s. Omitting all hot transitions helps only for degree five in these two spectra. Check the differential shape and a second list.",
+  "trial_id": "47d0960573db40568d9e013c2732d258"
+}

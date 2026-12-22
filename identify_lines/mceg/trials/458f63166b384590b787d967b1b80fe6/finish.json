@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:24:29.491830Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "increment450098_A": {
+      "unit": "1",
+      "value": 4.37
+    },
+    "increment450098_B": {
+      "unit": "1",
+      "value": 2.94
+    },
+    "sites": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "pinNew_fixed.csv": "43454f0261e96b339c06f15b3eb93fb3d8d11bf2bf49f5eb9969c6c6b2a8f6df",
+    "pinNew_samples.csv": "add866a3b8d080f734bb2629dd0f2df4a350538a722ce49654ee88ffdeb865d9",
+    "pinNew_scans.csv": "46103e2ccf1ba90a28ac596c72c286e823e6550642a75679de0ffff0ce4ecdf0"
+  },
+  "start_sha256": "aa699fecb94c58eb8b178dcb9c80c6faeeb66649e6b02f40394f892e114856fd",
+  "summary": "At 1.69776 the rotational trend of 450098 and 407770 gains +6.20/+2.53 but contradicts W2024, and the former loses on the weak partner at 2.093473. The unlisted 339424 partner 1.711432 gains +43.85/+29.24. The discrepant 1.703983 blend favors the trend over W2024, conditional gains +20.17/+16.22 for 326842. These checks follow inspection of the forecasts.",
+  "trial_id": "458f63166b384590b787d967b1b80fe6"
+}

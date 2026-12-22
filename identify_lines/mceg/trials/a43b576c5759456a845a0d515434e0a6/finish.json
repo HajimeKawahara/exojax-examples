@@ -1,0 +1,41 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:40:46.796450Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "cos4": {
+      "unit": "1",
+      "value": 0.902
+    },
+    "cos5": {
+      "unit": "1",
+      "value": 0.9893
+    },
+    "reference": {
+      "unit": "1",
+      "value": 896.0
+    },
+    "retained4": {
+      "unit": "1",
+      "value": 0.01393
+    },
+    "retained5": {
+      "unit": "1",
+      "value": 0.00121
+    }
+  },
+  "outputs": {
+    "rrSeparate77_fits.csv": "219bbd074922686ef28c08ad95f2cc6849709159d45b2412cc61b38ba7ecc5f0",
+    "rrSeparate77_profiles.csv": "a49890ee4ff2bd679f8505622598822135169b86742ff78178d24e334a4e3953",
+    "rrSeparate77_scores.csv": "13759cfe3b8dedeb6a5a4e84596b5ca4123266bbb4c319055b61a8962293249f"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "3d5ea766ea7969ef46df4d532419e146ff37e720ab2d3d06d84d8db8e70fac5a",
+  "summary": "The 896 common scores reproduce. The median projected cosine for weakening water versus the nearby CO line is 0.902 at 2.32392 and 0.989 at 2.32248. The full CO and methane directions leave 1.39 and 0.12 percent of the water squared norm. Only 36 of 56 spectra at 2.32248 have at least two central points.",
+  "trial_id": "a43b576c5759456a845a0d515434e0a6"
+}

@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T08:09:49.741673Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "blends": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "components": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "modes": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "nhAlt_A.npz": "958d8fb11b160ee26a99124ccdca19039c77328226501f05c2f98702e42097fb",
+    "nhAlt_B.npz": "b98f471dbf81abb4797399470504d0412e2ef06443c85e4c1519ca34942cdb87",
+    "nhAlt_blends.csv": "524dd99c78cd25f00f0bc17e948d26b4da6b867dc75ca48fe2f528dd9b7f9f31"
+  },
+  "start_sha256": "7a1b4ad124f3390990583d4b379e078854e16ba71f11c9f26b348501c358c573",
+  "summary": "Both components reproduce the previous six-line difference within 8e-12 inside 105 km/s, holding other branch positions current. There are 48 signed position and strength directions from 16 competing blends. HITRAN changes the six-line flux by up to 0.00285 relative to the current CoYuTe strengths.",
+  "trial_id": "4e30f6b2ba234139a8c83bcbb5a5421a"
+}

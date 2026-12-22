@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:09:42.372946Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "free": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "layers": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "condFree_A.npz": "114e4327236d21e766e0ce23d97edea0764a5ed26097dfe3f9272814957150da",
+    "condFree_B.npz": "1bf3a7b61e58fc4217bdd924226f73f8e11ba26edd68d062b5e63ea883acad8c"
+  },
+  "referenced_outputs": {
+    "condFree_A.npz": 1623433,
+    "condFree_B.npz": 1626309
+  },
+  "start_sha256": "0760e41670141c1b4ae2cc08a9d52c83f1a69e1fed44f10a9bb8308aa1076ba5",
+  "summary": "The 48-layer reference spectra match the MM parent. Spin finite differences reach 0.02601 and 0.01433 in A and B. CO column responses reach 0.01372 and 0.01436. These alternatives are large enough to test degeneracy with the lab-scaled model.",
+  "trial_id": "1f5c87e10ac542a2a3eb6a75461611f9"
+}

@@ -1,0 +1,49 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u ammonia_family.py",
+  "expected_outputs": [
+    "ammonia_hitran.csv",
+    "ammonia_branch.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "ammonia_family.py": "dfb152f1702f970776d9b0b964559d8afad165d1c3a00f40867ad0cc4f22c8c8",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/candidates.par": "d27efbe1c1a63803b22b4e0c990b81f6a42a327169ff1416525dfae1774fbf57",
+    "data/exomol/14N-1H3__CoYuTe.pf": "671bcb85a59500feaee1898f49c64e590c5cb0bbe565b12bf00df0e460627b68",
+    "data/hr/NH3__14N-1H3__CoYuTe.parquet": "0640cc0cbf0f07f72c82a325cdb5a0e95117d10f2e016fde4a3c9cf3e696ae8e",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hotparts.py": "66900dfe61f2dfb22f66c1535c14e07c9b76138c61fba742a6959cb70c429011",
+    "mceg/evidence/coyute_levels.csv": "aee3d3bcaba3e23bbd217e03d7bf57840e0523fff96de13cb2ad2b40d2d4953e",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "a46983b4dffdef31a88af0ae27647d35444fcf0942ff7696c63285ff71f15b15",
+      "trial_id": "0fc673c0db4d4860a536fcc439c95ec4"
+    },
+    {
+      "finish_sha256": "a016568b195c85cdee6db0cd6856ce443075bb4faf2ed8c43f3ea62cdf957868",
+      "trial_id": "17ca913ea6f9455aa585fa4edfb1bbde"
+    },
+    {
+      "finish_sha256": "9c7ea7c2bf4765348c4ebddc878b68ee4ddb3ad61ff85b53d4f767027f15c1a4",
+      "trial_id": "7a308a2019fd4033ac7bb81602dd3173"
+    }
+  ],
+  "scope": "Cross-check the NH3 R branch and other lines sharing six strong upper states. Match HITRAN by rotational labels, lower state energies and comparable Einstein coefficients independently of the preferred catalogue.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "site": 2.18466,
+    "threshold": 0.02
+  },
+  "started_at": "2026-12-21T04:57:00.383673Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "f7f04b1217a94594b9a3273e45d6769d"
+}

@@ -1,0 +1,50 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u rr_split.py rrOuter 4",
+  "expected_outputs": [
+    "rrOuter_archive.csv",
+    "rrOuter_trace.csv",
+    "rrOuter.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "anchors.csv": "f9fa2512256850494db6134ca99d0d7a2dd9fe9f78674c8efc87e39618f79d59",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/rrFeb.npz": "18e7c4c411940d3bae5aa5de5e681ea72d028b2f8401c1e338c3b80fbce71482",
+    "data/rrisa/SDCH_20200209_0050.tar.gz": "b75e4155ad2b8fe9c7b1b5c5baf957f93f9ca05517a678db2687ce5d795fca79",
+    "data/rrisa/SDCH_20200209_0064.tar.gz": "b10c5f543a0cfd767f57a258727c9f466ced92442d7f51307002e0ae605d8d1e",
+    "data/rrisa/SDCH_20200209_0076.tar.gz": "ca92642bc52613bab78dbf9aba0cded06364dfa380321910db3bd7ea6a54e09d",
+    "data/rrisa/SDCH_20200209_0078.tar.gz": "eb84924f4f1c0098de8f3be930780c23ab1be6733775630badf917a484863687",
+    "data/rrisa/SDCH_20200209_0090.tar.gz": "b34c96cb29467e1134f12e02607cffacf957f6982363d7430094e60075e73926",
+    "data/rrisa/SDCH_20200209_0102.tar.gz": "9e5bfac359deb694c61d0b784b37f3b835c0a3344ad719d562f780f5b9da421a",
+    "data/rrisa/SDCH_20200211_0051.tar.gz": "17355e962b88b5a0d0f885ca2e60b6790b61d7761b47a4d778e0a18403143aef",
+    "data/rrisa/SDCH_20200211_0065.tar.gz": "710a2d7d8bbdcf26bac6256474e8e7ff1f08d96fb0a900082a3dc0673c75478b",
+    "data/rrisa/SDCH_20200211_0079.tar.gz": "cdb62324fa5046d8e134bcc63777b19ace13233647e7845e12d5ab6cd5367126",
+    "data/rrisa/SDCH_20200211_0094.tar.gz": "397f1da10a6965401c82276075c9a2c1c70e6408f474c44fa7d12a4aba2c9402",
+    "data/rrisa/SDCH_20200211_0104.tar.gz": "f1effa902c54e6ae7304e567296c18b9cb050c5ab764961ab0aeee3c4876b9c1",
+    "data/rrisa/SDCH_20200211_0106.tar.gz": "96bf1a50ffcb9ba912e106fa5d54b7336cea4217cb69d0b029cc8274a090a3d0",
+    "mceg/evidence/rrFeb_archive.csv": "6f9fd802bf5b190aa6f8234b12c293ddb6b9461861d6195d7ede4bcb853838b0",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "rr_register.py": "d337b1b5a8a75351d6e627012e5ccb5bf3749aa2c1698356a1b7d534e3304732",
+    "rr_split.py": "73f08b5e16b174967886914bbb13bdda8a9e63908152f394fd0374c00c7da8e7",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f"
+  },
+  "parent": {
+    "finish_sha256": "d1560ac3d00ea575bac0447aa8ac11cf6b5511e33d1f0a132f74888716d1f892",
+    "trial_id": "d71b164cb0a5425ca92bf59313c5a2b7"
+  },
+  "scope": "Extract the outer positive and negative spatial beams separately in each public 2020 AB exposure, masking target wavelengths when estimating spatial peaks. Retain the RRISA wavelength solution, variance and standard-star division.",
+  "settings": {
+    "aperture_samples": 9,
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "minimum_support": 0.85,
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T05:34:46.659811Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "7676de72417949f38ff05c027bc7f5eb"
+}

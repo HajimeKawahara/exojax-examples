@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:15:07.254897Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "lines": {
+      "unit": "1",
+      "value": 4748787.0
+    },
+    "lists": {
+      "unit": "1",
+      "value": 21.0
+    },
+    "species": {
+      "unit": "1",
+      "value": 16.0
+    }
+  },
+  "outputs": {
+    "hotLines.npz": "2a28b5f82e47e563517bd21be75681af467e61fe44430f289fc6e21b01a0f20c",
+    "hotLines_counts.csv": "4b1f4cd1e674c0646b47ec2675beeea7b7e5af99873b8c3083135f7931edf52b",
+    "hotLines_limits.csv": "7dd6eb24f920122f7773d0ceaadaa57c5b6f2aeab7bbaac3660f47cc80af34aa"
+  },
+  "start_sha256": "dfe84a9640511856d828d7b47b2ee7c7964faab78d5fc08d7ac4ebf00786e240",
+  "summary": "Added 4748787 transitions from 21 lists, including separate CO isotopologues, HITEMP methane, FeH E\u2013A and HITRAN. For ozone only, TIPS 2017 covers the entire temperature range while TIPS 2021 ends at 1000 K. Isotopologue-only lists deliberately get the full parent inventory at this stage.",
+  "trial_id": "d5dd2698d7934d888f073ac4807c261e"
+}

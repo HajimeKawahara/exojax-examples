@@ -1,0 +1,74 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 12 taskset --cpu-list 4-10 python -u nh_high.py",
+  "expected_outputs": [
+    "nh_high_scores.csv",
+    "nh_high_profiles.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/NH3_45.npz": "820d3f22d330961d74fe947d38843767f0e724cfbbe6dd02a7108fbd9f7a3d6f",
+    "data/NH3_45_weak.npz": "6d9662f5197d487421114adfdeadd22c51a0d6c781f2a7bd201f262862400da5",
+    "data/NH3_56.npz": "ac74f60f925e67f870761813e8d936598a2a80b73ab788d06f60781e56705b28",
+    "data/NH3_56_weak.npz": "58c1bc31a2c59105c3c3d7305ae63b7a10dff7646200f4b39ad25f93400ba226",
+    "data/NH3_57.npz": "c9c0e17e9975e794a44cab8248d75db85974222f6c41e4a057f8c1828612a81e",
+    "data/NH3_57_weak.npz": "af687cb65d4d6f8108dc7c970eefd90942a51ec659c01ef84fe197439f98639d",
+    "data/NH3_61.npz": "a41f0a5cabc5f13437bf57de4d7e4f57a2da6ff03183d3495ad4ec1e1a26432e",
+    "data/NH3_61_weak.npz": "2f7d32a7671a3b0e10d60546d120964d8db8c8f826d5fb0d41043808189e9a19",
+    "data/NH3_65.npz": "19d05d1f719447ba6ebd65ca997caba36f9df32ae5e0df5fde27946c5ce5d0b6",
+    "data/NH3_65_weak.npz": "57a0add6159a804d963470a384dc7f18723134a8a26c63d074896eb31cb36a47",
+    "data/S0022407316306173-mmc1.zip": "2ce8f18d0ea9acfb81ec1163689e0f856a993672481d4ca721e18d9a728ea1f4",
+    "data/exomol/14N-1H3__CoYuTe.pf": "671bcb85a59500feaee1898f49c64e590c5cb0bbe565b12bf00df0e460627b68",
+    "hot_ammonia.py": "48933addc3e30caed31110d3b65ca12bc7664f8abc151ce91d2a9d8d5fa54211",
+    "mceg/evidence/nh_anchor_fit.csv": "6b97f3b3fb409471cf223d7281c6bbce8139db76ce744efd2a78788ab9340a36",
+    "nh_high.py": "bfe2ee5b35275be55c1d53246f894043321069617c99d176ac27feb357a787f8",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "8061361055334a1dbce45286a5b90b243269e43f796a9980454f3f1c86822c6c",
+      "trial_id": "43edac79c8914f38b2055fb5dc31c9da"
+    },
+    {
+      "finish_sha256": "7e765dfa99c57547ffbdbcc718042268abc77ed5c5b44e665d4f969b8be19b48",
+      "trial_id": "d148bc5389c040bbb7d4f6dc0db5814c"
+    },
+    {
+      "finish_sha256": "921f839f18ec6f2218013e1d74827490eef1c253fd4603d2b22871c4dbbc3c30",
+      "trial_id": "84be7161564745399c29bc4baba9d1b6"
+    }
+  ],
+  "referenced_inputs": {
+    "data/NH3_45.npz": 168174521,
+    "data/NH3_45_weak.npz": 34761793,
+    "data/NH3_56.npz": 45525592,
+    "data/NH3_56_weak.npz": 35124175,
+    "data/NH3_57.npz": 51353706,
+    "data/NH3_57_weak.npz": 35128580,
+    "data/NH3_61.npz": 98924820,
+    "data/NH3_61_weak.npz": 35185387,
+    "data/NH3_65.npz": 100168106,
+    "data/NH3_65_weak.npz": 35260582,
+    "data/S0022407316306173-mmc1.zip": 12747506
+  },
+  "scope": "Exploratory test of the unused H-band samples in the two laboratory runs outside the published range. Transfer the K calibration and compare off-target templates with displaced controls. Include the measured K pair for validation.",
+  "settings": {
+    "T": 1300,
+    "backend": "CPU float64",
+    "control_cm": 2.5,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "radius": 55,
+    "unc": 0.01
+  },
+  "started_at": "2026-12-21T17:50:25.093935Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "b8e82cebaa4e46c7adee99866ff17ca2"
+}

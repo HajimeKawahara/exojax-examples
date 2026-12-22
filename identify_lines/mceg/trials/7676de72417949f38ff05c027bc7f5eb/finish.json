@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:35:19.065403Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "orders": {
+      "unit": "1",
+      "value": 552.0
+    },
+    "separation_max": {
+      "unit": "1",
+      "value": 49.0
+    },
+    "separation_min": {
+      "unit": "1",
+      "value": 45.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 24.0
+    }
+  },
+  "outputs": {
+    "rrOuter.npz": "40b859cbc7f3e430b0ae83e75c141b896f06194fd5f1676e25f0d01909fcaeeb",
+    "rrOuter_archive.csv": "da32382507f7f4e7d3082118c9ce2dbef73eee5d7eff378d755ac5f5de2a529a",
+    "rrOuter_trace.csv": "8b2509026cf639da48e2722514631a48d171240bfba072cca23d8794de0f93d8"
+  },
+  "start_sha256": "a2fb06b5d400e460b510ee4511343de3ec1fb9930f7c3731877678684c4a8ca2",
+  "summary": "Two isolated outer beams are separated by 45 to 49 rectified spatial samples in all 552 orders. Median S/N estimates per pixel are 55 and 58. The extraction uses the same standard division and wavelengths, so those effects are still shared.",
+  "trial_id": "7676de72417949f38ff05c027bc7f5eb"
+}

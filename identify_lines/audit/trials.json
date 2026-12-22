@@ -1,0 +1,15 @@
+{
+  "execution": {
+    "completed": 1873,
+    "failed": 122,
+    "interrupted": 2
+  },
+  "file_issues": 0,
+  "invalid": 0,
+  "mceg": "0.2.3",
+  "open": 0,
+  "parent_issues": 0,
+  "partial": 121,
+  "passed": 1876,
+  "total": 1997
+}

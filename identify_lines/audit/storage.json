@@ -1,0 +1,15 @@
+{
+  "archived_unstaged": 14390,
+  "independent_staged_copies": 0,
+  "inputs": 17570,
+  "inputs_bytes": 321570453117,
+  "limit_1048576": 862,
+  "limit_262144": 82,
+  "linked_inputs": 45512,
+  "linked_logical_bytes": 522943552272,
+  "mceg": "0.2.3",
+  "outputs": 534,
+  "outputs_bytes": 1746067613,
+  "unique_bytes_outside_store": 2941454995,
+  "unique_outside_store": 857
+}

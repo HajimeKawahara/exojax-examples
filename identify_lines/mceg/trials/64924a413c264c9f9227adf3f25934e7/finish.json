@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:49:29.868365Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "components": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "coupling": {
+      "unit": "1",
+      "value": 0.440726
+    },
+    "heads": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "isotopologues": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "co_heads_update.csv": "eb23785acaee0b2b523cfd871662fd544b08d6db93f5447be2ee90136394de1a",
+    "condRevK_A.npz": "5a1f615815724308ae0373da49e2d87f4cb9ef3473ddc9233c4a64544014f725",
+    "condRevK_B.npz": "3dd6a5da9b5c498131d842b4047be2be9f49a0f1bf71936717ddcefed5b1b25d"
+  },
+  "referenced_outputs": {
+    "condRevK_A.npz": 1334239,
+    "condRevK_B.npz": 1334813
+  },
+  "start_sha256": "c9cb5b25e81b168aea0e13421ea291b8c50ea98418e31a5c6bc0944d5c3ebd59",
+  "summary": "Reproduce the 12CO first overtone mixing proxy and the omission of the existing 13CO. Transfer the same coupling to three isotope heads as a sensitivity test. The combined rev_lab response includes mixing only in the 12CO 2-0 band. The 13CO and C17O 2-0 heads lie to the red of 2.34465 and 2.32248.",
+  "trial_id": "64924a413c264c9f9227adf3f25934e7"
+}

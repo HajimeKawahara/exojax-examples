@@ -1,0 +1,46 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:29:43.897212Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "A_controls": {
+      "unit": "1",
+      "value": 1409.0
+    },
+    "A_core": {
+      "unit": "1",
+      "value": 0.0337
+    },
+    "A_longest": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "A_peak": {
+      "unit": "1",
+      "value": 0.0162
+    },
+    "A_rank": {
+      "unit": "1",
+      "value": 0.9631
+    },
+    "B_peak": {
+      "unit": "1",
+      "value": 0.0022
+    }
+  },
+  "outputs": {
+    "br_null.csv": "da066ac561ac5ce4310cc2d0de8a9b7d8a38b1b2d4c46c173283aac81438761e",
+    "br_windows.csv": "827f1feb274a42db82c6258bc23e13f8351115957bcd9112b8fd8d0700bb08d1"
+  },
+  "referenced_outputs": {
+    "br_windows.csv": 2303341
+  },
+  "start_sha256": "a476614a076df7f0bc8dd439afbcd429b9e488a827ed4160d72c7941ac478339",
+  "summary": "At 2.16681 the published A core +0.0337 exceeds all 1409 other tested centers in absolute magnitude but the local line amplitude +0.0162 exceeds 96.3 percent after removing a slope. Five consecutive samples exceed 3 times the good-pixel RMS about the mean in this rendering. Replacing the 93-exposure mean by eight normalized exposures lowers the core by 0.0063 to 0.0156 depending on weights. The simulated seam alone adds 0.0007 to 0.0061 to the projected A amplitude. B has published amplitude +0.0022. Ranks are descriptive because centers overlap. These reconstructions do not claim the exact weights.",
+  "trial_id": "e6b419485eed4c81a673bf7b0a07b27a"
+}

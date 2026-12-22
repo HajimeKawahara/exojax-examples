@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:40:55.200595Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "fraction": {
+      "unit": "1",
+      "value": 0.0541086393087493
+    },
+    "lines": {
+      "unit": "1",
+      "value": 970601.0
+    },
+    "strong": {
+      "unit": "1",
+      "value": 21426.0
+    }
+  },
+  "outputs": {
+    "spot55.npz": "49fc7591738e74be72ec5c3c56d527e8fd4db2efba13c825eb4d015f73ba05b4"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "780dad11258cd241762af2eeb6f0b72929d9de0965d984643b4685f0cead3679",
+  "summary": "Kept 21426 strong lines individually among 970601 hot transitions. Weaker lines contain 5.41 percent of integrated strength at 3000 K. Extending both file edges by 8 cm-1 conserves their strength at each temperature to the imposed precision.",
+  "trial_id": "43f2ef6bd0994e258b08433796bd4704"
+}

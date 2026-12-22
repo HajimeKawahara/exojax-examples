@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:05:34.782274Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "isotopes": {
+      "unit": "1",
+      "value": 0.0005396871978652484
+    },
+    "joint": {
+      "unit": "1",
+      "value": 0.005368219247482839
+    },
+    "reassembly": {
+      "unit": "1",
+      "value": 8.031562320551185e-06
+    },
+    "revised": {
+      "unit": "1",
+      "value": 0.0044994143551939205
+    }
+  },
+  "outputs": {
+    "fullHybrid81_A.npz": "ec3c217c1bd589a7ffbafb20a91d4447056baaef0fb0bbc36d01d2e6ed6de8f7",
+    "fullHybrid81_B.npz": "a5e914d368b8fda3b24fa20c01576eaac7846d2bf350b21849999950666c1217"
+  },
+  "referenced_outputs": {
+    "fullHybrid81_A.npz": 1053917,
+    "fullHybrid81_B.npz": 1053991
+  },
+  "start_sha256": "d757cff5c03cb771074dd5735a1e19fdb2f198d1675849c01a701d3fdb8c7c59",
+  "summary": "All matched strong-line indices and frequencies recovered for both disks. Reassembling the native MM sum changes normalized flux by at most 0.00000803. Strict parameter exchange changes it by at most 0.00450 against reassembly. The minor-isotope exchange gives 0.000540.",
+  "trial_id": "2a815489035b42adb8b2d7f4ec4c7dcc"
+}

@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:25:59.752897Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "CO_controls": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "atomic_near": {
+      "unit": "1",
+      "value": 151.0
+    },
+    "blue_c2_max": {
+      "unit": "1",
+      "value": 3.57e-11
+    },
+    "molecular_near": {
+      "unit": "1",
+      "value": 200.0
+    }
+  },
+  "outputs": {
+    "apogee_limits.csv": "3deb5d8297fd0e4e5013277a569e9add9476fff0e6bf0bde89ee465e9e01726d",
+    "apogee_lines.csv": "87b7b9dc78b74c5599464a1684f30bc4828241ef83c427ffdb3727b24d2e8385"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "17256055c7e2723a5010a4dbfb456557da9b91cf8e6c0a77ec5c1d02ce2e1009",
+  "summary": "All 50373 atomic and 49111 molecular Turbospectrum records parse. The three Li lines match within 0.07 km/s. Within 40 km/s, even Q=1 at 2000 K over 10 bar gives C2 below 9e-11 km/s in the rainout screen. No technetium inventory is assumed. The screen does not exclude incomplete lists or chemistry outside the adopted models.",
+  "trial_id": "dc012b04976b4275bf295204528c1efc"
+}

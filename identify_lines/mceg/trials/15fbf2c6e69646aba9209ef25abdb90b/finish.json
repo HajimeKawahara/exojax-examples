@@ -1,0 +1,37 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:52:58.841423Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "gain_198266_A": {
+      "unit": "1",
+      "value": 56.17
+    },
+    "gain_198266_B": {
+      "unit": "1",
+      "value": 18.23
+    },
+    "gain_198288_A": {
+      "unit": "1",
+      "value": 167.53
+    },
+    "gain_198288_B": {
+      "unit": "1",
+      "value": 155.81
+    }
+  },
+  "outputs": {
+    "farH_fit.csv": "02319940655d0d9e652cc5ef6b4ba2e19d92b61350f54e6438bc5db79abe9583",
+    "farH_profiles.csv": "01821aaa31a9c8b5dc5b310fd1eaa31c5273b029a6e6f715b93711c41e17d51d",
+    "farH_scores.csv": "e7949ca4cb3f408948085e43bfe4ace5c5e3de2af4d8aba922e0db9f08dcbfc0",
+    "farH_tests.csv": "b6cf59289c2acd1922a064816c69b68f2e2f9613978777cdbf8c53ffd2953d9a"
+  },
+  "start_sha256": "0a5fcebaa815414641222f868e8c373a03f447ebeaf11390b9ba304db91afe6a",
+  "summary": "The locked 198288 prediction from the K field improves 1.48459 um by 167.53 and 155.81 on A/B. A nearby 209836 change also helps. Test the joint blend and condition on each contributor. The two overlapping 1.56383/1.56397 rows share responses from 198266 and 186612. Do not count their gains twice. The 251880 change is disfavored at 1.56890.",
+  "trial_id": "15fbf2c6e69646aba9209ef25abdb90b"
+}

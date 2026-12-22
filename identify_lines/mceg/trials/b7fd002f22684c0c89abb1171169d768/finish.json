@@ -1,0 +1,49 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T00:30:23.508305Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "hypotheses": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "instrumental": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "provisional": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "regions": {
+      "unit": "1",
+      "value": 40.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 45.0
+    },
+    "supported": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "unresolved": {
+      "unit": "1",
+      "value": 9.0
+    }
+  },
+  "outputs": {
+    "open_review.md": "7a696dabcdc4ad012fe27eaa10ffb39c8c22509e5da037d38c999dc4d825c387",
+    "reassessment.csv": "ac2fb78be116e5407fffbb33ecd613b0f6f8fdb440c27848b1b5e9f07b2f2fd2",
+    "regions.md": "946cb4c0ec5d0a2c621257adc05576cdf81daadb8e616e0739a3122e87b8b74d"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "e0a7d35d42aae99d686aa5768413ffafca29d58b0170ed8de208ffef614a4f87",
+  "summary": "All 45 rows map to 44 wavelengths and 40 regions. Nine supported contributions, ten provisional, ten hypotheses, two instrumental contributions and nine unresolved. The initial eighteen contain two provisional, five hypotheses, two instrumental and nine unresolved. All 94 evidence tables have completed producing trials.",
+  "trial_id": "b7fd002f22684c0c89abb1171169d768"
+}

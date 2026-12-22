@@ -1,0 +1,63 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u t6.py t6HiJ --followup 111 112 113",
+  "expected_outputs": [
+    "t6HiJ_scores.csv",
+    "t6HiJ_profiles.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/H2-H2_2011.cia": "14f56ff889a474402136be721fcc286921a1b47ce5f7c3dff90af2d4c74b20e5",
+    "data/H2-He_2011.cia": "4f0eb9cd69a1c383f53a1431495bae0c01a30a41cc1b8433c2d726763ff45431",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/tannock-dataverse.json": "e43993a37ff0819dd8feea99ace4b5b27373ce570eaa3098d2348dc44231a4f1",
+    "data/tannock.zip": "d5c323b85d5e9f7b0a421658500ee4f279bf2382be55dc8aa5a1bf38731dcf71",
+    "data/water61.npz": "a10e06d29180fc51b2a8ccd3b609e53faff7a2bae70527e91c9986d9e852ab4b",
+    "data/water62.npz": "2dba38f03c77d567cb3d63379965119cf3a4e23c2140e8aead99172cc3907ad8",
+    "data/water63.npz": "a139e94a4ffef39f92aae8948072b78350a466fdbcc09195c8aa068158324622",
+    "family.py": "1512946221d8f04868b8e258335c1a109fd10256b8170fe168d5bee324963964",
+    "followup.csv": "b216c2e94355ff93c75db56937294cc273fca6bb22e05637892b2c31652d49c2",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "joint.py": "8a82a5b389bb32e3cc00dfa966bbe3333cfd06cae328039f1b6e7c8169817c02",
+    "mceg/evidence/network.csv": "e8a40f304f0b4152d44a6633a8224bfa3aff95f7a9286bd0ad307e489aef0a49",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "t6.py": "aa557d106651fc49224259cfe242ba50e1439fb86e317b40c72fd835fd943805",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "87c97833be4a82aa42298ba24cfe9e1d25d275a2c6fae2d5713aea650407f3c1",
+      "trial_id": "c30460d43cb1480ba34c1b4100d4da75"
+    },
+    {
+      "finish_sha256": "062decc1037c4350f09d895a62457f9e5a626206dbb7574214a72fb13e2e3c06",
+      "trial_id": "48f3f19e88d5480999b0a3bc964fe224"
+    }
+  ],
+  "scope": "Apply the same energy changes to a 1050 K at 1 bar H2O/CIA column. Multiply each high resolution Bobcat model by the fractional response, broaden, and test against the Tannock T6 spectrum. Fit the two backgrounds only on controls. A shape transfer check with known Table 4 detection flags, not a blind sample.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "resolving_power": 45000,
+    "rv": 6.1,
+    "temperature_K": 1050,
+    "vsini": 22.5,
+    "water_vmr": 0.0005
+  },
+  "started_at": "2026-12-21T00:48:10.092285Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "cada72170c6748fd82168be693a83dc0"
+}

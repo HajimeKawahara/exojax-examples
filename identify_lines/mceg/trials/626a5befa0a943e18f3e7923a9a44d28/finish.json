@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:21:29.452406Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 32.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "narrow": {
+      "unit": "1",
+      "value": 40.0
+    },
+    "weaken": {
+      "unit": "1",
+      "value": 41.0
+    }
+  },
+  "outputs": {
+    "nodExact76_fits.csv": "a27d43e58ba5d62bb694724579688132ae15db24dd6d082fa3de9454d01e0755",
+    "nodExact76_profiles.csv": "f598532422916048aeb7954beb985d86c18d118fddc14f7964dc1097834fa60f",
+    "nodExact76_scores.csv": "0be8be08f2f945fbb9bc70a74b51cbfe48f059df6e68445b6d82243cc1379f82"
+  },
+  "referenced_outputs": {
+    "nodExact76_profiles.csv": 11874577
+  },
+  "start_sha256": "a8df2c4a3d309d20d3c5a0af6c7c1a06101b51b41e03b521e13ebbb4f6bbf5b1",
+  "summary": "All 1463 scored comparisons with the original shared standard reproduce. In the layered model the width change near 2.34201 improves 40/42 profiles and the weaker strength improves 41/42 for every calibration, with a larger median gain for narrowing. One control lacks 12 samples. Bounds are active in 32/126 fits.",
+  "trial_id": "626a5befa0a943e18f3e7923a9a44d28"
+}

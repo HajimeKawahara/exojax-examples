@@ -1,0 +1,73 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u opacity.py op105 AB 105 106 > op105.txt 2>&1",
+  "expected_outputs": [
+    "op105.txt",
+    "op105_A105.npz",
+    "op105_A106.npz",
+    "op105_B105.npz",
+    "op105_B106.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/12C-16O__H2.broad": "5077a3b1f01f7bc39aaefe7ce6870f1aff53fe0dd25268137e7fdbd59146ca06",
+    "data/12C-16O__He.broad": "d5c321e2dd33769e4865f99eb95c8a1748f03e3c4d420aaf5d99a25be81057d3",
+    "data/12C-16O__Li2015.pf": "0a6c56318875a4cf6bfc7f8aa9b5609865025c922bf0ccf42f6b017c1ed29b43",
+    "data/12C-16O__Li2015.states.bz2": "13af2d92a1e462232a5d8eda96c24a5099f57ed7685b03ce3628d277656f2fdc",
+    "data/12C-16O__Li2015.trans.bz2": "20a9aa869fdede362300a26f818bad21130f1f2b73f477d38b2d39d8bb361410",
+    "data/12C-17O__Li2015.pf": "b33a3df77a0fc54be9280670def22cc3cf3e615978cc8e4fd3d63d0b70bb9be2",
+    "data/12C-17O__Li2015.states.bz2": "9abf43e63afd984342b25402512e8135962d4354d6512edd5bf5a295be22cec9",
+    "data/12C-17O__Li2015.trans.bz2": "c19d8679e21123627b65c6f503930e2a0fe0387dc35a65c45b33f016f46c7e56",
+    "data/12C-18O__Li2015.pf": "94a73ee2089b0f7664fba910d5f18ae9f276a947abbd5a3459062ecdd3602ef6",
+    "data/12C-18O__Li2015.states.bz2": "809e2083c5839435ab60ec512da18532e6bf92598a3fb4e11bbf814a1412bd31",
+    "data/12C-18O__Li2015.trans.bz2": "09c0ad5533f1ec2d30706aceec4dbeb5cabdc652c5076525c9e9ac9759463d96",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/H2-H2_2011.cia": "14f56ff889a474402136be721fcc286921a1b47ce5f7c3dff90af2d4c74b20e5",
+    "data/H2-He_2011.cia": "4f0eb9cd69a1c383f53a1431495bae0c01a30a41cc1b8433c2d726763ff45431",
+    "data/Luhman16A_m105_dataandbestfitmodel.dat": "4921194317179d74ca83dce26396f56dca5ef5799485ac40e7b30f6502624b05",
+    "data/Luhman16A_m106_dataandbestfitmodel.dat": "1214435a86a6f37704645e5f5fb361e4ef379947e4362b5c7b1cfa14d4d09b41",
+    "data/Luhman16B_m105_dataandbestfitmodel.dat": "f8750a6d2bb84cf98176501712815b87ef62d97662fb02f1b5b295bdbd9e0846",
+    "data/Luhman16B_m106_dataandbestfitmodel.dat": "1da0cd2be0621ffccf45edf10135dee23f83c5c17dcb60c2d0c6bf3e476485e1",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/water58.npz": "6e1f8fc9a854c601a9ca9dfd7749602f8078a0ee4f3ef9536c78b572b9167e4c",
+    "data/water59.npz": "467d5788b0c3907130015fb4e99fc24d0064e15b5979438c44efcc3c69616ee7",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "7968c5bdce7ebf74445fd629dd2799910bc79d51db5ce958f452bbd897a576aa",
+      "trial_id": "7ad0608704bc4e72afe754bdba8d6d68"
+    },
+    {
+      "finish_sha256": "7130e8414c117dad02c1c1b75f6c62e034d6ee696d4507324c65c64ea2e0fd06",
+      "trial_id": "f4f77f518c7f4f3e8d250721ff8efa1d"
+    }
+  ],
+  "scope": "Precompute observation-independent ExoJAX optical depths on the wavelength grids of orders 105, 106. Uses the order RV and wavelengths only. Include water, carbon monoxide and H2-H2/He CIA.",
+  "settings": {
+    "alpha": 0.1,
+    "backend": "CPU float64",
+    "cutoff_cm": 1e-26,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "gravity_cgs": 100000,
+    "grid_kms": 0.75,
+    "jax": "0.10.0",
+    "layers": 24,
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "temperature_1bar_A_K": 1300,
+    "temperature_1bar_B_K": 1220,
+    "vmr_h2": 0.85
+  },
+  "started_at": "2026-12-21T02:03:16.527165Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "15e7fcb6079d4be3bd5a13291ab40986"
+}

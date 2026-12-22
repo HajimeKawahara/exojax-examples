@@ -1,0 +1,58 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u sulfide_links.py",
+  "expected_outputs": [
+    "sulfide_links.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/candidates.par": "d27efbe1c1a63803b22b4e0c990b81f6a42a327169ff1416525dfae1774fbf57",
+    "data/ch4_width.csv": "b8cca6130f97d439fede24d9ba9bddd0d68293ee0d467f89da3692841fef3e5f",
+    "data/h2s_width.csv": "39cffd256ea32d8fb8cbbfce04690831e959373fe6037118098bea4f12c5aba9",
+    "data/hitran/CH4.par": "60fc5c96e7acf336b61dfcffdc20a7b675f9e83a2bc7c6fbe8981661561e8172",
+    "data/methane.npz": "582f3d72b45886e9ee847a095cd69ce1a921c52a0a503e035c4a0583fb634f4e",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "mceg/evidence/ayt.csv": "c618d9f8e0a9e49b761090844b5ed5ddf055cdad866dcc299ca33258b15e22f2",
+    "mceg/evidence/aytK.csv": "ff3ccbee7b327c28b6d3f5d0e38fd7529915461829f0f4ba4a7f388a1f35a1b4",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "sulfide_links.py": "6a5af31617791e18a78f5f4e8322bbf36b66c9d960445dc485bc49da71db0db1",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "dcacf0a7c58eec4879234abce0b711710831e9b3d070a762783cccf22e1c903a",
+      "trial_id": "0f9e0a0e32694ecf9aa3c9036cbf6088"
+    },
+    {
+      "finish_sha256": "61c99638d19898989f43360ca09e312622d73a2df53fcbef6da771af0ae31d10",
+      "trial_id": "5d41fb5a76da4e7fb8efe507a0435994"
+    },
+    {
+      "finish_sha256": "19f03a09480169d6f6915f276c7f116af25568b3b47fcd15ffeed32ede501532",
+      "trial_id": "cf7eee81284b45f693d851400411d65b"
+    },
+    {
+      "finish_sha256": "0fa38fa745956464c494aa928b2c98e586b8f8deddda910a11f3611053fcbe34",
+      "trial_id": "a9750e50815e4bac8e2c6ef3f58a56df"
+    }
+  ],
+  "scope": "Compare strong H2S centers at all 18 open sites and two comparison sites. Match both levels by vibrational and rotational labels and require a unique counterpart within 0.15 cm^-1. Verify the pressure tables against both independent fixed-width captures. Identify HITEMP methane lines above 1e-24 within 0.02 cm^-1.",
+  "settings": {
+    "He": 0.15,
+    "T": 1300,
+    "abundance": 0.9498841,
+    "backend": "CPU float64",
+    "ch4_url": "https://hitran.org/lbl/api?iso_ids_list=32&numin=6120&numax=6170&head=False&fixwidth=0&sep=%5Bcomma%5D&request_params=molec_id,local_iso_id,nu,sw,a,elower,gamma_air,n_air,gamma_H2,n_H2,delta_H2,gamma_He,n_He,delta_He",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "h2s_url": "https://hitran.org/lbl/api?iso_ids_list=81&numin=4050&numax=6850&head=False&fixwidth=0&sep=%5Bcomma%5D&request_params=molec_id,local_iso_id,nu,sw,a,elower,gamma_air,n_air,gamma_H2,n_H2,delta_H2,gamma_He,n_He,delta_He",
+    "jax": "0.10.0",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T11:22:18.485273Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "34ac445e8b424b439bf66b9a1dd65082"
+}

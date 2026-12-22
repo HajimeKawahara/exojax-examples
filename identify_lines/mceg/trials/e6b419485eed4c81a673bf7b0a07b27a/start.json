@@ -1,0 +1,53 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u br_null.py",
+  "expected_outputs": [
+    "br_null.csv",
+    "br_windows.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "br_null.py": "733d609047803e31a6385fc1047aefcd89aeda60aca6cc5fda4f0007723254b6",
+    "br_pair.py": "6752b8f94870585b73fe936366de6298c906551bf62b6cf021661634afe7307d",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/Luhman16A_m82_dataandbestfitmodel.dat": "4af4ebce4559431910ab6a10071989c6e1d9051ab3fb0ece4b0b3a6e25da12bb",
+    "data/Luhman16B_m82_dataandbestfitmodel.dat": "159dc6b83b9ed20f03c4813a791c3d70914001fb160e0993c039db714cbe76cd",
+    "data/each_epoch_spectra.zip": "16977a56576039a1ac69c4991ca68f40455fcf426ea8c6322589100ef77ea03f",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "epochs.py": "67ec35361fa87aeb96b1340ddf306ea02146908be8d8c63b37d1b612f2b59443",
+    "frames.py": "d26db11fe76c8eca867ff93577ce5606c9632d1e3f7bb54436eb9718104fe3aa",
+    "mceg/evidence/a1_groups.csv": "49bf8551ed83b4bfcf09e2efdce32e1852d705cd84da3a47a0543f2b14ed3123",
+    "mceg/evidence/br_weights.csv": "fe300c00e969c96b64ddca3f4fa453584a819288b8c641a1ab20563080a7a409",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "919572d1c3d8252d1b7b298877c3616702379316c1369270ceabcc3ffe9b7233",
+      "trial_id": "3a855964dbc54862bdd6eabd559989ec"
+    },
+    {
+      "finish_sha256": "5a72d5607cdf9d789c72e55a4d887af2ff877b66e638e614609c4c13de0133e8",
+      "trial_id": "b15a70bd403547df8f22811d6b109388"
+    }
+  ],
+  "referenced_inputs": {
+    "data/each_epoch_spectra.zip": 448999931
+  },
+  "scope": "Compare the 8-exposure Br gamma replacement with analogous substitutions elsewhere in order 82, keeping the published boundary offset. Use a fixed rotation kernel and local continuum projection.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "guard_kms": 110,
+    "half_span_kms": 50,
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T18:29:23.586933Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "e6b419485eed4c81a673bf7b0a07b27a"
+}

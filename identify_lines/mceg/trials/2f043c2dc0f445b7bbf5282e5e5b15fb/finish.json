@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:58:55.338430Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": -0.022923058715
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrLabK79_fits.csv": "c3e828920d6527c2158aaf60d372930057d2119bff82491a15acf4ce575b7676",
+    "rrLabK79_profiles.csv": "b97d20b207022c16d2cfc2d78de83d54e622cd83d05a744611fe3902aeb8013f",
+    "rrLabK79_scores.csv": "87aca32f4fee8cb105b8b4df45f96793ea0fa6d04dd13feb40c1ec99ecb9eb6d"
+  },
+  "start_sha256": "9a2de12a5bc987d84e25879ac91f0e1acdfe33fcc98d8ba9f3861bfa626ba2ac",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.24378 no_nh_other 8/56 (1/20 nights), 38 and -0.0229. 2.24378 no_nh_precise 7/56 (2/20 nights), 38 and -0.0744. 2.25475 no_nh_other 29/56 (12/20 nights), 48 and 0.00452. The two NH3 groups have a small effect. The order and weak-line background are both calibrated independently.",
+  "trial_id": "2f043c2dc0f445b7bbf5282e5e5b15fb"
+}

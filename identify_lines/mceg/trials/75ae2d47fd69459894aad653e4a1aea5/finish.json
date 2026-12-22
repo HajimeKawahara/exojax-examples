@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:42:33.852406Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 33.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": -0.2455025126
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrMeth76_fits.csv": "a73fd4de207be99cbaecda93fd8de4e4f37ffc198b1c2ccaf783d99cbd861950",
+    "rrMeth76_profiles.csv": "4da14e7eb51858853c137f1752fe239a8ef4f13bbae2c766ff71249d80247cb1",
+    "rrMeth76_scores.csv": "1ec482639cc1d954c8e99561eb9cc930d003f6f0a00b7d1cc53be393250b7ff1"
+  },
+  "start_sha256": "88b62e3e1c624411289c9a7ebba070044815c9bc7b76da47e939cd7d2da05ebe",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.34201 no_other 5/56 (2/20 nights), 0 and -0.246. 2.34465 no_other 24/56 (6/20 nights), 6 and -0.0107. 2.352295 no_other 41/53 (16/19 nights), 13 and 0.0694. 2.34465 HITEMP 33/56 (13/20 nights), 20 and 0.0310. The 4-2 CO target has an opposite sign between the median observed deficit and the methane removal response. The poor control fit in the B atmosphere limits attribution.",
+  "trial_id": "75ae2d47fd69459894aad653e4a1aea5"
+}

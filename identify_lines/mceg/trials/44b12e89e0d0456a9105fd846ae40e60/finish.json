@@ -1,0 +1,41 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:55:09.136527Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "maximum": {
+      "unit": "1",
+      "value": 4306.08
+    },
+    "over_drop": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "over_original": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 21.0
+    },
+    "stars": {
+      "unit": "1",
+      "value": 17.0
+    }
+  },
+  "outputs": {
+    "r22Scan_fits.csv": "87b02067aa406ed31aaa1bad24951685479239c3eac37cc3d65c9d76c1758f62",
+    "r22Scan_samples.csv": "aa3a2f06c3a1a472485257bad3d6a05e8f7353932a63a47e59e699cc83fbed60",
+    "r22Scan_scores.csv": "9bee8a53080d56671af9d8755bd1e2f5f70f807c2025928b34b70a8304b5eaf9"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "b7f1be397dcef1c14088ffd6ec0e9684936449805a83ba7f286e6827679c65ca",
+  "summary": "Adding the same strength at the first torch peak beats omission in 18/21 spectra or 14/17 stars after grouping repeated names without spaces. It beats the original line in 13/17 stars. The peak of the summed per-star gain is 4306.08 cm-1 on this grid. The scan estimates a preferred wavelength conditional on opacity and rotation.",
+  "trial_id": "44b12e89e0d0456a9105fd846ae40e60"
+}

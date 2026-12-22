@@ -1,0 +1,47 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 12 taskset --cpu-list 0-1 python ammonia_lab.py && python compare_replay.py repLabNH labNH ead7e6c1e99f48e48ee500fbcf9d5d94",
+  "expected_outputs": [
+    "repLabNH.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "ammonia_lab.py": "575ae1b7dfd5d50467c8fae990444811d4e647379123572aaef17a1a317ae1f0",
+    "compare_replay.py": "fa8cc2a7e5aaa25eff62a001fb26331429c8914f74e03542d62b9e1150954603",
+    "data/S002240732100354X-mmc1.txt": "07807e2c172549ea8931b837e824c198527f02a30f0cf83bc9035085067f85df",
+    "data/S0022407321004532-mmc1.txt": "d3846221b89346cd7d28881cf4b32a33be71a6f1bb3d4ae32508d7cfd4a0f943",
+    "data/Smola-mmc1.txt": "7600dca11912a13323d67ce984f43a445aca67d93864377c2e3367a06a7f9cf9",
+    "data/Smola-mmc2.txt": "7f100b3bdd15e676900200e653e2b5b2f7523eac92f09920e425125ed4cd3e05",
+    "mceg/evidence/ammonia_branch.csv": "f995ae7834135fd5d01467279e0ba28b94b2bd75f0c12d6f5cb2045660767199",
+    "mceg/evidence/coyute_levels.csv": "aee3d3bcaba3e23bbd217e03d7bf57840e0523fff96de13cb2ad2b40d2d4953e",
+    "mceg/evidence/lab_checks.csv": "72351276a81dad778e5ea86bb2fa1b64776d71881a32fc1b1bf0d3ecc2ea2f4f",
+    "mceg/evidence/lab_lines.csv": "5cd5045acc7c5a3acb7c2bd35e4c91364f15a82202848a3238a302a0d46962b0",
+    "mceg/trials/ead7e6c1e99f48e48ee500fbcf9d5d94/finish.json": "48de268ac53e736bda9de532a1be28db6bda5981535735e39585fba33e793ea1"
+  },
+  "max_object_bytes": 262144,
+  "parent": {
+    "finish_sha256": "48de268ac53e736bda9de532a1be28db6bda5981535735e39585fba33e793ea1",
+    "trial_id": "ead7e6c1e99f48e48ee500fbcf9d5d94"
+  },
+  "referenced_inputs": {
+    "data/S0022407321004532-mmc1.txt": 1315454,
+    "data/Smola-mmc1.txt": 8255397,
+    "data/Smola-mmc2.txt": 562758,
+    "mceg/evidence/coyute_levels.csv": 846090
+  },
+  "scope": "Recompute labNH from its original hash-checked source snapshot and shared inputs. Compare each numerical product with its recorded digest. The handoff checks both baselines directly.",
+  "settings": {
+    "atol": 1e-08,
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "rtol": 1e-07,
+    "snapshot": "ead7e6c1e99f48e48ee500fbcf9d5d94"
+  },
+  "started_at": "2026-12-22T00:19:56.918885Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "be1522d7f8c14dee882b3d3271ac2ffc"
+}

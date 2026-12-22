@@ -1,0 +1,71 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u blue_side.py",
+  "expected_outputs": [
+    "blue_water.csv",
+    "blue_co.csv",
+    "blue_edges.csv",
+    "blue_spot.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "anchors.py": "5aef82040c1d74298a73c86016df8230ca14744c9266bac4ac986c78a368bc94",
+    "blue_side.py": "9fbf8d4ba43274e04f513d0f5ff51afa44411b9312d06a3d94429c9fddfde964",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/12C-16O__Li2015.pf": "0a6c56318875a4cf6bfc7f8aa9b5609865025c922bf0ccf42f6b017c1ed29b43",
+    "data/12C-16O__Li2015.states.bz2": "13af2d92a1e462232a5d8eda96c24a5099f57ed7685b03ce3628d277656f2fdc",
+    "data/12C-16O__Li2015.trans.bz2": "20a9aa869fdede362300a26f818bad21130f1f2b73f477d38b2d39d8bb361410",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/bt203500.dat": "6f48ff199ffe39286dd04cf7070b330a35cae04b70c06c09d42bfe1943283ba1",
+    "data/edges.dat": "312ad302a3c7b294d8fe67422ce2520506916cb2df399a598e5905dfcddf1e76",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/sptr1ascii": "756ef3a9d7213ca90773bff9e0d6268086c204f109d9a5080708caae18df4744",
+    "data/sptr2ascii": "c76c601b3545856691b49fb231604f71b4128abd294a624b50212844171e1dad",
+    "data/sptr3ascii": "cf8f3d5299863101a210ba416b29cd7866690a97ddb8417f92dd41c6ea450eeb",
+    "data/sptr4ascii": "07ac5c16cca344b83f5af24bb561530d2b53693e9f12ce8f917d3198b6b4cd9e",
+    "data/water42.npz": "2975a1e7a8727f950276124c531d58aa6c0cd2be912fca4472b6d8783b5046fe",
+    "sunspot.py": "ee099e1022d052e3173cf5a9a2ddb4778ff9ed9732f1a6ea9b1d7b7f44cb5777",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "fa99dac55a2d2f929d067f07e71d570eea200906b1e196e1f636d6ab7da7ce9f",
+      "trial_id": "1ff4026e1ada474e9833e6755dcfa909"
+    },
+    {
+      "finish_sha256": "81ca8cc08f8d4e9b64d15ede25a7974ae49993d2268c693ea0b33149c9e9ce5b",
+      "trial_id": "6d3df003b4594c299060e2b99a6ba527"
+    },
+    {
+      "finish_sha256": "34df07a597ca4f074a6f7d934e1804add406995dd79f129c217f4e8dfd492f75",
+      "trial_id": "249acaecbc9c4baeaaf1e5d5356e163c"
+    }
+  ],
+  "referenced_inputs": {
+    "data/12C-16O__Li2015.trans.bz2": 1403037,
+    "data/bt203500.dat": 2422421,
+    "data/edges.dat": 16661951,
+    "data/levels.npz": 16650480,
+    "data/sptr1ascii": 25686535,
+    "data/sptr2ascii": 18871740,
+    "data/sptr3ascii": 18871632,
+    "data/sptr4ascii": 18871740,
+    "data/water42.npz": 4458028
+  },
+  "scope": "Compare the 2.34465 blue residual with water R-branch doublets and CO 3-1 R(82). Test for a coincident CO series in four NSO spectra.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "offset_kms": -25.5,
+    "order": 76,
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T16:28:44.495006Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "3cbbcd2e9a0e413e8ae0d0ad3006ea1b"
+}

@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T03:04:40.042884Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "max_split": {
+      "unit": "1",
+      "value": 0.5
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "stars": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "dwarfs.csv": "6929f03afdebe3250578935b6b19c8f79718f1983ba79c587efbf91d76ccb4cb"
+  },
+  "start_sha256": "111b941d8102d3f03f89d3db37163a20fe136241e99b143f63a165df8046116f",
+  "summary": "All nine velocity registrations have interleaved detector-offset agreement to 0.5 km/s or better. Water offsets in the five CARMENES products span -110.5 to +68.5 km/s. The GJ 285 spectra have positive topocentric offsets around +52 to +54 km/s. Offset estimates are independent of the protected windows.",
+  "trial_id": "40a7c3f850dd4ece92ae4c5fb0b69927"
+}

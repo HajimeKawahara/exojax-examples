@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T06:41:22.172066Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "ok": {
+      "unit": "1",
+      "value": 496.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 496.0
+    },
+    "standards": {
+      "unit": "1",
+      "value": 31.0
+    }
+  },
+  "outputs": {
+    "instCO.csv": "65243d6e4868c30fe4eb393f047fc5f05487d6c4003c76fdc498b7393b478cc3"
+  },
+  "start_sha256": "8d997637f209caab013d9d8e2c57850cebffeed817164028137236cc264da1e7",
+  "summary": "In m76 to m79 the 2018 fitted blue and red widths differ substantially. For m78 the median R rises from 29849 to 44946. The strong later trend is weaker. Each file uses 31 different standards or standard visits. This is an effective instrumental Gaussian conditional on a finite terrestrial linewidth. The coadd is a separate reduction.",
+  "trial_id": "7c369ee08c684d27bbc826b1b87c0878"
+}

@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:08:53.092427Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "alternate": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "native": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "qualified": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "esoBound92_fits.csv": "b17f9d6b799e5ada654110374031e4c21c26c37df52ca8dca0dfafcb7c185e0d",
+    "esoBound92_profiles.csv": "7ee883feba58236de08c318d5bae71aed2c1b12143cf4b158177a8bc79f11048",
+    "esoBound92_scores.csv": "341d0043f419eae82b60be8738aa367278b058e06b346e0e219aa6b5a697f8c1"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "fa0d4b953080e312e6cfcd19baef4f461d2c6e605f06a89284e32f029a852bf6",
+  "summary": "No covered cores at 0.85. At 0.65 the ten lines improve 5/8 with both sets of widths against compensation up to ten percent. These are the same CRIRES+ frames as the original search. No attribution.",
+  "trial_id": "1ea0b4762e684cf9b5965df7395b8c49"
+}

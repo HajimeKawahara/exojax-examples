@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:58:27.489379Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "positive_sites": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "sites": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "rrExact77_fits.csv": "6c70162c8ac1e838a600f6c5f09d4b7c4b56563532c86b115a8f7ac5206f8229",
+    "rrExact77_profiles.csv": "08d3f54733738efacf96a6c6bd71bccb6a2a537a55f87b5c40fa44f99e6a0e99",
+    "rrExact77_scores.csv": "9f20fa909a834c6c7cd64bd73eb653339937670f40d831b293e873f3687f30f1"
+  },
+  "referenced_outputs": {
+    "rrExact77_profiles.csv": 6333680,
+    "rrExact77_scores.csv": 3988987
+  },
+  "start_sha256": "575c18abf38fc5dc72c222fa4e661afccd1a2280572ea5aeac38ce882421ac88",
+  "summary": "Transferring the reductions from the other orders predicts the sign in a majority of dates at only one of six order 77 sites. At 2.309676 both reductions improve 15/20 dates, but 2.314984 favors the reverse on all 20.",
+  "trial_id": "16890d6be8a640c48261890116bc61d8"
+}

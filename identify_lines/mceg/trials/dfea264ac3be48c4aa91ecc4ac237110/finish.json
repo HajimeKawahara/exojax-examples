@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:59:20.390069Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "candidates": {
+      "unit": "1",
+      "value": 200.0
+    },
+    "selected": {
+      "unit": "1",
+      "value": 5.0
+    }
+  },
+  "outputs": {
+    "wide73_A.csv": "7b754bbf569c496d782108608b559b5f9c0f527d0b17cbad7aebd6bf58dffbe0",
+    "wide73_chosen.csv": "e29f68c6cfb30f4bb2305d0660fc41925b9ac492e39b00aa9a6235d5c35ae263"
+  },
+  "start_sha256": "8efd61c4f3df4d7c5f891af4524e9d1525dabc27b34d234caae683ddd6e440e0",
+  "summary": "All five best changes select 395357 to 376858. The W2024 position has reference gain 203.45, compared with 223.46 at the nearest empirical grid value of -0.1 cm^-1. An extreme intensity decrease also improves this peak.",
+  "trial_id": "dfea264ac3be48c4aa91ecc4ac237110"
+}

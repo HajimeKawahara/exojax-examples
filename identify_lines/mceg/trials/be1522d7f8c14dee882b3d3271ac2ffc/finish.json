@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T00:22:22.476329Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "byte_identical": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "max_abs": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "products": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "repLabNH.csv": "8f6e98aa481ac78a051d8a1a201ad884c379b3ed96d9e596928207570e36fa1e"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "940687e1e8965fe0c8f265b8c0602c8399b27bc425ca04007641c785a17f7a9b",
+  "summary": "Recalculated labNH with the original source tree. 2 of 2 products have identical SHA-256 digests. Maximum absolute numerical difference 0.0.",
+  "trial_id": "be1522d7f8c14dee882b3d3271ac2ffc"
+}

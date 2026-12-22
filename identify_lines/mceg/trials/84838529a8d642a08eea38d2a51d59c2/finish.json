@@ -1,0 +1,23 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:53:06.336701Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "steps": {
+      "unit": "1",
+      "value": 15.0
+    }
+  },
+  "outputs": {
+    "nhStepCRIRES.csv": "d4bb54cb6c89b04e021e823b7de342320c59a2260dedbb61855d88c52a80018e"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "1cec8fc060e1f6360a4bb18b2dc94dfc947e208a0b1a24cdbf8fd1ee7d8796df",
+  "summary": "All eight CRIRES+ traces favor revised positions over both omission and earlier frequencies. All sixteen fixed gains reproduced to 1e-8.",
+  "trial_id": "84838529a8d642a08eea38d2a51d59c2"
+}

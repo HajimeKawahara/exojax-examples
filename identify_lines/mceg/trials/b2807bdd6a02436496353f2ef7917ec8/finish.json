@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:34:30.027116Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "atlas_matches": {
+      "unit": "1",
+      "value": 21.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 853.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 24.0
+    }
+  },
+  "outputs": {
+    "rrShared_fits.csv": "bbccba6acd043dbaa767fe4a0741fc0f8ee9a468253d2c8239954af90dd67027",
+    "rrShared_profiles.csv": "0a7b64ea5dc99d4adfa7e0e793a76939ca78775e2b7c5eb405235ab11c6de233",
+    "rrShared_scores.csv": "2a8424950de2b02391b013c32f3b8486924eace3297fc44e9767bf2287520b65"
+  },
+  "start_sha256": "a0cb754047bbf3fed37b240b3f354f9402d4126cb2b006e0c6d741c9d6b4c597",
+  "summary": "The 2018 reprocessing gives positive gains in 21/24 and 16/16 projections for the NH3 blend at transmission 0.85. Only 2/24 favor the 2.25475 coadd shape and 1/24 at Br gamma. These AB mixtures overlap the atlas and diagnose processing sensitivity only.",
+  "trial_id": "b2807bdd6a02436496353f2ef7917ec8"
+}

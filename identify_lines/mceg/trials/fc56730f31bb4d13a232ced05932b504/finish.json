@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:18:28.463612Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "nights": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "s_A": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "s_B": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "nightLast.csv": "917bdb334eb969eb2bb28d91f927f0606d379507c4bed856fc12415d869d3b5c"
+  },
+  "start_sha256": "a4f045e0dc29f137899558654d4123ee0ba93c18ada3168f71a99780f3fd3192",
+  "summary": "A 25 ppm H2S shape projects positively on only 10 A and 8 B nights at 1.62739 um compared with all 29 in both at 1.6264 um. The weak 1.7097823 um water response is positive on 24 and 29 nights. These are repeated exposures in the coadds.",
+  "trial_id": "fc56730f31bb4d13a232ced05932b504"
+}

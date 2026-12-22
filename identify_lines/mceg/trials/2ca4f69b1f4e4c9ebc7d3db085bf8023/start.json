@@ -1,0 +1,74 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u forecast.py newMid 105 106 107 108 109 110",
+  "expected_outputs": [
+    "newMid_plan.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/Luhman16A_m105_dataandbestfitmodel.dat": "4921194317179d74ca83dce26396f56dca5ef5799485ac40e7b30f6502624b05",
+    "data/Luhman16A_m106_dataandbestfitmodel.dat": "1214435a86a6f37704645e5f5fb361e4ef379947e4362b5c7b1cfa14d4d09b41",
+    "data/Luhman16A_m107_dataandbestfitmodel.dat": "770214e734de7f469e5d72806b1da8a3ce878cd2adacad1773071d7c1b14c78a",
+    "data/Luhman16A_m108_dataandbestfitmodel.dat": "721689cbe4f625b682c216979968b9d3a777a7607debd8a0e0437ea954a57ea3",
+    "data/Luhman16A_m109_dataandbestfitmodel.dat": "315f7b45ad1eaa3907234dcd9ab3d12b0b4e08bf7bbd3c472e92d5041867ded6",
+    "data/Luhman16A_m110_dataandbestfitmodel.dat": "1793bdf6a28eb1b9424cbd9d39ece32eb0cf87fcc0f9db64efd85e44c65754b2",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/water58.npz": "6e1f8fc9a854c601a9ca9dfd7749602f8078a0ee4f3ef9536c78b572b9167e4c",
+    "data/water59.npz": "467d5788b0c3907130015fb4e99fc24d0064e15b5979438c44efcc3c69616ee7",
+    "data/water60.npz": "be68db343a71ae16b7d389f6b332811f45886f9cf1e0f390d35756e29d2351dd",
+    "data/water61.npz": "a10e06d29180fc51b2a8ccd3b609e53faff7a2bae70527e91c9986d9e852ab4b",
+    "family.py": "639cefbac8ca44bbd14a2164d441ac85ca1b704e6dbec68ad7a58de9a31afce2",
+    "followup.csv": "d1e4a1fbe139ec87f55b8549a4a93438fb934821fb121feaea66d119dc36b6c6",
+    "forecast.py": "1b2b15238fc5dbc8026861ef4f6213179b77510355e8663fab73e427f15ea591",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "joint.py": "8a82a5b389bb32e3cc00dfa966bbe3333cfd06cae328039f1b6e7c8169817c02",
+    "mceg/evidence/head_check.csv": "5e5702b4b99f522c2f6a4b37abbbe73478165649391e46facff71faead418ec7",
+    "mceg/evidence/kprior_linked.csv": "7d6fafeaea352a5f6ff665ba0a09b29f1260e0d55351a722511c0a6ba38c1c23",
+    "mceg/evidence/ladder.csv": "14b2923684987c6b57b794ee443264d0fad9689a2511eb8900d1ec7d1b401924",
+    "mceg/evidence/network.csv": "e8a40f304f0b4152d44a6633a8224bfa3aff95f7a9286bd0ad307e489aef0a49",
+    "mceg/evidence/pilot_linked.csv": "70d388ee715f0339aa7a71246e9f2dc44135d0383df28cfc5de19947e5dec7d0",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "a6aa7b840a18cd90d6dab0d61fba48f5616bab955e7b1b7b3297136ef3484ada",
+      "trial_id": "1d704d1c894545bea398ff10022350ac"
+    },
+    {
+      "finish_sha256": "1e89846470460e7aa15a13bd4ee8f1d2805f80f7f45ed26877d94d35207c77d7",
+      "trial_id": "d278e19002304dad90c8761f63adadd2"
+    },
+    {
+      "finish_sha256": "3753ff65ff6498c4d2f636acec873cf68ef28e6998f11eaa5f3c58a67e1b4ac2",
+      "trial_id": "15e7fcb6079d4be3bd5a13291ab40986"
+    },
+    {
+      "finish_sha256": "c97f50f8dccf6992292557c614c0025f6a46079ccc0e89f2a088745b5843f091",
+      "trial_id": "9604bb3e163c4cec9d69d13ad5b03ab0"
+    }
+  ],
+  "scope": "Fix a nonoverlapping set of water targets without using the flux. Flag ladder outliers and W2024 changes between 0.1 and 1 cm^-1. Group lines within 55 km/s of the strongest selected transition. Tag earlier comparisons and positions within 110 km/s of any reserved site. Exclude 1 nm from each order edge.",
+  "settings": {
+    "backend": "CPU float64",
+    "edge_nm": 1,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "min_cm": 2e-24,
+    "min_separation_kms": 105,
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T02:14:48.292013Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "2ca4f69b1f4e4c9ebc7d3db085bf8023"
+}

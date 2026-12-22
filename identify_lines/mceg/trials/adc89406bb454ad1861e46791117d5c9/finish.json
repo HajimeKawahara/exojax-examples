@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:44:54.526882Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 1128.0
+    },
+    "targets": {
+      "unit": "1",
+      "value": 144.0
+    },
+    "targets_4": {
+      "unit": "1",
+      "value": 66.0
+    }
+  },
+  "outputs": {
+    "umbra44_fits.csv": "83cc24f91c45a42a073ca9cd3e28fc4c3a4592e77064cf72a6e6d21ff110c797",
+    "umbra44_targets.csv": "eac31f018aed4b73b656aee56c98d0175437149ab52fbf724b5abc8473c276df",
+    "umbra44_tests.csv": "fd9067492a374d2e74201b13da0ffce84fa110974d3cadfe3a4e29bc5fcd8bfd"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "93e7a5aedbc3f8be87285b3c38fd06b9cf67379490a3ff2a02b6056bf6e9fab7",
+  "summary": "144 target and 1128 control comparisons over the two FTS spectra, three temperatures and two absorption models, with 66 target comparisons in spectrum 4. The nearby branch member 426245 has a smaller apparent strength discrepancy.",
+  "trial_id": "adc89406bb454ad1861e46791117d5c9"
+}

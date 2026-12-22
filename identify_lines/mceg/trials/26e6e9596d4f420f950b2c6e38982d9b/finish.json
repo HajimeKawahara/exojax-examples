@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:42:53.894480Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "clean": {
+      "unit": "1",
+      "value": 212.0
+    },
+    "improved": {
+      "unit": "1",
+      "value": 203.0
+    },
+    "sample": {
+      "unit": "1",
+      "value": 537.0
+    }
+  },
+  "outputs": {
+    "bt2_width.csv": "6491142d91c50bc2f8b94659196ed8d53d97717c15af6fd34bb538ed4eace4b1"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "80da95f89ca1f5a97763cd456c8523239a3c0ea73572c9c24a615c9372986be4",
+  "summary": "BT2 widths for 137511-112185 are 0.904, 0.910 and 0.889 of the a1 H2/He prescription at 1000, 1400 and 1800 K. They predict 3 bar better at all three temperatures. Of 212 clean line-temperature cases, 203 improve at 3 bar. Comparable changes for other lines call for a test of specificity. These are calculated grid values.",
+  "trial_id": "26e6e9596d4f420f950b2c6e38982d9b"
+}

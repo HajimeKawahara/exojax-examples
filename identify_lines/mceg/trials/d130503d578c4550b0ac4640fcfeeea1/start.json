@@ -1,0 +1,93 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 mkdir more && sed 's/max_nfev=60/max_nfev=300/' model.py >more/model.py && python -u -c \"import sys,runpy; sys.path.insert(0,'more'); runpy.run_path('mm_opacity.py',run_name='__main__')\" MMfull 110 60 61",
+  "expected_outputs": [
+    "traceMMfull_110_check.csv",
+    "traceMMfull_110_A.npz",
+    "traceMMfull_110_B.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/CH4_60_weak.npz": "bdf253a1f4e1a038edc652f3bbd91dcdbadb90a2cba08ce5536fad7b6ef51185",
+    "data/CH4_61_weak.npz": "bc3dcbd1b6854bfc84e9c93a3d6ecc63baed669002bc2ab9b6190ac52d9f4219",
+    "data/Luhman16A_m110_dataandbestfitmodel.dat": "1793bdf6a28eb1b9424cbd9d39ece32eb0cf87fcc0f9db64efd85e44c65754b2",
+    "data/Luhman16B_m110_dataandbestfitmodel.dat": "b820205ead75592c40f3ce8ce36cb9f778d4871690ce46cee8020a33ec57dbba",
+    "data/exomol/12C-1H4__H2.broad": "ce9d06e39ee3340ef9fd6fe1bfcd0a4c1d58b94a6fdffef558eef1a9ff4e8f26",
+    "data/exomol/12C-1H4__He.broad": "82a39a1c7721a155646f8f901c16338f5996d578e370dc184d2bf004e7660939",
+    "data/exomol/12C-1H4__MM.pf": "b399c44980d139b11bfb374a033f8c51bb42c12e5ba9bfd1726156b9d441bb7d",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/op_A110.npz": "56d30af062fbbc9a6b92559b8b9d6526b90cd0ac192942824aa945f4298b0414",
+    "data/op_B110.npz": "d5ec2f384c1592264f6414689f1c5ea2c11f5b69c2e979480861e52a7400002a",
+    "data/traceCH4_110_A.npz": "909e149585b79d0ac0341e75b92842ad431b37b41994dc23f1ae00b81d93c8e4",
+    "data/traceCH4_110_B.npz": "207a364af595b6fff6b181eb431beda234f212036af2ff15ec7bc69778a2d96f",
+    "data/water60.npz": "be68db343a71ae16b7d389f6b332811f45886f9cf1e0f390d35756e29d2351dd",
+    "data/water61.npz": "a10e06d29180fc51b2a8ccd3b609e53faff7a2bae70527e91c9986d9e852ab4b",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hotparts.py": "65469680f47438c83f1ad967e88a25cfacc04f639ddb287f7d2b96325b6f71ab",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "mm_lines.py": "ed1a508ca116f338a9e3d53d521722ad6c049ca77f7088809b0e6d29b5c7c5b6",
+    "mm_opacity.py": "130dd1526250ed8fda089923531256eab7825baca398abad1a6b958161ffb1a9",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "trace_opacity.py": "615ed768b6e511213030c3c4e0ff78e0fda4321d19f3b8f1265889af6454d984",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "4bcf9ad38fe78cdb12ad0df9a8c6b613e49b4063d131d59743dbc2d997d6d1a8",
+      "trial_id": "1238f90c1ab84f708ecfb531cab12972"
+    },
+    {
+      "finish_sha256": "43f02e1aa05629ff231d8319c3e053208491e35f3b5871e3eb223073fabbaf76",
+      "trial_id": "134afe3388434c1894c3d5a9fe731245"
+    },
+    {
+      "finish_sha256": "68d78cb164c50d38f0b4832d74f9058b10abe79dd3e8607bc1e3f61a838f7d3e",
+      "trial_id": "f1af01d329ff411085ebdcab7ae8e0b5"
+    },
+    {
+      "finish_sha256": "3c1c71b17aeaa98a24553b1dd780ae1c838f5ad93886a12199ac86884c3ab64a",
+      "trial_id": "2c8a32b6e49f4ca2805d65367e848b04"
+    }
+  ],
+  "referenced_inputs": {
+    "data/CH4_60_weak.npz": 42252353,
+    "data/CH4_61_weak.npz": 42355131,
+    "data/levels.npz": 16650480,
+    "data/op_A110.npz": 2561530,
+    "data/op_B110.npz": 2561530,
+    "data/traceCH4_110_A.npz": 2403846,
+    "data/traceCH4_110_B.npz": 2405309,
+    "data/water60.npz": 5079532,
+    "data/water61.npz": 5187988
+  },
+  "scope": "Add the weak methane opacity, preserving lower J width groups. Hold out the exact 1430 K strengths for a temperature interpolation test. Use the current revised levels throughout.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "grid": "log(SQ) in 1/T",
+    "holdout": 1430,
+    "jax": "0.10.0",
+    "max_nfev": 300,
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "order": 110,
+    "python": "3.12.2",
+    "version": "MMfull",
+    "weak_bins_cm1": 0.0025
+  },
+  "started_at": "2026-12-21T12:29:31.506729Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "d130503d578c4550b0ac4640fcfeeea1"
+}

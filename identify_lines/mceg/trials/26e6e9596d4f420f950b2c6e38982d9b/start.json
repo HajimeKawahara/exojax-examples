@@ -1,0 +1,91 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u bt2_width.py",
+  "expected_outputs": [
+    "bt2_width.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "bt2_width.py": "e51a73529baff55564a7d5157103f7aa4542d8958b5fd7bd5f4981c7de5acdc1",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/bt203500.dat": "6f48ff199ffe39286dd04cf7070b330a35cae04b70c06c09d42bfe1943283ba1",
+    "data/bt204500.dat": "db75bdc8fc6db79509cc7a45024dc61e70e220a73f0ef72bd42306a34eee4520",
+    "data/bt205500.dat": "7b0b762c2462400a2dbb1358ae665181341f113c13e2b788fe2fc479fce0020c",
+    "data/bt2_grid.npz": "b99701fb0e6f1b1ff2e92df3f8e9d02855ad63d24d070ad23529b2fd18d0bea1",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "mceg/evidence/branch_open.csv": "a0b592b638a74035fe1895e5e120b9293adeab4a5f18f8042aa2705fa5a14c5b",
+    "mceg/evidence/exact76_lines.csv": "97b32832c881b9f83356fc7ff9e06ded4030db82022107011ced709fd3f3f5b0",
+    "mceg/evidence/exact79_lines.csv": "e3dd4b3821695b64147b63b7c02d5930d5b47f15d40758f5b2b8db5e149e8bc0",
+    "mceg/evidence/exact81_lines.csv": "e0b7ca10e3f272420549b2149c31e30d2c1b74c94921e716687447039afb36ca",
+    "mceg/evidence/exact83_lines.csv": "dd3c1bfba532a7c9e784b7aa08f0c53ca6272341a2583d7d6191a74e8779586b",
+    "mceg/evidence/jThirteen119_lines.csv": "514c3b0fe50980f3dfe2875328cd847590024729720a41884f22652520c6e828",
+    "mceg/evidence/jThirteen79_lines.csv": "4578fe17fd8d7bf53f6db44e918fbd51e140c4e4ff9d23bd50ba4ab4a178d400",
+    "mceg/evidence/wing_lines.csv": "b56b6b64f19dc83dc4b92b688ca8b62324884c297f11adf8e37d7e1cacb4d799",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "2c23b4a2d26756f04345720bbeb067f598cc1159f204ba4c2169d0eb41d8937f",
+      "trial_id": "3109442fa92049e7b2c9e81240d8d75b"
+    },
+    {
+      "finish_sha256": "28ec8502e6f52f36d89b2cf3b9c546a24f90efd2c61468d3c744c3bb0a23da86",
+      "trial_id": "0d56769c37e744cd82fb78bb173e5e90"
+    },
+    {
+      "finish_sha256": "1a991876effa00f30a4527738e71766949bbdb431e0c92758a7e658e501fa1d3",
+      "trial_id": "aeb33fae60044acf9cabea3bab558ee8"
+    },
+    {
+      "finish_sha256": "22b46aa5e9817b30233c2a0e1077209f8f9442b957b5560d932c26f4ed59e732",
+      "trial_id": "09b3a62751434055bd8b528a77d9cb28"
+    },
+    {
+      "finish_sha256": "69c6ccaabdd6ffe56baea63f29ac0fb070afb46c969cdf6f70d89ebd8802c455",
+      "trial_id": "670660807b00463f9b2c8ee1761e54a0"
+    },
+    {
+      "finish_sha256": "39d217a2030ef1131e56a10f06073b525f4d65d8f99310ee0c89a0f199c78f24",
+      "trial_id": "be4c99f0cbe7457eb0b0dd06f42346a6"
+    },
+    {
+      "finish_sha256": "e1f63af5793f05920740c56ce812b412f6f4aeb89624e370403de9cf4414b0bd",
+      "trial_id": "5bb8fe0604dd415ab77615d457245ab4"
+    },
+    {
+      "finish_sha256": "81ca8cc08f8d4e9b64d15ede25a7974ae49993d2268c693ea0b33149c9e9ce5b",
+      "trial_id": "6d3df003b4594c299060e2b99a6ba527"
+    },
+    {
+      "finish_sha256": "0dd59d8dfec11590d9c89dafcb635d2b90177d79033141cd96471a36f9f9a5a4",
+      "trial_id": "e2258751eb474d5993c557a0991d0e48"
+    }
+  ],
+  "referenced_inputs": {
+    "data/bt203500.dat": 2422421,
+    "data/bt204500.dat": 2259648,
+    "data/bt205500.dat": 2553846,
+    "data/bt2_grid.npz": 25084115,
+    "data/levels.npz": 16650480
+  },
+  "scope": "Infer H2 and He pressure widths in calculated BT2 bins at 0.6 and 1.5 bar. Test 3 bar and controls with matched J and Ka without stellar information.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "h2": 0.85,
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "pressure": "0.001 check, 0.600 and 1.500 train, 3.000 test",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T18:41:20.659702Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "26e6e9596d4f420f950b2c6e38982d9b"
+}

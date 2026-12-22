@@ -1,0 +1,49 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python crires.py",
+  "expected_outputs": [
+    "crires.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "crires.py": "89f9d1fc589a001a70056bccb4569fb58c47ed38bdd0d8679189422f7c2ad6a3",
+    "data/Luhman16A_m78_dataandbestfitmodel.dat": "2337a03fdf030137e2d9748d02b757492d139d12c6fdf73afd2250fe6bdf7d73",
+    "data/Luhman16B_m76_dataandbestfitmodel.dat": "f2b772fcdae0ffd8e7bde01734b4802352a0fa4ae3ff3dedf87e1e47c57864a1",
+    "data/Luhman16B_m77_dataandbestfitmodel.dat": "13149cec102c18922e92d7592c042e4155fc4ddf712fa8a8418ae8eda5241903",
+    "data/Luhman16B_m78_dataandbestfitmodel.dat": "9f755768e90d77ab82e78dff99c49a2577a8b889fb7f2fed9fbe84ff267df000",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/luh16B_spectrum_model.dat": "3d4ed5a229f217a6ca726eafcbbea9fff3c10dc4eb86d8e0cfc5623c922ed86e",
+    "data/luhman16a_spectra_detector1.csv": "6e99451185c61e1e6935bbbdd5d4bd9470dd8225ab6f59566d2b368381a6150f",
+    "data/luhman16b_spectra.csv": "838006cc0d8376eae24c6e8be8efd9eccf0292d5e9a7cf87ef360a1d707d0616",
+    "data/parameters.dat": "15118c0e9aeab4d9705d0d27c1b5dfbd8e41769709f2dc4d9485fe70ee1828cb",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f"
+  },
+  "parents": [
+    {
+      "finish_sha256": "bb05d4c21ec3c5d3f75c9d09806e7f45e6ad9e4cb26327e5a59de4cdf3364429",
+      "trial_id": "0bb58009db6046c8b468e1c1d4eecda3"
+    },
+    {
+      "finish_sha256": "7c4ddd94efffdc8bbbcc68c44608d47f2b7d3b19b6a55ac72fa4c79c989aa1fb",
+      "trial_id": "2892e91e064b42c88f82655a207d0b0f"
+    }
+  ],
+  "scope": "Align independent Crossfield CRIRES spectra on off-target IGRINS pixels. Compare the same published baseline on both instruments, then inspect the bundled independent B ExoJAX model. The latter is a retrospective full fit.",
+  "settings": {
+    "backend": "CPU float64",
+    "center_kms": 6,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "guard": 100,
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "resolving_power": 100000
+  },
+  "started_at": "2026-12-21T00:21:52.569606Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "c12e20e5b9aa4e90b38e1c3c38d3a1fd"
+}

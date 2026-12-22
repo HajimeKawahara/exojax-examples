@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:44:12.547348Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "band": {
+      "unit": "1",
+      "value": 0.007331
+    },
+    "cross_band_wins": {
+      "unit": "1",
+      "value": 132.0
+    },
+    "far": {
+      "unit": "1",
+      "value": 0.006963
+    },
+    "far_wins": {
+      "unit": "1",
+      "value": 132.0
+    },
+    "native": {
+      "unit": "1",
+      "value": 0.04894
+    },
+    "pressure_planes": {
+      "unit": "1",
+      "value": 132.0
+    },
+    "sites": {
+      "unit": "1",
+      "value": 44.0
+    }
+  },
+  "outputs": {
+    "bt2_rotation.csv": "e86a5d58a5c465e8b1a92bbaa151c49cf41b0f2a604eb812274b6bb6963e764a",
+    "bt2_validation.csv": "bce1c7b8d1d113f0af53b66510a9b73b776ef704ad061a11aa68cd18085e160e"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "b6944a040853e88891ea382fabb7a28dc1dbb05497d07d0ab4723902ccb02df6",
+  "summary": "Across 43 Table 4 wavelengths in the BT2 grid plus 1.62640, independent lower-J broadening predicts all 132 held-out 3 bar profiles better than the default widths, including two alternatives for background widths. The median relative residual changes from 0.0489 to 0.0070 for a 100 cm-1 exclusion and 0.0073 with other-band training. This tests recovery of a calculated grid.",
+  "trial_id": "7f1b4e4ded2f4b768bf4d61569719f11"
+}

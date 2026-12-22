@@ -1,0 +1,113 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python spot_review.py",
+  "expected_outputs": [
+    "spot_review.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "mceg/evidence/spotEdge51_targets.csv": "05617670f17eca6444f91b67baf76fece9ef99d9f19631fdeaeaea742b3e84da",
+    "mceg/evidence/spotEdge51_tests.csv": "103345e2e13634eb2bd75d54f90fe7e61607370867b4fe160534c36d682e4454",
+    "mceg/evidence/spotEdge55_targets.csv": "2884a7148fb32f7a36519b1f4a2e7cb66fa86abc782fd466a72d726a9b88cda7",
+    "mceg/evidence/spotEdge55_tests.csv": "524c8d67764f2c6ed83009dddec821f68708f154378558b97ebd35779e9a7240",
+    "mceg/evidence/umbra42_targets.csv": "05b53c75510770cd0f46a009bda47ec31874b8aababd76912e986c96784bb6be",
+    "mceg/evidence/umbra42_tests.csv": "e7f539c95f3706dacfa5ff9b3c06aaefc6cb6fb04f353d226ed64b03cca6fff2",
+    "mceg/evidence/umbra43_targets.csv": "d711d3356f8cf3212c720da27dfda65a4464ca82992bb8930a181051013480a4",
+    "mceg/evidence/umbra43_tests.csv": "cbbae5fdfa996c4ff6b9b468b274f589c866d8413b7e44cd45e1522fc06685fb",
+    "mceg/evidence/umbra44_targets.csv": "eac31f018aed4b73b656aee56c98d0175437149ab52fbf724b5abc8473c276df",
+    "mceg/evidence/umbra44_tests.csv": "fd9067492a374d2e74201b13da0ffce84fa110974d3cadfe3a4e29bc5fcd8bfd",
+    "mceg/evidence/umbra45_targets.csv": "f030d0057006d90ddb3f94bfb679f12973b6d72acb3bef043a954393a8b3cf5b",
+    "mceg/evidence/umbra45_tests.csv": "acdde991d412b772e732e360e390cb16c6878a5b2286be60afca0084cc457b01",
+    "mceg/evidence/umbra46_targets.csv": "6e1a0e36db050a459872e822fbd4c800b01d22f22e33eb97935124342a57b86e",
+    "mceg/evidence/umbra46_tests.csv": "dda16eac52c2fecfb7f92506d26ea59a581c0f87d17b5458e0d4816f26a960c2",
+    "mceg/evidence/umbra48_targets.csv": "574f5bdec13e7adbc67dd5dc01731087cca3d93d4fc3ea4c9668b8a0e6e28364",
+    "mceg/evidence/umbra48_tests.csv": "3873550d4bdae989684854add0c961373083b57b4086faaa074dc6ec64cf24bf",
+    "mceg/evidence/umbra50_targets.csv": "971d06154ff475e7530ef155d14b3c375a0c29a23987bbe3cfe7540e7b0f237f",
+    "mceg/evidence/umbra50_tests.csv": "7d301bb7ad7aa05bd9edcbda6343676189ce7980b23e938de8eaba1ed797e8d5",
+    "mceg/evidence/umbra56_targets.csv": "ee5f30c44eda146bf8f7844468bfaa01beda832f0be36c82e6970eb87ac40525",
+    "mceg/evidence/umbra56_tests.csv": "a003b994902814c5ae8c9d7536a69e28134076ce650d99c8226f95c9f7ae9f08",
+    "mceg/evidence/umbra57_targets.csv": "e6175fcd1d675c5e618b62b5890fc58c38d41f2ed9fb29963c902305b4bdb7a7",
+    "mceg/evidence/umbra57_tests.csv": "5d95e39b43aa97193abfd388a56fa753d05a01c0d2f2e2ec04c9bf9edf7a9ea8",
+    "mceg/evidence/umbra61_targets.csv": "dab5e09fd2be5752235a94f8a56c6d4508020498a0a64d05ae732c6209c9f74d",
+    "mceg/evidence/umbra61_tests.csv": "9ef9955a8c5c068e94dbace953d1281ef95e0e2c23c2a9d1d76a1d486ed5af25",
+    "mceg/evidence/umbra65_targets.csv": "a6be4f89b927af381f1bb61e5f5823246506216ef60d4beab07dfa3fe85b376b",
+    "mceg/evidence/umbra65_tests.csv": "371bbfe1191747d2f00646ec06a1da0ba1b951b440aa83768eb627b955472536",
+    "spot_review.py": "060485d97ddb80e28d8cad412e8ea3d7426a63c63b9deaafff19cd264588ffc7"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "80ba82feb2af2a5fbff2fc3ee0e97aaf19f1b369775f5baab3f932a1148c9bf3",
+      "trial_id": "7d9d0209057d4ed1afea43d123a7a5a8"
+    },
+    {
+      "finish_sha256": "f5ec895e018c6a91a2cadea945fced3f90985f2cf8570c0df6bae53e35d03ee8",
+      "trial_id": "b892a08c5ffa4e1c90b98d5a927f4839"
+    },
+    {
+      "finish_sha256": "1f7732a3ae9a62757d5f3528c590c47b433b37b3ec60958e4402bc33a58d0223",
+      "trial_id": "5f718a592a2547a3ab88e9878ef6c4c5"
+    },
+    {
+      "finish_sha256": "ff664152241adb8cbe1607a562c4d2a8125b57affff7b295d236688f392a4711",
+      "trial_id": "adc89406bb454ad1861e46791117d5c9"
+    },
+    {
+      "finish_sha256": "6e8b7722e1a7f0e94a96994eccc84fb3d4a9426807b6c523d407293ae76f2740",
+      "trial_id": "46d386da2eb843d094b613afe4b01a85"
+    },
+    {
+      "finish_sha256": "440821a810a3f3558de9d0e701b7433566ab0ba2089fdc6ad55f3036b0258f8e",
+      "trial_id": "050109913bf04305bb1c17289f497228"
+    },
+    {
+      "finish_sha256": "1686f88c0274491388422c3cfc2069e2e3add54992674c16572806e0863bebae",
+      "trial_id": "3294aeb98ed24019bab29231655e129b"
+    },
+    {
+      "finish_sha256": "b61b1ba583e07c7c945bdbd2ebb894d2cce8406319446a3415f61ef2a8290467",
+      "trial_id": "f65e7ac80660441db3844f1e57b85042"
+    },
+    {
+      "finish_sha256": "f7a31760ab7f50c16ca75b5f7534f61292ee579d7ee92b6ccc1964ed7d22ef55",
+      "trial_id": "d83f2715e176485b91ecb99d183e318f"
+    },
+    {
+      "finish_sha256": "ab1e9bb7f69b6514288590d6430cc3d4f5560f7701d12276a1144a8930222fde",
+      "trial_id": "c91dd77756e64cc1b8a9c3e887f6ba35"
+    },
+    {
+      "finish_sha256": "15b0cada01d84a98f8596d28e6737299362b848b62e3dbc3fb5ff030235b58de",
+      "trial_id": "14a320b4b12b4af3957bc6884e077133"
+    },
+    {
+      "finish_sha256": "22dd79880d17192de45a0a20b562d0e0e90bf85de12b424215a02f36cbbe5626",
+      "trial_id": "1c8171ed28ff4b508d76b5d0d85f2504"
+    },
+    {
+      "finish_sha256": "b2c53e1c2590eed265b5a408e6513fff9cf5ef7d254f2b520ec9dc41644b28a9",
+      "trial_id": "b93eedb5b0d742d7b5e62dd788dba3cb"
+    },
+    {
+      "finish_sha256": "36feee048932ce0b27d29629aac6cbfb6a652ef2c692f0bd33e966d69a759ac2",
+      "trial_id": "25503937691d4d0299ca90c9a327a5b7"
+    }
+  ],
+  "referenced_inputs": {},
+  "scope": "Contextualize individual umbral line responses against off-site control transitions. Aggregate six models per spectrum before counting.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "fits": 6,
+    "fraction_minimum": 0.4,
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "q_minimum": 0.01
+  },
+  "started_at": "2026-12-21T20:15:56.488585Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "0376b79c432d4d65ac68080ebf745dbd"
+}

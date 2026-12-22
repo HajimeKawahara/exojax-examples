@@ -1,0 +1,47 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:18:00.383494Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "common": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "full": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "median_common": {
+      "unit": "1",
+      "value": 0.00132
+    },
+    "median_full": {
+      "unit": "1",
+      "value": 0.0072
+    },
+    "n": {
+      "unit": "1",
+      "value": 27.0
+    },
+    "spatial": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "nodFit100_fits.csv": "b831778af72bdfa267fc98db129c6bd822232ce0fa8be1079605ea25165890c5",
+    "nodFit100_profiles.csv": "09ecd00257961a597b3b1f45f9500662d3a163456987e7c1c5eefc1e1a89cf77",
+    "nodFit100_scores.csv": "2c3c14f78717b126a106096a0e6dfa50cb4f84438608afc1c6780900c418ab0f"
+  },
+  "referenced_outputs": {
+    "nodFit100_profiles.csv": 1454854
+  },
+  "start_sha256": "17f8f6f1676c877e28c6fdbd35b89000ddb14bd26de839f5bf3e8e269505761a",
+  "summary": "Order 100. The common PSF scores reproduce exactly. For at least two central points at transmission 0.85 or higher, projected no_nh3 gains are positive for 2, 1, 1 out of 27 using common, spatial and full nod calibrations. Median residuals are 0.00132, 0.00259, 0.0072. With the full nod model A and B medians are -0.0100 and +0.0234. The NH3 response is about 0.00011.",
+  "trial_id": "c89a45f0744f4e1bbaa22da9b9abd424"
+}

@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:02:41.901323Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "free": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "prior": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "qualified_prior": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "stdHold86_fits.csv": "9e7941d81042906e10f18b46a59046c9bceedaab23939ab3610942dd5073e602",
+    "stdHold86_profiles.csv": "bd684b1804dbf54c4e62b9cc73c59734d90d1cfb69bdc36e0177522135f61d8a",
+    "stdHold86_scores.csv": "0b5c0f86bbb877a98a55ad69ed0a63c0b96f451caec8826d410ceb6f17100b4f"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "34e0862b70bc3faf70592d86b7a9b5a019929564ab1c476129a3ce3cdf0606e8",
+  "summary": "Using the empirical standard instead, keeping four lines improves 6/6 dates with 10 percent water priors, falling to 2/6 for free intensities with median retained fraction 0.00238.",
+  "trial_id": "618019717eb94f0bb7866047265d9eec"
+}

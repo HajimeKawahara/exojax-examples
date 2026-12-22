@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:59:19.589111Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "A": {
+      "unit": "1",
+      "value": 195.51
+    },
+    "B": {
+      "unit": "1",
+      "value": 100.96
+    },
+    "direct_B": {
+      "unit": "1",
+      "value": -14.52
+    }
+  },
+  "outputs": {
+    "blend73_fit.csv": "771371d5246f002b3987e0150ea6538ff2fd3ab61475c4e3fec8d5c255a26de3",
+    "blend73_scores.csv": "5666b9ae37be32be9c4cfe6d927d8ba71f129c12a63c915a67796110b695021e"
+  },
+  "start_sha256": "90c8f9373d78a2aa43dfb5a7bfdd0e996c4646d48548054185f4632d73296e47",
+  "summary": "Adding the omitted isotope and methane responses cannot generate the positive reference peak. 13CO affects the direct baseline strongly. With isotope and methane controls the water correction improves the reference but worsens B in the direct model. Profile the two together.",
+  "trial_id": "2f36feac25a844cb9d17143cbcc0982c"
+}

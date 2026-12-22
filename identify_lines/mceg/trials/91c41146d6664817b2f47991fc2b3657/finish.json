@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:51:54.295970Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "more13": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "oxygen17": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "t34201": {
+      "unit": "1",
+      "value": 17.0
+    },
+    "t34465": {
+      "unit": "1",
+      "value": 20.0
+    }
+  },
+  "outputs": {
+    "rrRevK76_fits.csv": "42341064c79166d07bfbbef82fe57074550f4817f18d760599eb291f64fe6d28",
+    "rrRevK76_profiles.csv": "0d5d8f501ffb2940597d3b9592488b1a8149819acb26b57d504aae468a41e1fb",
+    "rrRevK76_scores.csv": "176fac2f07efc9ff737d975cfb255d9e1a0c3cdc347cb97dbf66767e17392b50"
+  },
+  "referenced_outputs": {
+    "rrRevK76_profiles.csv": 1691379,
+    "rrRevK76_scores.csv": 1471566
+  },
+  "start_sha256": "c5efc683e0dc2fc8bcddc521859682bdd660c30bcd4036d4c28cfdbe08adbcc4",
+  "summary": "Adding 50 percent to 13CO helps 16/20 nights at 2.34465 but changes the core by only -0.00006. Adding C17O helps 2/20 at 2.34465 and 0/17 at 2.34201. The 12CO change has little central response.",
+  "trial_id": "91c41146d6664817b2f47991fc2b3657"
+}

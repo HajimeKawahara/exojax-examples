@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:47:43.418946Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "K_A": {
+      "unit": "1",
+      "value": 37.88
+    },
+    "K_B": {
+      "unit": "1",
+      "value": 20.12
+    }
+  },
+  "outputs": {
+    "pinK_fixed.csv": "8afa70aaffb835bb9f7e84a6af7856e55c73abbab0c9576d058bd6d28dc594a3",
+    "pinK_samples.csv": "a251c270e84515cc515e80a19f63dbddb2c82ea9e53e3b7c462732359d94702b",
+    "pinK_scans.csv": "976b81f7cd5d6d85688b934aef2641cd4356905b40cb2dec2485ce49bd7975e7"
+  },
+  "start_sha256": "3a1d48da3e10fa744aed39c632c75784a7eab97aa4349fe1f6fbc6d440d24936",
+  "summary": "The two-endpoint 289313 prediction gives 37.88 and 20.12 in K. W2024 fits 2.0842 better than the UCLH2O296 adopted positions in both extractions, mostly due to A. 295408 does not transfer to 2.081572. The 245991 trend transfers to 2.057805.",
+  "trial_id": "1a2a7761851946bc8ee4c520edeff982"
+}

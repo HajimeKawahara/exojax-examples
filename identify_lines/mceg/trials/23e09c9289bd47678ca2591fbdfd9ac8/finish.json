@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:12:26.513462Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "group_count": {
+      "unit": "1",
+      "value": 21.0
+    },
+    "median_full": {
+      "unit": "1",
+      "value": 0.2277
+    },
+    "median_gain": {
+      "unit": "1",
+      "value": 0.2774
+    },
+    "nod_input_bytes": {
+      "unit": "1",
+      "value": 1622362417.0
+    },
+    "predicted_reversals": {
+      "unit": "1",
+      "value": 21.0
+    },
+    "slit_scaled": {
+      "unit": "1",
+      "value": -0.025
+    }
+  },
+  "outputs": {
+    "nod_archive.csv": "4df6b3f571800c6985d29ca120ab0843543381109293adec6b7e4c0e0a050004",
+    "nod_contrast.csv": "a67a1d6b982d5b3baaa0129da458dc2a90dd1dda3dc554f9996acbd41349c37e"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "3f30171ffd934a2d647f24b73132ea9b3694ee47bc3b0cd551b8fe2cbe68cecc",
+  "summary": "Separate standard nods match the delivered combined spectra and grids exactly in all 21 groups. At 1.78081 um the mean-core log contrast change between reductions has median +0.2774 per group and the full nod prediction +0.2277, improving the difference and reversing PSF sign in 21/21. Scaling by the spatial separation reduces the PSF median from -0.1066 to -0.0250, improving 21/21. Full nod predictions for the median-core statistic are +0.0006, +0.2312 and -0.0475 at 1.51877, 1.78081 and 2.18466. The calibration model is a physical check and does not uniquely recover the authors' reduction.",
+  "trial_id": "23e09c9289bd47678ca2591fbdfd9ac8"
+}

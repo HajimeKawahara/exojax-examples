@@ -1,0 +1,63 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 11 taskset --cpu-list 0-5 python -u methane_pressure.py h2_methane",
+  "expected_outputs": [
+    "h2_methane.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/S0022407321000509-mmc1.zip": "50e200eb367afd9f58a714ff92ea6fea68ad95e4356989fbe625047a615c658e",
+    "data/S0022407321000509-mmc2.zip": "4dcce2cbd216a110114b068a0cfb443c53ddd25376eb991fa4208ab25374bf0c",
+    "data/S0022407321000509-mmc3.zip": "596d8dde6487144cdbc03d588be93a3a77ad99429b0dd1506a04680a459f4f60",
+    "data/S0022407321000509-mmc4.zip": "d623ba8caed3d6e112f5834861d8aa48e0947579c5cd515b89a45def99f0bc5f",
+    "data/S0022407321000509-mmc5.zip": "44611cf24672b20543c783ca90d68f5dc0aa8f46a9bddf2f213102758b6eaa93",
+    "data/S0022407321000509-mmc6.zip": "5b3b5bbd694d557f8d9d1766e0eced209cf6fdd9ac03985e5530beb101426083",
+    "data/exomol/12C-1H4__H2.broad": "ce9d06e39ee3340ef9fd6fe1bfcd0a4c1d58b94a6fdffef558eef1a9ff4e8f26",
+    "data/exomol/12C-1H4__He.broad": "82a39a1c7721a155646f8f901c16338f5996d578e370dc184d2bf004e7660939",
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hotparts.py": "65469680f47438c83f1ad967e88a25cfacc04f639ddb287f7d2b96325b6f71ab",
+    "methane_pressure.py": "a1111038e57e3fe8cfa18aeef5fee89c494f166260972cc436047e9a76c61a95",
+    "mm_lines.py": "ed1a508ca116f338a9e3d53d521722ad6c049ca77f7088809b0e6d29b5c7c5b6",
+    "mm_opacity.py": "130dd1526250ed8fda089923531256eab7825baca398abad1a6b958161ffb1a9",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "trace_opacity.py": "615ed768b6e511213030c3c4e0ff78e0fda4321d19f3b8f1265889af6454d984",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "933241f494bf9e69da246a302acaef538dc7f02a3d9d360dc2866112c84c7488",
+      "trial_id": "7c55f36e5f084980a96ecfabcb538362"
+    },
+    {
+      "finish_sha256": "4b58d8e6c852d72e5d225c7b7784ca792d955b2d66bdd95653a41e517407a903",
+      "trial_id": "822bfda84cb94b39acb61d411be0dccf"
+    },
+    {
+      "finish_sha256": "886afe24f723ac6da5b15bd717b059c885313a7c9736cb9a7b470ff154883cc5",
+      "trial_id": "b67e4cc559834ee6a87b7ca3fc2aceee"
+    }
+  ],
+  "referenced_inputs": {},
+  "scope": "Check methane H2 widths in Yousefi et al. 2021 Tables S1-S6 with one temperature left out. Exclude nonpositive fitted widths or strengths and record the counts. Use the individual measurements, a three-J median and the full sample median shift at each temperature. Compare the ExoMol a0 widths and a separate 300 K polynomial fit from Gharib-Nezhad et al. Treat all applications to K as cross-band tests.",
+  "settings": {
+    "J_max": 16,
+    "atm_bar": 1.01325,
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "temperature": "296 463 681 894 1098"
+  },
+  "started_at": "2026-12-21T20:51:05.684359Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "1ac0d8cfb8764680ad4332793bb1c017"
+}

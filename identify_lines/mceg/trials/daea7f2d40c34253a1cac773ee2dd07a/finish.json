@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:22:52.638884Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "lines": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 4689.0
+    },
+    "temperatures": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "osCenter_fits.csv": "e25f7617d2c8c1c23c467d434a1d31f3b1125083c89e1b4d4ad8220bb89a0686",
+    "osCenter_profiles.csv": "57592c8149237b1c7b313355988549b4482727269020123582a96cb0adc40d29",
+    "osCenter_scores.csv": "f217cda4f3c986565898d244ba840bd30a590664db6a7f35bfc931652eb2fc69"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "b0d372697fcd4ae37f521bfd04c87b1c33cb81e3aa2b5a8cb63bed39e7701cb7",
+  "summary": "The 1992 profile of 276896 to 295303 favors -0.14 in all three scans. The 2001 spectrum 4 agrees at 3000 K. The 4800.59 companion of 351571 lies in a neighboring transition block and is not sampled here. The 4867 shifted core of 289313 is masked. Reprocessed umbral spectra can share data. Temperatures use the same pixels.",
+  "trial_id": "daea7f2d40c34253a1cac773ee2dd07a"
+}

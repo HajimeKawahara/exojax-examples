@@ -1,0 +1,22 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:00:27.197603Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "layers": {
+      "unit": "1",
+      "value": 144.0
+    }
+  },
+  "outputs": {
+    "gas_abundances.csv": "65efed4cad3854a5acdf4b511fcaca58dd801bd72da9e8facc917433be7c8a5e"
+  },
+  "start_sha256": "9fcb6b6d764507a7a64470c2effc8e68cfe87b12d48eb0b5abc124b9f86825e4",
+  "summary": "All 144 layer solutions conserve elements and sum to unity within 0.001. The old pressure column P is now bar. Atomic P is restored. Every other entry is unchanged.",
+  "trial_id": "fa7d88c76c5d419c8d4add54509108e6"
+}

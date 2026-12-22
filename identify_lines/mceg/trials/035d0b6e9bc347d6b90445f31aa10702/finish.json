@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:57:26.603143Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 25.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 114.0
+    }
+  },
+  "outputs": {
+    "seqFe_fits.csv": "28c11363108a8312ca76627f26daa106fb77c64df48f70cecba3f3ef365da329",
+    "seqFe_profiles.csv": "dc7d8f4d8b47d5cd7506ad8a1fe6d38d0215b9e605739d584dc4ecf50dd6b07d",
+    "seqFe_scores.csv": "40049a6e77c6ba9c31d600fff873e892262e0b1b5c99541e27746e292ab49a43"
+  },
+  "referenced_outputs": {
+    "seqFe_profiles.csv": 5916418,
+    "seqFe_scores.csv": 4979161
+  },
+  "start_sha256": "81597edc253b2272cb687b828b1d07e53e83ea97ee98af464983265a573fb4ad",
+  "summary": "At 1.52085 the water shift improves all 19 fixed and projected continuum fits and both projected reductions. At 1.51877 the median continuum residual changes from +0.059 to -0.025 between orders. At 1.62739 changing methane to MM improves 19/19 projected scores but only one fixed. 25/38 order 110 fits hit a bound and 30/38 depart from the control velocity by >3 km/s. Refit FeH independently.",
+  "trial_id": "035d0b6e9bc347d6b90445f31aa10702"
+}

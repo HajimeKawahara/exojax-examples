@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:16:09.636389Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "comparisons": {
+      "unit": "1",
+      "value": 116.0
+    },
+    "other": {
+      "unit": "1",
+      "value": 95.0
+    },
+    "robust_positive": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "newH_predictions.csv": "8647ff2d29ad721d933e1e2dd699623f01ca477b9ed6e23907cdb8e0fd210d5b"
+  },
+  "start_sha256": "3741f2f3b8aa6b795f9b063ecc8f28eb3539169cd8947f20cc852bcb108ead4b",
+  "summary": "Tested 116 paired site/method combinations, 95 outside reserved windows. 8 outside combinations have sensitivity at least one and over half clear pixels in both components with positive gains on both references in both. The 153353 prediction helps at 1.798287. The new 1.775353 case improves by +59/+38 with both spins and larger gains in the direct model. Do not treat multiple methods as independent.",
+  "trial_id": "2021f89cc941447e8549921d2dff7bd2"
+}

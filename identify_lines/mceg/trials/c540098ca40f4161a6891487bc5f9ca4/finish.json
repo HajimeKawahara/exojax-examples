@@ -1,0 +1,25 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:01:27.447336Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "group": {
+      "unit": "1",
+      "value": 10.0
+    }
+  },
+  "outputs": {
+    "sMesh92_A.npz": "7c5e711cf1e5a9d48c313177d75a70920968dab61ab0c71f6db012f8d5343715",
+    "sMesh92_B.npz": "fd6afed1c40fd46b08a5083c0245a0964acfa279598c1f87d7792786984495a9",
+    "sMesh92_lines.csv": "24e1c44c150c8f7ff6b81d0853c0e241a2d6d6b4f1c59d29eabb560d8eef5253"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "a8d1e8a1d147034c3beaeb4a3f516cc164078ad4dd348919f7012fa09b04ff4f",
+  "summary": "Removing the ten HITRAN-matched AYT2 lines changes normalized flux by up to 0.00661. Putting them back with OpaDirect changes the reference by at most 0.00013. The local water width test changes flux by up to 0.0233 before convolution.",
+  "trial_id": "c540098ca40f4161a6891487bc5f9ca4"
+}

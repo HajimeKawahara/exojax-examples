@@ -1,0 +1,42 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u mm_states.py",
+  "expected_outputs": [
+    "mm_versions.csv",
+    "mm_levels.csv",
+    "mm_rel.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "data/CH4_states.npz": "5050fca14af8352b4f7d22f5c49166f128ce441468d37f528878a910fe39bf79",
+    "data/exomol/12C-1H4__MM.states.bz2": "323d289ab4d0db89668137353b325ae8243477fcd0743f2550afebb5c71b938d",
+    "data/exomol/12C-1H4__MM__20240113.states.bz2": "b02420203f068fee1d753d62bc0e9a6ec918dc1616f4b06679b56e9c60d4d954",
+    "hotparts.py": "5f9314df25759370d912d19a83372f67ea12415c483dc75860b2dd5378061b51",
+    "mm_states.py": "667492c167332eb096c158ede47784ca54643cbfc5ba01b45313b811dc4ec979",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "c1fde4e87d3183b9533b4be5949aea7113816c758accefa762cc6eb19a25c1af",
+      "trial_id": "723b19f7cea74934b93faf478171ab59"
+    },
+    {
+      "finish_sha256": "22ee9165cf084c7e1eac564fdb14c4e6e2c5947f5a28f34cdf574f0c355c4bc3",
+      "trial_id": "a23e32427dd34299a61be3da396fe7ac"
+    }
+  ],
+  "scope": "Verify all MM transition IDs against the 2024 archived and current 2026 levels. Check spin weights, symmetry and calculated energies before testing positions.",
+  "settings": {
+    "backend": "CPU float64",
+    "current": 20261107,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "old": 20240113,
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T06:56:38.255169Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "134afe3388434c1894c3d5a9fe731245"
+}

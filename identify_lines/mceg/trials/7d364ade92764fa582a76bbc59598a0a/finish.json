@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:53:32.412551Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "curves": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 12.0
+    }
+  },
+  "outputs": {
+    "uKco.csv": "e6aa3baa8bc1f6bc43bf22cd80bc81c0f10e4080bd6c9b915695acd9179a65ec"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "f3d7a3b9020a38830f9262f553456b3a05ab4d067e388efeeed07b13d8cf1b9f",
+  "summary": "All twelve order/transition pairs across the three CO heads and orders 79 to 80 have paired responses for both atmospheres and masks.",
+  "trial_id": "7d364ade92764fa582a76bbc59598a0a"
+}

@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:03:20.925066Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": -1.7010657949999999
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrLab82_fits.csv": "7df9cdd191961f29d69744d2b32cfc6ebcdb4bbfd4900b984a82c49aa8e6c764",
+    "rrLab82_profiles.csv": "7d96e59470d119248fdcd44770703fca0b48b0b419933117cf90472b08156533",
+    "rrLab82_scores.csv": "d2efd653977d34bba9e42776256e4e79af659faaed45a4a944a6e9723f720efa"
+  },
+  "start_sha256": "f4efb8c03e408c8087e79277a81ab988d72b62426587a4cc13da70d1fac43f07",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.18466 lab 12/56 (2/20 nights), 51 and -1.70. 2.18466 position 11/56 (3/20 nights), 52 and -1.72. 2.18466 strength 21/56 (2/20 nights), 31 and -0.138. 2.18466 lab_pair 5/56 (3/20 nights), 32 and -2.17. 2.18466 lab_others 46/56 (16/20 nights), 42 and 0.962. 2.18466 branches 11/56 (3/20 nights), 52 and -1.71. The continuum calibration fails at the 2018 edge with residuals over one. Exclude that season from inference. The 2020 and 2021 combined result is 12 of 32 for lab and 5 for lab_pair.",
+  "trial_id": "ea30563ab2b0454f9d70afedfec4333a"
+}

@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:58:59.089134Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 64.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": -0.042415522770000005
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "esoHotNH79_fits.csv": "6b9b0192a20d4547e691dc73624c804de2c4e9dc76fde19a3820af18180fd805",
+    "esoHotNH79_profiles.csv": "c7e5600e859ceaded160a525bb3b75ebe8620c814edc882d6b738d7d0ec7f465",
+    "esoHotNH79_scores.csv": "f9a8b278ed2cb20f777db7fc91d9354ae02b6cc8613354d7ec5387d96db83af7"
+  },
+  "start_sha256": "87c453f26cf71686ba7041e8c0b5d44f6c2af87092bef6ff61b576ce04ca9844",
+  "summary": "One CRIRES+ night, dual extraction at R=60000. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.24378 no_nh_other 2/8, 7 and -0.0424. 2.24378 no_nh_precise 2/8, 7 and -0.0514. 2.25475 no_nh_other 2/8, 7 and -0.0429. The two subsets of ammonia act in the same direction at the two sites. The projected and fixed signs differ.",
+  "trial_id": "373ba6a185d9479c93834d347a837cb2"
+}

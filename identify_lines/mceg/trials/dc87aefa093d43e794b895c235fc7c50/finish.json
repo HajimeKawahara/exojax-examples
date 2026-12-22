@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:40:08.803095Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.03761222046
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 40.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrSeam119_fits.csv": "9f7302db0664325f13be48b484a211924b649fc391087a80cf5b6c83a00627aa",
+    "rrSeam119_profiles.csv": "9cd5b397d19a60d0442fc8d6b00ab54a60cb8be635b8d9c07af3fb31f770bf4d",
+    "rrSeam119_scores.csv": "7361e98a210261b5ad2e5a1c17c3c9d33d7315e8b98d9ab7346ccbaee3c2b12a"
+  },
+  "start_sha256": "92f993e783baa6496ff55cf3b13d8fa85c2499ab0febd9035d70b78788ae489d",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 1.51877 no_nh3 40/56 (18/20 nights), 47 and 0.0376. 1.51877 no_h2s 40/56 (19/20 nights), 50 and 0.00976. 1.51877 no_ch4 26/56 (9/20 nights), 48 and -0.000190. Same stellar edge model in both orders with A0V throughput. The NH3 response near the center is about 0.007 and strongly degenerate with blends.",
+  "trial_id": "dc87aefa093d43e794b895c235fc7c50"
+}

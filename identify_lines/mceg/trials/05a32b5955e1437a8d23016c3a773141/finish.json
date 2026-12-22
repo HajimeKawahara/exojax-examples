@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:55:16.015051Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 31.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": 1.01136768765
+    },
+    "psf": {
+      "unit": "1",
+      "value": 38.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 18.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dual82_fits.csv": "a6aa934d235146394a493e948fbee93f4dc2ecb5699a99b0358cedb3503b37b5",
+    "dual82_profiles.csv": "8c518b55639027e784ef6afa09987b41de1e4a6301687e6c2cd4e2d634ae4828",
+    "dual82_scores.csv": "d17d0525435e50a3c1879b087a9f4891ae1f82ebffd09afd4755354d91785b23"
+  },
+  "start_sha256": "f48e1dce50b396347cfbc69a052f1aa53e261d9feaed8a0902352bb4ae7ccdb0",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 2.18466 lab 38/48 (18 A, 13/14 nights, 35 fixed), 31/48, 1.01. 2.18466 lab_pair 39/48 (17 A, 11/14 nights, 36 fixed), 29/48, 1.21. 2.18466 position 37/48 (17 A, 13/14 nights, 41 fixed), 31/48, 0.979. 2.18466 strength 45/48 (21 A, 14/14 nights, 17 fixed), 34/48, 0.0892. Both traces usually prefer the laboratory pair. The core residual is negative, unlike order 81.",
+  "trial_id": "05a32b5955e1437a8d23016c3a773141"
+}

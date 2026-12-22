@@ -1,0 +1,47 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:18:03.594989Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "common": {
+      "unit": "1",
+      "value": 35.0
+    },
+    "full": {
+      "unit": "1",
+      "value": 34.0
+    },
+    "median_common": {
+      "unit": "1",
+      "value": 0.0214
+    },
+    "median_full": {
+      "unit": "1",
+      "value": 0.02045
+    },
+    "n": {
+      "unit": "1",
+      "value": 39.0
+    },
+    "spatial": {
+      "unit": "1",
+      "value": 34.0
+    }
+  },
+  "outputs": {
+    "nodFit119_fits.csv": "919532b714d37c6feab588dd70535441461dfb40af2e6f1a3e431619e5838a4e",
+    "nodFit119_profiles.csv": "6f6e3f1855643d833516c4cfa0f2bf8b3137ea5f8ce482f30f2d283dbe266050",
+    "nodFit119_scores.csv": "57073cfaa83d189d61f96490229901f387795fce5fb8d8aeae2f37d0ac7dead6"
+  },
+  "referenced_outputs": {
+    "nodFit119_profiles.csv": 3289318
+  },
+  "start_sha256": "513ef6098b57643f7f0e0a18c5df47fe50065104e31bdcc55a87ef8bd64daae1",
+  "summary": "Order 119. The common PSF scores reproduce exactly. For at least two central points at transmission 0.85 or higher, projected narrow gains are positive for 35, 34, 34 out of 39 using common, spatial and full nod calibrations. Median residuals are 0.0214, 0.01926, 0.02045. Removing NH3 helps 26, 25 and 26 profiles with a change below 0.002. Projection includes the original nuisance modes and omits the explicit OH model.",
+  "trial_id": "8b136dc1fceb4555a48505cacbad793c"
+}

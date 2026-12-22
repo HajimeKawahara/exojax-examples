@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:53:54.846842Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "orders": {
+      "unit": "1",
+      "value": 5.0
+    }
+  },
+  "outputs": {
+    "lWater_85.npz": "6325a71e6342ea04134d7525699d6ea23ad5dee7ca5a16d3acf3362da8cad61c",
+    "lWater_86.npz": "924020bd09ea8c81875037fa006deb213c00eb9fea5636fb9db44147fe11a6e6",
+    "lWater_87.npz": "ee3e3c441a04127b93fca47361486dbdf710ce3cb5d27e7a647f8bd00173091e",
+    "lWater_88.npz": "867275e9e4b6036a860b6db21ea2794c21059a72df9c0f7ef415a4e42d202ab5",
+    "lWater_89.npz": "f83def79f2778b82fd05e561643c6c003520949fdf876c59fc8b260805795d38"
+  },
+  "referenced_outputs": {
+    "lWater_85.npz": 3723786,
+    "lWater_86.npz": 3576128,
+    "lWater_87.npz": 2657095,
+    "lWater_88.npz": 1465893,
+    "lWater_89.npz": 2746340
+  },
+  "start_sha256": "d805a1f8efff3415cce254f0dc8bf3fd7f10e8d8f2bf54278fb993d596d294c7",
+  "summary": "The K-order templates include the 289313 and 282830 transitions at 2.05458 and 2.05750 um with peak unbroadened changes of 0.425 and 0.242. Order 86 has another much weaker 282830 prediction. The stronger K shifts and independent transition controls will be tested together.",
+  "trial_id": "795e7a180e7c498fa9a9c7a044ba4383"
+}

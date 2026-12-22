@@ -1,0 +1,43 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T07:57:32.233682Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "fixed85": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "fixed95": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "offsets": {
+      "unit": "1",
+      "value": 142.0
+    },
+    "shifts_inside_chip": {
+      "unit": "1",
+      "value": 142.0
+    },
+    "ties_or_better85": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "ties_or_better95": {
+      "unit": "1",
+      "value": 0.0
+    }
+  },
+  "outputs": {
+    "esoNull_offsets.csv": "39ee797a1cd5e638ab2a01dc3e8c35c320d0c7f989308f6f757673d3caaed3e7",
+    "esoNull_paired.csv": "4acfb0dd2ba14789feb706dad907cf914a14578418aaa042294fecf777449a95"
+  },
+  "start_sha256": "3b2fee92958d0c447dd2b9abb5e8c9eb1297b36a49599182c13a7c616b5c78b6",
+  "summary": "With all other NH3 branch positions current, the minimum of the A and B median projected gains is larger at the six lines than at any of 142 shifted placements at both 0.85 and 0.95. Four and three placements match or beat the unprojected gain. Controls exclude the target and translated masks together. The offsets overlap and these counts are not p-values.",
+  "trial_id": "a1f8d3fa54744038893a489a757315d0"
+}

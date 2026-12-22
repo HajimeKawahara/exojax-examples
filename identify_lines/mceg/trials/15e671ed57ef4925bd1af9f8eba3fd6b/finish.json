@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:26:01.197967Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "other_sites": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "profiles": {
+      "unit": "1",
+      "value": 109.0
+    },
+    "selected": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "pilot_lines.csv": "07e29bda23bbbb21aa027dd93b2e6ff5efe84bc03b96d8d070096738283c9c15",
+    "pilot_linked.csv": "70d388ee715f0339aa7a71246e9f2dc44135d0383df28cfc5de19947e5dec7d0"
+  },
+  "start_sha256": "1367e83dc8c8f477db6b2b1388341a105121b9434e732b067f0249b7cd158eca",
+  "summary": "Four transitions meet the energy-update screen. Leading upper IDs 153353 and 332907 shift by about -8.0 and -11.3 km/s relative to Table 4 offsets. None pass at 1.52595 um. Reserve three linked sites for coverage checks including 2.3425575 um near a different Table 4 target. These are predictions from partial spectral coverage and strength at 1500 K alone.",
+  "trial_id": "15e671ed57ef4925bd1af9f8eba3fd6b"
+}

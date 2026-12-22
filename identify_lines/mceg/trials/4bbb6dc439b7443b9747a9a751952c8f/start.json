@@ -1,0 +1,48 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u inventory.py lanthanum full > lanthanum_range.txt",
+  "expected_outputs": [
+    "lanthanum_counts.csv",
+    "lanthanum_limits.csv",
+    "lanthanum.npz",
+    "lanthanum_range.txt"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/exomol.all.json": "ab70291e4c8f8e81ed7b117a43ae47771af60a6549747a853b3e4caa2b1ef140",
+    "data/exomol/139La-16O__BDL.def": "04075989520dc53e5cf2c0eaa1ac49188270619391bc83052b460f35fc59d4e8",
+    "data/exomol/139La-16O__BDL.pf": "08f46dbdfbf56bf81a6f6e3647800b169867438312442e65f07e9c52a4376e56",
+    "data/exomol/139La-16O__BDL.states.bz2": "12e08e7c251d345955003d74c779eb2a847f538ff6a764fb5f907141e32d61a3",
+    "data/exomol/139La-16O__BDL__A-X.trans.bz2": "0cc1f238eba1d06c30b845cc5009dc8332c5cc71f28388b76c047b87f012dce8",
+    "data/exomol/139La-16O__BDL__B-X.trans.bz2": "f0d1025b90215d6c9cab907014a9f2c23984b7b310ef21db6319ffbe7a562dd5",
+    "inventory.py": "2f6248f01cf85d9e463f278b605b64150c52f9e11a73060518e54b440540efe6",
+    "mceg/evidence/gas_abundances.csv": "65efed4cad3854a5acdf4b511fcaca58dd801bd72da9e8facc917433be7c8a5e",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "0f8bf61bd98677cd38da7e06cc9ffd5cd503296734d22dc5aae73102e7b1387f",
+      "trial_id": "17a8c85bea724e98ab7f15aa3eef8c7f"
+    },
+    {
+      "finish_sha256": "38b84283efd2f0d0c9966013b760d6d39ec83086efc55e561387b2a8f99e03e3",
+      "trial_id": "fa7d88c76c5d419c8d4add54509108e6"
+    }
+  ],
+  "scope": "Check coverage of the separate electronic bands, including both the supplied frequencies and the state differences.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "sources": "LaO",
+    "temps": "1000,1500,2000"
+  },
+  "started_at": "2026-12-21T07:08:25.108483Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "4bbb6dc439b7443b9747a9a751952c8f"
+}

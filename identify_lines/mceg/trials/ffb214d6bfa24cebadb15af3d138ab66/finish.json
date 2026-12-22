@@ -1,0 +1,20 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "outside.dat": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/ritz/outside.dat'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T01:14:22.984299Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {
+    "edges.dat": "312ad302a3c7b294d8fe67422ce2520506916cb2df399a598e5905dfcddf1e76"
+  },
+  "start_sha256": "7949f92a4c0d6d6f42a1846c4d380f354d0c7c17c3dd160c2e35be6342320eac",
+  "summary": "ritz command failed. See recorded output capture.",
+  "trial_id": "ffb214d6bfa24cebadb15af3d138ab66"
+}

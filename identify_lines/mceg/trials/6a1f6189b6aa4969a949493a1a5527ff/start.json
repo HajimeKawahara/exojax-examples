@@ -1,0 +1,32 @@
+{
+  "command": "JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python water.py levels > levels.csv",
+  "expected_outputs": [
+    "levels.npz",
+    "levels.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "data/1H2-16O__POKAZATEL.states.bz2": "72e9067baa46884ec7811be329d5e7710adc17f37ad60f8235df3b5ccfdac092",
+    "data/1H2-16O__POKAZATEL__20180425.states.bz2": "7183b4ae649fc99c0e4454020ca41e56f4abb41699e1874b16001a2d7ce26737",
+    "data/W2024.zip": "8739a8d2bb057f3089148e95ba5f0deb9bc1ad8fae415e8c84f2b60ebd4be5bf",
+    "water.py": "019d6b855db14e4219bad6375e2516bb4b031e583ba315280ca0bbca01e8ed46"
+  },
+  "parent": {
+    "finish_sha256": "a1e593a8caf13cf52fa7ae85cd8890cd6609d64dd36e9d2ef663ff3d08ee7011",
+    "trial_id": "a0ddcc50e2ca404b9987f59e6f885001"
+  },
+  "scope": "Re-run after fixing the whitespace-prefixed comment parser in failed trial 6a782ce3. Test state-ID stability across releases and restrict W2024 joins to unique matches.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "labels": "v1 v2 v3 J Ka Kc",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-20T23:21:07.796802Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "6a1f6189b6aa4969a949493a1a5527ff"
+}

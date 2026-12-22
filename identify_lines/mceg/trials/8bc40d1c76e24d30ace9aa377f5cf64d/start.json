@@ -1,0 +1,112 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u r22_review.py",
+  "expected_outputs": [
+    "r22_stars.csv",
+    "r22_transfer.csv",
+    "r22_review.pdf"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "mceg/evidence/dualRZ_scores.csv": "b10013f265aa9b686b129badf2ad6764c5b175a1f8d274cb9fd0408eb8a51626",
+    "mceg/evidence/esoR22_profiles.csv": "d632f60200928f996816b02b0ed01f8fea9bbc7153aecce3ef4faf1c595dead6",
+    "mceg/evidence/esoRZ_scores.csv": "eed9ccb46416b096bffe00ac8b2da14bc8b72f4c4fd60a1cb4b50517b72b85dd",
+    "mceg/evidence/osK_profiles.csv": "7073d96ab32229e291243e91e82c42e6bf2fa71d4d262b058042258b59725b76",
+    "mceg/evidence/osShort_profiles.csv": "ad81a8bf23ef960da4fd22dd237e0128b7601976f61dc1c84add98b664953b07",
+    "mceg/evidence/r22_lines.csv": "c3f401294888393658c9eab194bda77b5eb0b85ee9b40de19eb39e04bbda0f76",
+    "mceg/evidence/rrR22_profiles.csv": "1b0c47c922827ca1a28f99e0dd220aed7dc425430d6376819434dc6f4a835463",
+    "mceg/evidence/rrRZ_scores.csv": "21133da5e31884e165ec0192258a83d4428e7714765cfebd2713a96fdb32c017",
+    "mceg/evidence/rzCool_fits.csv": "da4143bb136707c7f2ae6305d03aeee16f660683c96d8915960aa85f15d1f2d9",
+    "mceg/evidence/rzCool_samples.csv": "a04425dec1dc3a05ae50c0f8206d3c0e0f9827371f71451db262013d59d90ff0",
+    "mceg/evidence/rzCool_scores.csv": "93596308e7d95042458797f3e4fd6d99d5d96fead30a5c5c0e375416ac7077b8",
+    "mceg/evidence/rzHot_fits.csv": "02ea56b0bfca1a7fe6ba3e5e304923ffdc3f082e24f39efe7c9c486fa2adc9d1",
+    "mceg/evidence/rzHot_samples.csv": "e8064cfc18bcc2e40e1e48bca12aa058a1dc8974c4523cee0063a5cabe920ecd",
+    "mceg/evidence/rzHot_scores.csv": "3776c290eee5e078c2b907123aded8906b66b51027981fa119e436d40562441e",
+    "mceg/evidence/rzRaw_fits.csv": "8ad44daaf18378e0484dcf2812f1a15801694152e395f2328c8d026832b43a44",
+    "mceg/evidence/rzRaw_samples.csv": "805c8af1ee253b774389fd36c85d72afd9f33f3b0b732bf8735486ceaf64260e",
+    "mceg/evidence/rzRaw_scores.csv": "7a16edb638097e5c470ea31e41c27bcecb0f603c2a4a5158a56bde9e0bd28a1d",
+    "mceg/evidence/rzStd_fits.csv": "3f7d4998f285d4bc9d5caef34d6794587b1449d93df94cf1db759eef9c626607",
+    "mceg/evidence/rzStd_samples.csv": "967f164feb73ca3c80962499ae31dab8ac78085799f26917cd9ed324d4f7f082",
+    "mceg/evidence/rzStd_scores.csv": "af23929cc01dc97d5933f9ff0cc1be99cf09a2e99c7cef4c6bac6c78f34e80ed",
+    "mceg/evidence/stdRZ_scores.csv": "a2d2ebb97fdfbd4ced7cb1c29cf919b61a752ee85811051071f97e556474764b",
+    "r22_review.py": "1d6382dff695dfd46336be71b5b0ee27d51bfd48ce8892d5190d1984d8c63be3"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "2013967d3051a576afcc63b2256f5d1ffc7234bcb4e89d7fb1ce322678af00a6",
+      "trial_id": "f4e91404aab54cf8884fa240bd402a6e"
+    },
+    {
+      "finish_sha256": "41c824679aba165a98d1b4c92ff4bb68e301b5f572cd147f471e1f9a7ea81bfc",
+      "trial_id": "854528169ce44119b3783bda133b296a"
+    },
+    {
+      "finish_sha256": "da9af37446c6a3dbd105d6b73fdc31c6a3c32d63b3274a00aeb1853af979f635",
+      "trial_id": "f8f8f8baa3a04835a94e0fd637cc5070"
+    },
+    {
+      "finish_sha256": "5694e5a8559218159dddd9dac619799d79c729cd7c50ffe1470e32a548477448",
+      "trial_id": "50bac51048214cc38e8a2cfcbe9670f3"
+    },
+    {
+      "finish_sha256": "9bd91159f20cfcade5be9452df6a842242bc5e09aef5d9c82856c23d6313d522",
+      "trial_id": "d50744ca0b3b4fbcb4474bb73c1cacc6"
+    },
+    {
+      "finish_sha256": "df851c10cd2923d804a5a1ff93c86df7800c83d48388181f9860910b86c0cc59",
+      "trial_id": "c7fd35ffa067468f8b6a6aec088b8549"
+    },
+    {
+      "finish_sha256": "3a8d7cf5a0ddb9b21cd278e5801e5b1b53411bf056d7f0621c3495c0a1a2a43f",
+      "trial_id": "bb96d30bb06f4113b93cefdd3b3ba27c"
+    },
+    {
+      "finish_sha256": "121c6c6059e24de91cc9f4eaa2318a720e7efc3b5f1f2b5e82ac632a344f9b33",
+      "trial_id": "e60e29c29ee943b583210243f6e5e852"
+    },
+    {
+      "finish_sha256": "54aa841e11cf8c4e24c52426ff4905e7afda62c0aac8e9d4fed11a27bb7d03bc",
+      "trial_id": "0ee6394b6b784a6881e8da9e7368641a"
+    },
+    {
+      "finish_sha256": "3718d56b1e7c940ea84a8cb77b89edbb1ae59704fed7f45ab30afcabacb3a47d",
+      "trial_id": "0a415e883d2d4586817e5c0ee763e6e4"
+    },
+    {
+      "finish_sha256": "68d0420bf9e5cfa0217f60db184cec139673a9ebe4b640a894bc2b32b81df690",
+      "trial_id": "64ca841afbe54d46929e4543c02138dc"
+    },
+    {
+      "finish_sha256": "1138c69aadad5e69dc7bab71a9b7c717331974b30611e502226cc0c565080acc",
+      "trial_id": "af0b2dfe2aca448d8927036efd6bf852"
+    },
+    {
+      "finish_sha256": "2888ee07b3607f881fbfaf750317a7efaca02bd6e1f749a08aa87fbf303e2963",
+      "trial_id": "21728cac7caf4c00b782830d7560141e"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/dualRZ_scores.csv": 1133653,
+    "mceg/evidence/esoR22_profiles.csv": 2796721,
+    "mceg/evidence/rrR22_profiles.csv": 1585775,
+    "mceg/evidence/rzCool_samples.csv": 1330031,
+    "mceg/evidence/rzHot_samples.csv": 1330931,
+    "mceg/evidence/rzRaw_samples.csv": 1330682,
+    "mceg/evidence/rzStd_samples.csv": 1330631
+  },
+  "scope": "Count stellar frequency tests by unique source with and without a coverage cut. Report the loss of projected information for the water movement under free CO, methane and line shape alternatives. Compare fixed predictions with measured profiles.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "target": 2.32248,
+    "transmission": 0.85
+  },
+  "started_at": "2026-12-21T20:32:12.279621Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "8bc40d1c76e24d30ace9aa377f5cf64d"
+}

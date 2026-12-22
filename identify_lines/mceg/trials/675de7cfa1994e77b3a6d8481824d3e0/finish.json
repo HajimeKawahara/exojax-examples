@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:01:37.336393Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "local": {
+      "unit": "1",
+      "value": 40.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "triple": {
+      "unit": "1",
+      "value": 42.0
+    }
+  },
+  "outputs": {
+    "nearExact83_fits.csv": "4bdf3354354a1b279cfcd186aabb183a7f5e603e98e477e797f54d87e055b1f8",
+    "nearExact83_profiles.csv": "ee9cf98682f30187b850572f2ce3a72568448cb95bfd20b432402e056b8065f7",
+    "nearExact83_scores.csv": "7e8444c7c4c0ba0de92830b4e56da9fc74fd95d1fb659fcef99d2751b8a140f3"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "a190ab78c5649fa7ffd79a081a7afa4f95e0a19500cc55b6a4c0fc9acace64f2",
+  "summary": "When the defective samples are masked, doubling the three blue lines or all 52 improves 42/48 and 40/48 profiles respectively. Both help on 12/12 date medians after dropping the two contaminated visits. These are sensitivities around the externally fixed column.",
+  "trial_id": "675de7cfa1994e77b3a6d8481824d3e0"
+}

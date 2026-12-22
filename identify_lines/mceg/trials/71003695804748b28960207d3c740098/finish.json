@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T03:15:07.965673Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "fits": {
+      "unit": "1",
+      "value": 172.0
+    },
+    "scores": {
+      "unit": "1",
+      "value": 331.0
+    },
+    "shared_positive_table_sites": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "stars": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "stellarH_fits.csv": "8d389eb5dcc7e4a129819d395a3089ff9aed176ea7b26f92af023a17e9c1fa27",
+    "stellarH_samples.csv": "f234935182ea0f95c73f3fdd2f4c1f2ff60db2ce57b253caf8127642ae11611b",
+    "stellarH_scores.csv": "2b3c73de84a3221aaaf5aa0e51f51648dbb90bcfb797e89c6a98b77760c431c3"
+  },
+  "start_sha256": "6bef0ace4199ab34c71f95c417ce6590ed5a5fc0b78935adba363d9b4c5c5ae2",
+  "summary": "All 172 local fits converged. The median gain per star is positive for all six stars at 1.50227, 1.516945, 1.52085, 1.53842, 1.56390 and 1.56890. At 1.52595 a visible dip near the prediction does not guarantee improvement against neighboring lines. GJ 285 alone supports the 1.78675 blue lobe on both nights. Deep terrestrial absorption removes the other lobe. The 1.565843 control worsens.",
+  "trial_id": "71003695804748b28960207d3c740098"
+}

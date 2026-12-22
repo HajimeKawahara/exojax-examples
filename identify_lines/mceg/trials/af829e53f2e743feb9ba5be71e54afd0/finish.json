@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:51:29.595178Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "comparisons": {
+      "unit": "1",
+      "value": 37636.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 1337.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 30.0
+    }
+  },
+  "outputs": {
+    "contrast.pdf": "5e83982ab56a7dea141dbcf1ed8965fc3948a9efeabc20d7fe191946f7a6c962",
+    "contrast_nights.csv": "1a3ef2745e81259a5c0b1965cdf0ae1a30cd0bba9ea11a525f676f6a064bd98d"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "0c9d3048f18b13be4dff7c8669c98ed6c08ee149aa9232a7fbaf1c22a4fe5445",
+  "summary": "Thirty unique windows include 21 measurements of the original 18 regions. Every window has 29 dates without a transmission cut. Four lack strict coverage. Duplicate annotation of the detector outlier in the first plot is superseded by the final rendering.",
+  "trial_id": "af829e53f2e743feb9ba5be71e54afd0"
+}

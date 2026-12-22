@@ -1,0 +1,84 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python pair_summary.py methane_hybrid.csv rrHybrid76 rrHybrid77 rrHybrid78 rrHybrid79 rrHybrid81 rrHybrid82 rrHybrid83 esoHybrid77 esoHybrid79 esoHybrid81 esoHybrid83",
+  "expected_outputs": [
+    "methane_hybrid.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "mceg/evidence/esoHybrid77_scores.csv": "31e27bcaefdcd10494935a515a2f5941699b2f833fc89ae6500dfb6a91c7f35e",
+    "mceg/evidence/esoHybrid79_scores.csv": "77b29c8fce01b8aa264b01794704a784b0341439d584d9ccc40659dddda076cb",
+    "mceg/evidence/esoHybrid81_scores.csv": "fe43c3e2cdf310ba13b865578dfb8a5f03c337fcc2929a2c6b6ebf164f486e5f",
+    "mceg/evidence/esoHybrid83_scores.csv": "58a3745296f015df0069fc34835885d99868fe0a09a3d638aba0a7a98e0a0003",
+    "mceg/evidence/rrHybrid76_scores.csv": "fc397a7128a9799991090c9f7ccbd0bebff65275a4bedf261a9aaaad0b6c16e3",
+    "mceg/evidence/rrHybrid77_scores.csv": "28bf172deefee73839d42027f6560ddc98d77ad74a94bb917ee0b585a9a8e3c2",
+    "mceg/evidence/rrHybrid78_scores.csv": "0389d687d5c389faf8759d975a3bff61b70e0aacba9daf9488087b91be8906d2",
+    "mceg/evidence/rrHybrid79_scores.csv": "a66a099023d7be43b215c00d40f2a20e9f305819f13c0928c3619503ac883364",
+    "mceg/evidence/rrHybrid81_scores.csv": "0c1aeeb6e6e3f69cc63d53ff38aeb26f3553627566cfb38216c8a9b58a296ef8",
+    "mceg/evidence/rrHybrid82_scores.csv": "4ea185316105fdfa63e52f9e2e51e601d147845d01c3e377fffb3d1424136876",
+    "mceg/evidence/rrHybrid83_scores.csv": "e6993cd6285f918cae8d1d3b52b0b98ad53e4fd9e315dd1ef47261229b41febb",
+    "pair_summary.py": "6bedc741eba524c09f991ca1541a65430a54d40a924e0a013e20c55ca19e3078"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "249f038acac3b02d9346622706eba15ae26aecd90b5d24f5f944cc59b9a9d7d0",
+      "trial_id": "46e8b627d70540a996b61154f9a47f8c"
+    },
+    {
+      "finish_sha256": "8c254e960e87a4ecd9cbdf9830bb8d0ef7e9f24f261de288ab53ed1a9c0f9704",
+      "trial_id": "30cbb62165524c5eb5b8e0d08376e079"
+    },
+    {
+      "finish_sha256": "5072230c1e63c6bd5766cd8c9e7046ff2edfed0045503d9648e3f914525af10f",
+      "trial_id": "77c66ce6e49f41239a8db445811fdf82"
+    },
+    {
+      "finish_sha256": "fbeadc7889c258436c24d06c6acd890cd460c531e8c46862f897eb227d64ac0f",
+      "trial_id": "453e1d04e7454b259a91174eeb179af1"
+    },
+    {
+      "finish_sha256": "4aea2da6444ed0cae92795b9958de72b1ec09297adb082791f0ea021111cad64",
+      "trial_id": "34cf89ea11fb48318f1c17647b8ed486"
+    },
+    {
+      "finish_sha256": "eab006ad04bda906e94cac2f325f5740527eed2dc8a4942bdcf20564c323571f",
+      "trial_id": "43aceaae35fd4adea4e2feb79b73b161"
+    },
+    {
+      "finish_sha256": "164aa6cd2af50dbfb1c8065ed53a717424282cfe3739105e3a798f3276bb56af",
+      "trial_id": "d973a07a85dc4567becb350ad1837740"
+    },
+    {
+      "finish_sha256": "749dcd8128ef75600c464ecca639b4b23225d4ecfc9385d04704fecf82bb494a",
+      "trial_id": "82375accf79c4517a80db2995ad727c5"
+    },
+    {
+      "finish_sha256": "9a75276c651fb4b53075534bb911cb73903b03d95ffe1e802ae35910bf9c3883",
+      "trial_id": "6f92bc3781d848b2b6618d6544b2a47f"
+    },
+    {
+      "finish_sha256": "26b541dd30a55836a4e2130cd6d4775fff2c1c26cce757c829f55454d1571e5c",
+      "trial_id": "c03b435ce2af48968e6da4ef91f550f2"
+    },
+    {
+      "finish_sha256": "ac523b09863c11b0d8a708d758ffa105b36a988e48aa040f5f0728209771eb42",
+      "trial_id": "3765528ab5fc402c83f01bffbd062ebf"
+    }
+  ],
+  "referenced_inputs": {},
+  "scope": "Measure the effects of the main and minor HITRAN methane edits on the common transmitted pixels. Compare to reassembly and test the water widths with the joint update.",
+  "settings": {
+    "backend": "CPU float64",
+    "core": 2,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "samples": "night medians or CRIRES+ exposures and traces"
+  },
+  "started_at": "2026-12-21T22:18:01.867765Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "481d03fa56544389953d8166a6c6724c"
+}

@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T08:41:39.975184Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 1024.0
+    },
+    "max_rms": {
+      "unit": "1",
+      "value": 0.028390439231
+    },
+    "order": {
+      "unit": "1",
+      "value": 86.0
+    },
+    "variants": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "source86_A.npz": "40e68958a7086c90f2cc5cc5d7249c68b110b1a24e0083797f28554a3aa054b3",
+    "source86_B.npz": "2248c3dd2b64831836bae5e425cdbad4e8810ba73c30a4db2fc9e18c99665cd9",
+    "source86_controls.csv": "c7b1cb3f991c454f16d96021b482d3311cb0057de271d9c499cfdf24041155ac"
+  },
+  "start_sha256": "2468bf5a4ce517aab69504a8a2381288be2cee06b4b004ce028f2c546ba01d8e",
+  "summary": "Order 86 has positive spectra and increasing log wavelength for both components. The largest control RMS is 0.0284. 2 cloud and 0 H2S estimates are at the upper bound. Use these nuisance fits as sensitivity checks only.",
+  "trial_id": "a9449f62ce3646ab86e2258f06b5bffe"
+}

@@ -1,0 +1,50 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python crires_limits.py",
+  "expected_outputs": [
+    "crires_limits.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "crires_limits.py": "8730bd4bff2c7ead58f0b8e682606c87edcf224a08035e10dbd7ec24418c78c1",
+    "data/heldCross_normal.npz": "d507ac720e3794ece4589f03d061b3a1a76215c5a256960f00fee56a322ae3bc",
+    "data/slopedCross_normal.npz": "bb1a7e8eee7e5965fa9fd3235e5141421088ecd7c29f55d6b3e838b7a85481ac",
+    "mceg/evidence/heldCross_meta.csv": "2b8fbd84ab20ab7461e09e03c04c86bfcac43dd1959d8b8e4c6fb84812d204df",
+    "mceg/evidence/slopedCross_meta.csv": "acd0cf46d0fce094efc36710dc9baefb9dd4278cf1ff2b0aaa5eadacf85b4b09"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "4cbe3d8880ea901ef713c51a3d1a54838511a9f3f8170dbf7a2f71c308c5a60f",
+      "trial_id": "2b4edec42084422182d604dc7deb6851"
+    },
+    {
+      "finish_sha256": "bce356ec90e9ce2f702dd7f623e2537bc16986a6d7b73a9227ed6b7fa1e98113",
+      "trial_id": "493195cdd84a497a8f4b65ed37739b73"
+    },
+    {
+      "finish_sha256": "b959d1c6b1db5c2c2751934b4135f0b9771391d3ed5c58cd43326a8726916806",
+      "trial_id": "6d4abb26f1b6432d8ad2f9f725d6b2a0"
+    }
+  ],
+  "referenced_inputs": {
+    "data/heldCross_normal.npz": 8021731,
+    "data/slopedCross_normal.npz": 2347297
+  },
+  "scope": "Test how much of each CO and water signal remains with finite or free competing modes, and require four pixels in each wing as a separate coverage test.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "minimum_core": 2,
+    "minimum_wing": 4,
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "rcond": 1e-07,
+    "wing": 12
+  },
+  "started_at": "2026-12-21T22:52:41.642421Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "94d5238957c743718ecc2bacb11e9040"
+}

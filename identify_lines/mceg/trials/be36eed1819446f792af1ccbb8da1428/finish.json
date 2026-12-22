@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T06:41:24.000110Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "ok": {
+      "unit": "1",
+      "value": 801.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 868.0
+    },
+    "standards": {
+      "unit": "1",
+      "value": 31.0
+    }
+  },
+  "outputs": {
+    "instH.csv": "7bcffc5bdd35eb4172a4bd43c7b9e3fdca28ccd6ce67d46c988eb67a290a1ae0"
+  },
+  "start_sha256": "dd52e0f1ae25ffbcd739c84ad8eba786b1f0f2246f05fa8e6ddc2033edc6f707",
+  "summary": "In 2018 R is around 33000 near 1.76 um and 42000 near 1.52 um. Only the red section of m110 constrains a local width. Each file uses 31 different standards or standard visits. This is an effective instrumental Gaussian conditional on a finite terrestrial linewidth. The coadd is a separate reduction.",
+  "trial_id": "be36eed1819446f792af1ccbb8da1428"
+}

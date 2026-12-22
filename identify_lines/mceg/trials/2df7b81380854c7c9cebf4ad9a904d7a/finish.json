@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:55:22.348101Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "minimum_free_208698": {
+      "unit": "1",
+      "value": 17.15
+    },
+    "minimum_free_209493": {
+      "unit": "1",
+      "value": 20.57
+    },
+    "nights": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "scores": {
+      "unit": "1",
+      "value": 120.0
+    }
+  },
+  "outputs": {
+    "esoWater_fits.csv": "2da26831cd34ef77a508a8dc23eca6840e7d182b69195cea26a5b1dcd612dfb7",
+    "esoWater_samples.csv": "66acb1b73d9c4a12ec1649facb96ead09aea00b3724b97dde074a9b52dc37f76",
+    "esoWater_scores.csv": "800b429a3e51a53ee0276d6ba8f9ca732cf0c2805505578cf07df28673a285f1"
+  },
+  "start_sha256": "a40a266a4167a1a1f704d8dfb8392971a27e0de70054cde299e9572714d8e7ef",
+  "summary": "At R=40000 direct ExoJAX with local continuum, slope and velocity freedom favors the fixed changes on both nights and with both cuts at 2.09493, 2.08698, 2.08420 and 2.02351. At 2.08420 W2024 outperforms UCL. The 1.995506 control favors link642. The -0.20 cm^-1 trial for 158572 at 2.07405 fails and 25 ppm H2S is too weak for a secure attribution. Smoothed data, same IGRINS control atmospheres and correlated standards.",
+  "trial_id": "2df7b81380854c7c9cebf4ad9a904d7a"
+}

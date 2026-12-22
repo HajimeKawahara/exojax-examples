@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:14:18.362717Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.10780993750000001
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 43.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrHot76_fits.csv": "92afa8e6bb671fac5ded4c5ad3045e7554480f81706de8e6457ae4871333e221",
+    "rrHot76_profiles.csv": "6afcb69032904a5625768e17cff807ae141d1735f909ca5c181829285061a8d6",
+    "rrHot76_scores.csv": "d66a877b43320dc1ca514e4868768b5e13520cc694af55d457b57b71008fac76"
+  },
+  "start_sha256": "63ceaa5a15462b00c3fe288b215722e5b2138ac669e3ed8001959fb8ed4cdc0f",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.34201 no_missed 43/56 (17/20 nights), 32 and 0.108. 2.34465 no_missed 17/56 (4/20 nights), 16 and -0.0938. 2.352295 no_missed 49/53 (19/19 nights), 35 and 0.0491. 2.34201 no_other 34/56 (15/20 nights), 0 and 0.0874. The less certain strong methane lines lacking repeat matches give opposite omission preferences across 2.34201 and 2.34465. The whole uncertain group overpredicts the cores.",
+  "trial_id": "6a9ab2a211724a67b8eee995538617ba"
+}

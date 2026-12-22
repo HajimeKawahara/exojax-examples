@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:03:57.579404Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "modes_A": {
+      "unit": "1",
+      "value": 89.0
+    },
+    "modes_B": {
+      "unit": "1",
+      "value": 86.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 85.0
+    },
+    "peak": {
+      "unit": "1",
+      "value": 0.0
+    }
+  },
+  "outputs": {
+    "local85_A.npz": "1540932a9b8ba5fb861667498e4ac6c015024ad6f9b5867e78426bd119d9ab7e",
+    "local85_B.npz": "e48536f88305e1c70d3f2c8761e419d8f10200209ab6974b859a84e62fe473ec",
+    "local85_controls.csv": "d4a5d0bf51ebf4a4ac91f45224d2a6fc18d2db93cd293d34ceec625be234c5f5"
+  },
+  "start_sha256": "e72be535b1490cd1acd0d30eb35a07fc871a34164f64556b4ddf671b38b4be85",
+  "summary": "Order 85 preserves 89 and 86 local response modes for A and B. Maximum normalized flux changes relative to source85 are 0.00 and 0.00. The contributing abundances and pressure widths are nuisance fits, and different components can have different calibration errors.",
+  "trial_id": "84c2e18fc5f24cc1ad605d0b0a493f00"
+}

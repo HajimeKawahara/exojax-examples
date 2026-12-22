@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:46:28.813027Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 4524.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 11.0
+    }
+  },
+  "outputs": {
+    "ctHAll.csv": "5d85f21b3dbe841186affaecd4c76c719a26e4edcbd6fd05e03cd45111f88864"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "3311744913a9da3380dbde8219a8e37866531c39b28b87263be0c2a249fa756c",
+  "summary": "All-transmission stress test on simultaneous flux ratios using common original samples. The 289313 and 153353 changes improve 27/29 and 26/29 dates. 282830 improves 15/29 at median core transmission 0.556. These include terrestrial features and the same exposures as the restricted tests.",
+  "trial_id": "66565a68287d435ab08357040ac6d418"
+}

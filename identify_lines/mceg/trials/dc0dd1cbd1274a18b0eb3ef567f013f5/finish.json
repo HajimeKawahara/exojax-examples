@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:03:22.819221Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "files": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 86.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "upRR86_fits.csv": "c945d5a58b53979339a210fc4e753d9b665e22cb82ff29a0ffa02f00c7b999ab",
+    "upRR86_profiles.csv": "b245874845daf32fc40a582d523ef93cc7ee12fd5d1a9aa86a0170626ba76685",
+    "upRR86_scores.csv": "39c728154dfe84b7bc5a65df025a497a147b12e91463d9ed4cb9d98563f5c2c6"
+  },
+  "referenced_outputs": {
+    "upRR86_profiles.csv": 1451542,
+    "upRR86_scores.csv": 1163721
+  },
+  "start_sha256": "e70b14c5f9dfe68722bbda23794b3fc4f3e76ee2d7c8d91afd94605803843aed",
+  "summary": "At 2.083132 um 46/56 improve and 38/56 beat the old strengths, omission and reversal. In later seasons fixed and projected fits disagree. Counts refer to the midpoint relative to the corrected lower level at transmission 0.85 and unit nuisance scale. The extractions are correlated.",
+  "trial_id": "dc0dd1cbd1274a18b0eb3ef567f013f5"
+}

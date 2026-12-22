@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:32:40.825239Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "g_1516945_A": {
+      "unit": "1",
+      "value": 77.54
+    },
+    "g_1516945_B": {
+      "unit": "1",
+      "value": 33.18
+    },
+    "g_2057805_A": {
+      "unit": "1",
+      "value": 12.47
+    },
+    "g_2057805_B": {
+      "unit": "1",
+      "value": 16.81
+    }
+  },
+  "outputs": {
+    "testK_fixed.csv": "e719b76398c16ea8a5519c04cbc5db2e251e975768846d5921d3b8abce4dc2ce",
+    "testK_samples.csv": "c92561e73cf3abb50d9b351f2f7c5d546e30fcaa9dd24b47ef1cff0236965fc2",
+    "testK_scans.csv": "162345f9acf4dca279e9936f9f07e6f7c39bbf0c93754538b1474335ec438390"
+  },
+  "start_sha256": "8d71d9a09fab4bfdea5f1751b16ecc133ff5eadaff40c3ce91af8868c33025ee",
+  "summary": "The empirical 245991 partner gain remains positive at 2.057805 with state 282830 included. The A-derived 295408 shift near 1.54166 fails at 2.081572 in both components. State 401393 predicts both order extractions of the 1.517 complex on the published baseline, while the direct B gains are negative.",
+  "trial_id": "d308055656784a15b3d82f5230402c37"
+}

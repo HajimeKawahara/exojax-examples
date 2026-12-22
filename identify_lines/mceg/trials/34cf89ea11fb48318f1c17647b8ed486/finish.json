@@ -1,0 +1,37 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:07:16.272473Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "core1": {
+      "unit": "1",
+      "value": 0.000231229216425
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "positive1": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "sites1": {
+      "unit": "1",
+      "value": 20.0
+    }
+  },
+  "outputs": {
+    "rrHybrid81_fits.csv": "ea25ee7ef473a4d764f7d6b32dab364595779166dce0856da468a32abd03034c",
+    "rrHybrid81_profiles.csv": "91b27776cffc3031a1ca0193dcf41dd15f4eeeb4ad3f9b8d4d5fe91082200572",
+    "rrHybrid81_scores.csv": "0c1aeeb6e6e3f69cc63d53ff38aeb26f3553627566cfb38216c8a9b58a296ef8"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "0adaa6fd30338c568d4fb8c3651f998d0abb7956bc31e22eb74e57ff97c5428f",
+  "summary": "The joint prediction uses the fixed terrestrial minor fraction, strict main-line exchange and the native water widths. Require at least two central pixels. Compare to native MM on the same controls. At 2.18466 and cut 0.85, median change 0.00023, positive gain in 6/20 dates.",
+  "trial_id": "34cf89ea11fb48318f1c17647b8ed486"
+}

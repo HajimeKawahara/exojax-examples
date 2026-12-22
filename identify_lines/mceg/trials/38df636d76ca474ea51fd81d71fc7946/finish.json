@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:30:21.203596Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "atlas_matches": {
+      "unit": "1",
+      "value": 21.0
+    },
+    "days": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "exposures": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "orders": {
+      "unit": "1",
+      "value": 46.0
+    }
+  },
+  "outputs": {
+    "rrSpring.npz": "aadfe26e8968252d8c37424f9352d61bfbfdf4960439e586b8a0f0820019bb90",
+    "rrSpring_archive.csv": "d51b21a44c097e0270008f7e77fd05475faaaa05eb2b06a534a223e5e995aedb"
+  },
+  "start_sha256": "7e6423219687d6f0823e55d569fc4202d55124a546f82a60c27a39c81cfa93a4",
+  "summary": "The 2018 archive has 24 extractions on 14 dates, of which 21 match the atlas in date and velocity. HIP 53836 occurs 19 times. On 2018 May 3 file 1 the FITS standard ID is 3 while the index gives 1. Retain both values. These observations serve as reduction checks.",
+  "trial_id": "38df636d76ca474ea51fd81d71fc7946"
+}

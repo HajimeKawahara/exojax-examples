@@ -1,0 +1,37 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:24:58.491200Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 1338.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "rms": {
+      "unit": "1",
+      "value": 0.017845131152
+    },
+    "windows": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "series78_A.npz": "00066e28d389595b4457572c529c60d9337db386c8f4380f97540e523f1a4563",
+    "series78_B.npz": "f97f73e4e5e53ee08e1f2a8839e41576e4c140b4e6651d664dd6ead09c5c59dc",
+    "series78_controls.csv": "c558f84f8d9e8bb543c6117545b9bb79e9f9af44fe79e94affd63b6b5b6ea7ba",
+    "series78_lines.csv": "31366600e302b17c42ddc3afff54052a14e499af84be5bf07cdbc994760d8ad2"
+  },
+  "start_sha256": "e3714d3b2528df226c5a0062c2f43be260fa34feb1d5c345ba28d5471f8003f1",
+  "summary": "4 water transitions in 4 windows have finite positive modified fluxes. The larger atmospheric RMS is 0.0178. Pressure, continuum and abundances are estimated outside all test windows. Width and strength changes are sensitivity tests.",
+  "trial_id": "584ae157410c43e49140850c5cabb261"
+}

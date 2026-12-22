@@ -1,0 +1,47 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:17:59.333900Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "common": {
+      "unit": "1",
+      "value": 33.0
+    },
+    "full": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "median_common": {
+      "unit": "1",
+      "value": -0.01269
+    },
+    "median_full": {
+      "unit": "1",
+      "value": -0.0092
+    },
+    "n": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "spatial": {
+      "unit": "1",
+      "value": 32.0
+    }
+  },
+  "outputs": {
+    "nodFit82_fits.csv": "b8eedb09ad4b6ce6cba7e0062cdc0815cf06596e1d9c2e867a2f7afd82e5d41d",
+    "nodFit82_profiles.csv": "b3aaf43f6529d315ecaf01f589f1bbacb963f2bb4f05e46353090d6e994a2488",
+    "nodFit82_scores.csv": "f806f7fdd54bae3dae6346ccebc90baee256e343dd35e50bcfcfb4249b202480"
+  },
+  "referenced_outputs": {
+    "nodFit82_profiles.csv": 2472615
+  },
+  "start_sha256": "6e6dad9eb3b31bf62115290e0895ab6d95a2f8b71b174304e94d75f1da5e8f43",
+  "summary": "Order 82. The common PSF scores reproduce exactly. For at least two central points at transmission 0.85 or higher, projected lab_pair gains are positive for 33, 32, 29 out of 42 using common, spatial and full nod calibrations. Median residuals are -0.01269, -0.0117, -0.0092. Even with full contrast the NH3 pair retains a projected preference on most profiles, despite the negative median center.",
+  "trial_id": "c6d9a4fb138f4f2388e91d0b63a64e7d"
+}

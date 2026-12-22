@@ -1,0 +1,49 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:14:31.416994Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "error_slope": {
+      "unit": "1",
+      "value": 0.959
+    },
+    "flux_slope": {
+      "unit": "1",
+      "value": 0.871
+    },
+    "improved": {
+      "unit": "1",
+      "value": 39.0
+    },
+    "nights": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "other_orders": {
+      "unit": "1",
+      "value": 40.0
+    },
+    "reduction": {
+      "unit": "1",
+      "value": 0.14
+    },
+    "snr_slope": {
+      "unit": "1",
+      "value": -0.094
+    }
+  },
+  "outputs": {
+    "nod_transfer.csv": "b75ae39270d223c10890cad68e1af01b7452d7126ba9587704fdbd56074b65d4"
+  },
+  "referenced_outputs": {
+    "nod_transfer.csv": 2729708
+  },
+  "start_sha256": "5211fdd45222079a55d86e904200a89cb8e1db447ac20ad58d5367e59a4c541e",
+  "summary": "Off-target OrthRAMP transfer excludes all Table 4 sites by 110 km/s. Outside the six overlap orders, 1664 usable flux comparisons in 40 orders on 12 dates cover 2616697 repeated pixel measurements. The full inverse nod ratio improves 39/40 order sums and 12/12 dates and lowers total mean-square loss by 14.0% (spatial prediction 10.3%, reverse increases by 51.9%). Best aggregate slope 0.871 for flux, 0.959 for error, -0.094 for S/N, and 0.748 for interior flux after 160 columns are removed. Each order-exposure mean has equal weight. This independently supports a standard nod imprint, without reconstructing the original pipeline.",
+  "trial_id": "1570177fe2df4cbb8a895eae68faa929"
+}

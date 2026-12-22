@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:14:03.534481Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "empirical_m101_A": {
+      "unit": "1",
+      "value": 8.25
+    },
+    "empirical_m101_B": {
+      "unit": "1",
+      "value": 5.43
+    },
+    "empirical_m87_A": {
+      "unit": "1",
+      "value": 17.32
+    },
+    "empirical_m87_B": {
+      "unit": "1",
+      "value": 11.33
+    }
+  },
+  "outputs": {
+    "falsify_fixed.csv": "4d922197d0d35a680d17343e80e6250123fdf9e15d7295a9949e7eb99b558693",
+    "falsify_samples.csv": "66794d33084ef4f020d90b58f9b042169528a75ee5c527e429925bd7fb70f56c",
+    "falsify_scans.csv": "3928ecd03bd1d2a4b0bf82557b38b43239586ca80f342f4c9be1edd3d2123675"
+  },
+  "start_sha256": "e9c146b0eb427d72532dc0a0dd1cabb2cf556282bce36d77a92d9982bca01a41",
+  "summary": "The empirical -0.30 cm^-1 change of state 245991 predicts both m87 and m101 on the reference baseline. The m101 B direct model worsens, the m87 A clear gain falls to 0.71, and nine network entries disagree. The W2024 single-edge 289313 change strongly predicts 2.05458. The 209836 partner is positive in both components near 1.54360. The 153353 m84 line is weak.",
+  "trial_id": "992be130d3b34e7abba886650dc2f582"
+}

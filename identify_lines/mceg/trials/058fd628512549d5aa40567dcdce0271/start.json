@@ -1,0 +1,69 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u brackett.py",
+  "expected_outputs": [
+    "brackett.csv",
+    "brackett_profiles.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "brackett.py": "9b7f375cdeb49f1e086a625e44f7503204d4b1e5f6abfe20f4e05cd52eed8742",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/Luhman16A_m103_dataandbestfitmodel.dat": "9acc04f0f8df32459d4d215dfe31e7aa0ed09e08bd039870a6f7f6776be08189",
+    "data/Luhman16A_m107_dataandbestfitmodel.dat": "770214e734de7f469e5d72806b1da8a3ce878cd2adacad1773071d7c1b14c78a",
+    "data/Luhman16A_m109_dataandbestfitmodel.dat": "315f7b45ad1eaa3907234dcd9ab3d12b0b4e08bf7bbd3c472e92d5041867ded6",
+    "data/Luhman16A_m111_dataandbestfitmodel.dat": "9beef29f7fe429009ffad8cc7fcfbad78263b07cb70d46fbaf3b35001c2cb116",
+    "data/Luhman16A_m113_dataandbestfitmodel.dat": "ba653518f23a7d4ac6acf9918215f26165f63084501d5f74e26a181e65d3fb42",
+    "data/Luhman16A_m114_dataandbestfitmodel.dat": "da1db326d5f2f45e7bd6670074b744c3e453b36f012eebd62ddf8abe2f4c212a",
+    "data/Luhman16A_m115_dataandbestfitmodel.dat": "48df67312f53f85302fd459dca6e3377f20c18bac8988e968f926ea316440ceb",
+    "data/Luhman16A_m116_dataandbestfitmodel.dat": "6f43fe64aa51359c7545dd64f943c5f8deb88de9d0932e354168720c58eddabf",
+    "data/Luhman16A_m117_dataandbestfitmodel.dat": "0fd5bd5aa8c74c922d3fb409a1eed349902e1e87704495f2f8879c0499045482",
+    "data/Luhman16A_m118_dataandbestfitmodel.dat": "6eff87feb6c9ff970f5ce9fe225d50f54f28f82db96a400c252993ca67e86883",
+    "data/Luhman16A_m82_dataandbestfitmodel.dat": "4af4ebce4559431910ab6a10071989c6e1d9051ab3fb0ece4b0b3a6e25da12bb",
+    "data/Luhman16A_m92_dataandbestfitmodel.dat": "5420bdcfccc5dc36342f7fde44c82caa2832d4022ad6e6d610664bceeaa44a64",
+    "data/Luhman16B_m103_dataandbestfitmodel.dat": "5c59552151635e36927effc862b8e55354495f47fefb11b5021e1f490929c140",
+    "data/Luhman16B_m107_dataandbestfitmodel.dat": "bedcae98e70cefd48d505973be4c5603fd6edc1b2f1f57a7f2cd9dd5797e30d8",
+    "data/Luhman16B_m109_dataandbestfitmodel.dat": "a691ab811131eb1c78d12f2bce22d7727ad891c52590772ba5054f8815a084bb",
+    "data/Luhman16B_m111_dataandbestfitmodel.dat": "92e708f224fea6afa138008183ff081eee7f28c7abd08d4bec9b799758425c3a",
+    "data/Luhman16B_m113_dataandbestfitmodel.dat": "a7b0fd87ae22f4b2f58524d4df6c5fb5cb25873626c49bc1294072ceddebb092",
+    "data/Luhman16B_m114_dataandbestfitmodel.dat": "c2fc84fa2d21ede4f7fdc288776f2eab1ed7072d5321071bede7a7a8eb2a09fb",
+    "data/Luhman16B_m115_dataandbestfitmodel.dat": "01ed009b51aba77401bec09be6c8791bef1cb832800c096783f64efb66cda1be",
+    "data/Luhman16B_m116_dataandbestfitmodel.dat": "68bb538d7e6d8a03589f0e1aa341ef43fed370621adfa219fb9f393c8088979b",
+    "data/Luhman16B_m117_dataandbestfitmodel.dat": "5e36651a3a71ad3ac8a390157a1d6faed21a1dfaed178c64dafc630aaccdd510",
+    "data/Luhman16B_m118_dataandbestfitmodel.dat": "a7ddb8a25f6c7189c89b8e9d99d365a5b4098986a7fe1ab60dbd73e6826d6a22",
+    "data/Luhman16B_m82_dataandbestfitmodel.dat": "159dc6b83b9ed20f03c4813a791c3d70914001fb160e0993c039db714cbe76cd",
+    "data/Luhman16B_m92_dataandbestfitmodel.dat": "097be43fd58a66d80fd598f05ac4432be6eac6bb48175c112b6a72772ce5ca0f",
+    "data/atomNIST.npz": "465aff1c4f117f7b2d31b604661350c0cb6d528283a78ad7a8f5e9526be39d29",
+    "data/each_epoch_spectra.zip": "16977a56576039a1ac69c4991ca68f40455fcf426ea8c6322589100ef77ea03f",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "epochs.py": "67ec35361fa87aeb96b1340ddf306ea02146908be8d8c63b37d1b612f2b59443",
+    "frames.py": "d26db11fe76c8eca867ff93577ce5606c9632d1e3f7bb54436eb9718104fe3aa",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f"
+  },
+  "parents": [
+    {
+      "finish_sha256": "cd35164b38ec533fad19c7c3465a9ff9266f4a737af3051f732f9f44a7a9ac93",
+      "trial_id": "3ccfc3c2abb3475bb65537669c703c00"
+    },
+    {
+      "finish_sha256": "ff7cc787ff1e4052ebeff0b14dc0b3f0fc092b2dc04c85241dfb36cb10092490",
+      "trial_id": "3efed8b6e9c441659e30ab3d350eb0eb"
+    }
+  ],
+  "scope": "Transfer night-balanced profiles from other hydrogen lines through each withheld Brackett feature in the terrestrial frame. Reserve all Table 4 intervals in the training spectra.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "reference_n": "10-20",
+    "velocity_sigma": "12,35"
+  },
+  "started_at": "2026-12-21T05:08:25.399547Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "058fd628512549d5aa40567dcdce0271"
+}

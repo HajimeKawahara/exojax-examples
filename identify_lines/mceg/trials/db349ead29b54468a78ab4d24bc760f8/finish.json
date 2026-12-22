@@ -1,0 +1,43 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:20:17.809501Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 35.0
+    },
+    "full": {
+      "unit": "1",
+      "value": 21.0
+    },
+    "mix": {
+      "unit": "1",
+      "value": 22.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "spatial": {
+      "unit": "1",
+      "value": 22.0
+    }
+  },
+  "outputs": {
+    "nodFit77_fits.csv": "74f9907fd75260a8216fa14d67628560452104447a6669eee742f8a825affdd1",
+    "nodFit77_profiles.csv": "09cb5b4eb0b92ea2a090aaeeb052786afc4691156577e11289aa14e08b8ca056",
+    "nodFit77_scores.csv": "73b41a7a9f02c254c8ed12104444a40ff888110881899426a897aaf5304ac175"
+  },
+  "referenced_outputs": {
+    "nodFit77_profiles.csv": 5216060
+  },
+  "start_sha256": "eeb7c135553b829d88badde6ca8acf3a0d06f7b2e568f1de40a3c973fa6ed3f7",
+  "summary": "Common throughput matches the parent PSF scores. For 2.32392 the CO mixing test helps 22, 22 and 21 out of 42 profiles, with negligible median changes. For 2.32248 the counts are 6/17, 6/19 and 8/19. Of 126 fits to the same 42 spectra, 35 hit a parameter bound. Counts follow common, separation-scaled and full nod response in that order at transmission at least 0.85.",
+  "trial_id": "db349ead29b54468a78ab4d24bc760f8"
+}

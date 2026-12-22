@@ -1,0 +1,22 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:22:27.251755Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "max_ctrl_rms": {
+      "unit": "1",
+      "value": 0.095103935
+    }
+  },
+  "outputs": {
+    "crires.csv": "c768d7daca1259de031e0f119dfb76722e3a4c0164ce83a231008b9c0ce147dd"
+  },
+  "start_sha256": "273585838fb7968c2a322edca7b0428cbeead759208c79b03e77c3af046f8af9",
+  "summary": "Diagnostic only. The unregularized quadratic flux transfer extrapolates from one side near m77, gives a large residual on CRIRES and an overflow warning outside the fitted range. Control RMS reaches 0.095 in m76. Retain this run as a rejected calibration.",
+  "trial_id": "c12e20e5b9aa4e90b38e1c3c38d3a1fd"
+}

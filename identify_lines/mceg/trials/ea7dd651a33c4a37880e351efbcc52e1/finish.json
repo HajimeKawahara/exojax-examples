@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:43:53.756509Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.001495857321
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 31.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrBlur77_fits.csv": "7a2b68cc17c733a84a1f801d7edef5c5d89fd3170c809d5e1872bc5db4f8f789",
+    "rrBlur77_profiles.csv": "cd6ab1502e2bbd3a5debc8362da7ca48ed7dfbe113af07d6856d33125ddc0ff6",
+    "rrBlur77_scores.csv": "8e41ea4ed0f5a1c6f954122862ee38e05288a0d1c16466d0d344cfa5a8daed84"
+  },
+  "start_sha256": "36f8b24907b1f08ec01033a965ed128934ffbf843583b77c8a4ba5f7aa8ded42",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.29393 mix 31/56 (10/20 nights), 20 and 0.00150. 2.29393 no_ch4 24/56 (6/20 nights), 29 and -0.159. The A0V throughput uses four-pixel smoothing. The extra coverage reaches 2.29393 um only. The core sign at this edge differs from order 78.",
+  "trial_id": "ea7dd651a33c4a37880e351efbcc52e1"
+}

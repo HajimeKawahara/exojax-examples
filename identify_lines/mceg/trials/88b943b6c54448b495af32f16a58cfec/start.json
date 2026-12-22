@@ -1,0 +1,59 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u standard_groups.py",
+  "expected_outputs": [
+    "a1_groups.csv",
+    "a1_cores.csv",
+    "a1_profiles.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/Ishikawa2025.pdf": "5e73679517dddf5e08943038019c471853abf7bf11a577777713e4558bdee0b6",
+    "data/Luhman16A_m81_dataandbestfitmodel.dat": "8be322cf72422dab18a70004c314e5e498ed31046c1df5fd93de8db67888acbd",
+    "data/Luhman16A_m82_dataandbestfitmodel.dat": "4af4ebce4559431910ab6a10071989c6e1d9051ab3fb0ece4b0b3a6e25da12bb",
+    "data/Luhman16A_m83_dataandbestfitmodel.dat": "4f13ea1b99b3f921b292aa567adaf12e1c39d3481257c498053418ad8f09cb4f",
+    "data/Luhman16A_m92_dataandbestfitmodel.dat": "5420bdcfccc5dc36342f7fde44c82caa2832d4022ad6e6d610664bceeaa44a64",
+    "data/Luhman16B_m81_dataandbestfitmodel.dat": "e4562642cc10c4c74477a85abacac5e1df8f16e7169bcc241bf447cb5278bea7",
+    "data/Luhman16B_m82_dataandbestfitmodel.dat": "159dc6b83b9ed20f03c4813a791c3d70914001fb160e0993c039db714cbe76cd",
+    "data/Luhman16B_m83_dataandbestfitmodel.dat": "902b2332ea73c238d57c68364f4d5a554ef85e40cd314f16836195d3b0c981fe",
+    "data/Luhman16B_m92_dataandbestfitmodel.dat": "097be43fd58a66d80fd598f05ac4432be6eac6bb48175c112b6a72772ce5ca0f",
+    "data/each_epoch_spectra.zip": "16977a56576039a1ac69c4991ca68f40455fcf426ea8c6322589100ef77ea03f",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/raw_log.csv": "88d5a48a914902bc3e55031a24b6add8fbf7234ab138ed84fd648fc8ccdf66e3",
+    "epochs.py": "67ec35361fa87aeb96b1340ddf306ea02146908be8d8c63b37d1b612f2b59443",
+    "frames.py": "d26db11fe76c8eca867ff93577ce5606c9632d1e3f7bb54436eb9718104fe3aa",
+    "mceg/evidence/standard_links.csv": "0844d61176c6c0aec64a882bfd0325c73ff657d2ecbc70668396e1e4664f850e",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "standard_groups.py": "d70882c04f639be2ed640be8ea2c750fc4d11320d5f98f27dc9f3c5a01dbe676",
+    "standards.py": "1293fc858087c6a8e0f9e8401a3231e6d3a4ab4ffb3aee20d82b8ad28cd8fe97",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f"
+  },
+  "parents": [
+    {
+      "finish_sha256": "c81c0b6ee0589b989816c385c093262c04236b93a94c33f2a9015be2c6e57ae4",
+      "trial_id": "43ef82503e65455194b3d54c37c69f88"
+    },
+    {
+      "finish_sha256": "94bd52dcb45075532f14940957e0ab4ef042e86cc0263ff4b27701aaead2c1c9",
+      "trial_id": "8f963cbec39241c8989322176eb7d606"
+    }
+  ],
+  "scope": "Match every Table A1 exposure to individual spectrum headers and Gemini airmasses. Repeat the original coadd subset check with the published telluric standards for each exposure.",
+  "settings": {
+    "airmass_tolerance": 0.00501,
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "numpy": "2.1.0",
+    "orders": "81,82,83,92",
+    "paper": "arXiv:2503.19322v2",
+    "python": "3.12.2",
+    "time_tolerance_days": 5e-07
+  },
+  "started_at": "2026-12-21T09:33:28.791862Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "88b943b6c54448b495af32f16a58cfec"
+}

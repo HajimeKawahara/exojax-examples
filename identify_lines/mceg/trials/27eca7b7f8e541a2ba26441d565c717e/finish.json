@@ -1,0 +1,26 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:35:11.919362Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "Jmax": {
+      "unit": "1",
+      "value": 43.0
+    },
+    "states": {
+      "unit": "1",
+      "value": 5095730.0
+    }
+  },
+  "outputs": {
+    "NH3_states.npz": "cda54e95f3b7245153377a7d3541813a6396dbf15debfe90eabd927a048b8bc6"
+  },
+  "start_sha256": "e3b921e455a6d5e286b4dbca8d7aec64b6c74142f7afa3549442caea3dbf2df5",
+  "summary": "All 5095730 NH3 levels match the declared count and contiguous IDs. The largest J is 43. Every K satisfies abs(K) <= J.",
+  "trial_id": "27eca7b7f8e541a2ba26441d565c717e"
+}

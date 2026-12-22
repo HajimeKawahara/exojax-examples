@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:32:42.045385Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "center_positive": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "days": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "pairs_positive": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "profiles": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dualBlue76_fits.csv": "e48b290ec6ce877d2914746fc874bd80451396a270ce51fdb681d97a83e6818e",
+    "dualBlue76_profiles.csv": "d32715e1f58ae1c18b2171c7275c140e2181f296c623ee96c17e17f7cd695782",
+    "dualBlue76_scores.csv": "ee2d987b9d5373fc2e6e0b2afe0751d2ee10507601da1033c1561ae8ae556814"
+  },
+  "referenced_outputs": {
+    "dualBlue76_profiles.csv": 11752377,
+    "dualBlue76_scores.csv": 10797198
+  },
+  "start_sha256": "ef749f52b98df4aa5ce9eb0cdc0dc2aea15ed124590371bee65b457eeb610c1d",
+  "summary": "At transmission >=0.85 with unit local blend scale the 2018 PSF data favor the pair shifts for 13/48 profiles. Omitting the pairs improves 4/48 and 0/14 dates, while strengthening the single low-energy central line helps on all 14 dates in this column. The 25 percent pair weakening favored in the mixed reduction transfers to only 4/14 dates. The long-wavelength J=20 and short-wavelength J=23 controls prefer opposite strength changes.",
+  "trial_id": "8a68c1b90cb74603a04e3ff38ec3d546"
+}

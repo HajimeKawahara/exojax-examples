@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:21:26.453007Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "changed": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "large_updates": {
+      "unit": "1",
+      "value": 474.0
+    },
+    "matched": {
+      "unit": "1",
+      "value": 15572.0
+    }
+  },
+  "outputs": {
+    "levels.csv": "d69efd41889c23d594cea53ac5767c0607ae1b5f54ff877e02da03a3f01a14b0",
+    "levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477"
+  },
+  "start_sha256": "68eb336ce04bb6f28698a0941df72a0cbfe55a220562c1394d5b0b53e69fedb2",
+  "summary": "All 810269 adopted state energies agree exactly between the 20180425 and current files. A release swap alone cannot move the lines. Of 15572 unambiguous W2024 label matches, 474 have energy updates above 0.1 cm^-1. Reject 3453 label disagreements and both entries for repeated ID 25490.",
+  "trial_id": "6a1f6189b6aa4969a949493a1a5527ff"
+}

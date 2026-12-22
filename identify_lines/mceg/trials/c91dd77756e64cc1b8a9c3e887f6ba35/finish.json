@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:44:57.687821Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 64.0
+    },
+    "targets": {
+      "unit": "1",
+      "value": 54.0
+    },
+    "targets_4": {
+      "unit": "1",
+      "value": 0.0
+    }
+  },
+  "outputs": {
+    "spotEdge55_fits.csv": "2a3518bf9304a0dc071401b0073e01b5fc815eadb0342d05109b6944c80b0484",
+    "spotEdge55_targets.csv": "2884a7148fb32f7a36519b1f4a2e7cb66fa86abc782fd466a72d726a9b88cda7",
+    "spotEdge55_tests.csv": "524c8d67764f2c6ed83009dddec821f68708f154378558b97ebd35779e9a7240"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "d279b88c1dfc61827dbb2d35911e24cdde3aa52f216f82c58c33b0039cd25032",
+  "summary": "54 target and 64 control comparisons over the two FTS spectra, three temperatures and two absorption models, with 0 target comparisons in spectrum 4. Spectrum 4 lacks sufficient coverage. Spectrum 1 has one fit at a bound.",
+  "trial_id": "c91dd77756e64cc1b8a9c3e887f6ba35"
+}

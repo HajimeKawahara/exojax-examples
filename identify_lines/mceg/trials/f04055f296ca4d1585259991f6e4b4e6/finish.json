@@ -1,0 +1,26 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:23:19.412792Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "m76_rms": {
+      "unit": "1",
+      "value": 0.025
+    },
+    "overlap_checks": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "crires2.csv": "6054abea45b4a427ebf7ae3c21e33aa9e7520f5a3d663d8a0d348b8c0981c8be"
+  },
+  "start_sha256": "61d9429cadb974e252c42f64b224ddf59ad3dc98fec88aeb4c63996b7053037a",
+  "summary": "With affine flux transfer B m76 control RMS decreases from 0.095 to 0.025. Both centers stay positive against the shared IGRINS reference on CRIRES. Against the separate full-data ExoJAX fit, the central residuals shrink to -0.023 and +0.029. This favors a model-dependent discrepancy over a new missing absorber. B m77 has little off-target overlap.",
+  "trial_id": "f04055f296ca4d1585259991f6e4b4e6"
+}

@@ -1,0 +1,19 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "ch4_hydrogen.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/ch4_hydrogen/ch4_hydrogen.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T20:50:35.386026Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "referenced_outputs": {},
+  "start_sha256": "19c3fd8c9feaf42ea86cac2e425409b7b88a631cd09e1f90e8a60f91a60944fb",
+  "summary": "ch4_hydrogen command failed. See recorded output capture.",
+  "trial_id": "b67e4cc559834ee6a87b7ca3fc2aceee"
+}

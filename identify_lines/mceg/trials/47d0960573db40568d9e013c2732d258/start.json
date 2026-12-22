@@ -1,0 +1,55 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u gas_cell.py cellHit HITEMP",
+  "expected_outputs": [
+    "cellHit_fits.csv",
+    "cellHit_profiles.csv",
+    "cellHit_lines.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/gascell/1600-1630nm_CH4_VMR01_T1000K_IntensityNorm.dat": "6851631ec71fe1e19f4da88248bc244c8fe362fb4d8f79dbb25ae274ecbf993d",
+    "data/gascell/1600-1630nm_CH4_VMR01_T297K_IntensityNorm.dat": "a9fdc77085f391431d155955fda858ef38b3566eca97e9235088b1d87394d440",
+    "data/gascell/1600-1630nm_CH4_VMR01_T500K_IntensityNorm.dat": "692bdc4bb8dbe5f910a1f391fa91ec7d88923f48c0b4934961a78e49d99a1ea8",
+    "data/gascell/1600-1630nm_CH4_VMR1_T1000K_IntensityNorm.dat": "71be403fa0ba7afbb2c8f22ee094cefde0bae8edd7103d2ac6c6b8296ce408fe",
+    "data/gascell/1600-1630nm_CH4_VMR1_T297K_IntensityNorm.dat": "756548c206552b0d87caa47ad4dce33d56f655af63f99b682aa41e6974f5ccb3",
+    "data/gascell/1600-1630nm_CH4_VMR1_T500K_IntensityNorm.dat": "93af4ff7f10f7d39da422a8fdb1aaa144b67c870189a0366b126d08bcc07268d",
+    "data/gascell/1600-1630nm_CH4_VMR1_T700K_IntensityNorm.dat": "b016b37edb4cdfe1611362c15e5ee44f2c33dad6819976f7ff77128dcb148948",
+    "data/gascell/1610-1630nm_CH4_VMR01_T700K_IntensityNorm.dat": "27076e835f20d7c9f9c66b694e5b88b430c522d90ce3b073bb2d7bc5b9648985",
+    "data/gascell/tree.json": "af85ef88164388559c403e43d57f39d935a610a371aec33e7250424c468392c1",
+    "data/methane.npz": "582f3d72b45886e9ee847a095cd69ce1a921c52a0a503e035c4a0583fb634f4e",
+    "gas_cell.py": "3c89e6d7ada1d1709a66edd89a2b6e20ed829af8e9777d75a3981e25f417c1e3",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "trace_opacity.py": "615ed768b6e511213030c3c4e0ff78e0fda4321d19f3b8f1265889af6454d984",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parent": {
+    "finish_sha256": "19f03a09480169d6f6915f276c7f116af25568b3b47fcd15ffeed32ede501532",
+    "trial_id": "cf7eee81284b45f693d851400411d65b"
+  },
+  "scope": "Compare methane predictions with the eight Hosokawa gas cell spectra. Verify file hashes, remove exact repeated scans, and fit relative intensity, offset and two smooth continua outside 6144.80856 +/- 1.3 cm^-1. Test the whole retained spectrum and an omission of levels above 1800 cm^-1. Use common approximate broadening for comparison and the reported J=6 values on two controls.",
+  "settings": {
+    "backend": "CPU float64",
+    "calibration": "refit",
+    "cell_source": "KoHosokawa/Gascell_Exojax@f487308da3ed9d15beff83b86974e23366759e1e",
+    "continuum": "2,5",
+    "cut_cm1": 1800,
+    "doi": "arXiv:2503.22031",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "span_cm1": 1.3,
+    "version": "HITEMP"
+  },
+  "started_at": "2026-12-21T11:13:39.317330Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "47d0960573db40568d9e013c2732d258"
+}

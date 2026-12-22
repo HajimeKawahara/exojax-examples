@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:32:48.157860Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 17.0
+    },
+    "cold": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "controls": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "hot": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "records": {
+      "unit": "1",
+      "value": 252.0
+    }
+  },
+  "outputs": {
+    "excite110.csv": "3388027df2338543d34083848684e17722dfe1e4fa4270333a2779bc88128607"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "6fea9c16d9945d9fb39b543cc45ce308fb147f8b3a14d997053fe88ce5036e70",
+  "summary": "At 1.62739 um the hot water and cold methane splits improve 4/19 and 7/19 L-dwarf held-out control RMS values and 3/19 and 5/19 target profiles. Seventeen of 19 joint adjustments reach bounds. Cold methane improves A and worsens B. The thermal split does not resolve this region.",
+  "trial_id": "456512778dd3488eb1672d98616e87e0"
+}

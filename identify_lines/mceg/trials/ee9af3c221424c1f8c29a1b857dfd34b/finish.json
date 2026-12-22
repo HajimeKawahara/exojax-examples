@@ -1,0 +1,19 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "uHblue.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/uHblue/uHblue.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T14:35:52.509371Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "referenced_outputs": {},
+  "start_sha256": "769254c27cf4b5bbd6ae4f99ae6f2deeed5a6882547152f03b294d220c5cc6d2",
+  "summary": "uHblue command failed. See recorded output capture.",
+  "trial_id": "ee9af3c221424c1f8c29a1b857dfd34b"
+}

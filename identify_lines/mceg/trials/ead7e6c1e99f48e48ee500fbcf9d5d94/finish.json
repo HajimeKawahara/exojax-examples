@@ -1,0 +1,43 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:58:17.095048Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "fts16": {
+      "unit": "1",
+      "value": -0.000466
+    },
+    "laser": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "laser13": {
+      "unit": "1",
+      "value": 4e-05
+    },
+    "matches": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "max_offset": {
+      "unit": "1",
+      "value": 3.1e-05
+    },
+    "paths": {
+      "unit": "1",
+      "value": 13.0
+    }
+  },
+  "outputs": {
+    "lab_checks.csv": "72351276a81dad778e5ea86bb2fa1b64776d71881a32fc1b1bf0d3ecc2ea2f4f",
+    "lab_lines.csv": "5cd5045acc7c5a3acb7c2bd35e4c91364f15a82202848a3238a302a0d46962b0"
+  },
+  "start_sha256": "a933a1476491f52ec6f4e61ca2f91dcce2b4ebf72b11bcbc786c35e0a66fe16c",
+  "summary": "All six transitions have the expected quantum labels. Direct FTIR centers agree with the current CoYuTe predictions within 0.000032 cm^-1. The laboratory to C2018 intensity ratios range from 0.922 to 0.953. Thirteen off-window predictions agree within 0.0015 cm^-1. For upper 1373115 a separate laser spectrum and two ground-state measurements give 4577.709310 cm^-1. Upper 1947768 has one other line in the same FTIR data and gives 4577.744774 cm^-1. The graph RSS is for the ground differences only. The MARVEL energies incorporate the FTIR data. This tests molecular positions, not astronomical attribution.",
+  "trial_id": "ead7e6c1e99f48e48ee500fbcf9d5d94"
+}

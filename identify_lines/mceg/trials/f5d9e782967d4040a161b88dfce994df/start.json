@@ -1,0 +1,44 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 10 taskset --cpu-list 16-19 python -u methane_match.py mmHits42 42",
+  "expected_outputs": [
+    "mmHits42.csv",
+    "mmHits42.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/CH4_42.npz": "c96f057ba15d96d43756a4e98e16eb1ebf6642b38d67b1218d4b51aa5a543b06",
+    "data/exomol/12C-1H4__MM.pf": "b399c44980d139b11bfb374a033f8c51bb42c12e5ba9bfd1726156b9d441bb7d",
+    "data/hitran/CH4.par": "60fc5c96e7acf336b61dfcffdc20a7b675f9e83a2bc7c6fbe8981661561e8172",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "methane_match.py": "d63d410ea4f28a8cfe69525f5bafab3ce216a48322e0cbfc5b297efc1c9497b8",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parent": {
+    "finish_sha256": "a9bd9659cca9e92b844d870dc84443c4b9f1937a1f68b8fa615a2bf750eaa35b",
+    "trial_id": "06c883ce2acd495db2edf994a08b3e83"
+  },
+  "referenced_inputs": {
+    "data/CH4_42.npz": 683368729,
+    "data/hitran/CH4.par": 21483357
+  },
+  "scope": "Check unique rotational matches of HITRAN2024 to hot CH4 MM. Count frequency-shifted coincidences at fixed lower term and degeneracy.",
+  "settings": {
+    "backend": "CPU float64",
+    "energy": 0.03,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "hot_floor": 1e-26,
+    "jax": "0.10.0",
+    "max_delta": 0.15,
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "temperature_K": 1300
+  },
+  "started_at": "2026-12-21T21:51:14.464624Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "f5d9e782967d4040a161b88dfce994df"
+}

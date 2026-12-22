@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:35:56.849910Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "beams": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "negative_A": {
+      "unit": "1",
+      "value": 156.0
+    },
+    "orders": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "positive_B": {
+      "unit": "1",
+      "value": 156.0
+    }
+  },
+  "outputs": {
+    "rrOuter_registration.csv": "9f6a69066372557843e65b05499a6d2f63170af45f0c85809e779f9cdffc2c3a",
+    "rrOuter_templates.csv": "e94e0c17f3de82e623a45630e41dd75d3ad08655bb250a81a0ca391a75108bdd"
+  },
+  "start_sha256": "341b6f67b6745de98b871a6519283492386e8c7d5c6a3fd9dfcbd1577c3f8de7",
+  "summary": "Every one of the 13 registration orders for all 12 negative beams favors A, while all 12 positive beams favor B. This holds both for the observed coadds and for the published models. The two median barycentric velocities from coadds are 15.69 and 21.26 km/s.",
+  "trial_id": "1b97ad0cf35647a5b64f7c1ace975c46"
+}

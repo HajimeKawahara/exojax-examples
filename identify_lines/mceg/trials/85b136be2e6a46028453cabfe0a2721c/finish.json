@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:50:24.326993Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "spectra": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "stable": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "spot_cal.csv": "30c5f9de953f72abdd6f56b7f21b0b87003d0beb51e9878ab8676d260b5d6a5f",
+    "spot_check.csv": "7dd9ffd473f559e66483c0933c509c2148293214a2e3dd3d3d27914b792da034"
+  },
+  "start_sha256": "ccf8aaf10ed352432e5f4c030eb0fd22b1cc987b2cb4f911fe589b2e80dccfac",
+  "summary": "Only spectra 1 and 4 give stable odd/even water alignment in both bands. The revised 1.55114 position shows deeper absorption on both and the 1.52085 position improves in spectrum 4. Multiple contradicted positions and gaps, including 289313 K, prevent using these blends as independent identification. NSO/Kitt Peak FTS data used here were produced by NSF/NOAO.",
+  "trial_id": "85b136be2e6a46028453cabfe0a2721c"
+}

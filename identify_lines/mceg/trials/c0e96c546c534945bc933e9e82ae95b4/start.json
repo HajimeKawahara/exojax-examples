@@ -1,0 +1,36 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python reference.py 05500",
+  "expected_outputs": [
+    "bt205500.dat"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__BT2.states.bz2": "15e119705130615c5703a53c51b2dd3f2818afc240a25e01a4cc74fd606f6ac6",
+    "data/1H2-16O__BT2__05500-07000.trans.bz2": "f0ab9ce4a1e77d1f15301df4ed8ed2d3915805a6832f77515cd9931c49c8d089",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "reference.py": "ceae365657c5b9cfe62941efe424963bf655205d02a8e7c8640ef4306bdce736",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parent": {
+    "finish_sha256": "467b91169df2d54effa0621ec5c1b6eee6f20dd0beadb6bd15cdf52d1b800077",
+    "trial_id": "6a1f6189b6aa4969a949493a1a5527ff"
+  },
+  "scope": "Cross-match BT2, a second calculation, to POKAZATEL by unique labels and compatible energies and weights. Use the same partition function for intensity cuts.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "join_tolerance_cm_1": 5,
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "min_strength_cm": 1e-26,
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-20T23:42:21.633225Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "c0e96c546c534945bc933e9e82ae95b4"
+}

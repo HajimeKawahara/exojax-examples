@@ -1,0 +1,19 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "k_register.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/kRegister/k_register.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T19:20:34.915296Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "referenced_outputs": {},
+  "start_sha256": "32bfd8799090acfa4f456219f197acc552c487d5111b619ef3c2be05245665a8",
+  "summary": "kRegister command failed. See recorded output capture.",
+  "trial_id": "323e2e9ebe694d96994268ecfc464fb9"
+}

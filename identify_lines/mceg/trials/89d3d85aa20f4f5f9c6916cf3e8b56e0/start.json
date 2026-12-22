@@ -1,0 +1,33 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python reference.py lab",
+  "expected_outputs": [
+    "laboratory.dat"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/W2024.zip": "8739a8d2bb057f3089148e95ba5f0deb9bc1ad8fae415e8c84f2b60ebd4be5bf",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "reference.py": "ceae365657c5b9cfe62941efe424963bf655205d02a8e7c8640ef4306bdce736",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parent": {
+    "finish_sha256": "467b91169df2d54effa0621ec5c1b6eee6f20dd0beadb6bd15cdf52d1b800077",
+    "trial_id": "6a1f6189b6aa4969a949493a1a5527ff"
+  },
+  "scope": "Trace direct empirical evidence and retained or rejected positions using the signed W2024 transition file and cm^-1 segments only.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "units": "cm-1"
+  },
+  "started_at": "2026-12-20T23:42:20.828345Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "89d3d85aa20f4f5f9c6916cf3e8b56e0"
+}

@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:48:08.105865Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "gain_A": {
+      "unit": "1",
+      "value": 15.82
+    },
+    "gain_B": {
+      "unit": "1",
+      "value": 10.72
+    },
+    "weak": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "testHiJ_fixed.csv": "7fbe4ff108026307ab0bb44e94a24299d15ec8482a83c28c3e34e97c4c12aec5",
+    "testHiJ_samples.csv": "a403ca5ab667b041e479d90502d8e79830974c8d8c12f659feee39891a0d2668",
+    "testHiJ_scans.csv": "d0bdc883217c5508773c2fb2defa459b94bb95f4ceda885f39f2aa1de318367a"
+  },
+  "start_sha256": "0aa61dfd175317e3d11e65551306c7dcf1455180df276bf0da2a729fa73e9932",
+  "summary": "The empirical -0.4 cm^-1 change of 221775 transfers to 1.592589 (+15.82/+10.72 and +15.51/+5.53 direct), whereas W2024 is near zero. No nearby transition of its twin contributes. The three other weak lines give absolute gains below 2 each against the published baseline.",
+  "trial_id": "c30460d43cb1480ba34c1b4100d4da75"
+}

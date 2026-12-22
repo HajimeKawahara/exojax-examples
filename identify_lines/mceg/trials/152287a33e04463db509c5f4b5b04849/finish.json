@@ -1,0 +1,69 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:09:35.509538Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "control_pairs": {
+      "unit": "1",
+      "value": 40.0
+    },
+    "count1": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "count2": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "count3": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "gain1": {
+      "unit": "1",
+      "value": 1.31071218095
+    },
+    "gain2": {
+      "unit": "1",
+      "value": 0.44462021851999994
+    },
+    "gain3": {
+      "unit": "1",
+      "value": 0.611810631135
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 40.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 1920.0
+    },
+    "wins1": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "wins2": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "wins3": {
+      "unit": "1",
+      "value": 12.0
+    }
+  },
+  "outputs": {
+    "rrContrast90_fits.csv": "90dacf62feba8f0d48e2ee798c908019af3868111f4b3c3ac33eff9c9cec90e1",
+    "rrContrast90_profiles.csv": "a1c8c298fb6d2d4fb9a0b44ec735bf4d38ac906b2e0d8237cb967d98442333a0",
+    "rrContrast90_scores.csv": "cbf0cc76fd59f1ce5f9be7085b4b1ce5ff6a352b97c9f57eb2900ef5bde45f42"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "408e70737c7ce805c5a85071338eb2acd2968776b3bc96c9a6e333dbc8bbb89f",
+  "summary": "Native column log ratios. Count exposures for CRIRES+ and dates within each IGRINS sample. Restrict to radius 50 km/s and transmission 0.85 except at 1.94519 (0.65). Zero denotes the original model. rrMarch 1.98139 mixture vs drop gives 3/4 positive, median +1.31. rrOuter 1.98139 mixture vs drop gives 2/2 positive, median +0.445. rrSlit 1.98139 mixture vs drop gives 12/14 positive, median +0.612.",
+  "trial_id": "152287a33e04463db509c5f4b5b04849"
+}

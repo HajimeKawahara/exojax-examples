@@ -1,0 +1,29 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:08:55.876719Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "joint_A": {
+      "unit": "1",
+      "value": 128.83
+    },
+    "joint_B": {
+      "unit": "1",
+      "value": 79.23
+    }
+  },
+  "outputs": {
+    "h100_fit.csv": "2106c8a13bf8081a04d68bd9c8c0fe99d4f7e6c2f77a44967ab71d9cbee70050",
+    "h100_profiles.csv": "5d8e4d6c842c18a986efaa9e15cf96e31c078533ecf4c258794b1d17de868fec",
+    "h100_scores.csv": "b546aa841848558e521cc112fca9ae7927fd2ee3ccc443a8551681d6ffb247d1",
+    "h100_tests.csv": "425e1bc2441bf33eeb85e478f5b502393ba583aec9c2e10b86c6dcf3319e5f3e"
+  },
+  "start_sha256": "85e835dbf8a4ca0240b9fab0f054929106e852fbbc8449417da5d9800fb8b744",
+  "summary": "Two distinct states improve both predictions at 1.79740. The full set of large updates gives 128.83/79.23, including 148216 and 158510 with opposite shifts. No large network-secure update resolves 1.78667 or 1.78683. The strong 289313 line has a single W2024 edge and falls outside the initial criterion.",
+  "trial_id": "6b4ce53c0b7f40859598f727b747e54f"
+}

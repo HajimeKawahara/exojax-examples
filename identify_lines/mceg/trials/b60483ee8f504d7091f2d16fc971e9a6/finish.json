@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T12:06:36.064012Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "core_A": {
+      "unit": "1",
+      "value": 0.04063935991681667
+    },
+    "core_B": {
+      "unit": "1",
+      "value": 0.073596549193
+    },
+    "fits": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "mad": {
+      "unit": "1",
+      "value": 0.013012351505
+    },
+    "n_A": {
+      "unit": "1",
+      "value": 22.0
+    },
+    "n_B": {
+      "unit": "1",
+      "value": 22.0
+    }
+  },
+  "outputs": {
+    "rowCut79_fits.csv": "e6948a2d2344013f9fea83a579d3e8278c5b2a5a21c1c84029f0f88e828b2cdd",
+    "rowCut79_profiles.csv": "bead2a70a9c495e6c6a498845d60a5c57c6a058ed6a242525020cd7886cca22d",
+    "rowCut79_scores.csv": "51ff755ec141735a8431474d61b84ad9e44556e2b08c2c10f3c779c57d7a428f"
+  },
+  "start_sha256": "434dab8e7c5493ef4cb27bd4bed8d1000a0557d28e978bc579610bce78dda3b8",
+  "summary": "Excluding the two dates used to define the fixed row masks and requiring two samples within 6 km/s and transmission >= 0.85, the median visit residuals at 2.25475 um are 0.0406 in A (22 visits) and 0.0736 in B (22 visits). The full fit set uses at least 1676 controls. Check common wavelength samples before comparing masks.",
+  "trial_id": "b60483ee8f504d7091f2d16fc971e9a6"
+}

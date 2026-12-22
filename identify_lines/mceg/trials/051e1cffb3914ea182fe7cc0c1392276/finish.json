@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:17:14.043998Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "clipping": {
+      "unit": "1",
+      "value": 2.68e-05
+    },
+    "four_A": {
+      "unit": "1",
+      "value": 0.003139
+    },
+    "four_B": {
+      "unit": "1",
+      "value": 0.003819
+    }
+  },
+  "outputs": {
+    "redSulfur_A.npz": "d88b04d77859c00f2cd6cb96a15ba209922e4df6441975a391eccae5c80c2012",
+    "redSulfur_B.npz": "95911afc89013a1d6d6920cf65daafe4d36d51ad721c286807db9945c8662c30"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "a43c4da389097809da037990a4fa6600bdb964d472e7bb68ae38d858ce0b9c3c",
+  "summary": "Removing four central AYT2 lines raises the mean within 6 km/s of 2.07405 by 0.00314 and 0.00382. Nominal H2S removal gives 0.00657 and 0.01006. The adjacent water line enlarged by ten percent changes it by -0.00361 and -0.00344. Direct vs gridded clipping differences stay below 0.000027.",
+  "trial_id": "051e1cffb3914ea182fe7cc0c1392276"
+}

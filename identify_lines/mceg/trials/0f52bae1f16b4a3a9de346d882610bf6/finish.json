@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:02:12.796062Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "beta_labels": {
+      "unit": "1",
+      "value": 0.599165
+    },
+    "beta_voigt": {
+      "unit": "1",
+      "value": 0.419032
+    },
+    "r_mismatched": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "r_verified": {
+      "unit": "1",
+      "value": 12.0
+    }
+  },
+  "outputs": {
+    "co_lab.csv": "be142da8cf6669c361192ea038e1fe270ab157bdb4086c840beb2bff3440160a",
+    "co_lab_lines.csv": "472bb86b0596fcf29c2da2632c69f6aa8e3902155bb3658df829a6d52e190a26"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "889593be86a75672cb05138cf11aa1ee0c9dfc0911f33bb9beda077d24d38080",
+  "summary": "The weak-line proxy has limited support. For both reductions the P-branch scale increases error on the 12 R lines with printed centers matching Li2015, yet reduces error on the full labeled R sample. Six R positions in Table 6-5 miss the assigned Li2015 line by 2.42 to 2.78 cm^-1. All P rows lack positions. Simultaneous Yang scales are 0.419 and 0.462 in the smaller sample, 0.599 and 0.586 with all labels. None is measured at high J.",
+  "trial_id": "0f52bae1f16b4a3a9de346d882610bf6"
+}

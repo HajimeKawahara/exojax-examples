@@ -1,0 +1,37 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u hotparts.py NH3",
+  "expected_outputs": [
+    "NH3_states.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "data/exomol/14N-1H3__CoYuTe.def": "3fe8d97c28aa90f734b41611aa800309f9c648cbaba6e816d3cd6425b1de7366",
+    "data/exomol/14N-1H3__CoYuTe.states.bz2": "7b78c105512546f087060dd41ac7a72e61e79a9b49b97276a9779921564fc877",
+    "hotparts.py": "66900dfe61f2dfb22f66c1535c14e07c9b76138c61fba742a6959cb70c429011",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "1f0a2ab3e422bed6c8bdb63e56765ac7170d29536f74b2d044c255dc97eba31c",
+      "trial_id": "9f3c966aea394e67950e9a2aaa005aea"
+    },
+    {
+      "finish_sha256": "f1a54b7a15f39ec27f242f4e911627ca37e3a8cb74c3aa1651271653faa6be28",
+      "trial_id": "cf903c7fb58a4400a9487ac5550cdff8"
+    }
+  ],
+  "scope": "Index the complete ExoMol NH3 levels by state ID. Check the count and ordering against the release. Retain the uncertainties and statistical weights for signed line-list comparisons.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "gas": "NH3",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T04:34:11.020745Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "27eca7b7f8e541a2ba26441d565c717e"
+}

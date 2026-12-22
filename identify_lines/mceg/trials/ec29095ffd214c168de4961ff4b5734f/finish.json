@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:03:19.136554Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.31223144950000004
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 33.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrLab81_fits.csv": "bceba7a5d8d12d49efba736d14952aed5d513511a3e314d7a5a15bccf38804de",
+    "rrLab81_profiles.csv": "a45cc26283dc7af3b7796d7a14c3c2939a9c2c55aa187abf5ee067afceabeafd",
+    "rrLab81_scores.csv": "0b1b131c3f34d34265d6c05ca18b4f1cbdfeb79f0599d65a1441014f7e99dd4a"
+  },
+  "start_sha256": "b557954fb232ba3201d9fa038b9dc4e7bdc4fae205aca832daf3db4448ca6d19",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.18466 lab 33/56 (14/20 nights), 38 and 0.312. 2.18466 position 34/56 (14/20 nights), 41 and 0.334. 2.18466 strength 33/56 (8/20 nights), 29 and 0.0144. 2.18466 lab_pair 37/56 (13/20 nights), 41 and 0.212. 2.18466 lab_others 17/56 (4/20 nights), 24 and -0.158. 2.18466 branches 34/56 (14/20 nights), 41 and 0.335. The laboratory prediction improves 16 of 32 exposures in 2020 and 2021 and the pair alone 19 of 32.",
+  "trial_id": "ec29095ffd214c168de4961ff4b5734f"
+}

@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:07:43.939767Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 1.3184708965
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrSmooth82_fits.csv": "e7078bdba27aa9ab18c81ee18195f4a17ae1065536020b9143abbb2a96f15d52",
+    "rrSmooth82_profiles.csv": "ec311d5343b5c33f945dca07a2cf162679e29a4501497497e841e8cc151e9fe3",
+    "rrSmooth82_scores.csv": "397afa8856608d59d9f50ec28a58be19bed698f2dd4296d77960dee11c4301a2"
+  },
+  "start_sha256": "0daa58dfee39ccf20e296bc4fc4be22ee93533341ddaacb35a273cf6e2c76a07",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.18466 lab 48/56 (18/20 nights), 50 and 1.32. 2.18466 lab_pair 49/56 (18/20 nights), 46 and 1.14. 2.18466 strength 45/56 (17/20 nights), 35 and 0.113. 2.18466 branches 48/56 (18/20 nights), 52 and 1.28. Using the smoothed measured standard response, lab improves 20/24 in 2018 and 28/32 in 2020 and 2021. The pair improves 31/32 in later years. Throughput near both order ends and common atmospheric errors limit inference.",
+  "trial_id": "a6994fcab7b14d27a36802e2fe91a915"
+}

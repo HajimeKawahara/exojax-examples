@@ -1,0 +1,26 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T03:09:18.759262Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "accepted": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 9.0
+    }
+  },
+  "outputs": {
+    "moreDwarfs.csv": "a44bbb17810a53caead94443bc6912d58e517b2008f2395128862506eae65b5c"
+  },
+  "start_sha256": "b1a967396d56c343a0f3764210d2c0873327fcbf71744ef0b34d231cc3dd80af",
+  "summary": "Six of nine additional settings pass the predeclared water control check. LP 845-40 and 2MASS J09332625-4353366 fail contrast and LEHPM 1188 misses the 2 km/s interleaved tolerance. The CO control is weak in several other stars. Three retained spectra include 1.742305, three include 1.78675.",
+  "trial_id": "1c5bd783fc774957b8a43962a185a0f1"
+}

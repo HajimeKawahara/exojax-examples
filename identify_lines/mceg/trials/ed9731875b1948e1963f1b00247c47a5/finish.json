@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:44:26.540636Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "F25_A": {
+      "unit": "1",
+      "value": 153.24
+    },
+    "F25_B": {
+      "unit": "1",
+      "value": 56.19
+    },
+    "direct_A": {
+      "unit": "1",
+      "value": 129.29
+    },
+    "direct_B": {
+      "unit": "1",
+      "value": 57.17
+    }
+  },
+  "outputs": {
+    "pinRev_fixed.csv": "66b57356b8f08b4022196a53ab97ca9dd64ef50168fbc533898074473e09b92e",
+    "pinRev_samples.csv": "14f210639859e422ae87d320cbbc522b6906dad61f819b97aa64758ebf274700",
+    "pinRev_scans.csv": "3fdbed63d4f43244130dfaa1876e3c884dc17ba7f550264f158bcc233b32ebef"
+  },
+  "start_sha256": "107092c385697c1903434cdd363763d1b26155b3eb4a286216142d2a9642f743",
+  "summary": "Furtenbacher et al. 2025 fixes a formerly discrepant pair at 1.56890 um with reference gains 153.24 and 56.19, direct gains 129.29 and 57.17. A second revised pair at 1.506747 improves less, 1.565843 is neutral. For the withdrawn level 227978 the trend prediction improves 1.500935 in both backgrounds.",
+  "trial_id": "ed9731875b1948e1963f1b00247c47a5"
+}

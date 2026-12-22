@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:57:30.097098Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "branch": {
+      "unit": "1",
+      "value": 254.0
+    },
+    "matched": {
+      "unit": "1",
+      "value": 198.0
+    },
+    "old_within001": {
+      "unit": "1",
+      "value": 85.0
+    },
+    "within001": {
+      "unit": "1",
+      "value": 194.0
+    }
+  },
+  "outputs": {
+    "ammonia_branch.csv": "f995ae7834135fd5d01467279e0ba28b94b2bd75f0c12d6f5cb2045660767199",
+    "ammonia_hitran.csv": "22251f256b9306955fc3e0dbae4c20918154a9b6da27517116c5fd7e516c7fcb"
+  },
+  "start_sha256": "0c871a4423c980ffa063affc30d66aaed87a31f556b04eb22c1f3b6589e4f235",
+  "summary": "The six strong lines belong to the same NH3 nu2+nu3 R branch. All six agree with HITRAN within 0.00043 cm^-1. Among 198 matched branch lines, 194 current and 85 July 2020 positions agree within 0.001 cm^-1. The catalogues can share laboratory measurements. Other transitions of the six upper states are weaker and span several K orders.",
+  "trial_id": "f7f04b1217a94594b9a3273e45d6769d"
+}

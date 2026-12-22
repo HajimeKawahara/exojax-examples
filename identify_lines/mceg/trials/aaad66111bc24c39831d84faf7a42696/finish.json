@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:04:47.886580Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "layers": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "max_abs_difference": {
+      "unit": "1",
+      "value": 0.0
+    }
+  },
+  "outputs": {
+    "depth81_A_layers.npz": "e08d62f961c6eedcbd314587ee1a85c5360d3708ed83137370ca67d360639bf0",
+    "depth81_B_layers.npz": "6fca01d6a989e3d2da2f2ff7147ddfc83ddd40f3a955d3ae3e66dcdcca2c61f5"
+  },
+  "referenced_outputs": {
+    "depth81_A_layers.npz": 7229372,
+    "depth81_B_layers.npz": 7236613
+  },
+  "start_sha256": "66c7618ab8aeeb7659bb9e2ad8b8f14d50a70cba03b56934a4086aadc130f9af",
+  "summary": "Exported only layer quantities for order 81. Both A and B reproduce the parent disk flux with zero maximum absolute difference.",
+  "trial_id": "aaad66111bc24c39831d84faf7a42696"
+}

@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:00:02.269307Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "double_atlas": {
+      "unit": "1",
+      "value": 0.1855
+    },
+    "double_slit": {
+      "unit": "1",
+      "value": -0.1126
+    },
+    "n_epoch": {
+      "unit": "1",
+      "value": 93.0
+    },
+    "n_links": {
+      "unit": "1",
+      "value": 21.0
+    },
+    "reversals": {
+      "unit": "1",
+      "value": 21.0
+    }
+  },
+  "outputs": {
+    "edge_contrast.csv": "76272003a6f4e77d8e265346bc8a51596fee50bcb21f61237835997c9cbebe95"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "8b4a51e9cccf4d55aa107f7cf48edd62cc7add2e20b4b9b08aedf78e83640027",
+  "summary": "At 1.78081 um the core-minus-blue change in log(A/B) in m101 minus m100 is +0.1855 in the atlas (+0.0106 fitted), +0.1589 median for 93 epochs. All 21 linked first exposures have positive contrast vs negative for both two-trace and aperture re-extractions of the associated visits (medians +0.1381, -0.1126, -0.0967). Median reversal persists for all 9 shift/flank settings, unlike the 1.51877 control. This tests sensitivity to extraction and calibration, not a species assignment.",
+  "trial_id": "08038d0451434a19afb26a642c977e5c"
+}

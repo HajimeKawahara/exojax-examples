@@ -1,0 +1,45 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 12 taskset --cpu-list 8-11 python -u co_laboratory.py",
+  "expected_outputs": [
+    "co_lab.csv",
+    "co_lab_lines.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "co_laboratory.py": "c0c68017e3e3f31f0c103bb15fdb486dd8f4cbd685a2ac9a430887e3317a2c73",
+    "co_rates.py": "3d87f3734f8181566bf78fa0edda38528e58da532821bdefee8e1a4401089551",
+    "data/12C-16O__Li2015.def": "5b851c0a8b7defa6b957327b310ef2e9aaad629f230083a8442f0784c80e68be",
+    "data/12C-16O__Li2015.pf": "0a6c56318875a4cf6bfc7f8aa9b5609865025c922bf0ccf42f6b017c1ed29b43",
+    "data/12C-16O__Li2015.states.bz2": "13af2d92a1e462232a5d8eda96c24a5099f57ed7685b03ce3628d277656f2fdc",
+    "data/12C-16O__Li2015.trans.bz2": "20a9aa869fdede362300a26f818bad21130f1f2b73f477d38b2d39d8bb361410",
+    "data/CO_Yang2010.dat": "04911ae0eda8b1a3cb6c98ef29f70869694aed68b7983fae68cf8e3184f71c37",
+    "data/Esteki2016.pdf": "fabea06b8e561e1e0cada68a5bea8fc94a4387bc23b5b6f3a9cfbc95796fc3ec",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parent": {
+    "finish_sha256": "c37de6b7176b325a68c195d22ec38f157c502bdc4028f278870f549160eddf3b",
+    "trial_id": "2bdff06657f04d1f99bd9b03f4b11609"
+  },
+  "referenced_inputs": {
+    "data/12C-16O__Li2015.trans.bz2": 1403037,
+    "data/Esteki2016.pdf": 4062501
+  },
+  "scope": "Check first order CO-H2 mixing from Esteki (2016) Tables 6-4 and 6-5 at 296 K against weak coefficients from lower-level rates of Yang et al. and the exponential power gap proxy. Use the other branch to set a bounded scale before extrapolation. Keep Voigt and speed-dependent Voigt separate. Treat absent or mismatched R centers as ambiguous.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "source": "https://opus.uleth.ca/server/api/core/bitstreams/1e96a508-82f2-471d-b45e-d8dac55530aa/content",
+    "temperature": 296
+  },
+  "started_at": "2026-12-21T16:01:49.271107Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "0f52bae1f16b4a3a9de346d882610bf6"
+}

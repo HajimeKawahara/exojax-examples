@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:14:16.312156Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "joint_m121_A": {
+      "unit": "1",
+      "value": 105.82
+    },
+    "joint_m121_B": {
+      "unit": "1",
+      "value": 85.02
+    },
+    "m114_component_boundary": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "crossK_fixed.csv": "d0404c5148856d2074d60cc3c6c3bd16debed83e6b71bef98679efed17c5d3f2",
+    "crossK_samples.csv": "912a16e4ec07ddaef777d775b33574c4c4100897a191a092e70d9f379b7cc0a6",
+    "crossK_scans.csv": "bc2efe0a82e9bf901b1f060413d55afe0b8a21bc21f064933704a0d8e18f1602"
+  },
+  "start_sha256": "a7f65ff9f64befa1a2fb11ca6b40823e1bf8bc1397ee64adbeeacf9cd9619e06",
+  "summary": "The m121 blend peaks near the two independent W2024 shifts with the other state fixed. The m85 2.09493 site agrees in direction with the 203869 update. Its weak m114 companion prefers the scan boundary in both objects. The 1.56390 doublet supports a common correction but separates the spin components poorly.",
+  "trial_id": "8204c91f33a746f4b3c6476606c151d2"
+}

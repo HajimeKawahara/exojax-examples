@@ -1,0 +1,86 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 10 taskset --cpu-list 2-7 python -u blue_transfer.py",
+  "expected_outputs": [
+    "blue_transfer.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "analog_archive.py": "c4ec9b22daaa33b4c966824c3479cd437b7d9355f83671a59bf80ab90585025a",
+    "analog_velocity.py": "2c5fe59b351a5f028b9fcac3fba88c080d5b27a95d8359c714146eafb7434dce",
+    "blue_transfer.py": "bebaa745ae3cf47a7c5668c633c2f5bf33b4213759e850819df360de1c29558c",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/Luhman16A_m76_dataandbestfitmodel.dat": "a708f849d9d908d0943454d4d62eae5ff12bf90a9b8f0215bc0fca9ecb1626de",
+    "data/Luhman16B_m76_dataandbestfitmodel.dat": "f2b772fcdae0ffd8e7bde01734b4802352a0fa4ae3ff3dedf87e1e47c57864a1",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "mceg/evidence/dualBlue76_fits.csv": "e48b290ec6ce877d2914746fc874bd80451396a270ce51fdb681d97a83e6818e",
+    "mceg/evidence/dualBlue76_profiles.csv": "d32715e1f58ae1c18b2171c7275c140e2181f296c623ee96c17e17f7cd695782",
+    "mceg/evidence/dualBlueRef76_fits.csv": "7c73dcac6e3623124e39ea27cf6547150d8c4dd30fb37c8db4eaa34ceeb5dce3",
+    "mceg/evidence/dualBlueRef76_profiles.csv": "ce0f6eda8f90f3378847ae477f75cb0997deacf183989c70cc940e5c04b2b357",
+    "mceg/evidence/esoBlue76_fits.csv": "42e30f1c6caea5986d16e6412f3d1ea93ca95fad9c88f70f53697d8fd3b20017",
+    "mceg/evidence/esoBlue76_profiles.csv": "0466a11aa3452e538a533387ccbcf7dbd2c3c6e5e25658a11752779d385dabf8",
+    "mceg/evidence/esoBlueRef76_fits.csv": "0814c7266e9680ffc15bcfc8b659bce81d677baa9a65a6f4e084e8b3d6cdf928",
+    "mceg/evidence/esoBlueRef76_profiles.csv": "ad6f010c936c514ccbb06f0ed3bd96753a1d6ee26ec70d46f2f6477743a13d84",
+    "mceg/evidence/rrBlue76_fits.csv": "126becc9f72f18fd5f2d59ae2e1a4243c5c7a1ed29f83e39c9733f24f8a9c588",
+    "mceg/evidence/rrBlue76_profiles.csv": "fb754af6fd985ed32e9a9250772cc55d6bede42a89484517f66aeb2cb00b8f04",
+    "mceg/evidence/rrBlueRef76_fits.csv": "b194af74acf40b59ae3b949917c0acd4ec56873ecd12348b583a4b2e26fcf4ba",
+    "mceg/evidence/rrBlueRef76_profiles.csv": "0ac5ac784a9e46953997f876b6f4becd97feb16f9107956009057984786e0c60",
+    "offset_test.py": "3dd4b386dcc8f3f94f13d525b5361ead1939548b90ec34c48e267f23e2cff15e",
+    "rrisa.py": "218419089ffaa26f6ba4ae6f233621d65c7c814167c90d1d69c07a3e40f36cfe"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "fa99dac55a2d2f929d067f07e71d570eea200906b1e196e1f636d6ab7da7ce9f",
+      "trial_id": "1ff4026e1ada474e9833e6755dcfa909"
+    },
+    {
+      "finish_sha256": "55f9eff5b40c9386892cb8dd36d2073fae3675beca9581c6b88955e5321ec371",
+      "trial_id": "ff0fc16086554294b0bbdc3c44607165"
+    },
+    {
+      "finish_sha256": "0d2b9cff91fff1a993ae1712b5ab4e9f9a9bf1c06cc55c6c27534bd35777ee95",
+      "trial_id": "8a68c1b90cb74603a04e3ff38ec3d546"
+    },
+    {
+      "finish_sha256": "aaa838df7c323872d2dd17099e93905c3c9ecb4b205ff2d718b5f55dbddf7b29",
+      "trial_id": "376d43cea87c48b296019a33d55305dc"
+    },
+    {
+      "finish_sha256": "80240eb8eefce14e37324819e09406aea80d24f66ad3e5954961917f55fd99c7",
+      "trial_id": "e294417ac2774323b0fb28f06a1135ca"
+    },
+    {
+      "finish_sha256": "16ad075e8142f232815cf11b2cc16233de21d48f4efdac3e35a6d83db73bfa83",
+      "trial_id": "7b7599de24274309bddfd0c8dd43af77"
+    },
+    {
+      "finish_sha256": "1cd26aad1c138d44b18b57a2bf8cc04de0f2625bf922d5fb9e1c5541228ee1d7",
+      "trial_id": "6e1b32fff1a243de93651316bf469efd"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/dualBlue76_profiles.csv": 11752377,
+    "mceg/evidence/dualBlueRef76_profiles.csv": 15573754,
+    "mceg/evidence/esoBlue76_profiles.csv": 3970907,
+    "mceg/evidence/esoBlueRef76_profiles.csv": 3537035,
+    "mceg/evidence/rrBlue76_profiles.csv": 7062787,
+    "mceg/evidence/rrBlueRef76_profiles.csv": 9363576
+  },
+  "scope": "Measure the 2.34465 negative offset on the same detector samples under both atmospheres. Allow a central template, then free the primary line strength and methane response.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "min_support": 0.7,
+    "min_transmission": 0.85,
+    "numpy": "2.1.0",
+    "offset_kms": -25.5,
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T16:37:43.366890Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "ba5c94684bb24cbdbec7107016e43998"
+}

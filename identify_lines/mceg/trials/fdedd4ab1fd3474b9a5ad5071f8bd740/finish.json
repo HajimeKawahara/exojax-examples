@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:45:12.569005Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "degree": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "jThirteen118_A.npz": "45a539cb90ee1db8d4a9236fbc83772ac24856a57ce6c2d920112260aac233de",
+    "jThirteen118_B.npz": "a3cba8e8c3b09e0090afa46bffd7cedc51c66cfd59a68bdf1801548c5f2b1475",
+    "jThirteen118_controls.csv": "f559866230e455d6558e5f5777489559c3ff634211c125199469d8773b6349e8",
+    "jThirteen118_lines.csv": "6e459f2e4cc135ef8d97fb857338779957b0a43e7b8880e7adb49023045198e5"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "4cbe206bcca6856944df89a94f4033e80d26233ad36121f2208e9404ade6f69d",
+  "summary": "There are 2 selected lines across both spin components of the J=13 doublet. All endpoints have at least 48 links and the largest network displacement is below 0.001772 inverse centimeters. Both 158443 and 142466 lie blueward of 1.51877. The B sulfur abundance reaches its upper bound.",
+  "trial_id": "fdedd4ab1fd3474b9a5ad5071f8bd740"
+}

@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:34:08.696356Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "count": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "leading": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "maxInteraction": {
+      "unit": "1",
+      "value": 0.000153
+    }
+  },
+  "outputs": {
+    "condBranch_A.npz": "3e61350a06a3ca634e49bd945cd92b83388d31665a51e00f112350e240d76896",
+    "condBranch_B.npz": "35fb6522591505db600f17c5921a01ac76f383f865f36d26d2911568a78dc57c",
+    "condBranch_lines.csv": "b86b197951f58ae1fd80d5d34de6ad9471cdfe3affeb5bfc6d6c8e9ea4bd0867"
+  },
+  "referenced_outputs": {
+    "condBranch_A.npz": 1593903,
+    "condBranch_B.npz": 1601307
+  },
+  "start_sha256": "f4a233b8810559e47e5ff2a86f1896f5d6717694c3319c53c79441175108a551",
+  "summary": "The full column reproduces the original methane and CO reference and the laboratory CO mixing response. The maximum nonlinear interaction of the five water lines and mixing is 0.000153 or less. Weakening the nearby CO R(42) and R(50) lines by ten percent gives a disk response below 0.00393.",
+  "trial_id": "8f8d7b3b2aa64e63add9dae58c516e5b"
+}

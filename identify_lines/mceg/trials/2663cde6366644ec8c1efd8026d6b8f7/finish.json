@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:03:24.171495Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "files": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 86.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "upDual86_fits.csv": "30a4cfad5ddd5998f7442e84d49fd3211d1d809fb6497815485a603b4f8f375d",
+    "upDual86_profiles.csv": "8d2184e493a8996f152d744ccd304b9071c5fafdda913e2ccd498bca9926b906",
+    "upDual86_scores.csv": "2159e73999baa5324169f76e6609a267faaff62e08cf6fd9881116bc57af6078"
+  },
+  "referenced_outputs": {
+    "upDual86_profiles.csv": 2448734,
+    "upDual86_scores.csv": 1960382
+  },
+  "start_sha256": "948eb0d8e8f9613ab5e3a67ace6cdfb9ec538d1ad23b919db82e15540fb44bc0",
+  "summary": "The 2.083132 um companion improves 39/48 PSF extractions and 41/48 narrow extractions, beating alternate strengths, omission and reversal in 36/48 and 40/48. Counts refer to the midpoint relative to the corrected lower level at transmission 0.85 and unit nuisance scale. The extractions are correlated.",
+  "trial_id": "2663cde6366644ec8c1efd8026d6b8f7"
+}

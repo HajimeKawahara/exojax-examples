@@ -1,0 +1,79 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u inventory.py hrLast data/hr",
+  "expected_outputs": [
+    "hrLast_counts.csv",
+    "hrLast_limits.csv",
+    "hrLast.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/exomolhr.all.json": "7b9c98c836694077607ccd6bd0825d0fd15cf21796780e30aadea3cbf55f2b42",
+    "data/hr/14N-16O__XABC.pf": "743f3362ab44a53a1c50d3ea3244cc3a39ed08db8f90d3b23d77f507954747da",
+    "data/hr/14N-16O_p__NOPE.pf": "781ad827077f45d9a35a5480b50f54298201dee6ee2ec89740ac371961e1d88c",
+    "data/hr/14N-1H__2kNigHt.pf": "8d72844da4fb3b76219fe6893734b8c1d1b3bf4ccb05f9cccece056c08087cb5",
+    "data/hr/14N2__WCCRMT.pf": "de1ea1ac5db2db646376af46d54b47c748eab003e79ec8deb40333d9919de544",
+    "data/hr/16O-12C-32S__OYT8.pf": "b7d71d0574c9b3285f2ba3460628a26c7176f1f93b93036cde60fbdf759a18f2",
+    "data/hr/28Si-14N__SiNfull.pf": "051b29275a5412f19122905b067609b215a92e9abf44966a1ebb90e9d756fa6f",
+    "data/hr/28Si-16O__SiOUVenIR.pf": "bdd468fabb897535d91c05609d3264bd90455b63c17a32bcb11c7323b5238cc9",
+    "data/hr/31P-14N__PaiN.pf": "bc0a76e7ab1a01d5d49d1c6a551a0b869659c70a1e8873cb9625c19eb09a972f",
+    "data/hr/31P-1H__LaTY.pf": "3e9b206bd62dace5ce1369c4dfbca45be67342171eec43060deb9f2503074438",
+    "data/hr/31P-32S__POPS.pf": "ebe582b071deabcfdd6dc2855df31be2396ed24408c1beadc20522b5ae553fcb",
+    "data/hr/32S-16O2__ExoAmes.pf": "184e8d11657b795c6c3165c024194d92b9284f441d98063d2e97523c753c5ef4",
+    "data/hr/32S-16O__SOLUVIS.pf": "74eab25ad996f73f108cc31f5b6b798140d4e67cd381c091f986af4f520ed7de",
+    "data/hr/58Ni-1H__BYOT.pf": "723748b18d49c0b14b0de5b304b3e3a6e4290b4d9650419b9e583c17bdb41360",
+    "data/hr/89Y-16O__BRYTS.pf": "72054388a12ffac9137251ebd5fb2afecfef38283e0d1a55915f2c51a87baa34",
+    "data/hr/90Zr-16O__ZorrO.pf": "6e465be7f182ab2396f6794a9376d9fa6beb333119cbf951aafcd489a7753c7d",
+    "data/hr/N2__14N2__WCCRMT.parquet": "f578b6b974a69007b8361a027e467516508b87e189e478aadcdff9d759009fd7",
+    "data/hr/NH__14N-1H__2kNigHt.parquet": "cfc3cfc15feab533db4399a3f2073faf87f1cade94fe96880069dd0d2fde1712",
+    "data/hr/NO+__14N-16O_p__NOPE.parquet": "3076588f2496dd6209566878eb116341d60cb0e95d6eb3d7de9467602287af57",
+    "data/hr/NO__14N-16O__XABC.parquet": "7c89f733850a85b91d48158b8098efb27a113fe28c8dc180208f70afed2b96c0",
+    "data/hr/NiH__58Ni-1H__BYOT.parquet": "872677e418def133a1d4c2b124971d09a71244fec35d68ae19485ef84c90a364",
+    "data/hr/OCS__16O-12C-32S__OYT8.parquet": "a5616458404a5301da4a7872605c09722a55b960cf67a4fb3978506fe02c13e7",
+    "data/hr/PH__31P-1H__LaTY.parquet": "cc34ecf22530cdaeb45ed7d34a568a95b8c0b32ac2da25367efbfb125c087103",
+    "data/hr/PN__31P-14N__PaiN.parquet": "fb330799758c18d5436c579290fe66543dafee7a9f94b21ea2367fb90d0a308c",
+    "data/hr/PS__31P-32S__POPS.parquet": "0fe61411917533428d1c6fc4d007b9ed2cddfafeef96fc92e75b3f3a9d86097f",
+    "data/hr/SO2__32S-16O2__ExoAmes.parquet": "ed1e9b45e00c6a3c28af53481e229e516afc2a600a9d5221ca186269d35f5b02",
+    "data/hr/SO__32S-16O__SOLUVIS.parquet": "908872ddb8d1eaacf5b4c07d8b6c718be068d5e6efb697bcc69b7f0ccf0239da",
+    "data/hr/SiN__28Si-14N__SiNfull.parquet": "58437c02b78a68fa97c7d1cba775b3fe5e89c8897176fd8eb0083429120c24a0",
+    "data/hr/SiO__28Si-16O__SiOUVenIR.parquet": "3f3fa3640e3cfdb2f48a7b92f1dcb0a9818309ffb9c00355a8ecac5a4253c88b",
+    "data/hr/YO__89Y-16O__BRYTS.parquet": "eddb8854e82d4f4b28fb92992a092ad3fd5f19d9abd009d01497a42706e64c43",
+    "data/hr/ZrO__90Zr-16O__ZorrO.parquet": "b1f7bcb69f48f08b97b7c71f94bb95d5977ba1d8b83d5f086383e91797f4e0bb",
+    "inventory.py": "0c3206383d3f55527667f0ba3cea7af22185a0285c9c10ce14dac409269e993a",
+    "mceg/evidence/gas_abundances.csv": "65efed4cad3854a5acdf4b511fcaca58dd801bd72da9e8facc917433be7c8a5e",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "38b84283efd2f0d0c9966013b760d6d39ec83086efc55e561387b2a8f99e03e3",
+      "trial_id": "fa7d88c76c5d419c8d4add54509108e6"
+    },
+    {
+      "finish_sha256": "80ba82feb2af2a5fbff2fc3ee0e97aaf19f1b369775f5baab3f932a1148c9bf3",
+      "trial_id": "7d9d0209057d4ed1afea43d123a7a5a8"
+    },
+    {
+      "finish_sha256": "9c7ea7c2bf4765348c4ebddc878b68ee4ddb3ad61ff85b53d4f767027f15c1a4",
+      "trial_id": "7a308a2019fd4033ac7bb81602dd3173"
+    }
+  ],
+  "scope": "Screen the other 15 primary ExoMolHR files. N2O has its own HITRAN and separately requested intensity-limited remote comparison. Recompute thermal line strengths at three temperatures. Sum nearby thin equivalent widths for a generous elemental budget and a separate FastChem rainout envelope. Record strongest nearby transitions separately from the 25 km/s core sums.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "mode": "data/hr",
+    "numpy": "2.1.0",
+    "outer_kms": 65,
+    "python": "3.12.2",
+    "solar": 2,
+    "stress_bar": 10,
+    "window_kms": 25
+  },
+  "started_at": "2026-12-21T04:21:05.008539Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "4634f1f88b87476196b8c29c425564ab"
+}

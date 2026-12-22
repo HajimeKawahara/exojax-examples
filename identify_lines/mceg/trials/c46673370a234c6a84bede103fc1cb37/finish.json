@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:57:23.265943Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "improved_omit": {
+      "unit": "1",
+      "value": 17.0
+    },
+    "stars": {
+      "unit": "1",
+      "value": 19.0
+    }
+  },
+  "outputs": {
+    "seqBlue_fits.csv": "13b32ff057102481550d8d19bd8c71f6aff62764475e67d348a1227396204c24",
+    "seqBlue_profiles.csv": "07ba7dce5286220d70edafed627a04f2d02e5e648786ee87eae388b201f4f5cf",
+    "seqBlue_scores.csv": "d43bae337b196bf9a0247bb21e68f1b8123f1edc6ca334fc9cdefdd83b9f95e8"
+  },
+  "referenced_outputs": {
+    "seqBlue_profiles.csv": 1049387
+  },
+  "start_sha256": "9aaf1cd03fb915fb86fa4141d5f0a64c39a90935a2c4d4f2b73b67fc40105fef",
+  "summary": "At transmission >=0.85 with unit blend scale, omitting the seven H2S lines at 1.98139 improves both throughput estimates in 17/19 comparison objects. The L8.5 and L5gamma exceptions favor keeping them. A 20 ppm response in one column does not transfer across L types. At 1.94519 only one object has sufficient pixels at this cut.",
+  "trial_id": "c46673370a234c6a84bede103fc1cb37"
+}

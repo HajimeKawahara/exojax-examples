@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:55:20.752313Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "changes": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "dates": {
+      "unit": "1",
+      "value": 17.0
+    },
+    "endpoint_gains": {
+      "unit": "1",
+      "value": 656.0
+    },
+    "improved": {
+      "unit": "1",
+      "value": 14.0
+    }
+  },
+  "outputs": {
+    "ammonia_peak.csv": "70ac4b0e9425590bfcc53b0e9d8042a8bd92ba04b63ed405eb678f4b6dc66530",
+    "ammonia_peak.pdf": "a026af8a6e9fa48e5d1d78f2f27f5a3e59523658c7e4ed09cc3f5dbb361caa13"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "849c79fc144c686513d37a88aab16dcc5ffb031dedd5315f790a1e3f0dbd17e0",
+  "summary": "All 656 fixed-shape endpoint gains reproduced. Revised whitening reverses only one of the 656 signs in a slit re-extraction against omission. With finite shape priors both orders still favor the revised position on 14/17 primary dates with other standards. CRIRES+ medians peak at 1 in A and 1.5 in B. Both are broad.",
+  "trial_id": "5c4d4f24a94c418d8820cff50012072d"
+}

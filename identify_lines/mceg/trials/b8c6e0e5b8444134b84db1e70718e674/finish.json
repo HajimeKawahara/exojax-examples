@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:45:56.171997Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "controls_positive": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "rrScale77_fits.csv": "6c70162c8ac1e838a600f6c5f09d4b7c4b56563532c86b115a8f7ac5206f8229",
+    "rrScale77_profiles.csv": "7ca8d77610d9380a90f2c28011adee1c68bc363c548551f6de40b8efbaa34f28",
+    "rrScale77_scores.csv": "3d8c00404a6cdafea3e4b56aa8ca53541ad16c6f4de3a6d872ccf16043e598c9"
+  },
+  "referenced_outputs": {
+    "rrScale77_profiles.csv": 2705118
+  },
+  "start_sha256": "19bcc826a689a7d08811d3e160c1e20182d0509fbac4e8f1c53e90ef289cfd38",
+  "summary": "One of six reference sites favors the ten percent weakening on a majority of covered dates. The 2.309676 test improves on 15/20 dates, while 2.314984 has no improvements on 20 nights. Coverage at 2.316570 is only three nights.",
+  "trial_id": "b8c6e0e5b8444134b84db1e70718e674"
+}

@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:47:53.051544Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "narrow": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "para": {
+      "unit": "1",
+      "value": 17.0
+    },
+    "wide": {
+      "unit": "1",
+      "value": 15.0
+    }
+  },
+  "outputs": {
+    "rrJ79_fits.csv": "1507ee2300eb85c8d8690b5692027e59023ef69bc4e042dd669e439d3c95a9f9",
+    "rrJ79_profiles.csv": "1231201c6a3e5572f7a7318205b239ebcc1cb38e8bea9855297b2f0d590ac719",
+    "rrJ79_scores.csv": "e705bcc1cdba997a779f2e78aea0026378b6f689c0be9633728ee28548231f9b"
+  },
+  "referenced_outputs": {
+    "rrJ79_profiles.csv": 1176102,
+    "rrJ79_scores.csv": 1133546
+  },
+  "start_sha256": "87857475190508475d530d85225aacdee5a4b5910207f4e7a20173a7257ccdbb",
+  "summary": "At 2.24378 the doublet narrowing helps 4/20 dates. Widening helps 15, reducing other water helps 15, and weakening only the para component helps 17. Omitting methane helps none. The prediction from the other clean J=13 pair fails.",
+  "trial_id": "a8bfb26209d64fa280d933a1b085ac98"
+}

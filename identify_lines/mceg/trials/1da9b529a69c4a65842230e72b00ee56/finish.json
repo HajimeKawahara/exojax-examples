@@ -1,0 +1,26 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:58:31.923534Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "comparisons": {
+      "unit": "1",
+      "value": 108.0
+    },
+    "max_change_bound": {
+      "unit": "1",
+      "value": 0.03
+    }
+  },
+  "outputs": {
+    "refitOther.csv": "7dc733ff1dbf829de784a772f349f6f9699f5e11ccc6f748bde204085c8e0a0c"
+  },
+  "start_sha256": "f12232f85fcac417aa6d1bee7f06f0649747dd58773863e6bfbc94f240671d2b",
+  "summary": "108 direct checks. The independent fit preserves the empirical displacements at 1.742305 and 1.56890, confirms the failed companion of 158438, and changes the sign at 1.516945 on B in m119 with background updates. In m113 only the joint doublet fits in this version include both partners. Use testTwin for conditional contrasts.",
+  "trial_id": "1da9b529a69c4a65842230e72b00ee56"
+}

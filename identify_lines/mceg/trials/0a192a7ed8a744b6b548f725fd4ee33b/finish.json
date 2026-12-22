@@ -1,0 +1,29 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:54:56.376145Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "gains": {
+      "unit": "1",
+      "value": 248.0
+    },
+    "steps": {
+      "unit": "1",
+      "value": 15.0
+    }
+  },
+  "outputs": {
+    "nhFitSlit.csv": "37ad99d93056d1c5bae41e79e0e152c0b0154e159876b21b2cbfb3466b3af140"
+  },
+  "referenced_outputs": {
+    "nhFitSlit.csv": 806613
+  },
+  "start_sha256": "b52c5a2645d7638de8e83761524bd1997c6353f80c128c9e1bf2517c446516a9",
+  "summary": "Profile on Slit with whitening after the water width correction. All 248 fixed-shape end point gains reproduced within 1e-6.",
+  "trial_id": "0a192a7ed8a744b6b548f725fd4ee33b"
+}

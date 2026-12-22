@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:14:06.237919Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "h2s_A110": {
+      "unit": "1",
+      "value": 45.0
+    },
+    "orders": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "projected_h2s_A113": {
+      "unit": "1",
+      "value": 8.37
+    },
+    "projected_h2s_B113": {
+      "unit": "1",
+      "value": 14.05
+    }
+  },
+  "outputs": {
+    "hydBand_fits.csv": "9cc40060ff4f0ef744307beefe895b1dc87402b419a69b9a6137e18e3c77b2db",
+    "hydBand_profiles.csv": "eab7162d029aa48023f9da24f4a10947de2df5bc69113b1957cb15b6253204d6",
+    "hydBand_tests.csv": "137e5e2c7fb0b4a8afda06711bf473b1d8a3ef7d2b916aabd34c2a5d3615831c"
+  },
+  "start_sha256": "9a2226f4d8dfe93d5c2047d9d5863f65f41bf67992e4665d8dd109c9ea54d05f",
+  "summary": "The fitted FeH component improves off-target RMS in both orders. Removing it projects positively for 1.62739 A but the unprojected gains are negative and B does not repeat it. H2S near 1.5900 survives simultaneous FeH and CH4, with projected gains above 8 for both sources in both objects. Order 110 A reaches the H2S ceiling.",
+  "trial_id": "9598ea66f1ea4a7aa896eb09ec9b04b7"
+}

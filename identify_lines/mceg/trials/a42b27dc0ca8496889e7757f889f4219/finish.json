@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:38:04.188948Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "gain_shift_245991": {
+      "unit": "1",
+      "value": 24.44677
+    },
+    "positive": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "tested": {
+      "unit": "1",
+      "value": 9.0
+    }
+  },
+  "outputs": {
+    "alternative_B.csv": "35172e101ee49a04d34c92154657145f15f7dd652327cb5d144f0ac3d14fdd7f"
+  },
+  "start_sha256": "bb4cc67cab65bcfef874730926a3660aa8a6852e267fbe5530aa479a12a6585a",
+  "summary": "All nine fixed A choices give positive B gains against the calibrated published fit. Shifts lead all three categories. The -0.30 cm^-1 shift for 245991 gains 24.45 on B, but fails the laboratory energy test. The B direct model slightly favors strengthening 169420 over shifting 332907 at 1.50227. Test competing blends.",
+  "trial_id": "a42b27dc0ca8496889e7757f889f4219"
+}

@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:21:38.879151Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "minimum_correlation": {
+      "unit": "1",
+      "value": 0.34069
+    },
+    "traces": {
+      "unit": "1",
+      "value": 185.0
+    }
+  },
+  "outputs": {
+    "classicSeed.csv": "5cae733ffb5c9c61cc323d524f88145678738a5f8c1cb6cc276792eecb39e279"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "33519dc7f435b037e456f92edff0c7589d247bb213296fdb72dafcca624dada8",
+  "summary": "185 of 208 traces pass the spatial and noise screening. Full-chip cross correlations peak at median +13, +7, +1 and +6 km/s at the earlier setting and +12.5, +5.5, +0.5 and +2.5 at the later setting. Segment offsets show curvature and roughly 9 km/s change over a chip. Fit a polynomial on controls.",
+  "trial_id": "b9a4f9394d074d7b989d7e853547ad2e"
+}

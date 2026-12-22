@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:22:02.815000Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "channels": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "maximum": {
+      "unit": "1",
+      "value": 4.590124
+    },
+    "samples": {
+      "unit": "1",
+      "value": 17503.0
+    }
+  },
+  "outputs": {
+    "classicSky.npz": "e50efd643a0f485603bc12840f66578d013d98b2142c0f36e3dfbacc5cb32841"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "da3e462f28c46c7683784d7806f29ad12af6cff85f4a1dd9ed337ae171cde1de",
+  "summary": "The common observer grid covers both old CRIRES settings with 17503 samples at half a km/s. The four nonnegative opacity arrays reach 4.59 at the native sampling.",
+  "trial_id": "a478d64e9cfd4811a37397fc554cf503"
+}

@@ -1,0 +1,29 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:13:06.380515Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "series": {
+      "unit": "1",
+      "value": 70.0
+    },
+    "stellar_sets": {
+      "unit": "1",
+      "value": 15.0
+    }
+  },
+  "outputs": {
+    "companion.pdf": "2efac12f627f57cb9649eb63c900fa0da16b859738b54f517874f6696fe1866c",
+    "companion_nights.csv": "91ab3bfa95940d27ccdf31c2fc3be975d95ebeffc7d10acdba881b3c317fe2fd",
+    "companion_stars.csv": "2c3cac3ad39800ea19401f87d702eab71ed384fb922f0183d514ab959baa4d15"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "69cb408eaa7b32405860bd0cf01124ab5d7d1b33a475ef502e7100b06e7ab9ac",
+  "summary": "The 1.73535 um midpoint improves 13/14 blended 2018 dates and 6/6 later dates. In PSF spectra, against all strength and reversal controls, 14/14 A dates and 10/14 B dates improve. The two main H scans in other stars have positive competing peaks. No unique energy determined.",
+  "trial_id": "66e2c55299ab4eb4ad8b03ff4e827ab4"
+}

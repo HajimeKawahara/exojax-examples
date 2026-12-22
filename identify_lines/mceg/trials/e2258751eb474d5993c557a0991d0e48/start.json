@@ -1,0 +1,65 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python branch_overlap.py",
+  "expected_outputs": [
+    "branch_open.csv",
+    "branch_background.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "branch_overlap.py": "de36eabc029a0034e27ef3635d90c2577fca255801e8929a0a8197d0cbd13a71",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/12C-16O__Li2015.pf": "0a6c56318875a4cf6bfc7f8aa9b5609865025c922bf0ccf42f6b017c1ed29b43",
+    "data/12C-16O__Li2015.states.bz2": "13af2d92a1e462232a5d8eda96c24a5099f57ed7685b03ce3628d277656f2fdc",
+    "data/12C-16O__Li2015.trans.bz2": "20a9aa869fdede362300a26f818bad21130f1f2b73f477d38b2d39d8bb361410",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/op_A76.npz": "b51a40e055094fb427733685f21af196c6a16ff2f8cdad59ae711ca317097d5a",
+    "data/op_A77.npz": "2e9c3a2f6172b11d9392e9b96c82d0471f84b68f0a4fec86820fca261bca1da6",
+    "data/op_A78.npz": "7d14527e296a55769bf02661d390d6d25a4e4d2dd010a6132ff1017349391169",
+    "data/op_A79.npz": "ada719594b6a17ec60a46d4e573ace55e1dc5bb6556bccd4c58d102300f93ece",
+    "data/water42.npz": "2975a1e7a8727f950276124c531d58aa6c0cd2be912fca4472b6d8783b5046fe",
+    "data/water43.npz": "925a4691b4f2f1940994c0ab5193f94d424901510bee435654d5c8857a45fd0e",
+    "data/water44.npz": "5c26528fa52e2894e91b50fd25e01505b2ebb182c8d4d0bec694ce725b8646db",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "80ba82feb2af2a5fbff2fc3ee0e97aaf19f1b369775f5baab3f932a1148c9bf3",
+      "trial_id": "7d9d0209057d4ed1afea43d123a7a5a8"
+    },
+    {
+      "finish_sha256": "28ec8502e6f52f36d89b2cf3b9c546a24f90efd2c61468d3c744c3bb0a23da86",
+      "trial_id": "0d56769c37e744cd82fb78bb173e5e90"
+    }
+  ],
+  "referenced_inputs": {
+    "data/12C-16O__Li2015.trans.bz2": 1403037,
+    "data/levels.npz": 16650480,
+    "data/op_A76.npz": 3119250,
+    "data/op_A77.npz": 3276346,
+    "data/op_A78.npz": 3086546,
+    "data/op_A79.npz": 3131514,
+    "data/water42.npz": 4458028,
+    "data/water43.npz": 4808788,
+    "data/water44.npz": 5236420
+  },
+  "scope": "Post-selection control for the strongest water line within 20 to 65 km/s of each Table 4 site in orders 76 to 79. Translate each pair together across its order. Compare the nearest overtone CO transitions.",
+  "settings": {
+    "backend": "CPU float64",
+    "co_floor": 1e-25,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "spacing_kms": 1,
+    "strength_floor": 1e-26
+  },
+  "started_at": "2026-12-21T17:31:39.493993Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "e2258751eb474d5993c557a0991d0e48"
+}

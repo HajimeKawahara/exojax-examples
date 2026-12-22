@@ -1,0 +1,41 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u isotope_caps.py",
+  "expected_outputs": [
+    "isotope_tests.csv",
+    "isotope_best.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "data/iso_mn.txt": "097417338b0304a0e1807f42f204fb33947e18b71946b505e38efd92daa44521",
+    "isotope_caps.py": "c76549c5a20f216d345f012a6e43d5753e13a43bc3728a27cef86d5ba2e57cc1",
+    "mceg/evidence/carrierFirst.csv": "73d8e4640b2503b230aa236f9c60facc564e2f0e2eb4ea6cbf88bdead3a0577f",
+    "mceg/evidence/carrierMore.csv": "a8e4b23d830d29dba84159ae1f6d17db5688447d7835ac19a6fe1c6bdcc8a7ac",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "0f8bf61bd98677cd38da7e06cc9ffd5cd503296734d22dc5aae73102e7b1387f",
+      "trial_id": "17a8c85bea724e98ab7f15aa3eef8c7f"
+    },
+    {
+      "finish_sha256": "38b84283efd2f0d0c9966013b760d6d39ec83086efc55e561387b2a8f99e03e3",
+      "trial_id": "fa7d88c76c5d419c8d4add54509108e6"
+    }
+  ],
+  "scope": "Check off-order transfers under ExoJAX terrestrial isotope fractions, FastChem rainout and tenfold stress tests. Use the published B flag when deciding whether both components must improve.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "mix": "ExoJAX iso_mn",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "regions": 18,
+    "temperatures": "1000,1500,2000"
+  },
+  "started_at": "2026-12-21T06:09:25.478732Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "fc2467b15b8844c1b956ab5fdb7a1cf3"
+}

@@ -1,0 +1,29 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:19:22.905517Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "gain_A": {
+      "unit": "1",
+      "value": 14.27
+    },
+    "gain_B": {
+      "unit": "1",
+      "value": -0.16
+    }
+  },
+  "outputs": {
+    "field104_fit.csv": "fcac967379991643ea196513f161276ce50e9d52dbc241574593594ca215c11e",
+    "field104_profiles.csv": "ca7322b7d711de0032aef41ad0e7e6702d6ca5efc740e856dbcb19ac3412577c",
+    "field104_scores.csv": "6ad6e7ea84aba5b54d6776c02cd0768fc95084e70fd524cd9fa62c1c43e71971",
+    "field104_tests.csv": "85ed38fd7a2e0d9afff8984a857f679268c648479df5a405042b8b2e52c5c9d0"
+  },
+  "start_sha256": "7c5a026a195abf4cd6d2384a207e923d0b87da1e97f81dd5c31792c9a3890630",
+  "summary": "1.72719 has a positive fixed gain on A for 289312, with no corresponding gain on B. A strong nearby line has no POKAZATEL normal-mode labels. Evaluate the symmetry-based assignment separately.",
+  "trial_id": "ed448f9799ed4dda8450e599f8ee0ba2"
+}

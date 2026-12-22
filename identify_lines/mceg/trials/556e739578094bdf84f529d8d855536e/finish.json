@@ -1,0 +1,26 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:21:27.507780Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "comparisons": {
+      "unit": "1",
+      "value": 117.0
+    },
+    "nights": {
+      "unit": "1",
+      "value": 29.0
+    }
+  },
+  "outputs": {
+    "nightStars.csv": "d9ca5b7a84ec244d9dc287403f2d6d161a0a8c20289634134379e7d64eebd933"
+  },
+  "start_sha256": "3c7b4439acc3aa4eb874befb7701aad6d4c33e56b436d1186c7d1a753a5446a8",
+  "summary": "Of 29 nights, the 1.52085 and 1.78675 projections are positive in all for both components. At 1.798287 they are positive on 27/26 nights but B shows a moving component. At 2.02351 this falls to 24/14. The response at 1.50227 may move partially with the Earth. The night projection uses narrower common pixels and a free slope. Masked means were dropped.",
+  "trial_id": "556e739578094bdf84f529d8d855536e"
+}

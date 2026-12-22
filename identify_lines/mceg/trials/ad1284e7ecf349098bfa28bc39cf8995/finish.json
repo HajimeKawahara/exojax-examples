@@ -1,0 +1,26 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:01:29.874011Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "CO_A": {
+      "unit": "1",
+      "value": 3.38
+    },
+    "CO_B": {
+      "unit": "1",
+      "value": 3.42
+    }
+  },
+  "outputs": {
+    "branch73.csv": "5d7f0a5936ef405f175ee07966bc4c4e748e71f268f60e50ab85a1c0d8a61cfa"
+  },
+  "start_sha256": "69a0bcbe5015d8f784a43fbd98f3147a0b9e190c7fa8345dad4ffb203eb4d579",
+  "summary": "The measured CO widths and shifts give only small gains at 2.44152 um. Halving CO or narrowing the CO lines is disfavored. Narrowing 395357 improves both backgrounds. Reducing its intensity to 10 percent fails in B's direct model and is far outside the HITRAN coefficient ratio.",
+  "trial_id": "ad1284e7ecf349098bfa28bc39cf8995"
+}

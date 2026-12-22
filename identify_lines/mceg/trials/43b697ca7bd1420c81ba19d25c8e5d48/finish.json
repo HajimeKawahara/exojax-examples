@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:26:08.159685Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "weak_A": {
+      "unit": "1",
+      "value": 0.000613
+    },
+    "weak_B": {
+      "unit": "1",
+      "value": 0.000438
+    }
+  },
+  "outputs": {
+    "hotDisk_A.npz": "a562f61fdbd56fd3a4b16a05e40f04d297ecc7546b9557d5d29e5d50059ecaca",
+    "hotDisk_B.npz": "15b4bb5da5a4c9a232b5701573f3a4d80b91df17573e3e843ddadc1ce0d66764"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "5eadd8914933dcdf92c8e7da998adbf0bf2512206a4dd80ad06283b1105f6146",
+  "summary": "Adding the weak water background deepens the core by 0.00061 in A and 0.00044 in B. The three-line change reaches -0.00525 and -0.00293 after restoring the background. The original disk and three-line templates match before adding the weaker lines.",
+  "trial_id": "43b697ca7bd1420c81ba19d25c8e5d48"
+}

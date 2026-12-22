@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:29:09.216827Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls_min": {
+      "unit": "1",
+      "value": 50.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 45.0
+    },
+    "nominal": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "relaxed": {
+      "unit": "1",
+      "value": 28.0
+    }
+  },
+  "outputs": {
+    "rrGrad92_fits.csv": "3d6e09444714b91bce349eeb73667ad88b15cea87bef089ca0fba0c41b476f94",
+    "rrGrad92_profiles.csv": "2b339fa2127bbf36ca94902d79feba1ae08be0354a1169b57af8ea4b5e6e07c0",
+    "rrGrad92_scores.csv": "657651fb860c94fce0a9e620ea31e0e7e4c2b9da7267f900cd043570056859f9"
+  },
+  "start_sha256": "d4e0202ea68233ab09f3b1b653c0c7feae7d2620d25ec3b39f0915f0ab317d6f",
+  "summary": "Only 45 calibrations are available and the smallest control set has 50 pixels. There are no valid tests at T >= 0.85. At 0.65 the H2S and NH3 omissions give 15/28 and 13/28 positive comparisons. Keep the Br delta residual unassigned.",
+  "trial_id": "efab249c2103495cb5b3ff3d94830c09"
+}

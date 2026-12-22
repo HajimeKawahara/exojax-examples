@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:16:55.432675Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "minimum_ref_A": {
+      "unit": "1",
+      "value": 156.54
+    },
+    "minimum_ref_B": {
+      "unit": "1",
+      "value": 76.14
+    },
+    "profiles_per_component": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "heatRed.csv": "e74a7e95312060da92dac0296bb686a42be3458af6eff508505ff7a052dd733d",
+    "heatRed.txt": "ae77b72182e1f4fc84bd6be79883fdc8a17d29fbad31500332107ffcf7fe6321"
+  },
+  "start_sha256": "9308c1c199306818f31cc90be339fe9c5528663aa32e64f796abc6df3cbcd8c3",
+  "summary": "At 2.44152 um the 395357 position change favors both components in the calibrated reference for every profile even after tilt and velocity projection. At the alpha=0.21 control minima direct gains are +149 and +76. Some other fits worsen in B. Including 389369 or changing the pair intensity to the HITRAN coefficient does not improve the reference gains.",
+  "trial_id": "053e0eafcc3a4bcba9246f02f8465e2e"
+}

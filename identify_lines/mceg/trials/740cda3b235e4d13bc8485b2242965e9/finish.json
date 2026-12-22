@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:39:06.098560Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "kept": {
+      "unit": "1",
+      "value": 48419.0
+    },
+    "near": {
+      "unit": "1",
+      "value": 2937656.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 44635822.0
+    }
+  },
+  "outputs": {
+    "btAll03500.npz": "859a890a18530c48aac33ac8cf8269cce0f19746c6a10aadba37a866309b832f"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "9de17a27582e16a9234e1b134334b57e7554f877d264f15ba74fa7359ec07115",
+  "summary": "Retained 48419 local BT2 transitions out of 2937656 within 5 inverse cm of the selected sites before quantum matching, at an 1800 K cutoff of 1e-27.",
+  "trial_id": "740cda3b235e4d13bc8485b2242965e9"
+}

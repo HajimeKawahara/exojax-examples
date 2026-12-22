@@ -1,0 +1,26 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:48:58.150795Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "total": {
+      "unit": "1",
+      "value": 34.0
+    },
+    "usable": {
+      "unit": "1",
+      "value": 32.0
+    }
+  },
+  "outputs": {
+    "nightRev.csv": "c0a6a67acb0dce2075b417ab78cf705cd8b86467b2d41359d2d6d7bcacebf483"
+  },
+  "start_sha256": "ccc97f83f42ff4e391069e0453a745cb39667a64165f8ac3d5933c31c3bb0eaf",
+  "summary": "32 usable series with 29 nightly groups. The 1.56890 updated doublet is positive on 29 and 28 nights. The 1.742305 linked response is positive on all nights with small motion in both components. The B amplitudes at 1.75064 and 1.995506 are sensitive to apparent motion. The A signal at 1.506747 is not robust. 2.003437 has insufficient common pixels.",
+  "trial_id": "360a08064c9b458485e7ea9bad870f87"
+}

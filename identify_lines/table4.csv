@@ -1,0 +1,46 @@
+order,rest_um,shape,absorbers,A,B,T6,note
+73,2.44152,emission,H2O+CO,Y,Y,N,
+76,2.34465,absorption,H2O+CO,Y,Y,N,
+76,2.34201,absorption,H2O+CO,Y,Y,N,
+77,2.32392,emission,H2O+CO,Y,Y,N,
+77,2.32248,emission,H2O+CO,Y,Y,N,
+78,2.29393,absorption,H2O+CO,Y,Y,N,CO bandhead
+78,2.29338,emission,H2O+CO,Y,Y,N,CO bandhead
+79,2.25475,emission,H2O,Y,N,N,
+79,2.24378,emission,H2O,Y,Y,N,possible paired residual
+81,2.18466,emission,H2O,Y,Y,N,also m82
+82,2.16681,emission,H2O,Y,N,N,telluric Br gamma
+83,2.14736,absorption,H2O,Y,N,N,
+85,2.09493,paired,H2O,Y,Y,Y,
+85,2.08698,paired,H2O,Y,Y,Y,
+85,2.08420,absorption,H2O,Y,Y,N,also m86
+86,2.07405,absorption,H2O,Y,N,N,
+88,2.02351,emission,H2O,Y,N,N,possible telluric CO2
+90,1.98139,absorption,H2O,Y,Y,Y,
+92,1.94519,emission,H2O,Y,Y,N,possible standard star H
+100,1.79740,paired,H2O,Y,Y,Y,also m99
+100,1.78683,paired,H2O,Y,Y,Y,
+100,1.78667,paired,H2O,Y,Y,Y,
+101,1.78081,absorption,H2O,Y,Y,N,
+102,1.75665,absorption,H2O,Y,Y,N,
+102,1.75064,emission,H2O,Y,N,N,
+103,1.74238,paired,H2O,Y,Y,Y,
+103,1.74223,paired,H2O,Y,Y,Y,
+103,1.73535,absorption,H2O,Y,N,N,
+104,1.72719,paired,H2O,Y,Y,N,
+106,1.69776,absorption,H2O,Y,Y,N,
+110,1.62739,absorption,H2O,Y,N,N,
+114,1.56890,paired,H2O,Y,Y,Y,
+115,1.56397,paired,H2O+CO,Y,Y,Y,
+115,1.56383,paired,H2O+CO,Y,Y,Y,
+116,1.55114,paired,H2O,Y,Y,Y,
+116,1.54166,paired,H2O,Y,Y,Y,
+117,1.53842,paired,H2O,Y,Y,Y,
+118,1.52595,paired,H2O,Y,Y,Y,
+118,1.52085,emission,H2O,Y,Y,Y,
+119,1.51877,absorption,H2O,Y,Y,N,weak in m118
+118,1.51700,paired,H2O,Y,Y,Y,also m119
+119,1.51689,paired,H2O,Y,Y,Y,
+119,1.51700,paired,H2O,Y,Y,Y,
+120,1.50227,absorption,H2O,Y,Y,Y,
+121,1.48459,absorption,H2O,Y,Y,Y,

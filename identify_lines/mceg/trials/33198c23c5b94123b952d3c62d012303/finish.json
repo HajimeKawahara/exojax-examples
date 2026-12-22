@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:43:05.404189Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "core": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "fixed_1000": {
+      "unit": "1",
+      "value": -3.152
+    },
+    "fixed_1100": {
+      "unit": "1",
+      "value": -9.79
+    },
+    "projected_1000": {
+      "unit": "1",
+      "value": -2.132
+    },
+    "projected_1100": {
+      "unit": "1",
+      "value": -5.433
+    }
+  },
+  "outputs": {
+    "t6H2S_fits.csv": "6448d4bd693d3ba8ce10991984aea9d9ea2f7014bb0a1fafd9c519daa7693b90",
+    "t6H2S_profiles.csv": "95d67e0195c1f2cfc07562636eb018a22d6260659fc5d42c57b05ed4bb83ac42",
+    "t6H2S_scores.csv": "5c235d8b65889b3349e38beefcee58bff346fd9671022d6920316c9772ebb5e5"
+  },
+  "start_sha256": "5366c224c1c6cd183200a5c1a70dfa1d2fba89e5ce7d1224d5791327827fd45f",
+  "summary": "Dropping the seven sulfur lines from a 25 ppm surrogate worsens the T6 comparison at both reference temperatures. Projected changes are -2.13 and -5.43 and fixed changes are -3.15 and -9.79. The core already has an absorption residual. A half-ammonia alternative gives opposite signs with and without continuum projection. This is a single independent spectrum and the 1000 K surrogate reaches two fit bounds.",
+  "trial_id": "33198c23c5b94123b952d3c62d012303"
+}

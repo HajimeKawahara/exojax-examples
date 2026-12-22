@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:48:01.663585Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "curves": {
+      "unit": "1",
+      "value": 296.0
+    },
+    "empty_core": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 37.0
+    }
+  },
+  "outputs": {
+    "uHred.csv": "888e0f60040e876a7324fbf6977549e6249151f33f897e20ea22ec7e168196e1"
+  },
+  "referenced_outputs": {
+    "uHred.csv": 1389339
+  },
+  "start_sha256": "ff1f46d952becea90fed663abb83f33516c6e8728b1ee9b8dbc6f64519850c55",
+  "summary": "All 37 order/transition pairs give complete curves. Six restricted curves have no surviving central pixels. Retain only as coverage diagnostics.",
+  "trial_id": "f79a5fd933954996843cbfc5de37b771"
+}

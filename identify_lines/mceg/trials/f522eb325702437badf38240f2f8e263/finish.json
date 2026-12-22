@@ -1,0 +1,26 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:21:03.638053Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "network_B": {
+      "unit": "1",
+      "value": 6.84
+    },
+    "transferred": {
+      "unit": "1",
+      "value": 7.0
+    }
+  },
+  "outputs": {
+    "other104_B.csv": "a7d6d0c589d93f22dcda9f890c3644c1065b741c03db552fa65aefa1a96f68f4"
+  },
+  "start_sha256": "77497d2c16f257dd95c3572e10d0410d75f1ff6a2c94dd73eaf6bb47c52d536c",
+  "summary": "The indexing prediction for 395436 improves B by 6.84. The strongest free shift on A worsens B. Strength and width alternatives at other transitions transfer at least as well as 395436. Keep 1.72719 ambiguous pending a joint test.",
+  "trial_id": "f522eb325702437badf38240f2f8e263"
+}

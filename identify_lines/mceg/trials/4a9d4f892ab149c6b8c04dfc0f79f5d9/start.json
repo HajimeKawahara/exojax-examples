@@ -1,0 +1,76 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 10 taskset --cpu-list 40-52 python -u bt2_transfer.py btDisk",
+  "expected_outputs": [
+    "btDisk_A.npz",
+    "btDisk_B.npz",
+    "btDisk_lines.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "bt2_transfer.py": "8de07e5522d9ccbf4966075f9afa734d632e967bf478750eb40016565ba826bb",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/condHot_A.npz": "6edf6c8c7725d1e3935fdc58efc39e8d7fde501ecc636cd388463c141a41887c",
+    "data/condHot_B.npz": "c227badb878430905c2afde78022baae1f3e9c57d67fb242e02072b179cbf4e3",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/slabMM_A_layers.npz": "4dab23d8cab0e7d655143989bb88c1a2cae4ff9643f6d95285631296b54ecd10",
+    "data/slabMM_B_layers.npz": "761f33816e0fb6c7a7ad4760553a07984f6a95b21d94233729c10773f56fc77d",
+    "data/water42.npz": "2975a1e7a8727f950276124c531d58aa6c0cd2be912fca4472b6d8783b5046fe",
+    "data/water43.npz": "925a4691b4f2f1940994c0ab5193f94d424901510bee435654d5c8857a45fd0e",
+    "data/water44.npz": "5c26528fa52e2894e91b50fd25e01505b2ebb182c8d4d0bec694ce725b8646db",
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626",
+    "mceg/evidence/branch_open.csv": "a0b592b638a74035fe1895e5e120b9293adeab4a5f18f8042aa2705fa5a14c5b",
+    "mceg/evidence/bt2_width.csv": "6491142d91c50bc2f8b94659196ed8d53d97717c15af6fd34bb538ed4eace4b1",
+    "mceg/evidence/strength_controls.csv": "a5275dc0b3c40ed992b991680baf84ecbdad957717b171f92b8ddaea5103ecd4",
+    "mceg/evidence/wing_lines.csv": "b56b6b64f19dc83dc4b92b688ca8b62324884c297f11adf8e37d7e1cacb4d799",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "413a64a42ffbe75864d44a2dae7f7374f4ee377efab0086f851fe333a62786f3",
+      "trial_id": "26e6e9596d4f420f950b2c6e38982d9b"
+    },
+    {
+      "finish_sha256": "69505145cfdfca52fa422171fa5faa6fda14f0ed3068aa4bfe8e12847fee3e02",
+      "trial_id": "61bc30b03d9c4ec4af9b643b7aee6f60"
+    },
+    {
+      "finish_sha256": "0dd59d8dfec11590d9c89dafcb635d2b90177d79033141cd96471a36f9f9a5a4",
+      "trial_id": "e2258751eb474d5993c557a0991d0e48"
+    },
+    {
+      "finish_sha256": "81ca8cc08f8d4e9b64d15ede25a7974ae49993d2268c693ea0b33149c9e9ce5b",
+      "trial_id": "6d3df003b4594c299060e2b99a6ba527"
+    }
+  ],
+  "referenced_inputs": {
+    "data/condHot_A.npz": 1796891,
+    "data/condHot_B.npz": 1795654,
+    "data/levels.npz": 16650480,
+    "data/slabMM_A_layers.npz": 15472678,
+    "data/slabMM_B_layers.npz": 15480359,
+    "data/water42.npz": 4458028,
+    "data/water43.npz": 4808788,
+    "data/water44.npz": 5236420
+  },
+  "scope": "Borrow the J-dependent width factor from unselected transitions, compare just selected water, controls in the same J range and all water in a 48-layer disk-integration model.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "test": "All layers, pressure HWHM ratios held constant",
+    "width": "Equal transition weights in J 10 to 13, delta J = +1"
+  },
+  "started_at": "2026-12-21T18:44:25.051344Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "4a9d4f892ab149c6b8c04dfc0f79f5d9"
+}

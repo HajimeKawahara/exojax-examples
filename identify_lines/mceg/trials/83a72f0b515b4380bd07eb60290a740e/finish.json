@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:42:22.073917Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": -0.5093733613
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrCellMask_fits.csv": "8e1ba98baa5cb595710100e04c4ff8d4af1cefe33595bbe3df70acc9e58296ce",
+    "rrCellMask_profiles.csv": "7ecd02020041da0f1c6107de3ef79c4fc0cc64823f0972fc9c14247f4d9c7a7e",
+    "rrCellMask_scores.csv": "4318aa2293a298a8bab17dfffa78c9e63cf068f3b85766858d5a12f2546ce846"
+  },
+  "start_sha256": "d4ac4d4dee9ba829f9eefa663cd06d9df00f4396ca6c156df9124d3e88ef5a05",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 1.62739 cell 10/56 (2/20 nights), 0 and -0.509. 1.62739 cell_red 2/56 (0/20 nights), 0 and -1.65. 1.62739 cell_blue 33/56 (13/20 nights), 1 and 0.116. 1.62739 no_blue 45/56 (20/20 nights), 45 and 0.286. This control fit excludes both sulfur windows, matching rrMatch110. Removing the red hot methane lines worsens the fit and increases an excess flux on the red side. The blue-wing response overlaps the H2S signal.",
+  "trial_id": "83a72f0b515b4380bd07eb60290a740e"
+}

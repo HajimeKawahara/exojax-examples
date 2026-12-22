@@ -1,0 +1,81 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:20:34.873724Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "control": {
+      "unit": "1",
+      "value": 110.0
+    },
+    "core": {
+      "unit": "1",
+      "value": 23.0
+    },
+    "double": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "line": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "local": {
+      "unit": "1",
+      "value": 21.0
+    },
+    "pair": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "positive": {
+      "unit": "1",
+      "value": 22.0
+    },
+    "remove": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "residual": {
+      "unit": "1",
+      "value": 0.05683
+    },
+    "stars": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "strict": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "temp": {
+      "unit": "1",
+      "value": 1550.0
+    },
+    "triplet": {
+      "unit": "1",
+      "value": 21.0
+    },
+    "unique": {
+      "unit": "1",
+      "value": 23.0
+    },
+    "visits": {
+      "unit": "1",
+      "value": 24.0
+    }
+  },
+  "outputs": {
+    "apH15.csv": "783bbd4f9a77c67855a3e8f25928613fe5788f75d244b61c1ed9b24ed44128a0"
+  },
+  "referenced_outputs": {
+    "apH15.csv": 1911782
+  },
+  "start_sha256": "438dff28ba1167e7d8e12e22e5cf0cfd547b7c8ccd12fd60f152c6f8cea92814",
+  "summary": "At 1550 K at 1 bar, 23 stars cover the target on 23 of 24 fitted visits with two core pixels. Removing the local FeH group helps on 21 visits, doubling it helps on 0. Removing seven reference lines helps in 1 of 110 covered control windows. These are comparative tests. Visits and overlapping windows are correlated.",
+  "trial_id": "9b3cf4c2c6344c358bb6a6a7ae7d136b"
+}

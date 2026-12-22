@@ -1,0 +1,43 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:22:23.914103Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "models": {
+      "unit": "1",
+      "value": 63.0
+    },
+    "negative": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "profiles": {
+      "unit": "1",
+      "value": 126.0
+    },
+    "records": {
+      "unit": "1",
+      "value": 1134.0
+    },
+    "sites": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "supported": {
+      "unit": "1",
+      "value": 120.0
+    }
+  },
+  "outputs": {
+    "temp78.csv": "02a15b995631abc09c4f11ad7198268399c09dba447065d2ad2647ad1f6e2deb"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "9869fabf0c44a8994313bdfdb1a17156e2e91e680f445bd836162f31f09e8595",
+  "summary": "Order 78 retains 63 source and temperature fits with target data at 2 site(s). 120 of 126 projected profiles cover at least 70 percent of the template power. 48 of those give a deficit. This includes A, B where available and repeated temperatures. A missing external peak defaults to the nominal wavelength. Pool only after off-target temperature selection.",
+  "trial_id": "605af4ae81f44c148bf4b4e8929d3f86"
+}

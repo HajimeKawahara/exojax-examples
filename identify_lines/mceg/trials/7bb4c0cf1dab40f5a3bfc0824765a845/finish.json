@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T08:41:36.060329Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 1103.0
+    },
+    "max_rms": {
+      "unit": "1",
+      "value": 0.04579199818
+    },
+    "order": {
+      "unit": "1",
+      "value": 102.0
+    },
+    "variants": {
+      "unit": "1",
+      "value": 7.0
+    }
+  },
+  "outputs": {
+    "source102_A.npz": "1e60d7dc0cb8edcaf89953fb70436bc7bb9d6e2e2afb40b0fb18e4c11f6abc4d",
+    "source102_B.npz": "1b65d88bf33dde73e4509b476947ae57be9fb21958a75cec787fbf60a64b0371",
+    "source102_controls.csv": "213e993e77a55334bacc699b9e094c6a613c5024243256fe2e1d4b7ab458d5c8"
+  },
+  "start_sha256": "193bec77ec26d67a671bdaecf577976f6b88a2b373e9d08978dbcb925876579e",
+  "summary": "Order 102 has positive spectra and increasing log wavelength for both components. The largest control RMS is 0.0458. 1 cloud and 0 H2S estimates are at the upper bound. Use these nuisance fits as sensitivity checks only.",
+  "trial_id": "7bb4c0cf1dab40f5a3bfc0824765a845"
+}

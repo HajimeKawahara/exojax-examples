@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:42:24.102263Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 31.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": -0.36486304724999996
+    },
+    "psf": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dualCellMask_fits.csv": "bf0caa1b85af4cd4c24967fcd4b5dcbcca39783a5791273870c6163e4f1202ee",
+    "dualCellMask_profiles.csv": "44943162ea080acbc1943bf8adcd1974b8d1d5fea98c16108d858a19c61b20fc",
+    "dualCellMask_scores.csv": "55391214271eaa91139e48107785373795c93cb9af16f1de11e56e9a980ef8c3"
+  },
+  "start_sha256": "5dd2661a702fbb3d949d8615b9c7966337f2b2380aebd228a363c5a6c02a0e2f",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 1.62739 cell 6/48 (5 A, 1/14 nights, 0 fixed), 15/48, -0.365. 1.62739 cell_red 3/48 (2 A, 0/14 nights, 0 fixed), 5/48, -1.59. 1.62739 cell_blue 33/48 (15 A, 12/14 nights, 12 fixed), 29/48, 0.142. 1.62739 no_blue 38/48 (19 A, 13/14 nights, 37 fixed), 29/48, 0.235. Same mask as dualMatch110. The gas-cell mismatch predicts a change of the wrong sign in the red wing of the stellar residual.",
+  "trial_id": "a45b5a1787c74ed69869dbfb41cb5ee9"
+}

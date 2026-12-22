@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:54:34.703867Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "groups": {
+      "unit": "1",
+      "value": 44.0
+    },
+    "march_nights": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "mismatches": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "new_exposures": {
+      "unit": "1",
+      "value": 52.0
+    }
+  },
+  "outputs": {
+    "rr_log.csv": "e0be448e0c407ab0cf7f4bb8642d63e55f95217d12be3aaa20fbca3fef4585b5",
+    "rr_orbit.csv": "769a802bd27206cf20cc07000de0f30cde360303ebe7cb850d13e6050e76e6f5"
+  },
+  "start_sha256": "ad645ef342a9ca59df3b8205b42677a3bab69482217775748b74fae85beb9208",
+  "summary": "The coadd and model classifications agree on all 104 March and 312 February control order comparisons each. March B minus A pointings for the spectral IDs differ from Bedin Table 2 by 0.096 to 0.154 arcsec versus 2.25 to 2.36 for the file labels. Control RV splits are consistent in scale but not precise orbital measurements. All 24 spring entries are single-nod groups, not A-B nods. The FITS standard ID on May 3 group 1 differs from the log. Four February and no March standards differ by over 0.1 in airmass.",
+  "trial_id": "d9f282d93c7e4a3e85b22c17647b8741"
+}

@@ -1,0 +1,43 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:20:25.511261Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "central": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "full": {
+      "unit": "1",
+      "value": 34.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "spatial": {
+      "unit": "1",
+      "value": 33.0
+    },
+    "virtual": {
+      "unit": "1",
+      "value": 33.0
+    }
+  },
+  "outputs": {
+    "nodFit102_fits.csv": "b1274ecc82b98516668589ade45135c7ad67ffb9e03cc020161b3c8ee8f1dc1c",
+    "nodFit102_profiles.csv": "1b42a405ace6bf4f0a38d4586fbf8afaabf9c66dee786b64d6190b1bfe0bf4cf",
+    "nodFit102_scores.csv": "2d9572f1e9f6ba42c335c18ddb1a0a93bada9da45ada8ccb4d615bc78f751a8f"
+  },
+  "referenced_outputs": {
+    "nodFit102_profiles.csv": 5375772
+  },
+  "start_sha256": "3fc8ad6d6a46ca0288596b02cba6f51f92825051d9abcb8f635549e3f8238abd",
+  "summary": "Common throughput matches the parent PSF scores. At 1.75665 the virtual water correction improves 33, 33 and 34 of 42 local profiles. Only one common profile and no alternates have two clean core samples, so this tests the flanks. At 1.75064 the linked alternative improves 42/42 under each calibration. Counts follow common, separation-scaled and full nod response in that order at transmission at least 0.85.",
+  "trial_id": "4a94973aeb4e44cfa53dd4f25c83ac66"
+}

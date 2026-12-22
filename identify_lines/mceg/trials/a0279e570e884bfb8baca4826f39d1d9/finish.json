@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T06:31:23.627284Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "control_rms_a": {
+      "unit": "1",
+      "value": 0.0159
+    },
+    "control_rms_b": {
+      "unit": "1",
+      "value": 0.021
+    }
+  },
+  "outputs": {
+    "head76_A.npz": "01debd7bf5412f9307237d93b66874b0e8f5ec1e9bb5b7a5b1bc8a16dd0737b4",
+    "head76_B.npz": "1e45aa625b35ccf593925638e4b2dec5f3325f68bd895482af4f492037801114",
+    "head76_fits.csv": "3b48d925123967e3538cfefef65b74b27a03e6cab1500ca7ced699432e5569db",
+    "head76_samples.csv": "a25771f1e719075833a7dde64f5b691c54896a9a850395602f114f75b86817b3",
+    "head76_scores.csv": "dce0a8d1aeae70cabe846ad278c3353f845112a69050bb733338cd541d9e64ee"
+  },
+  "start_sha256": "0bf7377ecea308f3dff4121cddee0ed61c9f2f9955281e5214c5d26ead98d97e",
+  "summary": "The lowest RMS off target among these spectra is the uniform atlas rotation case with free contrast. Then central residuals near 2.34465 um fall to +0.008 and -0.006 and at 2.34201 um to +0.017 and +0.037. Halving the width of the water branch degrades both shapes on the angle-dependent background. The B contrast can hit its ceiling.",
+  "trial_id": "a0279e570e884bfb8baca4826f39d1d9"
+}

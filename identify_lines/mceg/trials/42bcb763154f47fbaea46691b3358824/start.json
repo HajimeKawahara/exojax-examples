@@ -1,0 +1,71 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u screen.py kfield 85 76",
+  "expected_outputs": [
+    "kfield_scores.csv",
+    "kfield_profiles.csv",
+    "kfield_tests.csv",
+    "kfield_fit.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/Luhman16A_m76_dataandbestfitmodel.dat": "a708f849d9d908d0943454d4d62eae5ff12bf90a9b8f0215bc0fca9ecb1626de",
+    "data/Luhman16A_m85_dataandbestfitmodel.dat": "ae6065fcd5f9b89031d15ab162639699de7b8b688eaf89a07328fd6527972c30",
+    "data/Luhman16B_m76_dataandbestfitmodel.dat": "f2b772fcdae0ffd8e7bde01734b4802352a0fa4ae3ff3dedf87e1e47c57864a1",
+    "data/Luhman16B_m85_dataandbestfitmodel.dat": "0217cc609c299723ef4471d801a9e396bd7265b643ad859987c943a6db098cdb",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/op_A76.npz": "b51a40e055094fb427733685f21af196c6a16ff2f8cdad59ae711ca317097d5a",
+    "data/op_A85.npz": "28a5b73bb0c84c5f8a74a540f447c0f25f720e0e5ef4784bce1820673bbcffe4",
+    "data/op_B76.npz": "298cb9bbfed6e47c76d2c483a4005fa2c83ffa89bb3e7517920864f635f0b8ce",
+    "data/op_B85.npz": "27aeac9c7d2c45b79d46c947f7974910c5e57a01f514d73296e2c068e5258f85",
+    "data/water42.npz": "2975a1e7a8727f950276124c531d58aa6c0cd2be912fca4472b6d8783b5046fe",
+    "data/water43.npz": "925a4691b4f2f1940994c0ab5193f94d424901510bee435654d5c8857a45fd0e",
+    "data/water47.npz": "dcd9cb7941a0e4b9ce2083debe0aacdcd17c9890fba8837d6a44f491b91a7cd2",
+    "data/water48.npz": "eb7cb2f3fca8eacfc0c04848eef9a02dc22c08e9c4cd85a76f6ddb3ceab801f2",
+    "mceg/evidence/kprior_linked.csv": "7d6fafeaea352a5f6ff665ba0a09b29f1260e0d55351a722511c0a6ba38c1c23",
+    "mceg/evidence/pilot_linked.csv": "70d388ee715f0339aa7a71246e9f2dc44135d0383df28cfc5de19947e5dec7d0",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "screen.py": "6588acd1bc54ead11e7d32053844ea7547a770df0388fd442565627ec379a0f5",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "c78daebfd07560ad127cbaf0cf02ae22eba3f793857e1032904b1c20394f9954",
+      "trial_id": "7ceb1e5b36684ab88d86fb1477bde907"
+    },
+    {
+      "finish_sha256": "6ea2752cadc38437850f35d4bbbf0e52ee2b5ddf4808b74b3790c5d10a4f6712",
+      "trial_id": "095295bd1ec74439a556dafd1a05f337"
+    },
+    {
+      "finish_sha256": "3624039c35ff9060c981a5ae928089cb1036cd5c8cb24af21b614a1e6c9ca112",
+      "trial_id": "d2115142484e4829aced08e4bab1b3e5"
+    }
+  ],
+  "scope": "Test fixed W2024 state changes and their joint effect on Table 4 orders 85, 76. Use the A OrthRAMP scores for comparison and hold all laboratory predictions fixed on B. No line-position fits.",
+  "settings": {
+    "backend": "CPU float64",
+    "core_kms": 50,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "guard_kms": 100,
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "min_pixels": 8,
+    "min_shift_cm_1": 0.03,
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-20T23:49:08.239285Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "42bcb763154f47fbaea46691b3358824"
+}

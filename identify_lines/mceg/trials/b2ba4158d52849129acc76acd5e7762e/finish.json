@@ -1,0 +1,45 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:40:46.476864Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "finite81": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "finite82": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "finite_both": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "free_both": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "nights": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "present": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "beamCalOuter.csv": "72e979806060425064d371613e5a7e52fecb337d48266d2effacea84be0a9e76"
+  },
+  "referenced_outputs": {
+    "beamCalOuter.csv": 329955
+  },
+  "start_sha256": "3f2f113469b452dad2997ab75ddf50ccbcd4da690e7f06aa54545e457c9ccc5c",
+  "summary": "At 0.85 with a different standard and finite calibration uncertainty the position change improves order 81 on 2/2 dates, 82 on 2/2 and both on 2/2. With free calibration shapes both improve on 2/2. The updated disk pair beats omission in both orders on 2/2.",
+  "trial_id": "b2ba4158d52849129acc76acd5e7762e"
+}

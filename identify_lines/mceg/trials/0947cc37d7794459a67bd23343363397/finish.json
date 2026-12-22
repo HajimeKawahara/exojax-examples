@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:36:46.176224Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "beams": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 864.0
+    },
+    "nh3_81": {
+      "unit": "1",
+      "value": 23.0
+    },
+    "nh3_82": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "orders": {
+      "unit": "1",
+      "value": 36.0
+    }
+  },
+  "outputs": {
+    "rrResolved_fits.csv": "2e5c77421a0a59a914f187e016e6abe49d15f8323ea0981ea188827716e95b31",
+    "rrResolved_profiles.csv": "a32d5d5fbcf65a8b7aa91f12f93df4cfeb173b3f15d1cbe37a47802f1f395267",
+    "rrResolved_scores.csv": "8070b393332396fd2edf79f88b1d404ee4f6063940b51a962fee12721e4d1834"
+  },
+  "start_sha256": "922c6f1ad0bd927946e33b4fab7c2b030b24b2ab6102374e8b87044d8a0e5727",
+  "summary": "The separately extracted 2020 beams favor the six NH3 lines in 23/24 order 81 tests and 24/24 order 82 tests at 0.85 transmission. All 24 improve at 1.75665 and 1.78675. None favors the full 2018 coadd shape at 2.25475 or 2.16681. The extractions reuse the two February nights.",
+  "trial_id": "0947cc37d7794459a67bd23343363397"
+}

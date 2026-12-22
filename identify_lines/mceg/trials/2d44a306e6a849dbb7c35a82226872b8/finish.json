@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:56:47.837582Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": -3.9139209985
+    },
+    "psf": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dual90_fits.csv": "ab6cb96ed0de0ca9989f3f28fd109669c27282218186f25ef3dbb06e6a8a6f25",
+    "dual90_profiles.csv": "aab0bc98232acae536cf0fc84defc6d18f907dda4524363be4c88fb121711a67",
+    "dual90_scores.csv": "3586952c083efc9fa51c70a10c71d55299237a4fb5463dcfc9f6967221d756ea"
+  },
+  "start_sha256": "c1f270b251aa36545fff71b186dcdb06c2440b13a037d97c94e49730485d2407",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 1.98139 no_seven 1/48 (0 A, 0/14 nights, 1 fixed), 3/48, -3.91. 1.98139 no_middle 15/48 (10 A, 3/14 nights, 2 fixed), 21/48, -0.139. 1.98139 no_h2s 1/48 (0 A, 0/14 nights, 1 fixed), 3/48, -4.54. Omitting the seven AYT2 lines worsens 47 of 48 PSF traces and 45 of 48 narrow extractions. This supports a contribution alongside other absorbers.",
+  "trial_id": "2d44a306e6a849dbb7c35a82226872b8"
+}

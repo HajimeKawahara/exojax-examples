@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T03:22:45.568848Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "drop_gain_A_289313": {
+      "unit": "1",
+      "value": 15.96
+    },
+    "drop_gain_B_289313": {
+      "unit": "1",
+      "value": 30.79
+    },
+    "scores": {
+      "unit": "1",
+      "value": 244.0
+    }
+  },
+  "outputs": {
+    "omitK.csv": "113dca9cdf8599ddd02b3a86d64d21c7238472e20994d301528c72170735da46"
+  },
+  "start_sha256": "cdc0fc41c82d415cf416e18e410e909ec70d76b91faaaadaea9884fc77711ff9",
+  "summary": "At 2.05458 the 289313 line at its revised position beats omission by 15.96/30.79 and the old placement by 51.02/25.99, with other listed changes held fixed. Both coadds support the new absorption at 2.44152, 2.08698, 2.09493 and 2.02351. The 116964 response at 2.08420 is weak in B. At 1.995506 link642 succeeds and 2.003437 fails.",
+  "trial_id": "8066e06ba7f640aea397f0cfbd92f32d"
+}

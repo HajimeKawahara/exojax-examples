@@ -1,0 +1,95 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 13 taskset --cpu-list 10-14 python -u spot_shift.py osCenter 2700,3000,3300 47 48 50 55",
+  "expected_outputs": [
+    "osCenter_scores.csv",
+    "osCenter_profiles.csv",
+    "osCenter_fits.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "anchors.csv": "f9fa2512256850494db6134ca99d0d7a2dd9fe9f78674c8efc87e39618f79d59",
+    "anchors.py": "5aef82040c1d74298a73c86016df8230ca14744c9266bac4ac986c78a368bc94",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/12C-16O__Li2015.pf": "0a6c56318875a4cf6bfc7f8aa9b5609865025c922bf0ccf42f6b017c1ed29b43",
+    "data/12C-16O__Li2015.states.bz2": "13af2d92a1e462232a5d8eda96c24a5099f57ed7685b03ce3628d277656f2fdc",
+    "data/12C-16O__Li2015.trans.bz2": "20a9aa869fdede362300a26f818bad21130f1f2b73f477d38b2d39d8bb361410",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/NSO1.README": "c7feadd6c6178b3b224876b5daae04ae8d3e7c3f1e80d8e43af997bdb39d15f5",
+    "data/NSO5.README": "f9097a7146db7a3f1b06bb672031d659806e279a1623d352994039114e5d14bc",
+    "data/S0022285206000646-mmc1.txt": "bb86342e594d50c99b48f15c0f79017759facedff3a3607d2d85d47006586c9c",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/spot47.npz": "85a17a1aeb1a0ab33126c120c79f60e53c92b319682aaf6e1994b5a37548ce45",
+    "data/spot48.npz": "2162351ab5c04ed0ea4c1ca32c15db177e14c10c9d15b2eb215cfe91d4aeffcc",
+    "data/spot50.npz": "d243a1d5c994df093133e1f2e775cde105d40b0228342f9ca6e22420082c9c3e",
+    "data/spot55.npz": "49fc7591738e74be72ec5c3c56d527e8fd4db2efba13c825eb4d015f73ba05b4",
+    "data/sptr1ascii": "756ef3a9d7213ca90773bff9e0d6268086c204f109d9a5080708caae18df4744",
+    "data/sptr4ascii": "07ac5c16cca344b83f5af24bb561530d2b53693e9f12ce8f917d3198b6b4cd9e",
+    "data/wn4720": "01623609c8ba6b6478fa5981ae560e3f59b02eca866fc961a43f1c21f5bc3666",
+    "data/wn4760": "2ad5d5172d77b4346a393a143461017999efdabf99605428b73c613602a5e037",
+    "data/wn4800": "50e94d7a9ad1a851e2a676ef761384952c5e0499c53acaa588c3d44c81057831",
+    "data/wn4820": "18f4ce9d1afd660937efd7e875e61d10b58dee12eb4ef1ed161b4517d393a9a5",
+    "data/wn4860": "7d00ef99f306b3364e27322df6dc8e05dc477d56596427244f3e4f528d3e354f",
+    "data/wn4880": "cc0d4208377efa334c006006de2e8839ae7ea4aca26a9198a125981a4a4fd88f",
+    "data/wn5000": "4aff88481324110a7534e4a837a327f84f535f4a3116e5344ffd5e68ebc4db57",
+    "data/wn5560": "721e8b6f9b12803c4fe4cb62385ecdf36f242bdc3ea5be0b4a939bc1da16a729",
+    "data/wn5580": "a0f07d29d2a5f30054f048315727065a3acb5a91e1655adb0e9f9e9c8af5c121",
+    "mceg/evidence/ladder.csv": "14b2923684987c6b57b794ee443264d0fad9689a2511eb8900d1ec7d1b401924",
+    "mceg/evidence/network.csv": "e8a40f304f0b4152d44a6633a8224bfa3aff95f7a9286bd0ad307e489aef0a49",
+    "mceg/evidence/revisions.csv": "be8df79310dc87ccd27b82a28409fc80ebbc32df5ffb41448c136d1e091ec4da",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "r22_links.py": "fd5518bf6d2df01f26a68f463c2c2e87e5b3fc185c6cf9824bfbec423364cc93",
+    "spot_fit.py": "946727b568b7465e15497c50ef366a7ba1fcbd77630ad448db6d09b24c6b1188",
+    "spot_shift.py": "4faa1b320ea949c663f584fda09bb869549d9ef40a8bae6e83adac24ea9ecc9f",
+    "spot_water.py": "140769c43011982961ee6a3289d18783353bba5980c2ea678c6846968b4387eb",
+    "sunspot.py": "ee099e1022d052e3173cf5a9a2ddb4778ff9ed9732f1a6ea9b1d7b7f44cb5777",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "torch_water.py": "b5099e1c8501c3550f21dc67163b651ce0ec474438ca0da96ad302c36bba7f71",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "01058e1f3867a0c4357e3434bbce94a09ce93a53f5b3ca6ac005591669ce6e57",
+      "trial_id": "0376b79c432d4d65ac68080ebf745dbd"
+    },
+    {
+      "finish_sha256": "2013967d3051a576afcc63b2256f5d1ffc7234bcb4e89d7fb1ce322678af00a6",
+      "trial_id": "f4e91404aab54cf8884fa240bd402a6e"
+    },
+    {
+      "finish_sha256": "01e8007d96e7871b0be2a5a36a4da55b823e544e2492bdd85ce0eeb7bbe13189",
+      "trial_id": "3d7edf15f150419b929bba38fc465481"
+    }
+  ],
+  "referenced_inputs": {
+    "data/12C-16O__Li2015.trans.bz2": 1403037,
+    "data/S0022285206000646-mmc1.txt": 1137543,
+    "data/levels.npz": 16650480,
+    "data/spot47.npz": 1125256,
+    "data/spot48.npz": 1085902,
+    "data/spot50.npz": 1072299,
+    "data/sptr1ascii": 25686535,
+    "data/sptr4ascii": 18871740,
+    "mceg/evidence/ladder.csv": 1654165,
+    "mceg/evidence/network.csv": 1104749
+  },
+  "scope": "Check fixed water term predictions on NSO umbrae and scan offsets against an omitted transition. Treat the older atlas as an alternative reduction.",
+  "settings": {
+    "backend": "CPU float64",
+    "blocks": "47 48 50 55",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "step": 0.02,
+    "temps": "2700,3000,3300"
+  },
+  "started_at": "2026-12-21T20:20:56.254608Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "daea7f2d40c34253a1cac773ee2dd07a"
+}

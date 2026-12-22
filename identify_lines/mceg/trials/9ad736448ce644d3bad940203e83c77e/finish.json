@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:53:40.088435Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "better": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "stars": {
+      "unit": "1",
+      "value": 15.0
+    }
+  },
+  "outputs": {
+    "virtCool_fits.csv": "dda0e5512790e46a14d16f8bff5df2691c8d32eff016de1ce6a85e400db7f5a7",
+    "virtCool_samples.csv": "49bf469940f7086bba8f433035eba36b316d6ecd7e0983054617fc36da907062",
+    "virtCool_scores.csv": "eca2ccced6c91258598e7499fe24b4f637dff719536f3564d7e8107dd68c1065"
+  },
+  "referenced_outputs": {
+    "virtCool_samples.csv": 1596049
+  },
+  "start_sha256": "8bf31fb8cd3fee18d182ca8fdaed4b54c90c9e76e4a208d70d04c39e126a9af7",
+  "summary": "At 2300 K and 0.3 bar the 5692 line favors W2024 over both the old upper and the reflected direction in 15/15 stars. The maximum median gain lies at -0.16 but the median of individual maximizing offsets is +0.20. A second peak means removal of the old line may drive the preference. At 5597 all 8 improve and 5 beat the reversal. The median optimum for the J=19 term moves to -0.08.",
+  "trial_id": "9ad736448ce644d3bad940203e83c77e"
+}

@@ -1,0 +1,34 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:46:07.943701Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "comparisons": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "max_gain": {
+      "unit": "1",
+      "value": 0.00288452805251
+    },
+    "max_norm": {
+      "unit": "1",
+      "value": 0.00167589569026
+    }
+  },
+  "outputs": {
+    "compareNH392_positions.csv": "556d07ce8de1ca0473a0443a23ee7df3e4364db9ee54a3bb539bf06dbb4e9d9b",
+    "compareNH392_profiles.csv": "4495b2d122eb8ece425c85edf2b1046e091546432e82e4fc5109b14083f29c08",
+    "compareNH392_scores.csv": "c56ebfe2535262cb982405c0a7d667898f7c1c298facefda376e0e7bbca74c4f",
+    "compareNH392_versions.csv": "cd4242f298c87d8256a7cb08e196edcee947ead2d3e5779c2d16df7135dfef19"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "73ec30b965434d2dd330dff670ce54a214b5892ce9b782bf9a84b4529bde01df",
+  "summary": "Order 92. The isolated NH3 spectrum has the lowest off-target residual for old in A and initial in B. The two release changes in the joint atlas mask have a maximum projected norm of 0.001676. Maximum absolute core change 1.62e-05 in sampled cores. The release discrimination is conditional on the calibration.",
+  "trial_id": "831c7419e03447269064f2e66687dd43"
+}

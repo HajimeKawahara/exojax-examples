@@ -1,0 +1,26 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T03:33:43.679808Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "accepted": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "products": {
+      "unit": "1",
+      "value": 19.0
+    }
+  },
+  "outputs": {
+    "otherDwarfs.csv": "f2210b053cbdc0604f02ee83744eb7a87e2844bdc25d76489fa93d8ec2366931"
+  },
+  "start_sha256": "b0f6971814f189a2f7f5b98426d789c184d66db8d8033875a93429a30192660f",
+  "summary": "All 19 additional products pass integrity tests. Ten objects satisfy both the velocity contrast and interleaving cuts, including four in the setting reaching 1.787 um.",
+  "trial_id": "e25718f9492b462e85a48c3b1cbb5489"
+}

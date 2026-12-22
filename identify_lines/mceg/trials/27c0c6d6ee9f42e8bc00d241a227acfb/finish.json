@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:21:30.507325Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "common": {
+      "unit": "1",
+      "value": 22.0
+    },
+    "full": {
+      "unit": "1",
+      "value": 19.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "spatial": {
+      "unit": "1",
+      "value": 20.0
+    }
+  },
+  "outputs": {
+    "nodJ79_fits.csv": "73c107116f8b546c77ed00e6551c8a3df2a03d127301399441b606ef52025958",
+    "nodJ79_profiles.csv": "8d8d7b4c7f5ceec4abaaab93861855e9598213a0ba19fd5202ae3ffdd692c000",
+    "nodJ79_scores.csv": "3b6ef9f889f63244bd2608f84aa1b57d49f0ea115e8e5276bbfc5adc7f8b18bc"
+  },
+  "referenced_outputs": {
+    "nodJ79_profiles.csv": 2647071
+  },
+  "start_sha256": "cccca6706b67d0ca35367023c820ab7e97c3af9d55ac1f5563113167f53e39b3",
+  "summary": "All 462 shared-standard comparisons reproduce. At 2.24378 the para-only weakening helps 22, 20 and 19 of 42 profiles and narrowing helps 18, 14 and 12 with common, spatial and full standard contrast. Weakening other local water helps 38, 34 and 32. The para-only preference is not robust.",
+  "trial_id": "27c0c6d6ee9f42e8bc00d241a227acfb"
+}

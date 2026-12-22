@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:36:58.594492Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "days_other": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "pairs_positive": {
+      "unit": "1",
+      "value": 23.0
+    },
+    "strong_positive": {
+      "unit": "1",
+      "value": 34.0
+    },
+    "weak_other": {
+      "unit": "1",
+      "value": 45.0
+    }
+  },
+  "outputs": {
+    "dualBlueRef76_fits.csv": "7c73dcac6e3623124e39ea27cf6547150d8c4dd30fb37c8db4eaa34ceeb5dce3",
+    "dualBlueRef76_profiles.csv": "ce0f6eda8f90f3378847ae477f75cb0997deacf183989c70cc940e5c04b2b357",
+    "dualBlueRef76_scores.csv": "02131d49f9bbf32c9376ecc68f5c5f5ccf535a74886329f7012b3c0198808d7f"
+  },
+  "referenced_outputs": {
+    "dualBlueRef76_profiles.csv": 15573754,
+    "dualBlueRef76_scores.csv": 15521124
+  },
+  "start_sha256": "701dc531d93b62d06459fd6a964657ac3db271ce7f099834ce46a6afff1ab99d",
+  "summary": "The 2018 PSF refit at transmission >=0.85 and unit blend scale gives 23/48 improvements for the 2.34465 pair shifts and 34/48 for 25 percent strengthening with the shifts. At 2.34201 the 10 percent weaker main line gives 45/48 gains on 14/14 dates and the converse only 1/48. The nominal core change +0.0095 is comparable to the +0.0121 residual here.",
+  "trial_id": "7b7599de24274309bddfd0c8dd43af77"
+}

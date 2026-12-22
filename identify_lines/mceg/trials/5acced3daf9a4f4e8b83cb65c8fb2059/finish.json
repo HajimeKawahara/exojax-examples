@@ -1,0 +1,21 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "umbra55_fits.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/umbra55/umbra55_fits.csv'",
+    "umbra55_targets.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/umbra55/umbra55_targets.csv'",
+    "umbra55_tests.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/umbra55/umbra55_tests.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T19:41:48.161235Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "referenced_outputs": {},
+  "start_sha256": "9f8ba05a0246b423d4255bf023dd64b8deff7e56196423b4009312b535a2fa72",
+  "summary": "umbra55 command failed. See recorded output capture.",
+  "trial_id": "5acced3daf9a4f4e8b83cb65c8fb2059"
+}

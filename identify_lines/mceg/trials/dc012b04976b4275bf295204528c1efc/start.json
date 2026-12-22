@@ -1,0 +1,58 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u apogee_lines.py",
+  "expected_outputs": [
+    "apogee_lines.csv",
+    "apogee_limits.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "apogee_lines.py": "43a1f0113d8b7e02bccaf69ef9ce4b458ff4123dc508a449dd5a27e2c23f2a86",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/apogee/turbospec.20180901t20.atoms": "5040afdb611ec53ca2b841375115e57e2050d5e10840ee59d0db857575a50008",
+    "data/apogee/turbospec.20180901t20.molec": "fe86fe35600bdb28a7eabc282b7b434a4f882ee0a2b381e163c5908e9b0ce681",
+    "data/apogee/turbospec.sha1sum": "d1af4e5a1be6c441c7e7600ddc38c45e439788dc2e88e484df7037dd2f1af438",
+    "data/exomol/12C-14N__KTPSYT.pf": "bf7a102e8836a98de999c39b323fdf54b19ca3d2699266430100978abff4ce9b",
+    "data/exomol/16O-1H__MYTHOS.pf": "5d18ac10fea550ab0a2a23d9a3c076a8a7fe5cedbdfec7d49d6bf188299c6dc2",
+    "data/hr/12C2__8states.pf": "f71f6f4b4be4fc8ce64dc11148d640737d01122d7197a33e0d37225968b108f2",
+    "inventory.py": "3514d15c496de3d36c87a285dac8f3d06881a194d43a2ef6472da35066fd3948",
+    "mceg/evidence/co_triplet_lines.csv": "6fb4d6352b311110c803f05354e70d9bda48f0fb19dd8ce2add711b3ec6b20b0",
+    "mceg/evidence/gas_abundances.csv": "65efed4cad3854a5acdf4b511fcaca58dd801bd72da9e8facc917433be7c8a5e",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 262144,
+  "parents": [
+    {
+      "finish_sha256": "38b84283efd2f0d0c9966013b760d6d39ec83086efc55e561387b2a8f99e03e3",
+      "trial_id": "fa7d88c76c5d419c8d4add54509108e6"
+    },
+    {
+      "finish_sha256": "2eaee051920c618adc4bcb8c6a7c4a8bb0b5c80eb35f782f7b7156f7e2dc7c62",
+      "trial_id": "8604b1e039ce4dd1b3cc43906e21e911"
+    },
+    {
+      "finish_sha256": "83474f554edadc26be942198e8874461dfca2dfacc815d1c65d70e653728d714",
+      "trial_id": "9ae0ed5bcff74fc59d9c24397681d196"
+    }
+  ],
+  "referenced_inputs": {
+    "data/apogee/turbospec.20180901t20.atoms": 5556434,
+    "data/apogee/turbospec.20180901t20.molec": 3931608,
+    "mceg/evidence/gas_abundances.csv": 1207439
+  },
+  "scope": "Cross-check the DR17 air wavelengths against three CO transitions and bound the LTE area of listed absorbers within 40 km/s of each test wavelength.",
+  "settings": {
+    "air_factor": 1.0002732,
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "pressure": 10,
+    "python": "3.12.2",
+    "temperature": 2000
+  },
+  "started_at": "2026-12-21T23:25:46.298053Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "dc012b04976b4275bf295204528c1efc"
+}

@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:51:11.771832Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "blue": {
+      "unit": "1",
+      "value": 17.0
+    },
+    "red": {
+      "unit": "1",
+      "value": 36.0
+    }
+  },
+  "outputs": {
+    "dualBt77_fits.csv": "34837aa857503e64852e2d19adeba324045397f988864bb9adf27201c6b77f8a",
+    "dualBt77_profiles.csv": "d20a1a2e76e69ac08c1ed67567720ea033e375c80e7cc1d4a3734b8bb7dec6e7",
+    "dualBt77_scores.csv": "5f2503f0ad6a866b5982f7b04325bd56d038e4b52b278d3fc122a8e876cdf3d8"
+  },
+  "referenced_outputs": {
+    "dualBt77_profiles.csv": 16535643,
+    "dualBt77_scores.csv": 12843360
+  },
+  "start_sha256": "22860cd2e3bc5f6a53c0e94387b605e183b2713c12cb734caac5efde5dd7010d",
+  "summary": "In the dual 2018 reduction the coupled correction improves 36/48 at 2.32392 and 17/19 at 2.32248 using two central pixels at 0.85. The median 2.32392 component center has the opposite sign to the correction. Control 2.31657 lacks qualified profiles.",
+  "trial_id": "af243a5a3fb14ad08fdfcd69ec112809"
+}

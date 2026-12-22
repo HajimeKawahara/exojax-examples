@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:44:42.266757Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "agreement77": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "paired100": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "paired118": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "positive118": {
+      "unit": "1",
+      "value": 14.0
+    }
+  },
+  "outputs": {
+    "edge_day.csv": "80d893acbf144e307fddf72622126a2486c359d8bccc3f317371158865d3b9d0",
+    "edge_trace.csv": "81fa352cd8a50f2f7dacabbcf7fe291a2a127a3f01449c7b9b128ca485ef4121"
+  },
+  "start_sha256": "3a0610befe947d4d7e79c609811d45d0be5cc9c28e57f84ac7fa47a463884e12",
+  "summary": "With both orders evaluated on identical velocities and T >= 0.85, 1.51877 um gives positive cores on both orders for 14/16 dates with A0V throughput, 13/15 excluding 20200211. A large common residual near -37 km/s in 2018 distorts local baselines. Only six dates cover the common core of 1.78081 um in all reductions. The order disparity persists. At 2.29393 um core signs agree on only 8/20 dates without smoothing. All three edge results depend on calibration.",
+  "trial_id": "3061577e33b34b5bb11ca048bf0548dd"
+}

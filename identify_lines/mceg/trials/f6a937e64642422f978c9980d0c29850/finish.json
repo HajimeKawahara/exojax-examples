@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:55:20.635666Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 36.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": 0.02567509389
+    },
+    "psf": {
+      "unit": "1",
+      "value": 43.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 22.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dual118_fits.csv": "3b84d0a3081bb13b807f49c367994d7d2de604f258a6bf4271ff5342036f7bdc",
+    "dual118_profiles.csv": "1bff00a3fb0c1d62998ee49af530fbc045b12f09d31dd46b08a3e387aac559a5",
+    "dual118_scores.csv": "0719953d52eee9fd24abc70c7a97cf258890d160fd5a338be809d009b5a63198"
+  },
+  "start_sha256": "6c9ec55d12b693b1983163e8ea363eb9c13719acdadcabc9905828b00d6c97e1",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 1.51877 no_nh3 43/48 (22 A, 13/14 nights, 48 fixed), 36/48, 0.0257. 1.51877 no_h2s 37/48 (20 A, 13/14 nights, 48 fixed), 37/48, 0.00586. The small gas response does not account for the core excess. Compare sky structure on simultaneous traces.",
+  "trial_id": "f6a937e64642422f978c9980d0c29850"
+}

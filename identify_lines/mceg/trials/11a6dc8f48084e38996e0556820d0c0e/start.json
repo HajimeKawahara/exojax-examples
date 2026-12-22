@@ -1,0 +1,40 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u plot_crplus.py",
+  "expected_outputs": [
+    "crplus.pdf",
+    "crplus.png"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "mceg/evidence/esoRed_samples.csv": "4e12f655722a51b00b3871e81e4b5d0116cedf92641e001a0b92bc6dad246271",
+    "mceg/evidence/esoRed_scores.csv": "9406e56c2164c9d2efea34db2e6187e87467a5073d63565492b30e687213e3a1",
+    "mceg/evidence/esoWater_samples.csv": "66acb1b73d9c4a12ec1649facb96ead09aea00b3724b97dde074a9b52dc37f76",
+    "mceg/evidence/esoWater_scores.csv": "800b429a3e51a53ee0276d6ba8f9ca732cf0c2805505578cf07df28673a285f1",
+    "plot_crplus.py": "15e9ea69283998d510d194d02868a5222293f750251521a5878eb240de0a2f36",
+    "plot_pairs.py": "6188dbeeb2e55caff82d4208b82e2a3741541551a4e54565ee77b8692b43a05f"
+  },
+  "parents": [
+    {
+      "finish_sha256": "296831e09f3f4c1d8a043eeb619af18ef703ecc90746692cc8eafc5c03b352ca",
+      "trial_id": "2df7b81380854c7c9cebf4ad9a904d7a"
+    },
+    {
+      "finish_sha256": "cd2fa25eae1722813de570629ba9161275c5951ed10c56b6879739b2e3911842",
+      "trial_id": "6fa63a10150e4d5f84c43cc25621e50f"
+    }
+  ],
+  "scope": "Show the fixed K-band profile changes at R=40000 on both epochs using only the preceding standard. Verify projected improvement also with the second standard and both transmission cuts.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "targets": 6
+  },
+  "started_at": "2026-12-21T03:14:28.166160Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "11a6dc8f48084e38996e0556820d0c0e"
+}

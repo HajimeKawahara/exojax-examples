@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:10:24.386800Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "pair_absent": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "pair_present": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "reference": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "settings": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "weaker": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "torch42_lines.csv": "ada8b5ff21519f7e4d6c86bbae3d1221ba0bc76e254bb986527309d6a56bebc5",
+    "torch42_peaks.csv": "9a1adbf98dd903cc272e5669cfb551e9adeb0f25ce34ccfce4925d6cebd76c86"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "cd3df37ddb4776fee003b3b91f3993bc83ca58f1a6a149a4fda97d3024bd5782",
+  "summary": "Two assignments share each laboratory peak at 4265.37915 and 4269.75526. The former falls inside the central 68 percent of the relative control distribution for 9/9 settings with network positions and 0/9 with the doublet removed. For 4269.75526, weakening 137511 gives 1/9 versus 5/9 unchanged. No absolute intensity or width follows.",
+  "trial_id": "01127ca8db54451f8078a2c6b46d3f60"
+}

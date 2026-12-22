@@ -1,0 +1,43 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:51:35.913146Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "excluded": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "inconsistent": {
+      "unit": "1",
+      "value": 102.0
+    },
+    "original_error": {
+      "unit": "1",
+      "value": 0.251
+    },
+    "power_error": {
+      "unit": "1",
+      "value": 0.068
+    },
+    "shifts": {
+      "unit": "1",
+      "value": 851.0
+    },
+    "widths": {
+      "unit": "1",
+      "value": 981.0
+    }
+  },
+  "outputs": {
+    "h2_methane.csv": "556eb777aeea9af1cfae491ac51dd66e6d5e2d6cd231026228a59b413aea5ad9"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "4f4d4d1335138d88e889072ff51fddb544e810166fc71817a176721e31b77320",
+  "summary": "981 positive width and strength fits survive after excluding three nonpositive entries at 894 K. 851 have shifts. At 1098 K the median relative width error over J=0-16 is 25.1 percent for the ExoMol prescription, 18.4 percent for the 300 K polynomial and 6.8 percent when extrapolating from 894 K with exponent 0.5. The last temperature residual column in S1 disagrees with observed minus calculated for all 102 entries. Use the observed S2-S6 fields. This is a different band.",
+  "trial_id": "1ac0d8cfb8764680ad4332793bb1c017"
+}

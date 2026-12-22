@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:20:57.146906Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "cases": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "head_velocity": {
+      "unit": "1",
+      "value": -0.234
+    },
+    "max_flux": {
+      "unit": "1",
+      "value": 0.003714
+    }
+  },
+  "outputs": {
+    "carbon_lines.csv": "5c4056f3ba1327a2f772c292327c8114b5bf163c36b91a1f8b8f9dc9decc2f87",
+    "carbon_update.csv": "041fa2890798a49d9aa67255d92ac6cc9b0101f3d47c324020f9dd9901e90f6b"
+  },
+  "start_sha256": "22dfaca73809b152941f343bd4acdc486da7e0215bd434359a1480f954dd0ead",
+  "summary": "Across 56 comparisons at 14 sites, the 4thplus substitution changes local flux by at most 0.00372 versus observed central residuals of several percent. The 2-0 head moves by -0.234 km/s using level differences, worsening both fits at 2.29338. Either position convention leaves the anomalies.",
+  "trial_id": "ba04e59aa9c34b97a9646a252062cac7"
+}

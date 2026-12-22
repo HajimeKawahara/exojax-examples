@@ -1,0 +1,26 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:37:38.207465Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "Jmax": {
+      "unit": "1",
+      "value": 60.0
+    },
+    "states": {
+      "unit": "1",
+      "value": 9155208.0
+    }
+  },
+  "outputs": {
+    "CH4_states.npz": "5050fca14af8352b4f7d22f5c49166f128ce441468d37f528878a910fe39bf79"
+  },
+  "start_sha256": "e99c6de742d71edda0034155b7b801ca0502766b1a44c0d7f95e51b3a88b516a",
+  "summary": "All 9,155,208 MM methane state IDs are contiguous and the maximum J is 60. K is not used for methane.",
+  "trial_id": "723b19f7cea74934b93faf478171ab59"
+}

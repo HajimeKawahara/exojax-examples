@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:29:20.559404Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "alternative_m103_A": {
+      "unit": "1",
+      "value": -133.47
+    },
+    "alternative_m103_B": {
+      "unit": "1",
+      "value": -60.55
+    },
+    "m116_A": {
+      "unit": "1",
+      "value": 64.37
+    },
+    "m116_B": {
+      "unit": "1",
+      "value": 26.88
+    }
+  },
+  "outputs": {
+    "testH_fixed.csv": "83b710cf81cc63fe322392c70981283c2861ec11ced716d25d3b60a1cdcfab3f",
+    "testH_samples.csv": "6ee327d6972ceab04674d9b637c434c04fa0c5bf418d2cbfd3c8933fa15075cd",
+    "testH_scans.csv": "410b4de4da8049ba7644f8f2c785b0daab3d757de290ce0ceb6d44c44fc20c11"
+  },
+  "start_sha256": "81db5f4c3b76eb8eae0cc48496f2b3d0c1238802ebc299e733c945267186ac5e",
+  "summary": "Index-based 198257 and 351569 moves survive the nuisance checks, with opposite POKAZATEL and W2024 label assignments. At 1.742305 and 1.56890 the empirical moves dominate the W2024 blends. Other transitions strongly disfavor the empirical changes of 158438, 376928 and 158572 that fit single K-band sites.",
+  "trial_id": "0ca06fcdc2a74040818b8818fadccbdd"
+}

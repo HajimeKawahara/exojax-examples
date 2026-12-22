@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:51:02.196501Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "curves": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 7.0
+    }
+  },
+  "outputs": {
+    "uK82.csv": "f624521cd8694524e4051f33d089628179bb27ec3f4ea7991093e2cc3434744a"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "338275357ddb353b066a9d53bfce7172117fac05a113c9074fdf78bfb46e611b",
+  "summary": "The extended budget permits convergence for order 82 B. All seven order/transition pairs have full curves for A and B.",
+  "trial_id": "41829b5a1eed411d9815b70666de49bf"
+}

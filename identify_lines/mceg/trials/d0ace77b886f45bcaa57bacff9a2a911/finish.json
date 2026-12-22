@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:03:17.933064Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "files": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 103.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "upRR103_fits.csv": "169e7ced05fd87fe79280773ae227774d4c48ee24ff8f2732af6940de5b59ce5",
+    "upRR103_profiles.csv": "45308e60b9d0f606f609e48681cf186bc4b122ad581763e33194a2df9d18988d",
+    "upRR103_scores.csv": "33c7944e76fc7c51e07d2fb16334a9aff8621f6e606e1fcf16a8675274a54a35"
+  },
+  "referenced_outputs": {
+    "upRR103_profiles.csv": 1324513,
+    "upRR103_scores.csv": 1268642
+  },
+  "start_sha256": "edb999290436ca59c3a705132229fe0ba17ce343e1100f4549ecefaa0b4e4eb8",
+  "summary": "At 1.73535 um 52/56 improve and 44/56 beat the old strengths, omission and reversal. Counts refer to the midpoint relative to the corrected lower level at transmission 0.85 and unit nuisance scale. The extractions are correlated.",
+  "trial_id": "d0ace77b886f45bcaa57bacff9a2a911"
+}

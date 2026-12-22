@@ -1,0 +1,47 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:18:01.447053Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "common": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "full": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "median_common": {
+      "unit": "1",
+      "value": 0.22702
+    },
+    "median_full": {
+      "unit": "1",
+      "value": 0.16164
+    },
+    "n": {
+      "unit": "1",
+      "value": 27.0
+    },
+    "spatial": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "nodFit101_fits.csv": "af34327eb8dabaaaf868233c70e4ea5477a69d4fe0f75883f7e5cb0b90a8cd35",
+    "nodFit101_profiles.csv": "f8f9d464cf12f4acd1d36532163f2b23a0d3b5e49c26eddd62ae0c018fb94669",
+    "nodFit101_scores.csv": "83d7e6b61099fbed6dafc50191ac25aca77cd287ca6db8a723c4fb681e3c25c3"
+  },
+  "referenced_outputs": {
+    "nodFit101_profiles.csv": 1599537
+  },
+  "start_sha256": "45477722251ed8c5bc3a2dc5483300cfb2418fa7dffab6571a67e2e0813df02b",
+  "summary": "Order 101. The common PSF scores reproduce exactly. For at least two central points at transmission 0.85 or higher, projected no_nh3 gains are positive for 2, 2, 1 out of 27 using common, spatial and full nod calibrations. Median residuals are 0.22702, 0.20339, 0.16164. With the full nod model A and B medians are +0.2065 and +0.1473. The absolute order discrepancy remains much larger than the 0.00011 NH3 response.",
+  "trial_id": "87de55d3268548918c3ca9e2416e7661"
+}

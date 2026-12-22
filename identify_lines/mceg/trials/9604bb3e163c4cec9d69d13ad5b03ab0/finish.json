@@ -1,0 +1,34 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:14:45.527395Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "co_lines": {
+      "unit": "1",
+      "value": 905.0
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "op110.txt": "f994af129f43e57090d7991dcb24721eaf54c656babf9b554811455be1032761",
+    "op110_A107.npz": "d81c78f3dd95dfc873a80cc23810b2fe22b8e4300d559e03ce72ce7d52dd1e88",
+    "op110_A108.npz": "8abb93f845b601066f48d589faaff830ed0dee2b82450f336dc5028527164d22",
+    "op110_A109.npz": "ac91e8bb64e25ee8cf9807e3401891948ac9c4dca78f525a931d66206f03c0aa",
+    "op110_A110.npz": "56d30af062fbbc9a6b92559b8b9d6526b90cd0ac192942824aa945f4298b0414",
+    "op110_B107.npz": "458be4852bf58d893dfa4579fc5b6da90d089cc48b4a337bea383ecc634015bc",
+    "op110_B108.npz": "01ca68ea9b80ee22f408b3deb56359e4ec619596002ce90a444aaac0a788196a",
+    "op110_B109.npz": "5203df0e9c24bb63a1d2e2adbf544f6fb5891496ba8e7cb1d84529223f29d72f",
+    "op110_B110.npz": "d5ec2f384c1592264f6414689f1c5ea2c11f5b69c2e979480861e52a7400002a"
+  },
+  "start_sha256": "24f0121b2839900229c9d065a94b3ffc251ea46e83def1f03adeb817a9c62172",
+  "summary": "Computed finite nonnegative CIA, H2O and CO optical depths for 8 component/order pairs. ExoMol definition defaults cover high J beyond the broadening tables. No core flux used.",
+  "trial_id": "9604bb3e163c4cec9d69d13ad5b03ab0"
+}

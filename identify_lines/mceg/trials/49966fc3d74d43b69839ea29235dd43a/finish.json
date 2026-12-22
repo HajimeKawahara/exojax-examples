@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:47:57.500440Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "complete": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "paired": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "scaled_better": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "blue76.csv": "fdff70ea4940b5e5e1f5b7ac670e470056f69aaa637cb584740891a234de8f2e"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "0bd81f6a720993fb779444605cf019fa02068c7a89990f3cb917094346257aa5",
+  "summary": "No 4-2 L profile covers every tested location. At paired predictions only one spectrum survives per initial calibration and seven in the temperature-selected model, where the median coefficient is zero. This unlisted head is inside the temperature fit controls and provides little discrimination.",
+  "trial_id": "49966fc3d74d43b69839ea29235dd43a"
+}

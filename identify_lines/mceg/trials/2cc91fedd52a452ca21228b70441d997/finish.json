@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:55:13.489869Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "omit": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "profiles": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "shift": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "shift_over_omit": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "stdR22_fits.csv": "efb37bf34566701377732ee902e07d6232bb640ba99d456bd510ffb6303c9bbc",
+    "stdR22_profiles.csv": "32c1826151a6b36060f1edfc190dd80c13845dc39353d9adcd3ecc33d3666b75",
+    "stdR22_scores.csv": "fa97dbaf2d0cd190750abc1365f408515d4e211abde2dc6898aa820494358aac"
+  },
+  "referenced_outputs": {
+    "stdR22_profiles.csv": 1584339,
+    "stdR22_scores.csv": 1271079
+  },
+  "start_sha256": "2579483b7de12cf29f289be2f47ef636dbd51b29f4af8b307b241d979919b4df",
+  "summary": "Shifting the line to the first torch peak improves 9/10 standard-reduced dates. Omitting it improves 10/10 and the shift beats omission on 6/10. Nominal nuisance scale and two transmitted Table 4 core samples at 0.85. These pixels can miss one or both high-J line centers.",
+  "trial_id": "2cc91fedd52a452ca21228b70441d997"
+}

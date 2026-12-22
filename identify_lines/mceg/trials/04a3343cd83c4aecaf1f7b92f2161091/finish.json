@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:20:22.109494Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "full": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "no_eight": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "spatial": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "nodFit83_fits.csv": "f9a65c6001042c827b6b58f723777e97f3044beb895de23d501d3ac115b39ba2",
+    "nodFit83_profiles.csv": "aeeb4ec97105fa61987d9152f96b47ccbabc9f8287676887a7254a8b9d0f0907",
+    "nodFit83_scores.csv": "520691e36556c67d4a54e6ddc2ed33c055165e6a24f59e2054727662856e29f6"
+  },
+  "referenced_outputs": {
+    "nodFit83_profiles.csv": 2649621
+  },
+  "start_sha256": "83890bc17c8820002fd2a128dd32d396e5a080d3664c79ff6f963c6eea1401ec",
+  "summary": "Common throughput matches the parent PSF scores. At 2.14736 the eight-line removal helps only 1/42 traces with every throughput. Median core residuals range from -0.0050 to -0.0025. These are the original PSF extractions, before the spatial defect was excluded. Counts follow common, separation-scaled and full nod response in that order at transmission at least 0.85.",
+  "trial_id": "04a3343cd83c4aecaf1f7b92f2161091"
+}

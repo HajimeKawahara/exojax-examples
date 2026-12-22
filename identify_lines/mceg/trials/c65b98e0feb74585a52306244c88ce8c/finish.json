@@ -1,0 +1,34 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:36:35.970503Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "comparisons": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "hot_spectra": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "improve": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "minimum_ratio": {
+      "unit": "1",
+      "value": 1.4287
+    }
+  },
+  "outputs": {
+    "cellContrast.csv": "9db08ef5501d6a7defc53760835e266f29ff5cceac46047dd2a87e5548e8569c"
+  },
+  "start_sha256": "8a1cb637f723dd052c137d42076a97241d89ceb0d5bbb80db9258558c0666fdb",
+  "summary": "At 700 and 1000 K adding the retained high-energy HITEMP structure increases projected RMS by factors of 1.43 to 2.61 in both gas mixtures for every baseline choice, including subtracting 297 K first. At 1000 K after cold subtraction, the diluted contrast is -0.0039 rather than the predicted +0.0192. The 48 variants reuse four hot spectra. This is a profile test with approximate widths.",
+  "trial_id": "c65b98e0feb74585a52306244c88ce8c"
+}

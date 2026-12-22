@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T07:12:33.215259Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "active": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "molecules": {
+      "unit": "1",
+      "value": 38.0
+    },
+    "nonempty": {
+      "unit": "1",
+      "value": 11.0
+    },
+    "records": {
+      "unit": "1",
+      "value": 486653.0
+    }
+  },
+  "outputs": {
+    "extraHits.npz": "4f062650f99f5619d2625023881e092361e801db4f4df56dea3aa2821c044a10",
+    "extraHits_counts.csv": "92b1ffd0525dbb340659fd6e75c80cba4e72f04c5f41f25be413a964f51e6b55",
+    "extraHits_limits.csv": "c3bd3f1494e20b40cd424930bd7a78fe3b9d7865daec934528e0f76cd5a28edd"
+  },
+  "start_sha256": "2f8fb0b1c3db520c7e9e38a8997073c6ce077178e81247b2ba87e79b4ef7d37e",
+  "summary": "The combined query and three disjoint queries agree exactly on all 486,653 records after sorting. The four API responses declare 162 bytes per row and provide 161 with LF. 11 of 38 molecules have entries in the window. Ten meet the template screen, and H2CO gives the largest nonmissing rainout estimate, 0.000642.",
+  "trial_id": "e173ec238689485494689d5812785309"
+}

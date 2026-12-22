@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:14:34.497289Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "both_a": {
+      "unit": "1",
+      "value": 0.016799
+    },
+    "both_b": {
+      "unit": "1",
+      "value": 0.030814
+    },
+    "linked_a": {
+      "unit": "1",
+      "value": 0.006824
+    },
+    "linked_b": {
+      "unit": "1",
+      "value": 0.00559
+    }
+  },
+  "outputs": {
+    "condRZ_A.npz": "a5be7524d7c3293499b78f359e1d2fbc6223e6fd71658f1df1c31e152f108554",
+    "condRZ_B.npz": "eab1ccc5bd778c3404fb2e695e00834144650badf3956da7e6e0f67a65e16bec"
+  },
+  "referenced_outputs": {
+    "condRZ_A.npz": 1935301,
+    "condRZ_B.npz": 1939639
+  },
+  "start_sha256": "fed240db71534e914a8eba307020289fb36a22865d862729b67326d003ef2551",
+  "summary": "At 2.32248 microns propagating the linked change differs from the single-line result by less than 9e-8 in disk flux. A 25 percent methane decrease and the water shift together raise the center by 0.01680 in A and 0.03081 in B. The largest nonlinear difference in the window is below 0.00045. The methane fraction is a sensitivity test.",
+  "trial_id": "822bfda84cb94b39acb61d411be0dccf"
+}

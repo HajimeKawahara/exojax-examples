@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:07:07.964366Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "core_A": {
+      "unit": "1",
+      "value": -0.02321
+    },
+    "local_10x_better": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "median_feh_ppm": {
+      "unit": "1",
+      "value": 0.035889
+    },
+    "nearest_10x_better": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "reference_removal_worse": {
+      "unit": "1",
+      "value": 93.0
+    }
+  },
+  "outputs": {
+    "ironHT_profiles.csv": "bd41e10afb864e0f5f5cb15a7e875ae50a61f26c446d0784faeb9cfc5eff3119",
+    "ironHT_scores.csv": "2ab5d7dd303599aad3adfe8a48a329161f7eb0ff03931dacf3653cd8c9de424a"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "891bcb42f6431a3f4cd5bd57b9961a3f737c4397c9267bed5a95c11414b0dac3",
+  "summary": "HITEMP nonlinear fit. Deleting the FeH references hurts 93/95 L-dwarf comparison windows. Strengthening the nearest E-A line tenfold improves 3/19 at 1.62739, worsening B and changing A by only -0.0023 against a core of -0.02321. Strengthening all lines within 25 km/s tenfold worsens 19/19 and A and B. Cloud scale near the bottom and active bounds in 11/19 stars limit abundance interpretation.",
+  "trial_id": "f3684d647463446080feb0ef5c294f3c"
+}

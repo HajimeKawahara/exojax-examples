@@ -1,0 +1,104 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 10 taskset --cpu-list 32-35 python -u crires_summary.py slopedNative slopedCommon slopedAperture slopedQuadratic slopedFixed slopedStrips heldNative heldCommon heldAperture heldQuadratic heldFixed heldStrips",
+  "expected_outputs": [
+    "classic_summary.csv",
+    "classic_days.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "crires_summary.py": "f65a04c23983fedb1053f499a0e7c5767dca4d70af3e69f518308a8d6c477dc0",
+    "mceg/evidence/heldAperture_scores.csv": "befbaf7da4e0dd7ece7ddb127359841dad38993c1bfbede63a750c24dec605dd",
+    "mceg/evidence/heldCommon_scores.csv": "fbd869925364fa50eb250d696a64af72b306bbddf7e5e3e2ce8ba07c364a8d73",
+    "mceg/evidence/heldFixed_scores.csv": "97455ec27b4a8f49334f3d9b9fbd3bc6f39dacace94faac71298142e13b3019d",
+    "mceg/evidence/heldNative_scores.csv": "f656069146eab2682bf04b6232e6917b425c7b30419b7bca56a17f698ca824ee",
+    "mceg/evidence/heldQuadratic_scores.csv": "783c55f9415fcb797f3170bcc82ca6cc058ffa7347b348f4f744c94981fc26c7",
+    "mceg/evidence/heldStrips_scores.csv": "337ba3694cdff52ac0aaeeae7b7d41d023bdc1e89c240700796e05b11fe3cbc2",
+    "mceg/evidence/slopedAperture_scores.csv": "63a3832594f5d3442d600e0efaee47943808baf268621e1923c5370c42ea6f11",
+    "mceg/evidence/slopedCommon_scores.csv": "fddbeaa18283d930231603907e3f7029fea41270bef1682ddc2c6f22b503ac45",
+    "mceg/evidence/slopedFixed_scores.csv": "5c75abc017a90e984deca7c452d2a1972adefb982fffd31fc8cc621954cef71b",
+    "mceg/evidence/slopedNative_scores.csv": "d769e40311135689f6bb20a600cb2ceda066332c56d307fcbf7368382f3517d8",
+    "mceg/evidence/slopedQuadratic_scores.csv": "98df6445c2291802efc6990dd58fec0338a4b1fb8b69139c409bc954f97b9b8d",
+    "mceg/evidence/slopedStrips_scores.csv": "f730c20a6d0f5ca7902539894cd1db2bb291f47d57b8f2e67a069b24c0ba1b99"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "d41a00321f947b50beff6c54bb98203c96378516779ed029a27b151315708660",
+      "trial_id": "edc508af00e04a64b0ee9ded8bf8fd63"
+    },
+    {
+      "finish_sha256": "49564894dc614c08f8f8baafcb0173767ec85e90e0015923484b298d4e137bc5",
+      "trial_id": "61b373665b2049298046f78f2fbb9568"
+    },
+    {
+      "finish_sha256": "b42bbbd4cbc4b51f354fe88df53516d9ba30b82863676cf2191e5140793d8d75",
+      "trial_id": "688bb6ec04bd46a2b4491cacd9776a01"
+    },
+    {
+      "finish_sha256": "acbde76b5d271fa231a4f4060e849d08f8ae0cc7866ddd11273217a63942fd79",
+      "trial_id": "c8a181208d9e4273a131836ab71d9594"
+    },
+    {
+      "finish_sha256": "e555a4c701fa9e4cfb97788de9b1852e5a08e532235ca914a996a4b142f2d262",
+      "trial_id": "7c27b652ddd84a6c8c50bbbca266599b"
+    },
+    {
+      "finish_sha256": "f0a222ceb59282bc12581ea68a8f1774fe27a1f7e51780865b8bc236286dd0de",
+      "trial_id": "f86ee7f0102d45abba720b8262b1f2c9"
+    },
+    {
+      "finish_sha256": "e426e5f99bb9566af49519201f5c2594c9b66b41af937395213e624e31fffaac",
+      "trial_id": "0f3c012ff1d74f35a46c964eba26426c"
+    },
+    {
+      "finish_sha256": "bd590aca93f4972ad2fc0e4f36051fdfa61fd744aaba0beaa084e8d5ae62d4b8",
+      "trial_id": "afd8b49c9690483a9a13782af2c0cbaa"
+    },
+    {
+      "finish_sha256": "8f7ff1968c33609fa995e705c41b175213f254a2974b6b3ce8d03f54cf6e92e6",
+      "trial_id": "bf11afb493b64492ad42142cf644553b"
+    },
+    {
+      "finish_sha256": "55c01c6f66c2b313e15e3a48475e45c3f07f1efbad9e5488bc6ae2d066c9035c",
+      "trial_id": "8d1831839d5e40f5be70c27e1b56615e"
+    },
+    {
+      "finish_sha256": "dc7843a1c7fe5ca5ca91949af15b83b4cd42da7b2b6f3cb6b5c7ad6610d1d07c",
+      "trial_id": "cb134c14931a404490832f8549631771"
+    },
+    {
+      "finish_sha256": "1e288677049307ec25a6bc582c361efa2b98c86f045ace2d42fb4295be0ba945",
+      "trial_id": "8aa492782ba54035bfa0e00fff5ff0a7"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/heldAperture_scores.csv": 6422817,
+    "mceg/evidence/heldCommon_scores.csv": 6423022,
+    "mceg/evidence/heldFixed_scores.csv": 6477909,
+    "mceg/evidence/heldNative_scores.csv": 6427145,
+    "mceg/evidence/heldQuadratic_scores.csv": 6438824,
+    "mceg/evidence/heldStrips_scores.csv": 6471138,
+    "mceg/evidence/slopedAperture_scores.csv": 1884396,
+    "mceg/evidence/slopedCommon_scores.csv": 1889453,
+    "mceg/evidence/slopedFixed_scores.csv": 1886209,
+    "mceg/evidence/slopedNative_scores.csv": 1885267,
+    "mceg/evidence/slopedQuadratic_scores.csv": 1889261,
+    "mceg/evidence/slopedStrips_scores.csv": 1885393
+  },
+  "scope": "Compare the prespecified changes on the original and reserved pairs. Require two core samples. Take one median per visit within each source, component, ratio, transmission and proposal.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "min_core": 2,
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "radius": 50,
+    "transmission": "0.85 primary and 0.65 sensitivity"
+  },
+  "started_at": "2026-12-21T22:35:27.600314Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "6d4abb26f1b6432d8ad2f9f725d6b2a0"
+}

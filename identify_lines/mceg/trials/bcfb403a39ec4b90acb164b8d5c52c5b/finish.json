@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:20:21.065232Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "full": {
+      "unit": "1",
+      "value": 11.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "no_nh3": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "spatial": {
+      "unit": "1",
+      "value": 10.0
+    }
+  },
+  "outputs": {
+    "nodFitBr_fits.csv": "22d97839e955523eb8d340cff65159d34a267212a28e61b08c8926e8bb4b7fa7",
+    "nodFitBr_profiles.csv": "7f24774ae92e0c2cd54c1025b47d38402adef8f40f1d31b3b489ade6c630d474",
+    "nodFitBr_scores.csv": "8fff31533c0f202ffe143d7c0d58171be47e923bc70bd56734450928663d4cb6"
+  },
+  "referenced_outputs": {
+    "nodFitBr_profiles.csv": 1950745
+  },
+  "start_sha256": "6ef53602c758ced6a68fe570668290083b460923da26d7c3290bfd18a808ea96",
+  "summary": "Common throughput matches the parent PSF scores. At 2.16681 methane removal helps 8, 9 and 12 of 42 profiles. NH3 omission helps 8, 10 and 11. The median core remains positive between +0.0140 and +0.0152. The bracketing corrections do not resolve a Br gamma contribution common to the two nods. Counts follow common, separation-scaled and full nod response in that order at transmission at least 0.85.",
+  "trial_id": "bcfb403a39ec4b90acb164b8d5c52c5b"
+}

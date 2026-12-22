@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:31:21.061255Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "A_scale": {
+      "unit": "1",
+      "value": 0.90608
+    },
+    "B_scale": {
+      "unit": "1",
+      "value": 0.86728
+    }
+  },
+  "outputs": {
+    "widthSeam118_A.npz": "d2013455fbdbb9794c486e4e8fa46d625e68186aa93a977ff272f3f8714f2d89",
+    "widthSeam118_B.npz": "d6b567bae7253753574208295e6973174f1ec4003e6f09f006d3789ecbf88378"
+  },
+  "start_sha256": "8eafdc5facc54bfad93eee1f1c883871a17bb871a0023e274f4612c510cbbbe9",
+  "summary": "Retain the order 118 prediction through the 1.51877 um feature. Use order 119 outside the taper for controls. RMS disagreement in the overlap relative to the mean trend is below 0.005 for both components.",
+  "trial_id": "bc3e5b28748a4d3daa948a91d2538fa6"
+}

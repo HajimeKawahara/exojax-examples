@@ -1,0 +1,43 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T08:13:09.785298Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "cosineA": {
+      "unit": "1",
+      "value": 0.962
+    },
+    "cosineB": {
+      "unit": "1",
+      "value": 0.95
+    },
+    "cuts": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "frames": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "free_positive": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "traces": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "nh_projected.csv": "f7e7baa545bb36f9313f6cb14cd148b9df2c67958afa039b23bd9c5e93820401",
+    "nh_shape.csv": "bd0f65cfe51942af9465a585e7695060681682a9d7f2a20cc3b9b5ada6a10f71"
+  },
+  "start_sha256": "5c0684de55894cd87bcd58b512b4699ccad2faf7505e49c295be97011c2e1d17",
+  "summary": "The 16 projected gains reproduce esoAlt on the same atmosphere grid. At T >= 0.85 the two strongest responses have median projected cosine 0.962 for A and 0.950 for B. The gain after fitting a free local strength and width is positive in all eight spectra at both cuts. Median gains are 1.954 and 1.851 at 0.85. Conditional leverage is too low to distinguish the two shifts individually.",
+  "trial_id": "85580a41730a49ef95e9219f79717163"
+}

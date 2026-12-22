@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:36:14.695477Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "modes_A": {
+      "unit": "1",
+      "value": 83.0
+    },
+    "modes_B": {
+      "unit": "1",
+      "value": 83.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 118.0
+    },
+    "peak": {
+      "unit": "1",
+      "value": 0.02131162138423348
+    }
+  },
+  "outputs": {
+    "local118_A.npz": "60b8bb367b875bedadd295841451d7005592c97683f2b8844506989cc24d1eef",
+    "local118_B.npz": "b1632d8afd0ec33643b571548924ba94edd2cd2f7e13d14891786ea194d6db91",
+    "local118_controls.csv": "7d9eeed7d6a1dc0955e1a1ea94906a85e976e73fb1ca9957d9cbfadb183fceeb"
+  },
+  "start_sha256": "364f7be0a0131ba39cac9e29afa64858aba188996e1f76a659c59e61830a82d7",
+  "summary": "Order 118 preserves 83 and 83 local response modes for A and B. Maximum normalized flux changes relative to dry118 are 0.00251 and 0.0213. The contributing abundances and pressure widths are nuisance fits, and different components can have different calibration errors.",
+  "trial_id": "fec84c81522a43bbadacdcc2642aca7d"
+}

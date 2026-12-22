@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:02:50.708537Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "peak_q": {
+      "unit": "1",
+      "value": 0.00084715403875
+    },
+    "peak_width": {
+      "unit": "1",
+      "value": 8.549835176e-05
+    },
+    "targets": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "ePress81_fits.csv": "89f6018705f6984f4418fb161eff68d2246732d3e88abe7aa48fc73636acaec7",
+    "ePress81_profiles.csv": "c1e65245632f873ed81430a5cdb2b8d8c4a4d7c05196b6304c455187c4279195",
+    "ePress81_scores.csv": "e83cd08e19a40c4769c911814ee9016ec8d18e6e8ac635955529142b312019d6"
+  },
+  "referenced_outputs": {
+    "ePress81_profiles.csv": 2647505
+  },
+  "start_sha256": "35f91efc5b65a84f6ad4268978b5eb3c8df2ea1d452879da90959cc3d6b631f3",
+  "summary": "At 0.85 transmission the largest absolute median core change for width and pressure shift transfers is 8.550e-5. At 2.16681 um a 25 percent reduction improves 7/8 resolved traces (center change 0.00567, residual 0.00135). At 2.18466 um a 25 percent reduction improves 2/8 resolved traces (center change 0.00539, residual -0.00060). The width prescriptions use the 3.3 micron band.",
+  "trial_id": "22dc2411c3464ced867b786089112d4b"
+}

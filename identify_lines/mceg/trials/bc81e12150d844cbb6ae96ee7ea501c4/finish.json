@@ -1,0 +1,56 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:58:23.655356Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "improved": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "individual": {
+      "unit": "1",
+      "value": 19.0
+    },
+    "median_q": {
+      "unit": "1",
+      "value": 0.00076
+    },
+    "over_omit": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "over_reverse": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "over_strong": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "traces": {
+      "unit": "1",
+      "value": 36.0
+    }
+  },
+  "outputs": {
+    "wRR77_fits.csv": "52c3ac02d43908368536da8d821f49b51757c57594fafcebbe96f5fe9722c965",
+    "wRR77_profiles.csv": "0618e58c0604f814bae8103deab8a9dbf5f0e8022237ba7297816c635fdc5b56",
+    "wRR77_scores.csv": "5bd06de85324742003b3b071c36b8e7816d11df8bbe6aafa54ace680f8266d15"
+  },
+  "referenced_outputs": {
+    "wRR77_profiles.csv": 1207096,
+    "wRR77_scores.csv": 1176233
+  },
+  "start_sha256": "573d43f75e15f56dc0c489a41945ab3a5519e88eae5086ca404ab9c4d56a203e",
+  "summary": "At transmission at least 0.85 with two pixels within 6 km/s of each position and the midpoint, the fixed shift beats no shift on 10/16 daily medians (19/36 individual profiles), omission on 16 and the stronger unshifted line on 1. The expected displacement signal is very small.",
+  "trial_id": "bc81e12150d844cbb6ae96ee7ea501c4"
+}

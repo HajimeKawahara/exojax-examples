@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:43:49.780283Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 2614.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "ctK.csv": "afca73fa418ecd8f5cb8ba23f7efb3123ff7d4ac8319dba72fc494c0c7170e4b"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "92848b28ae86be1c21cdc4799734c5153f57fc2389d9f04792830573f31fb4f1",
+  "summary": "Log ratio of A to B on simultaneous samples with only the published models interpolated. The 2.09493 and 2.08698 um corrections improve 21/29 and 24/29 nights. H2S omission has low contrast, no valid 1.94519 um profile remains. The edge field measures distance to the raw extraction boundary. Nonfinite inputs are rejected before fitting.",
+  "trial_id": "8a9c251cfa4343f69a750406640b23ae"
+}

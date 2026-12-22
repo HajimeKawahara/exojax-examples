@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:59:47.500956Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "H": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "K": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "controls": {
+      "unit": "1",
+      "value": 82.0
+    },
+    "probes": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "weak_controls": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "frequency_controls.csv": "161bce98c8a4f71b266608f2949f3fe15d3aba53fc2c793df8437b205b754139",
+    "frequency_stars.csv": "5c5716d0e4fc29e7d02a4fe671ef6f14278d4c1eb017fac806669f77049a94e3"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "9ee93bb417ba7f86041b1ed8a91cf5316966f3862652bcd06ce3813d4577b55a",
+  "summary": "At the two lines of 276896 the tested change beats the reference and omission in 13/13 and 8/8 unique covered stars. Removing any one object leaves summed peaks at -0.14 or -0.16 cm-1. At 2.32248 the peak stays at +0.16, but the proposed companion of the five-level chain is unstable. Three of fourteen controls exceed the gain for 351571. These are selected samples with different blends.",
+  "trial_id": "aefee5720ba64cf89dff27602ebe42a7"
+}

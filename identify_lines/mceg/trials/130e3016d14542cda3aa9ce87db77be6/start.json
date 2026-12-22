@@ -1,0 +1,64 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 10 taskset --cpu-list 36-39 python -u methane_match.py mmHitsH 56 57 60 61",
+  "expected_outputs": [
+    "mmHitsH.csv",
+    "mmHitsH.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/CH4_56.npz": "22feeb24dccbf2860d58e1e5e7aa2387a4ccde7190017acf316e31cce20b62c5",
+    "data/CH4_57.npz": "4cade5208e3d5c98c7555b54f15f00949613be36b0b6c305a0e8ef7e351de167",
+    "data/CH4_60.npz": "747e40563b5bf534ff9e3fd975ec5f779a796efac51e406907fe4e7aec98f173",
+    "data/CH4_61.npz": "0dfded3fd31377635b69dc4f952fe4216b31372962b7c1cc005d35947d0dae81",
+    "data/exomol/12C-1H4__MM.pf": "b399c44980d139b11bfb374a033f8c51bb42c12e5ba9bfd1726156b9d441bb7d",
+    "data/hitran/CH4.par": "60fc5c96e7acf336b61dfcffdc20a7b675f9e83a2bc7c6fbe8981661561e8172",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "methane_match.py": "d63d410ea4f28a8cfe69525f5bafab3ce216a48322e0cbfc5b297efc1c9497b8",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "b5c01afbcc1858d927045ff7612ad6abd019b84db1d4ee0d8f5c240766c86f6e",
+      "trial_id": "f71f95c1c2ea4f7281346fe6d94c557e"
+    },
+    {
+      "finish_sha256": "7e942fd4d8e07292be0fd70eacd0bf069a17ff869bc1b78b74351c64ab172314",
+      "trial_id": "50bb997b4f83440ca5f3820dcbb0aee1"
+    },
+    {
+      "finish_sha256": "68d78cb164c50d38f0b4832d74f9058b10abe79dd3e8607bc1e3f61a838f7d3e",
+      "trial_id": "f1af01d329ff411085ebdcab7ae8e0b5"
+    },
+    {
+      "finish_sha256": "3c1c71b17aeaa98a24553b1dd780ae1c838f5ad93886a12199ac86884c3ab64a",
+      "trial_id": "2c8a32b6e49f4ca2805d65367e848b04"
+    }
+  ],
+  "referenced_inputs": {
+    "data/CH4_56.npz": 61914372,
+    "data/CH4_57.npz": 57428526,
+    "data/CH4_60.npz": 59938686,
+    "data/CH4_61.npz": 58176098,
+    "data/hitran/CH4.par": 21483357
+  },
+  "scope": "Check unique rotational matches of HITRAN2024 to hot CH4 MM. Count frequency-shifted coincidences at fixed lower term and degeneracy.",
+  "settings": {
+    "backend": "CPU float64",
+    "energy": 0.03,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "hot_floor": 1e-26,
+    "jax": "0.10.0",
+    "max_delta": 0.15,
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "temperature_K": 1300
+  },
+  "started_at": "2026-12-21T21:50:56.125116Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "130e3016d14542cda3aa9ce87db77be6"
+}

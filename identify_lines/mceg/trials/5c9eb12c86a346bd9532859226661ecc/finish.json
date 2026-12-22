@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:51:50.245720Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "over_omit": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "peak": {
+      "unit": "1",
+      "value": 0.34
+    },
+    "stars": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "wins": {
+      "unit": "1",
+      "value": 5.0
+    }
+  },
+  "outputs": {
+    "freqC_lines.csv": "a838223fbcaefeef5c1d3814ab7022022f9930d07aad4f267c1445d26cd49a2f",
+    "freqC_scores.csv": "93ba0ab29b3f1d066d161d64ee3aed6d57cb4cb9349ab285490dd6bf78c4d2bd"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "0a230540837faa1a5dad1f02375211cda7d84f69b34039eb1d90e6d43ddda7dc",
+  "summary": "Five of six narrow sources prefer -0.24 cm-1 over the unshifted upper level and four over omission. The summed frequency scan instead favors +0.34. Three of 14 controls have larger median gains for the imposed displacement, with high dispersion of fitted centers. The fixed frequency remains unconfirmed.",
+  "trial_id": "5c9eb12c86a346bd9532859226661ecc"
+}

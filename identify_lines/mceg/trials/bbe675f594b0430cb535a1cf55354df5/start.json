@@ -1,0 +1,86 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u hot_lab.py",
+  "expected_outputs": [
+    "hot_cross_lines.csv",
+    "hot_cross_scores.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/CH4_42.npz": "c96f057ba15d96d43756a4e98e16eb1ebf6642b38d67b1218d4b51aa5a543b06",
+    "data/CH4_42_weak.npz": "b63e4a5168f47458afca5f11895432f73347f856b2adafcc411074d53d39cc8e",
+    "data/CH4_43.npz": "74932dde301b524418cdd8e807d27a47a24bf03b89477f322f40cbfb9ec830d6",
+    "data/CH4_43_weak.npz": "76d5a12d16fad67bc56de20f21e13e26b4ec65426bb2a210848820d3332660ed",
+    "data/CH4_44.npz": "722f93fea9efc068398ecabb975114d2c114a6379eb9d35099a9f76b104d6b51",
+    "data/CH4_44_weak.npz": "9618470f6384e703240dd8a5c10d8853d4d5d23c69aa2b90a0381919dc7eae4f",
+    "data/CH4_45.npz": "c7aeadc4a56c9a32f8965bcf70d1e8930f33e92d2293fc484f14953cdf75c727",
+    "data/CH4_45_weak.npz": "d780b24c2052cf50158d20a7e41ef507605690f8e1cb7f347a9719641f8acb40",
+    "data/CH4_46.npz": "194cb1bc6fd72dac2ad3ac9973fbd2d9c0448c54ebe063a48d039588f47bb2a1",
+    "data/CH4_46_weak.npz": "7a30bd1be38694640bc83759aece241559cacb22a449db1257f330dcfca3d98c",
+    "data/HotCH4.tsv": "04269c717a0f919fb965c4c78df15669d289ef6f115449d5bceb25c41ef4c71d",
+    "data/exomol/12C-1H4__MM.pf": "b399c44980d139b11bfb374a033f8c51bb42c12e5ba9bfd1726156b9d441bb7d",
+    "data/methane.npz": "582f3d72b45886e9ee847a095cd69ce1a921c52a0a503e035c4a0583fb634f4e",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hot_lab.py": "df6f349d1d921a52cf1040efb71f1bf223bfdf61ec97cb86ebb61ae6ada3bd61",
+    "hotparts.py": "65469680f47438c83f1ad967e88a25cfacc04f639ddb287f7d2b96325b6f71ab",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "mm_lines.py": "ed1a508ca116f338a9e3d53d521722ad6c049ca77f7088809b0e6d29b5c7c5b6",
+    "mm_opacity.py": "130dd1526250ed8fda089923531256eab7825baca398abad1a6b958161ffb1a9",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "trace_opacity.py": "615ed768b6e511213030c3c4e0ff78e0fda4321d19f3b8f1265889af6454d984",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "1b1d7660508d7e443a64baf9ce06c5054c27994ff6536cda406f1060b2c58801",
+      "trial_id": "571f7adfcaeb4dc0be9ee2e4dadfea58"
+    },
+    {
+      "finish_sha256": "a9bd9659cca9e92b844d870dc84443c4b9f1937a1f68b8fa615a2bf750eaa35b",
+      "trial_id": "06c883ce2acd495db2edf994a08b3e83"
+    },
+    {
+      "finish_sha256": "33bef178a650f869ffed5e7d08f6511a1bed92a9fd23882b0c2c42fc0d20a854",
+      "trial_id": "74bc1134d85d455cb1f82e40d3aa6ae5"
+    },
+    {
+      "finish_sha256": "7879e2f3acbbc83813d906909db22ba21be0677ca285f45bb389708302217e3e",
+      "trial_id": "65f93d607b4b4e3bafcc7598d042702e"
+    },
+    {
+      "finish_sha256": "95b7fbf05feeee519a5301d83057f4bc7f046250e71f8ec0ea6059d13e84c638",
+      "trial_id": "bb28fbca91fd4874b404062bb7dadc58"
+    },
+    {
+      "finish_sha256": "b5708496d7bce588649f8f0fbf90eb757366f2459e7f399032d3aa441ac81b5e",
+      "trial_id": "7a68bb63676843cc99c970ad04bb6683"
+    },
+    {
+      "finish_sha256": "19f03a09480169d6f6915f276c7f116af25568b3b47fcd15ffeed32ede501532",
+      "trial_id": "cf7eee81284b45f693d851400411d65b"
+    }
+  ],
+  "scope": "Accumulate all frequencies on one grid across block boundaries. At the seven tabulated methane temperatures, compare the erratum Table 8 in region D with MM and the retained HITEMP lines. Test close duplicate entries, inserted HITRAN lines and uncertain MM centers coincident within 0.01 cm^-1 with observed Q2 or Q3 features. Fit only a scale per 100 cm^-1 on controls. The list is incomplete and the hot laboratory profiles cannot replace a full opacity calculation.",
+  "settings": {
+    "backend": "CPU float64",
+    "blocks": "42..46",
+    "exclusion_kms": 110,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "lab": "J/ApJ/757/46/table8",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "sigma_cm1": "0.025 0.12 0.18",
+    "temperatures_C": "500:100:1100",
+    "weak_cm1": 0.0025
+  },
+  "started_at": "2026-12-21T11:06:14.106187Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "bbe675f594b0430cb535a1cf55354df5"
+}

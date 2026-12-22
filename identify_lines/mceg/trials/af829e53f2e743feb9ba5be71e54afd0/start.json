@@ -1,0 +1,74 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u contrast_review.py",
+  "expected_outputs": [
+    "contrast_nights.csv",
+    "contrast.pdf"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "contrast_review.py": "e422f142507c9392d08866413dae849f32f475a6c079d803fcf866249a379033",
+    "mceg/evidence/ctCO.csv": "62f212906ba71407d9de962423ffa0636988e31f7479abd93d547de3df59a880",
+    "mceg/evidence/ctCOAll.csv": "7292fcd1d68ff22f6abac222a203abad592284723cfe27febc520751cd91b307",
+    "mceg/evidence/ctH.csv": "47b66ac714cf4548e82f31ba63fa26d29f6d27668607ad796097665b99e0a6f2",
+    "mceg/evidence/ctHAll.csv": "5d85f21b3dbe841186affaecd4c76c719a26e4edcbd6fd05e03cd45111f88864",
+    "mceg/evidence/ctK.csv": "afca73fa418ecd8f5cb8ba23f7efb3123ff7d4ac8319dba72fc494c0c7170e4b",
+    "mceg/evidence/ctKAll.csv": "d2f7f722bdecb7ffc17305379a65b645bd88090c319f28b7bde1dfc73b89a95b",
+    "mceg/evidence/ctNH.csv": "d639a06f10723f30313494ba2a4f6a844579ecd8dcdc62b2a21087d4b01653fe",
+    "mceg/evidence/ctNHAll.csv": "20f1da57a1c80a1f02136540436314f4e76fe37f71fa871ee2ce2a74cf0ff562",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "da61b57d586b84816865f66f4cb9c4d3bc9803c95812d74d675cfad16e5517cb",
+      "trial_id": "36aa6ea6417f4b4fbd8a9a66c2d42d31"
+    },
+    {
+      "finish_sha256": "33035ebdc7c35e98493ac3d8fd507e5d35635ffa4ce8e37c7fea085c690c0222",
+      "trial_id": "5d7fed70509f4001871d7a94bba7293c"
+    },
+    {
+      "finish_sha256": "3156bd36202b1d4bb5145a120070285abe3337296b02355f30a1495653c39f64",
+      "trial_id": "0ef6a64529d04405ac3f34700b569a3e"
+    },
+    {
+      "finish_sha256": "4d22aa572cffa54eb467daa4853f9c78ef94c59ab662d7babecc44d72f2bde9a",
+      "trial_id": "24b72900b9e745109cf56ac97f74a575"
+    },
+    {
+      "finish_sha256": "a078a7d3dbd41f5cdd3b257a7261c02a0ea24d7df7e9ac9fcc06cb5cbfe4f81a",
+      "trial_id": "8a9c251cfa4343f69a750406640b23ae"
+    },
+    {
+      "finish_sha256": "a62864d166fb5d753a9b41b3f1569685a2a9308e16d6c062554cdb15b7e100a5",
+      "trial_id": "33d1df18075445d8a935231375dbf9c0"
+    },
+    {
+      "finish_sha256": "e838f69efeda68fe9f31702cac24ae6e447f9d1fc4d1e074772449c6681abc87",
+      "trial_id": "fc845aa892ad43b9bdf6b13f0de5c115"
+    },
+    {
+      "finish_sha256": "36932f4b195b471a9758fc28ca8840274e75a6009f866bc0da4725864aa336ca",
+      "trial_id": "66565a68287d435ab08357040ac6d418"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/ctCO.csv": 1391696,
+    "mceg/evidence/ctH.csv": 1186332
+  },
+  "scope": "Summarize A/B changes on 29 nights at three transmission cuts. Check nonnegative projected norms, per-night uniqueness and coverage of all previously open regions.",
+  "settings": {
+    "backend": "CPU float64",
+    "display_cut": 0.85,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "night_weight": "equal",
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T14:51:03.017064Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "af829e53f2e743feb9ba5be71e54afd0"
+}

@@ -1,0 +1,20 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "unlinked_predictions.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/uReview/unlinked_predictions.csv'",
+    "unlinked_records.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/uReview/unlinked_records.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T14:55:14.464815Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "referenced_outputs": {},
+  "start_sha256": "e5fef0f7d3d12bbbfd565aa495533cca209e3e256c9a57b726b0f8264ecf69f4",
+  "summary": "uReview command failed. See recorded output capture.",
+  "trial_id": "4a1d10512eb5426eb47f0e52e98ad5e2"
+}

@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:54:02.813677Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "curves": {
+      "unit": "1",
+      "value": 80.0
+    },
+    "empty_core": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 10.0
+    }
+  },
+  "outputs": {
+    "uKlong.csv": "58e02f9b7262953bc70cc0c0e3e9ac3eee08d9e38e9e22167a9e6b26fb91e60b"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "9d709b19010e46d2cf7ee5608133e5a01706e8c7b0a54f72ef055a24c94912db",
+  "summary": "Full scan for ten sites in orders 72 to 75. Twelve curves lack a central pixel at the applied transmission threshold.",
+  "trial_id": "3dae0d6a0fab408f9a956809b63ce6a3"
+}

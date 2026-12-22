@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:20:28.697402Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "full": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "no_seven": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "spatial": {
+      "unit": "1",
+      "value": 0.0
+    }
+  },
+  "outputs": {
+    "nodFit90_fits.csv": "ecef68aff6e3015397a640950d95d244d78ea2687e63eae7f26974259e9fb241",
+    "nodFit90_profiles.csv": "d756374176094b7bea41d07a5224b9c308f85484bea26c39e25a9eb3a08d88d4",
+    "nodFit90_scores.csv": "bd298fadb8865dec27abe2e5858a0d7bea248dbccab1dc4eeee0f64c3e9616bb"
+  },
+  "referenced_outputs": {
+    "nodFit90_profiles.csv": 2447195
+  },
+  "start_sha256": "1e6089dccf588cdb765e413492817e24fbb1788b285768ce66b609de821d353b",
+  "summary": "Common throughput matches the parent PSF scores. At 1.98139 omission of the seven H2S lines helps 0, 0 and 1 of 42 spectra. The median predicted change is +0.0371, consistent with retaining the group in this blend. Counts follow common, separation-scaled and full nod response in that order at transmission at least 0.85.",
+  "trial_id": "0572dec89f2b40ccbe0dc550d7dfb039"
+}

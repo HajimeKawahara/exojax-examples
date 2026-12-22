@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:19:09.182843Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.08494598784
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 35.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrRates77_fits.csv": "582a20bb6cfd91bb9c85bafbc48d20c11426c0a0b8af31b9aea51957388ee4ab",
+    "rrRates77_profiles.csv": "dcd4bbe9bb3ce3e8b0b7074e04ab2406e8ed14830843967639e3b0676105cb2a",
+    "rrRates77_scores.csv": "7b9143df3c7710b22f4fdc1c21c5d8e356a0f753d3e486f91f4b030abaf0adc3"
+  },
+  "referenced_outputs": {
+    "rrRates77_profiles.csv": 7344639,
+    "rrRates77_scores.csv": 6089170
+  },
+  "start_sha256": "ba7f5a4dfff85fc49680a6af0f54059bfc476160e4a536f1ed93c944b8c261d2",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.32248 h2_switch 35/56 (14/20 nights), 32 and 0.0849. 2.32248 h2_raw_switch 28/56 (12/20 nights), 33 and 0.00213. 2.32392 h2_switch 34/56 (12/20 nights), 27 and 0.0241. All 16 resolved A cases but only two of 16 B favor the matched H2 weights with MM at 2.32248. Increasing mixing to the unscaled extreme improves no B cases.",
+  "trial_id": "ec52e2c555804cab96613f53c23b3d9c"
+}

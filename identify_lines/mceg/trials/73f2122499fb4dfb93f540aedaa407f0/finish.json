@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:19:10.771771Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.2530821773
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrRates78_fits.csv": "953dc8756c1a1082e97fb50d7aaff2b87580c68d73553a7972fee4b1b0b6c1f5",
+    "rrRates78_profiles.csv": "5fa9f67fea21c4e5988c4ad63336512045fec532dd19a34c5523b8b495ee294d",
+    "rrRates78_scores.csv": "576fd7f3b390ef45bb14c1a90d19509508df88e2d5b4621b1ce312d677930f22"
+  },
+  "referenced_outputs": {
+    "rrRates78_profiles.csv": 5284089,
+    "rrRates78_scores.csv": 4343650
+  },
+  "start_sha256": "e00d66c6ce866a88d1da3df9319532d0fc5e46a90d52ea16ef86903e20e1fa80",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.29338 h2_switch 48/56 (18/20 nights), 50 and 0.253. 2.29338 h2_raw_switch 39/56 (14/20 nights), 37 and 0.231. 2.29393 h2_switch 37/56 (9/20 nights), 31 and 0.213. For 2.29338 the matched and full H2 weights plus MM give median center changes of 0.01386 and 0.0312 against 0.02539. The red residual is less consistent.",
+  "trial_id": "73f2122499fb4dfb93f540aedaa407f0"
+}

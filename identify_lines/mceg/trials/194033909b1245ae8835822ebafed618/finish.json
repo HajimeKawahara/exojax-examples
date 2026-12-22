@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T00:26:29.104153Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "byte_identical": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "max_abs": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "products": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "repFalsify.csv": "fe97dc52ae86367bf4d0e7b7fef828415ad70b948762fd6eb1882562a0c197a2"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "273fcc4bc47551732879cc19af2bc9933764002423835445d58945ed8e2d263b",
+  "summary": "Recalculated falsify with the original source tree. 3 of 3 products have identical SHA-256 digests. Maximum absolute numerical difference 0.0.",
+  "trial_id": "194033909b1245ae8835822ebafed618"
+}

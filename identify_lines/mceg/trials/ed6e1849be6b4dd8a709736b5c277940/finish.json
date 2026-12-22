@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:16:21.802477Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "layer_heads": {
+      "unit": "1",
+      "value": 288.0
+    },
+    "max_ratio": {
+      "unit": "1",
+      "value": 0.458368
+    },
+    "secondary": {
+      "unit": "1",
+      "value": 20.0
+    }
+  },
+  "outputs": {
+    "condCO_A.npz": "e51508c80ab3dc64da3fa6ce4e2ba4b71c8957ef9f76f671d53b76ec1b86426c",
+    "condCO_B.npz": "2da0072d21a95cd9a858489ec58b57c5ab707b3950a90a26b22e639e61268b1c",
+    "condCO_audit.csv": "21dd3cbc284b1f5c1911df5e30c3eb572d03137931d3d73ce0ac66cc198c9efe",
+    "condCO_secondary.csv": "389afc8750310fc78a7d523f16cb2bfb8673e3b180dbb9f66b0fc906bfff9a0a"
+  },
+  "start_sha256": "50a9b574ab91d7eeaae1d6a9e7a9df92821aed2b2547cb22b5fa2705313df40e",
+  "summary": "Three CO heads per component, 48 layers each. Both combined spectra and response modes are finite and the minima are 0.384 for A and 0.421 for B. Even doubling the largest off-diagonal row sum relative to diagonal damping leaves the ratio below unity. A CO self-collision kernel gives a sensitivity test only. There are 20 NH3 secondary transitions in the extended window.",
+  "trial_id": "ed6e1849be6b4dd8a709736b5c277940"
+}

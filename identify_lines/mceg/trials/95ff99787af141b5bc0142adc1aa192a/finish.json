@@ -1,0 +1,25 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:11:41.577848Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "reproduced": {
+      "unit": "1",
+      "value": 560.0
+    }
+  },
+  "outputs": {
+    "rrFree78_fits.csv": "f42d1115406a99a3252d25b36012a8b391401acf87a454fb25c95416c055d8a2",
+    "rrFree78_profiles.csv": "c220246907a8ce3a888ef2e125565aee81c420c37324b2fae94704d179024fdf",
+    "rrFree78_scores.csv": "4fd848707cffa5afea397f96db0617f856a14767c88879ed7d0db657ff44d4e1"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "677952b9e1d2b1f38cfa6be5b260d9c2a379b09dd63d2ec1a8dba61abe547c70",
+  "summary": "All 560 matched gains reproduce the parent. With all seven modes free at 2.29338 and 2.29393 the median fractions of squared norm left are 0.052 and 0.070. Per-window gains are positive on 17 and 3 of 20 nights. In a joint window without duplicated pixels the median retained fraction is 0.121. Gains are positive on 13/20 nights versus 18/20 with standard nuisance terms.",
+  "trial_id": "95ff99787af141b5bc0142adc1aa192a"
+}

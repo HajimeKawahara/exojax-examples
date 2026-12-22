@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:18:54.583098Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "core_pixels": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "kept": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "profiles": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "esoRed86_fits.csv": "beb44d6892892ff7225421c91853e9293560fc0acb9fd387da529e84d5558408",
+    "esoRed86_profiles.csv": "0dea29aa385636c5b8a723af03a99b5acc23a79160c905037b5f48527982c2d1",
+    "esoRed86_scores.csv": "1d0130d59c9f156234b93347c9a298de0d5185f131ef62a2bfc2f406561b5eb9"
+  },
+  "referenced_outputs": {
+    "esoRed86_profiles.csv": 2055735,
+    "esoRed86_scores.csv": 1067005
+  },
+  "start_sha256": "ebbea349af481722b6299e0128f4f3ff03fb4ca441fcddd54c438221d5d56850",
+  "summary": "The clear CRIRES+ cores at 2.07405 have 12 samples each. All 8 dual spectra prefer keeping the four lines at the nominal abundances, 8 at 25 ppm and 7 at 35, 45 or 60 ppm. The median observed center is -0.0018 and +0.0022 for A and B. The water responses remain competitive.",
+  "trial_id": "4aa4288d5ac64513a9e78158471c1776"
+}

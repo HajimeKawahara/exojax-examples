@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:27:48.338631Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "components": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 77.0
+    }
+  },
+  "outputs": {
+    "traceNH3_77_A.npz": "e54ac0479ddf39bb7c049d820c46ddb35b476299bc8bc1a0d3c70dd63a14d32f",
+    "traceNH3_77_B.npz": "4613c42543d7dcc05e36a2a65051bed7ff44e7c7ccdb3bcdfdd6d3892de07a22",
+    "traceNH3_77_lines.csv": "54d9d3f514276a69708d4d54d04e196b495a2d53e3f50cb5ed57b8463bf55a78"
+  },
+  "start_sha256": "5263abbfd0d99cd5e1d70fec112ea105b65a7f2cc71c01a1ce438b5a167aa0a8",
+  "summary": "NH3 in order 77 has finite, nonnegative layer optical depths for A and B. The components sum to the full retained opacity. The split uses the reported quadrature uncertainty, with a 0.01 cm^-1 threshold.",
+  "trial_id": "94f4a392eb334653ba3d680953edf089"
+}

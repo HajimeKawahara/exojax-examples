@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:09:41.728925Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "lines": {
+      "unit": "1",
+      "value": 16184.0
+    },
+    "near": {
+      "unit": "1",
+      "value": 205.0
+    }
+  },
+  "outputs": {
+    "atomCr.npz": "6278ea2909404f1c2536db9a726d0add9ec11950695f06bd164184cff36b3580",
+    "atomCr_coverage.csv": "c011fa0f301f25c0781329a0119ebdbb489cd080c2fecddeef28d036444d37dc",
+    "atomCr_near.csv": "0426111d323f55f1504626db9ef90d942a6698b18df09130aae08ea8a54f0a42"
+  },
+  "start_sha256": "c83a49ee99cd49dd7e453fa65c7b4507de9e4c2a84204bfdf3929bf04ad5de42",
+  "summary": "The 2744900 Cr I input lines give 16184 in band and 205 near the 18 targets. Peak S1500 in the full band is 5.18e-25.",
+  "trial_id": "2f5d53cd0dde4d7dbf78a8e686bf8b89"
+}

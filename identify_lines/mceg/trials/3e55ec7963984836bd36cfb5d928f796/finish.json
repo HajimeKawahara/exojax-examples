@@ -1,0 +1,41 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:05:53.735688Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "fits": {
+      "unit": "1",
+      "value": 61.0
+    },
+    "primary_best": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 3416.0
+    },
+    "secondary_best": {
+      "unit": "1",
+      "value": 11.0
+    },
+    "temperature_K": {
+      "unit": "1",
+      "value": 2300.0
+    }
+  },
+  "outputs": {
+    "cool351_fits.csv": "f5f3d60728d79054ec288ef0deecd23f647b194b47d57b7e7a58288d547ab200",
+    "cool351_samples.csv": "4cdf6199bd686511d713cdbd695f44b8d8b0e2ac549d4d78f74a8f56cad89fff",
+    "cool351_scores.csv": "1b93ef9be18db1acbf9c6a842c06ce4bc8e59ff725cc44c9e883392ba6ac37c7"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "ff74ba3da2af12728d28f2f05ba056b0cd03e20645b88803595dacb257c17de7",
+  "summary": "At 2300 K 8/9 independent comparison stars prefer -0.24 over no shift at the primary, but only 5/9 beat reverse and all unchanged strength choices. The secondary 2.083132 um line wins 11/17 and the 1.532814 um companion prefers a positive shift. Keep sunspot rows separate.",
+  "trial_id": "3e55ec7963984836bd36cfb5d928f796"
+}

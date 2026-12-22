@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:57:25.514811Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 23.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 114.0
+    }
+  },
+  "outputs": {
+    "seqCO_fits.csv": "91aa5dd2a64fc4d970db1a7e9436f3dff3ae793a85a3bb4726a558c4d1453938",
+    "seqCO_profiles.csv": "909551167ef7f7d1886ceb14092b1e9e47016d875bb23514fcaa93c1532e15e5",
+    "seqCO_scores.csv": "e30f3c865c0412f6c864bb8bdfa240587172b7cd08873d43ef2d2411c4213dc9"
+  },
+  "referenced_outputs": {
+    "seqCO_profiles.csv": 3607679,
+    "seqCO_scores.csv": 1675483
+  },
+  "start_sha256": "2809a3e4abaff3c0c674b386fe3b5c117d1f1ba74978b37ee3a84af152e976d5",
+  "summary": "At transmission >=0.85 the MM change improves both throughput estimates for 16/19 stars at 2.34465 and 18/19 at 2.29338. At 2.29338 the fixed count is 0/19 for the continuum fit and the median core change is +0.0025 against -0.0483. At order 76, 19 of 38 fits reach at least one bound. The common column does not explain the heads.",
+  "trial_id": "904b64252b1b47c4a0e03bf69a4e1c8e"
+}

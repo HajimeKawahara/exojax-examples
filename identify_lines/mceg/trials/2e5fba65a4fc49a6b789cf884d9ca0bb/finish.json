@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T06:55:09.265225Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "a_center": {
+      "unit": "1",
+      "value": 0.0353
+    },
+    "b_center": {
+      "unit": "1",
+      "value": 0.032
+    },
+    "orders": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "criHeads_fits.csv": "7e64a30b4b3ea725d3211f96f07b71e480c47d5c879df359c623c1d8bf86a649",
+    "criHeads_samples.csv": "d2fd3b858a7714426f97fb052040a5d18e01c40297f0cca81d4108f5208ae17e",
+    "criHeads_scores.csv": "943d944f393d20e515e8e07ab2c015522a35fac272578d9e552654cef5033f98"
+  },
+  "start_sha256": "69be2490bd5c86d7e0cffc2ec719363dced6ba58911769c9e46e788315c053c6",
+  "summary": "At R=100000 the central 2.29338 residual is +0.0353 in A and +0.0320 in B on the CRIRES grid, changing by <0.0004 over the R bracket. Halving high-J CO worsens the local projected gain in both. The quadratic kernel improves off-site fits in three of four detectors and gives positive fixed and projected gains at 2.29393 in A and B. The transferred atmospheric parameters use CRIRES and are not independent predictions.",
+  "trial_id": "2e5fba65a4fc49a6b789cf884d9ca0bb"
+}

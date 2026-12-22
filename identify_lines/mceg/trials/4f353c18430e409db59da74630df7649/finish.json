@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:11:12.807477Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "A_rms": {
+      "unit": "1",
+      "value": 0.0274
+    },
+    "B_rms": {
+      "unit": "1",
+      "value": 0.02916
+    },
+    "min_controls": {
+      "unit": "1",
+      "value": 902.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 120.0
+    }
+  },
+  "outputs": {
+    "ctrl120_A.npz": "4567dc6f591684a047be655c9e610893f5ccc4b384e6bd3bfc1cc616a567d57d",
+    "ctrl120_B.npz": "1c86e8c82e39618331253dfcc29b5937ac47a36df1e6357e972d1cad2d6d30f2",
+    "ctrl120_controls.csv": "2089e5eaadd0453368c8d57b73eb1ad9a0df14deb400e01636dc968547440c02"
+  },
+  "start_sha256": "766a32e9b6e4a85568e39c213f252666f98c94ab72d9b386c500b288b044a7f0",
+  "summary": "Order 120 uses 902 or more control pixels, with RMS 0.0274, 0.02916 for A and B. 60 and 60 local uncertainty modes. Ammonia omitted.",
+  "trial_id": "4f353c18430e409db59da74630df7649"
+}

@@ -1,0 +1,45 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:33:13.938238Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "H_peak": {
+      "unit": "1",
+      "value": -0.14
+    },
+    "H_stars": {
+      "unit": "1",
+      "value": 17.0
+    },
+    "H_wins": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "K_peak": {
+      "unit": "1",
+      "value": -0.16
+    },
+    "K_stars": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "K_wins": {
+      "unit": "1",
+      "value": 11.0
+    }
+  },
+  "outputs": {
+    "star276_fits.csv": "6154ff3aaea411fc32f5b0430018adfe77622c2c73d7d2359953035bc64c41d3",
+    "star276_samples.csv": "f73c34c62d98a76696d13f2185f64e9940d10a2c1610c7ca784a206f0e8578cc",
+    "star276_scores.csv": "67121cb63da2817fe7ce4be9659ba5dfbdff1a2c320f34c8c0fad46162c4e3a0"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "e5a0eda50cf9699612c0fbface4fdf8ae2fe487c6438e29af5fe96adc6ac3c5f",
+  "summary": "Among distinct non-solar narrow stars, 16/17 prefer the proposed H-band move to unchanged, and 16/17 to omission. The total and median gain curves peak at -0.14. The quartet region favors the move on 11/16 with summed peak -0.16 and median peak -0.14. The 4041 transition has two weak tests, both favor omission.",
+  "trial_id": "352ad436206c41b8bf8145a49f372876"
+}

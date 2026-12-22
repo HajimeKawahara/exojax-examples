@@ -1,0 +1,21 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "condLab_A.npz": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/condLab/condLab_A.npz'",
+    "condLab_B.npz": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/condLab/condLab_B.npz'",
+    "condLab_audit.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/condLab/condLab_audit.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T16:03:54.110180Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "referenced_outputs": {},
+  "start_sha256": "31dfc8f8586dd8eb9f0efc3f3fce3a1adf57f6354576f0794e5390fe42aae70e",
+  "summary": "condLab command failed. See recorded output capture.",
+  "trial_id": "5a1e4e2df4d64ad69afebe10c72bec18"
+}

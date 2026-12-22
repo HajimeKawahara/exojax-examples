@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T00:28:42.237765Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "byte_identical": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "max_abs": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "products": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "repRrLocal100.csv": "bc5100708b01e9eb0747480a7404b1ea96a97c4f4caed6c42864d4cc1ce85f7c"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "63c9e67c84e35ab171ff111d5f7900542625410b66abeca52df9ad5e4ae2eee0",
+  "summary": "Recalculated rrLocal100 with the original source tree. 3 of 3 products have identical SHA-256 digests. Maximum absolute numerical difference 0.0.",
+  "trial_id": "d2b70a52d72f41eba2cf4b3e8e1e5645"
+}

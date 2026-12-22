@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:58:25.967483Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "narrow": {
+      "unit": "1",
+      "value": 44.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "weaken": {
+      "unit": "1",
+      "value": 45.0
+    }
+  },
+  "outputs": {
+    "dualExact76_fits.csv": "4b53f55ff8df7052e66a7dd18d44975752aade01f8b650d774791d8ea53a9c1e",
+    "dualExact76_profiles.csv": "40c658c796be272930549530571e5ee60120ca1098735e1d713b0f87e87f2ad1",
+    "dualExact76_scores.csv": "57d4124f834297d1150bf0f65a79fb2a175b81a65e20aafb4a53be764f0b6a6c"
+  },
+  "referenced_outputs": {
+    "dualExact76_profiles.csv": 8838286,
+    "dualExact76_scores.csv": 5753161
+  },
+  "start_sha256": "e9ef12d01589b1c1d2f845657fb7004df6653790d4d096fb167367dca50bb066",
+  "summary": "For 137511 the exact width reduction improves 44/48 dual extractions (A 24, B 20), compared with 45/48 for intensity. The other PSF model yields 39/48 and 41/48. These are spatial re-extractions of the same 2018 data.",
+  "trial_id": "6838ef158733478ba0a5c2941014f707"
+}

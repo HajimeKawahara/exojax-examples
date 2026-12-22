@@ -1,0 +1,26 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:44:34.073960Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "epochs": {
+      "unit": "1",
+      "value": 93.0
+    },
+    "positions": {
+      "unit": "1",
+      "value": 5.0
+    }
+  },
+  "outputs": {
+    "epochs.csv": "bed191cd173a8c96515880647d713a5a6feb1825cc06653c83d5fa69c3302ad0"
+  },
+  "start_sha256": "460dfb1a3aec21195ca6fbadd3cbe9ec78e1555cf835caae825667eac2cc845c",
+  "summary": "Tercile barycentric means differ by +9.41 km/s. Little drift at 1.52085 and 1.52595. At 1.50227 the A residual drifts by +3.79 km/s (night resampling 1.21 to 5.20) and B by +3.10. This suggests contamination or variability. The proposed standard-star Br gamma example is inconclusive as a control. Use forward telluric templates.",
+  "trial_id": "89417d9bda624f33aaa3bec726c435bf"
+}

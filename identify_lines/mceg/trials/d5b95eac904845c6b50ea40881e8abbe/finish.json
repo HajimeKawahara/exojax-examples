@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:09:08.156768Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "direct25_A": {
+      "unit": "1",
+      "value": 7.264
+    },
+    "direct25_B": {
+      "unit": "1",
+      "value": 11.162
+    },
+    "profiles_per_component": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "heat90.csv": "ad9531225a3ff881515ef422f132339862a48c7b3192b0450f78d9d65e6dc634",
+    "heat90.txt": "dfbd16909e62e04ed6db48b71243274d6b961a94672909741f09bde05c161af8"
+  },
+  "start_sha256": "d04a7400f3b58478220052add8baf63bb4a52edd1f5b92eb408702043b509670",
+  "summary": "Both controls prefer alpha=0.21 among the six profiles. At 1.98139 um H2S at 25 ppm then gains +12.6/+19.0 fixed and +7.3/+11.2 direct. The sign of the direct gain varies with thermal structure for A. At 90 ppm direct A worsens. This supports a possible contribution without a unique abundance or carrier.",
+  "trial_id": "d5b95eac904845c6b50ea40881e8abbe"
+}

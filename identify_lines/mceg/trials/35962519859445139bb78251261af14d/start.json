@@ -1,0 +1,45 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=data/pyexocross-1.1.16-py3-none-any.whl:$PYTHONPATH python -u atoms.py atomCo Kurucz",
+  "expected_outputs": [
+    "atomCo_coverage.csv",
+    "atomCo_near.csv",
+    "atomCo.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "atoms.py": "d7d6e19067157e7708fcea713b746e0324cf2a0f15b66a3c6f8a9221a18f1028",
+    "data/atom/Co/Kurucz/Co__Kurucz.adef.json": "54a899d9fbce1c5dd01f0b97d27e948dd03d8492ec1c404fbabc7426fab8a257",
+    "data/atom/Co/Kurucz/Co__Kurucz.pf": "4e7ed285fb3fab686a9c9efc099dda137e1c3a4975c27d19052e742c0b9df82b",
+    "data/atom/Co/Kurucz/Co__Kurucz.states": "87cfda156ca94ff48df4dc343e376a1dce91711a530555010582eb98b7adbb2e",
+    "data/atom/Co/Kurucz/Co__Kurucz.trans": "7723f31814fab66a7e835212ed4b549656a5ce04b16a44f9c369427f905e0fab",
+    "data/pyexocross-1.1.16-py3-none-any.whl": "42ec50154ba8b6f3c44c9f962d39fec6b5acc0e71151cbc1555ee727fa6e2371",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "80ba82feb2af2a5fbff2fc3ee0e97aaf19f1b369775f5baab3f932a1148c9bf3",
+      "trial_id": "7d9d0209057d4ed1afea43d123a7a5a8"
+    },
+    {
+      "finish_sha256": "630f5e5738877b7796e55842d0f097279993a254b1bfda71d932c4089c5d6459",
+      "trial_id": "2f5d53cd0dde4d7dbf78a8e686bf8b89"
+    }
+  ],
+  "scope": "Inspect neutral atomic absorption at 1000, 1500 and 2000 K in both IGRINS bands using ExoJAX AdbExoAtom. Record the lines within 65 km/s of each frozen target, their upper and lower IDs and differences between supplied positions and level differences. Twice the solar inventory entirely in one neutral species is a stress test.",
+  "settings": {
+    "backend": "CPU float64",
+    "count": 1,
+    "dataset": "Kurucz",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "half_width_kms": 65,
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "reference_T": 1500
+  },
+  "started_at": "2026-12-21T04:13:05.412560Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "35962519859445139bb78251261af14d"
+}

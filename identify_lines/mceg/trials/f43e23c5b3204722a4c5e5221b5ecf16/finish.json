@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:23:47.868106Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "earth_recovery": {
+      "unit": "1",
+      "value": 0.952379
+    },
+    "sites": {
+      "unit": "1",
+      "value": 52.0
+    },
+    "star_recovery": {
+      "unit": "1",
+      "value": 0.93475
+    },
+    "vs_ground": {
+      "unit": "1",
+      "value": 40.0
+    },
+    "vs_star": {
+      "unit": "1",
+      "value": 28.0
+    }
+  },
+  "outputs": {
+    "split_frames.csv": "7df6f6dc5535dd78838e6e881afc856364f811f3fc4d63f221ae3a6d03b234b0",
+    "split_profiles.csv": "4f0dbb8d34643662ee74f013c864f19dbff1b7fdbed5282fe59497f07364d836"
+  },
+  "start_sha256": "01dc96cf3d53c0118f9eea4065c50f320236516e2b9a2cb16c6d425413764c46",
+  "summary": "Two simultaneous frame templates recover median 93.5% stellar and 95.2% foreground injected core amplitudes on actual masks. Joint prediction beats a stellar-only fit at 28/52 sites and earth-only at 40/52. Both bandhead excesses remain in the stellar frame, while 1.75665 in A projects mainly onto foreground. The competing components are not unique.",
+  "trial_id": "f43e23c5b3204722a4c5e5221b5ecf16"
+}

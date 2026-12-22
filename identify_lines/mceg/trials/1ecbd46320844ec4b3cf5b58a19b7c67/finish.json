@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:02:46.230334Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "free": {
+      "unit": "1",
+      "value": 35.0
+    },
+    "prior": {
+      "unit": "1",
+      "value": 47.0
+    },
+    "qualified_prior": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dualHold90_fits.csv": "e9b3eac7737aa9642aa58e7951656d60cfe9a7477bfae6408d4e22d16cc1f675",
+    "dualHold90_profiles.csv": "2e348b87f5d038fb77f198acc4eea20c059bf7d0d665b3b52232ca3c6f65f410",
+    "dualHold90_scores.csv": "4e45e165ae2e0d2c7fed54d998cd75a10620b1bd2e1e9fcd90f69228119621ba"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "d318180e3cf898baa041035ecba2b118ad14ce230c437f745eef71961f8d7d85",
+  "summary": "The 2018 PSF profiles favor seven lines on 47/48 with 10 percent priors and 35/48 with free intensities. At 60 ppm this falls to 44/48 and 32/48. The water width reversion helps on 36/48 with the priors.",
+  "trial_id": "1ecbd46320844ec4b3cf5b58a19b7c67"
+}

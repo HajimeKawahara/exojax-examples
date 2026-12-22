@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:50:43.386630Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": -2.0599711765
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrMeth81_fits.csv": "0d41ab841c6204af3ec0f76bfdf637516fb0e396ae4510d66b098b1574d302c8",
+    "rrMeth81_profiles.csv": "6be1b6e5ccbc980f47b477d97dd55a052b6e724098d30a3cfaebabacc4853bcd",
+    "rrMeth81_scores.csv": "473e649a977f35dd6a803267b3c0d2f9d660b6959fc0e0cbbdac0145e5ff5b3d"
+  },
+  "start_sha256": "82595e0d6a353fc7c7893a79936457e30215344be225bc6adf30e1ffa2481202",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.18466 no_nh3 4/56 (0/20 nights), 11 and -2.06. 2.18466 HITEMP 38/56 (16/20 nights), 31 and 0.0302. The residual is sensitive to the choice of methane opacity. Omitting the ammonia column is detrimental in most projections.",
+  "trial_id": "b40c786575704160a43573f716ee1dc9"
+}

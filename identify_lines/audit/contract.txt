@@ -1,0 +1,210 @@
+MCEG checks: recorded structure, source audits and scoped evidence reuse
+Collected 1 contracts; selected 1
+
+mceg
+  PASS    metadata_layout        No Python source in the record directory; dependency separation is not checked
+
+mceg/contracts/ishikawa.yaml
+Scope: All records, including history
+  PASS    structure              v0.4 structure and local references are consistent
+  PASS    source_audit           146/146 evidence records have complete declared source traces
+  PASS    decision_basis         Decision pilot@1: 1/1 basis snapshots match
+          Recorded assessment support  supported=0  unknown=1  contradicted=0
+            unknown  initial
+  PASS    decision_basis         Decision expand@2: 3/3 basis snapshots match
+          Recorded assessment support  supported=1  unknown=1  contradicted=0
+            unknown  carrier_test
+  PASS    decision_basis         Decision discriminate@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=1
+            contradicted  isotope_sign
+  PASS    decision_basis         Decision broaden@2: 5/5 basis snapshots match
+          Recorded assessment support  supported=3  unknown=1  contradicted=0
+            unknown  spin_precision
+  PASS    decision_basis         Decision separate@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=2  unknown=1  contradicted=0
+            unknown  sky_mean
+  PASS    decision_basis         Decision resolve@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=2  unknown=0  contradicted=1
+            contradicted  repeatability
+  PASS    decision_basis         Decision carriers@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=2
+            contradicted  isotope_abundance
+            contradicted  transferred_score
+  PASS    decision_basis         Decision ammonia@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=2  unknown=0  contradicted=1
+            contradicted  subsequent_ammonia
+  PASS    decision_basis         Decision ammonia_pair@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=2  unknown=0  contradicted=1
+            contradicted  pair_resolution
+  PASS    decision_basis         Decision ammonia_lab@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=2  unknown=0  contradicted=1
+            contradicted  lab_repeat_assessment
+  PASS    decision_basis         Decision sulfide@1: 4/4 basis snapshots match
+          Recorded assessment support  supported=3  unknown=0  contradicted=1
+            contradicted  sulfur_scale_assessment
+  PASS    decision_basis         Decision hot_ammonia@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=2  unknown=0  contradicted=0
+  PASS    decision_basis         Decision spatial_rejection@1: 4/4 basis snapshots match
+          Recorded assessment support  supported=2  unknown=0  contradicted=2
+            contradicted  column_transfer_assessment
+            contradicted  order83_species_assessment
+  PASS    decision_basis         Decision co_heads@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=1  unknown=2  contradicted=0
+            unknown  head_cross_assessment
+            unknown  head_hot_assessment
+  PASS    decision_basis         Decision h_methane@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=2  unknown=0  contradicted=1
+            contradicted  methane_luhman_assessment
+  PASS    decision_basis         Decision spin_blends@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=1  unknown=2  contradicted=0
+            unknown  spin_line_assessment
+            unknown  spin_trough_assessment
+  PASS    decision_basis         Decision virtual_levels@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=2
+            contradicted  virtual_graph_assessment
+            contradicted  virtual_bands_assessment
+  PASS    decision_basis         Decision l_sequence@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=2
+            contradicted  sequence_gases_assessment
+            contradicted  sequence_iron_assessment
+  PASS    decision_basis         Decision xcheck@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=1
+            contradicted  other_blends_assessment
+  PASS    decision_basis         Decision wing_test@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=1
+            contradicted  wing_prediction_assessment
+  PASS    decision_basis         Decision ratios@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=1
+            contradicted  ab_gases_assessment
+  PASS    decision_basis         Decision companions@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=2  unknown=0  contradicted=1
+            contradicted  water_uniqueness_assessment
+  PASS    decision_basis         Decision temperature@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=2  unknown=0  contradicted=1
+            contradicted  control_temperature_assessment
+  PASS    decision_basis         Decision l_levels@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=1
+            contradicted  l_branches_assessment
+  PASS    decision_basis         Decision nonwater_transfer@1: 4/4 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=3
+            contradicted  mm_recurrence_assessment
+            contradicted  co_motion_assessment
+            contradicted  thermal_split_assessment
+  PASS    decision_basis         Decision co_blend@1: 4/4 basis snapshots match
+          Recorded assessment support  supported=1  unknown=2  contradicted=1
+            unknown  co_rate_anchor_assessment
+            unknown  co_shapes_assessment
+            contradicted  co_h_triplet_assessment
+  PASS    decision_basis         Decision blue_offsets@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=0  unknown=1  contradicted=1
+            contradicted  blue_coincidence_assessment
+            unknown  blue_transfer_assessment
+  PASS    decision_basis         Decision water_width@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=2
+            contradicted  local_water_depth_assessment
+            contradicted  branch_uniform_assessment
+  PASS    decision_basis         Decision sulfur_overlap@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=1
+            contradicted  red_separation_assessment
+  PASS    decision_basis         Decision hot_offset@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=2
+            contradicted  torch_blue_assessment
+            contradicted  blue_ambiguity_assessment
+  PASS    decision_basis         Decision branch_heads@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=2
+            contradicted  branch_change_assessment
+            contradicted  branch_carbon_assessment
+  PASS    decision_basis         Decision edge_sky@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=0  unknown=1  contradicted=2
+            contradicted  lower_width_assessment
+            contradicted  sky_pair_assessment
+            unknown  hot_high_assessment
+  PASS    decision_basis         Decision nod_response@1: 4/4 basis snapshots match
+          Recorded assessment support  supported=3  unknown=0  contradicted=1
+            contradicted  nod_sensitivity_assessment
+  PASS    decision_basis         Decision br_substitution@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=2
+            contradicted  gamma_seam_assessment
+            contradicted  flag_sign_assessment
+  PASS    decision_basis         Decision bt2_transfer@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=2  unknown=0  contradicted=1
+            contradicted  transferred_width_assessment
+  PASS    decision_basis         Decision sulfide_compensation@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=2  unknown=0  contradicted=0
+  PASS    decision_basis         Decision sulfide_comparisons@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=1  unknown=1  contradicted=0
+            unknown  fast_rotation_assessment
+  PASS    decision_basis         Decision high_j_water@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=1  unknown=1  contradicted=1
+            unknown  r22_laboratory_assessment
+            contradicted  r22_complete_assessment
+  PASS    decision_basis         Decision umbral_shifts@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=2  unknown=1  contradicted=0
+            unknown  longwave_terms_assessment
+  PASS    decision_basis         Decision water_quartet@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=1  unknown=1  contradicted=1
+            contradicted  upper_transfer_assessment
+            unknown  sulfur_after_water_assessment
+  PASS    decision_basis         Decision methane_shape@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=0  unknown=0  contradicted=3
+            contradicted  h2_widths_assessment
+            contradicted  methane_amplitude_assessment
+            contradicted  co_condition_assessment
+  PASS    decision_basis         Decision ammonia_overlap@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=1
+            contradicted  overlap_transfer_assessment
+  PASS    decision_basis         Decision sulfide_widths@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=1
+            contradicted  sulfide_emit_assessment
+  PASS    decision_basis         Decision cross_band_widths@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=2  unknown=0  contradicted=0
+  PASS    decision_basis         Decision methane_exchange@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=1
+            contradicted  methane_exchange_disk_assessment
+  PASS    decision_basis         Decision paired_trace_test@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=0  unknown=1  contradicted=1
+            contradicted  paired_trace_carriers_assessment
+            unknown  paired_trace_link_assessment
+  PASS    decision_basis         Decision legacy_crires_transfer@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=1
+            contradicted  original_crires_sites_assessment
+  PASS    decision_basis         Decision other_sulfide_widths@1: 1/1 basis snapshots match
+          Recorded assessment support  supported=0  unknown=0  contradicted=1
+            contradicted  sulfur_warm_analog_assessment
+  PASS    decision_basis         Decision revised_overtone_test@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=0  unknown=1  contradicted=1
+            contradicted  co_revised_transfer_assessment
+            unknown  original_crires_limits_assessment
+  PASS    decision_basis         Decision apogee_h_controls@1: 3/3 basis snapshots match
+          Recorded assessment support  supported=1  unknown=1  contradicted=1
+            unknown  apogee_blend_test_assessment
+            contradicted  apogee_carbon_pair_assessment
+  PASS    decision_basis         Decision nh3_order_calibration@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=1
+            contradicted  nh3_order_transfer_assessment
+  PASS    decision_basis         Decision nh3_position_scan@1: 1/1 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=0
+  PASS    decision_basis         Decision nh3_external_check@1: 1/1 basis snapshots match
+          Recorded assessment support  supported=0  unknown=1  contradicted=0
+            unknown  t4_nh3_external_assessment
+  PASS    decision_basis         Decision feh_level_test@1: 1/1 basis snapshots match
+          Recorded assessment support  supported=0  unknown=0  contradicted=1
+            contradicted  feh_local_bound_assessment
+  PASS    decision_basis         Decision selection_scope@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=1  unknown=1  contradicted=0
+            unknown  selection_envelope_assessment
+  PASS    decision_basis         Decision principal_replays@1: 1/1 basis snapshots match
+          Recorded assessment support  supported=1  unknown=0  contradicted=0
+  PASS    decision_basis         Decision regional_closeout@1: 2/2 basis snapshots match
+          Recorded assessment support  supported=2  unknown=0  contradicted=0
+  PASS    handling_coverage      75/75 unresolved assessments have recorded handling
+  UNKNOWN evidence_reuse         Stored support assessments are scoped records; inspect a specific assessment with mceg explain
+
+Check totals (assessment support is listed separately)
+61 passed, 0 failed, 1 unknown
+UNKNOWN identifies missing support or review gaps. These checks do not run numerical solvers.
+Next steps: mceg explain mceg/contracts/ishikawa.yaml --digest-profile mceg-json-v1
+Trial store /home/kawahara/exojax-examples/identify_lines/mceg
+  0 open, 1997 closed (121 partial), 0 invalid
+  Inspect trial records and capture errors with mceg trial list.
+  mceg trial list --store /home/kawahara/exojax-examples/identify_lines/mceg --json

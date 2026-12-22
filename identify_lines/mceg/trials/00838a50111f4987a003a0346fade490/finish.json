@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:18:53.830667Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "clean_cores": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "profiles": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dualRed86_fits.csv": "ca1f6c8a2eb4c5408c477b0e15ada3b91d4a29d7fb5fbc06db9eb84e96ce22a3",
+    "dualRed86_profiles.csv": "87809985208ed10e965d258d11ca53feaf51c398e5e7966614cb78a4b15613ae",
+    "dualRed86_scores.csv": "d2e836dcfcda2ea09466240ad74f76d7cfeb6f1171f3e6301a45e22a9f3b1839"
+  },
+  "referenced_outputs": {
+    "dualRed86_profiles.csv": 3218484,
+    "dualRed86_scores.csv": 3276164
+  },
+  "start_sha256": "c3c882e1005518f1533bcf7357901266cec730abb3dd0e3fca8b20aea28a5fb0",
+  "summary": "The 2018 PSF spectra retain zero or one core sample near 2.07405 at the primary transmission cut. All 48 prefer keeping the four lines on the available pixels but the core cannot be attributed from these data.",
+  "trial_id": "00838a50111f4987a003a0346fade490"
+}

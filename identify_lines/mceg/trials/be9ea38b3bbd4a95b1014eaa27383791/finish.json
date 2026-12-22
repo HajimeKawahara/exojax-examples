@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:05:58.612808Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "isotopes": {
+      "unit": "1",
+      "value": 0.0015057753450761656
+    },
+    "joint": {
+      "unit": "1",
+      "value": 0.0066111163107399245
+    },
+    "reassembly": {
+      "unit": "1",
+      "value": 1.6869923548614325e-05
+    },
+    "revised": {
+      "unit": "1",
+      "value": 0.005490924052444975
+    }
+  },
+  "outputs": {
+    "fullHybrid79_A.npz": "81917946ad9d6758836257fd04ecd3b67598fc1688e5e5ee8c2164679a7ab71a",
+    "fullHybrid79_B.npz": "a8da57ad19384541105e3c0c272da14c2a33a662f310a0470cd6cda2b683a376"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "5ab2f86f16f3e14deeeb7578358a9aceff93985f579975193181078bfc25c093",
+  "summary": "All matched strong-line indices and frequencies recovered for both disks. Reassembling the native MM sum changes normalized flux by at most 0.0000169. Strict parameter exchange changes it by at most 0.00549 against reassembly. The minor-isotope exchange gives 0.00151.",
+  "trial_id": "be9ea38b3bbd4a95b1014eaa27383791"
+}

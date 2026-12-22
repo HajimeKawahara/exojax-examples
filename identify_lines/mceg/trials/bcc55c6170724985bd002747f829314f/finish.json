@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:33:04.785579Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "regions": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "states": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "with_companions": {
+      "unit": "1",
+      "value": 18.0
+    }
+  },
+  "outputs": {
+    "unlinked_lines.csv": "66bc170eacef6dc532fb88ed96f80d191985a1b7d26499d3150022c78696b1de"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "a0d899d749bb375e705d92206ead9a1c3cb4f81f6f4cdd28633c537dc8d6b68f",
+  "summary": "24 water upper states absent from the W2024 ID map meet the selection in 9 of 18 search regions. 18 have at least one unlisted companion at least 65 km/s inside an order. The list includes 24 small-shift controls and four previous candidates. The 2026 entries matched by unique approximate labels are calculated, and one mismatch exceeds 400 cm^-1. Do not transfer it.",
+  "trial_id": "bcc55c6170724985bd002747f829314f"
+}

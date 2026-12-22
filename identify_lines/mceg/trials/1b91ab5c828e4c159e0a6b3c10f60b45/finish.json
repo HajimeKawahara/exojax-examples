@@ -1,0 +1,25 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:21:23.451743Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "sites": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "water90_fit.csv": "601526432b6d2962305e419b26623214a7f132eb4487c5b51d5910e141bb0e51",
+    "water90_profiles.csv": "332d319f47ae2f5befe542c574d3c5264b588015a4d7d6218fdfdca21b190e77",
+    "water90_scores.csv": "499093bd9d42aeec24da25a02fe2e1f3ad321394a761be9e030b44f3a0c75203",
+    "water90_tests.csv": "9d55fd02c6100c12e160c2e4697c4b887de198839d646c265bfa84183d62c09a"
+  },
+  "start_sha256": "833ac7daaf31908190976d39d219bbd5c2c61cc28c065c583899803db79607f9",
+  "summary": "No support for a strict W2024 change at 1.98139. Absolute gains below 0.05 on both models.",
+  "trial_id": "1b91ab5c828e4c159e0a6b3c10f60b45"
+}

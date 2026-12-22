@@ -1,0 +1,43 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:20:27.643603Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 49.0
+    },
+    "cell": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "full": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "spatial": {
+      "unit": "1",
+      "value": 7.0
+    }
+  },
+  "outputs": {
+    "nodFit110_fits.csv": "98c9bcb629256f9088fb9056d42e92c3235796639edab14538b6f248b3b9d79e",
+    "nodFit110_profiles.csv": "2bafcc982daf60a284d3ef8d6ab4a5c4805062f33f64a430de34b1017e9f0873",
+    "nodFit110_scores.csv": "8171f7ffd2bc726f73cc6bf15d487803f06fbc1ab01c324cc08803d9b1d32d9c"
+  },
+  "referenced_outputs": {
+    "nodFit110_profiles.csv": 2854935
+  },
+  "start_sha256": "ea5129455cdd446ee851abccfbe118402a3c518634a23b267d2d6270da6d7305",
+  "summary": "Common throughput matches the parent PSF scores. At 1.62739 the methane cell correction improves only 6, 7 and 9 of 42 profiles and predicts +0.023 against a median residual between -0.0032 and zero. Other removals are non-unique. Parameter bounds are active in 49/126 fits. Counts follow common, separation-scaled and full nod response in that order at transmission at least 0.85.",
+  "trial_id": "a585dd147fbb49f29871112acc259075"
+}

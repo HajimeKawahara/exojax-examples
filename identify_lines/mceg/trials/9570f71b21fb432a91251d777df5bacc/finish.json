@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T08:23:21.465214Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "deep_peak": {
+      "unit": "1",
+      "value": 0.0003933870549
+    },
+    "layers": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "tau_min": {
+      "unit": "1",
+      "value": 103.7530391
+    }
+  },
+  "outputs": {
+    "grad92_A.npz": "7c46b551859622929c5bf1c488828e6b9f311ac57534fb9261d313b64c2f8820",
+    "grad92_B.npz": "568dc5de386def3e1320dd34025d3c64807b48af7da7146f4286f435b01bf70e",
+    "grad92_column.csv": "2c697d801bbbb3177085616edbb897e4e9a14b2a0cc94cac34a16f398b6df28b"
+  },
+  "start_sha256": "96b164b2b05e9781dbd4640df0b520c42e703c2e719b5b2f7b17a84a797e8591",
+  "summary": "A continuous 0.75 km/s grid for each component with 48 layers and 12 emission angles. All depths are nonnegative. Minimum integrated optical depth 103.75. Suppressing the source below T = 2000 K in pressure order (the hotter layers) changes normalized flux by at most 0.0003934. Upper limits and minor gas proxies make this a sensitivity check. Use the temperature profile and gas abundances as a transfer from the same CRIRES+ spectra, not as an independent fit.",
+  "trial_id": "9570f71b21fb432a91251d777df5bacc"
+}

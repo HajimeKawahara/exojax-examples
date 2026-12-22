@@ -1,0 +1,22 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:55:05.997893Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "windows": {
+      "unit": "1",
+      "value": 90.0
+    }
+  },
+  "outputs": {
+    "telluric.csv": "efaab325a71251a608b8ae34d6c754557b151cf40452e911d807cc00970cc896"
+  },
+  "start_sha256": "1188ae80896394e2b90a720b17c2f037154b6d90bbd4d655b30d9677434eba5d",
+  "summary": "Generic seven-species telluric screen for all 90 windows. At 1.52085 the maximum modeled response to a 20 percent column error is below 0.00052. The 1.48459 and 2.02351 windows can have strong H2O and CO2 residuals respectively. Model them jointly with the astrophysical lines. The forward screen cannot reconstruct actual weather or standard-star residuals.",
+  "trial_id": "77dc5ad5e32147bf93adb9fcd7ac157f"
+}

@@ -1,0 +1,21 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "check351_fits.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/check351/check351_fits.csv'",
+    "check351_samples.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/check351/check351_samples.csv'",
+    "check351_scores.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/check351/check351_scores.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T14:59:18.633514Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "referenced_outputs": {},
+  "start_sha256": "c4bde6c22843e3816894bfef81149c1cdd5c930c0b0a8f667b4d63f33b69c165",
+  "summary": "check351 command failed. See recorded output capture.",
+  "trial_id": "e319edef87ca44b3b0d66f2b5da62296"
+}

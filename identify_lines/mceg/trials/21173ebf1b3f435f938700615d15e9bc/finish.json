@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:10:23.362948Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "ratio_network": {
+      "unit": "1",
+      "value": 1.206
+    },
+    "ratio_observed": {
+      "unit": "1",
+      "value": 3.846154
+    },
+    "ratio_shift": {
+      "unit": "1",
+      "value": 1.73
+    },
+    "ratio_triple": {
+      "unit": "1",
+      "value": 1.4
+    }
+  },
+  "outputs": {
+    "torch46_lines.csv": "5c8b0d8d8271724fa6ff41aeebd93e486572b41e307e3092c2d06817d2584479",
+    "torch46_peaks.csv": "169d3021004402a343226bb778f8c6c3ff59b10628a1219aaec9ee83fcb7f231"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "cb27c4dfc523ce3b91f6d49fa4e077311dac2f0cfdcef12f16e5f8d0be042334",
+  "summary": "The two listed emission peaks have a height ratio of 3.85. The median thin LTE ratio is 1.21 for the network model, 0.86 without 320534, 1.40 after doubling the three strongest lines and 1.73 when placing 320534 on the stronger laboratory peak by construction. The measured ratio exceeds every test. The peaks are blended and on a relative scale.",
+  "trial_id": "21173ebf1b3f435f938700615d15e9bc"
+}

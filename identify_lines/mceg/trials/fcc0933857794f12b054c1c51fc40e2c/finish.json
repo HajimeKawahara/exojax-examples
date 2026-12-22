@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T03:50:57.580062Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "atoms": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "coincidences": {
+      "unit": "1",
+      "value": 1369.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 105376.0
+    }
+  },
+  "outputs": {
+    "atomKuruczMore.npz": "cd56a586d73b6fc00d884d4a19471951b81b4e4b433b6e7b6f465b36063242f2",
+    "atomKuruczMore_coverage.csv": "7f5ee5d886c5fa89ed2b73229e17016a827dc895a1ae358fcbb9c4e749be6486",
+    "atomKuruczMore_near.csv": "892961615c0272ab9c800ddfb0f140531afed0e5eb0aa56648ca141e83eca699"
+  },
+  "start_sha256": "09e536b5b5c3d0e84e81b4aa2e64ddeb5777aea5a20c47a3ae9caf9509a47a7f",
+  "summary": "Nine additional neutral atoms give 105376 Kurucz transitions and 1369 coincidences. The largest strength times stress mixing ratio at 2000 K is below 3e-27 cm per particle. Group contributions to check whether neighboring lines can reinforce one another.",
+  "trial_id": "fcc0933857794f12b054c1c51fc40e2c"
+}

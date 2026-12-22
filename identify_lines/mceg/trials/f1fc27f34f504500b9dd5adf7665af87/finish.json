@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:47:56.914948Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "narrow": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "other": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "usable": {
+      "unit": "1",
+      "value": 55.0
+    },
+    "weak": {
+      "unit": "1",
+      "value": 5.0
+    }
+  },
+  "outputs": {
+    "rrJ119_fits.csv": "9f7302db0664325f13be48b484a211924b649fc391087a80cf5b6c83a00627aa",
+    "rrJ119_profiles.csv": "3e59ef0c64c0e6507503c5c5df4548e0842c879904173151113b0a97957baef0",
+    "rrJ119_scores.csv": "3362c3e0f00a66a8c79c0bbc65427a81f3a53bd053fb0c72f6ba3dcc0087ec7d"
+  },
+  "referenced_outputs": {
+    "rrJ119_profiles.csv": 1429555,
+    "rrJ119_scores.csv": 1244054
+  },
+  "start_sha256": "7336628d0c2b47153e2cb2a6fe1dd3d55eb22d11e1fe0d5416a3a61320031ac3",
+  "summary": "At 1.51877 in order 119, 55 profiles have at least two usable central pixels. Weakening helps 5/20 daily medians and narrowing helps 13. Weakening other water helps 15 and omitting NH3 helps 18. The predicted NH3 change is 0.00672 against 0.03023 in the core.",
+  "trial_id": "f1fc27f34f504500b9dd5adf7665af87"
+}

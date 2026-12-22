@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:50:21.700352Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "retained": {
+      "unit": "1",
+      "value": 552547.0
+    },
+    "strong": {
+      "unit": "1",
+      "value": 7334.0
+    }
+  },
+  "outputs": {
+    "ayt.csv": "c618d9f8e0a9e49b761090844b5ed5ddf055cdad866dcc299ca33258b15e22f2",
+    "ayt.npz": "f073fe4644f478425e30bc82e2c44901f98457659688caf6fb46ae094c2f908b"
+  },
+  "start_sha256": "cfb74d61396cc93cce72af8b01f09b56bc789a4441c4e3e73504bbba26f90449",
+  "summary": "Retained 552547 transitions and tabulated 7334 above 1e-24 cm at 1300 K. Several MARVEL/MARVEL lines overlap 1.98139, led by 5047.14324, 5046.86957 and 5047.28012 cm^-1. A weaker 6279.06437 line also overlaps the 221775 check in order 113.",
+  "trial_id": "0f9e0a0e32694ecf9aa3c9036cbf6088"
+}

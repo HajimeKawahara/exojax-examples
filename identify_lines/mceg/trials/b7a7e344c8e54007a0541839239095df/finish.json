@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T12:58:30.979360Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.81430094925
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 53.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrPair110_fits.csv": "82d52839868e1f3e4a188aaef248b2af0fd5816758ee5d60235b7c490862a120",
+    "rrPair110_profiles.csv": "b5af620cb8988e013158d7293347e90949e3c1c8b1f6d548bc631d501fc0befe",
+    "rrPair110_scores.csv": "cd3feefaae54739846b08b58bbd5d86265dfe008d3e666c84ae54fb39af71b3a"
+  },
+  "referenced_outputs": {
+    "rrPair110_profiles.csv": 4437790,
+    "rrPair110_scores.csv": 5518795
+  },
+  "start_sha256": "dfbfb5e1138ba9a5e27c034787f8a9d99e19613b3ab6bc1bcc3435b273ede5e8",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 1.62739 blend 53/56 (20/20 nights), 56 and 0.814. 1.62739 joint_HITEMP 46/56 (19/20 nights), 49 and 1.04. 1.6340953 blend 30/56 (18/20 nights), 33 and 0.0421. The difference of projected scores for joint_HITEMP minus HITEMP is positive for 41 of 56, including 10/16 resolved A and 7/16 B. The core response is small. The 1.6341 companion is ambiguous.",
+  "trial_id": "b7a7e344c8e54007a0541839239095df"
+}

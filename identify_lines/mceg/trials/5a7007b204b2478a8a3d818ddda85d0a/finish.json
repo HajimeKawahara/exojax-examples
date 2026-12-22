@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:25:27.540197Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "increment282816_H_A": {
+      "unit": "1",
+      "value": 57.85
+    },
+    "increment282816_H_B": {
+      "unit": "1",
+      "value": 36.24
+    },
+    "increment289313_K_A": {
+      "unit": "1",
+      "value": 51.45
+    },
+    "increment289313_K_B": {
+      "unit": "1",
+      "value": 25.91
+    },
+    "sites": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "pinSpin_fixed.csv": "03678a91601852054834d1197ae2f69582a9f658b258351281095789373f3964",
+    "pinSpin_samples.csv": "9ba8ec1b60361db488c7e2ff5e4a92ceaff8ddafa2479190599ab84fcd6e3cf6",
+    "pinSpin_scans.csv": "f8016f4d342086e9743472d7033027c668c58f3bacfd41cb18b1a99e9f5f4b8d"
+  },
+  "start_sha256": "247a6a5aca1bb91a8e9bce9f02122bc836e94dfbd5d284d4d4c009a7dfb80f32",
+  "summary": "At 2.05458 with three neighboring lines and all lower terms fixed to W2024, adding 289313 gains +51.45/+25.91. At 1.78675 conditional on the stronger ortho neighbor it gains +254.75/+89.75. Separate 282816 conditional gains +57.85/+36.24 at 1.775353 contrast with weak partners and mixed 289327 signs. None of the three virtual splittings is a measured energy.",
+  "trial_id": "5a7007b204b2478a8a3d818ddda85d0a"
+}

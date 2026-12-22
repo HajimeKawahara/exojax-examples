@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:16:20.990891Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "ch4_A": {
+      "unit": "1",
+      "value": 8.086
+    },
+    "ch4_B": {
+      "unit": "1",
+      "value": 35.631
+    },
+    "nh3_A": {
+      "unit": "1",
+      "value": 1.405
+    },
+    "nh3_B": {
+      "unit": "1",
+      "value": 3.6
+    }
+  },
+  "outputs": {
+    "trHITEMP78_fits.csv": "ca8f6d11cdd91643a2f79ec62202ad0fdb4ac3c9acdd3add1fee10c48a85b2be",
+    "trHITEMP78_samples.csv": "b058093d352d2306f392d3cb24e92c3fabd864a1db1e62dbb2ebdc6ae3821895",
+    "trHITEMP78_tests.csv": "0ac2e24e714657ef9b261ade975c9c87f347a02375c5951cbdfe57999743d4b9"
+  },
+  "start_sha256": "72ffed11bc8b735c6f1d633a58acb13415790b170889d1e3fdbc2694fd4ece75",
+  "summary": "Order 78 benefits from adding NH3 and HITEMP methane off target. Removing CH4 projects positively at 2.29338 but its fixed amplitude fails in B. Removing NH3 has smaller, positive gains in both models. Neither removal accounts for the negative bandhead residual at 2.29393.",
+  "trial_id": "93d1297283ce497ea5e574dd947b4f4d"
+}

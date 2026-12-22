@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:00:56.531407Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "external": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "fresh": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "internal": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "levels": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "outside": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "shift": {
+      "unit": "1",
+      "value": 0.1487697384
+    }
+  },
+  "outputs": {
+    "r22_lines.csv": "c3f401294888393658c9eab194bda77b5eb0b85ee9b40de19eb39e04bbda0f76",
+    "r22_links.csv": "49dca4d02c8b1844dc48823a3755c4ef342659f8d6448d209ab3ad1bf2ed6619"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "9f9ca5033df5cbc6e652b39dba8de3701f099ce16437aff9c84e561117a5f7c8",
+  "summary": "Moving the five levels by 0.1487697384 cm-1 preserves all four internal spacings, but conflicts with ten accepted measurements of eight external transitions. Predictions at 731.515122, 934.576365 and 952.685649 cm-1 are recorded before checking those solar intervals. The last two are weak and the last has a known neighboring assignment.",
+  "trial_id": "f4e91404aab54cf8884fa240bd402a6e"
+}

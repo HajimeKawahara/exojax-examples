@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:36:57.588791Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "days_other": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "pairs_better": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "weak_other": {
+      "unit": "1",
+      "value": 55.0
+    }
+  },
+  "outputs": {
+    "rrBlueRef76_fits.csv": "b194af74acf40b59ae3b949917c0acd4ec56873ecd12348b583a4b2e26fcf4ba",
+    "rrBlueRef76_profiles.csv": "0ac5ac784a9e46953997f876b6f4becd97feb16f9107956009057984786e0c60",
+    "rrBlueRef76_scores.csv": "17aa48646dcdfcb64681409b5853b01c9d4714d5147e016b003acfb9abb3be7b"
+  },
+  "referenced_outputs": {
+    "rrBlueRef76_profiles.csv": 9363576,
+    "rrBlueRef76_scores.csv": 9567917
+  },
+  "start_sha256": "31f2763b252dc316ad875fbb2284c000a81373442894218d12b7913398798387",
+  "summary": "At 2.34465 the externally constrained model gives a positive +0.00536 median residual. The 10 percent low-energy line enhancement helps 3/20 dates against 19/20 before. W2024 shifts improve 10/20 dates and pair omission 0/20. At 2.34201 a 10 percent weakening improves 55/56 profiles on 20/20 dates. The inferred change is much larger than the approximately one percent difference between the reference line lists.",
+  "trial_id": "e294417ac2774323b0fb28f06a1135ca"
+}

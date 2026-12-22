@@ -1,0 +1,127 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python - <<'PY'\nfrom pathlib import Path\nimport pandas as pd\ne=Path(\"mceg/evidence\")\nids={\"repNhGridA\":\"nhGridA\",\"repNhGridB\":\"nhGridB\",\"keyGroups90\":\"groups90\",\"repRrSulfur\":\"rrSulfur\",\"repRrStdSulfur\":\"rrStdSulfur\",\"repCrossH\":\"crossH\",\"repFalsify\":\"falsify\",\"repHandoff\":\"handoff\",\"repLabNH\":\"labNH\",\"repPairFTIR\":\"pairFTIR\",\"repSulfurTransfer\":\"sulfurTransfer\",\"repNhStepCRIRES\":\"nhStepCRIRES\",\"repNhFitMarch\":\"nhFitMarch\",\"repNhFitOuter\":\"nhFitOuter\",\"repNhFitSpring\":\"nhFitSpring\",\"repColdSky\":\"coldSky\",\"repRrLocal100\":\"rrLocal100\",\"repBeamCalSpring\":\"beamCalSpring\",\"repBeamCalOuter\":\"beamCalOuter\",\"repBeamCalMarch\":\"beamCalMarch\"}\ntrial_ids={\"repNhGridA\":\"358e57979e4b4a8693d537d09b373b2d\",\"repNhGridB\":\"fab4e88c5dab456d811b2c85975748aa\",\"keyGroups90\":\"65201672502544b78817275ad4f26696\",\"repRrSulfur\":\"9f1649d0b11d48d4be5819ac565d1305\",\"repRrStdSulfur\":\"3413ea96a9ad470889dc230cf73cd45e\",\"repCrossH\":\"4ac7da67fa6840019a94b1c649ac3b72\",\"repFalsify\":\"194033909b1245ae8835822ebafed618\",\"repHandoff\":\"397281f6d9b24f91b07a9fd85ab81eff\",\"repLabNH\":\"be1522d7f8c14dee882b3d3271ac2ffc\",\"repPairFTIR\":\"5f5f197510f6490a8021e1da4cbb8fde\",\"repSulfurTransfer\":\"51f88b52c78f4707816ef3b4b2c16678\",\"repNhStepCRIRES\":\"ad7106b16ab0470db613a7f7adad9b99\",\"repNhFitMarch\":\"eab177e39ade48af9e8a971f07beef08\",\"repNhFitOuter\":\"6d3671e92d9a4fa49b3a42cc8be8596a\",\"repNhFitSpring\":\"943edb1296bc4c248a0909ac96d31828\",\"repColdSky\":\"8ad7cdfcd3d74e589960aaf209302ed0\",\"repRrLocal100\":\"d2b70a52d72f41eba2cf4b3e8e1e5645\",\"repBeamCalSpring\":\"e27603d903ea4f74b2ed4f27960e6722\",\"repBeamCalOuter\":\"b004c953f68644cbb8f0a7d760012740\",\"repBeamCalMarch\":\"ce9f743a344a49a889801c082066aa2e\"}\nblocks=[]\nfor replay,original in ids.items():\n    d=pd.read_csv(e/(replay+\".csv\"))\n    assert d.parent.eq(original).all()\n    blocks.append(d.assign(replay=replay,replay_id=trial_ids[replay]))\nd=pd.concat(blocks,ignore_index=True)\nassert not d.duplicated([\"trial_id\",\"product\"]).any()\nassert d.trial_id.nunique()==len(ids)\nassert d.identical.equals(d.original_sha256==d.replay_sha256)\nprint(d.groupby(\"parent\").identical.agg([\"size\",\"sum\"]).to_string())\nprint(len(d),d.identical.sum(),d.max_abs_error.max())\nd.to_csv(\"reproducibility.csv\",index=False)\nPY",
+  "expected_outputs": [
+    "reproducibility.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "mceg/evidence/keyGroups90.csv": "349d7cd1be88b3e239ce5b97588b95411e0d7b58f6ceb7d8a3b4b35072f9c6ad",
+    "mceg/evidence/repBeamCalMarch.csv": "9894f74f09ebff5ae1eeab0afb8c82482114a7f01be50af3394377db620913f9",
+    "mceg/evidence/repBeamCalOuter.csv": "55187bab5a89b85d7ba58c0f01b7a638125131bd10dc6d9cbf6aaef8304922d9",
+    "mceg/evidence/repBeamCalSpring.csv": "0db7734110e92e74fbc114bc68594469e1c57ae0f4e86c3f917cca3a01b41369",
+    "mceg/evidence/repColdSky.csv": "1912505ee4f7c912c525a4b7336670dc85f6b93dd99163faebc7e844a45f5d2f",
+    "mceg/evidence/repCrossH.csv": "3514da2f57979a8fe700c014a5a79aa22546b6dfa3d605f2c34b36d10675d2a0",
+    "mceg/evidence/repFalsify.csv": "fe97dc52ae86367bf4d0e7b7fef828415ad70b948762fd6eb1882562a0c197a2",
+    "mceg/evidence/repHandoff.csv": "d2bcf1ef041c44f051e6f4374395112f239c3811c17776f6eb8f04515cc128d2",
+    "mceg/evidence/repLabNH.csv": "8f6e98aa481ac78a051d8a1a201ad884c379b3ed96d9e596928207570e36fa1e",
+    "mceg/evidence/repNhFitMarch.csv": "c96850020d0f2f00f6c908b46b1f71c708bf45db8a8eb2df2bcc15ea5ef0954c",
+    "mceg/evidence/repNhFitOuter.csv": "360cb45ff196bdd7735fa6c4f97ca5f22d10191dff707603ec799b5e0871797a",
+    "mceg/evidence/repNhFitSpring.csv": "47547df2c28a8ad7b73b38683c95e2a8efbf28e34bb27f581933632e14b20a98",
+    "mceg/evidence/repNhGridA.csv": "4841399db5f50995530c221d57f5dacdd0e45d049256af86f6fe09e684320f9a",
+    "mceg/evidence/repNhGridB.csv": "15dfbde578b30b31747470c6a2ba609abc1fe22923daeac1eb31b60c260f811a",
+    "mceg/evidence/repNhStepCRIRES.csv": "4aa00aa993499b403a4d8de52089a53c982c99a99dab4a9bf49d0286d4c43fa7",
+    "mceg/evidence/repPairFTIR.csv": "5e04d6c771b4d6facb511d19e5461069898c8dfb41abfab6df5f5d48ba597bac",
+    "mceg/evidence/repRrLocal100.csv": "bc5100708b01e9eb0747480a7404b1ea96a97c4f4caed6c42864d4cc1ce85f7c",
+    "mceg/evidence/repRrStdSulfur.csv": "266647935d0e7cf2501fc305fef813f20ebf8577a3e47c202f6dc8315f762e09",
+    "mceg/evidence/repRrSulfur.csv": "9ef4740f60be831e754418a07decfc3225a553fdce94b37aabc4632f1fc574ea",
+    "mceg/evidence/repSulfurTransfer.csv": "66bb3558755ae5734945a48315a3f92e05167c9f26323abddc9cbd26d201546b"
+  },
+  "max_object_bytes": 262144,
+  "parents": [
+    {
+      "finish_sha256": "14f3bec4b4e50970c0b8789f9be9ec9e5da7f76d75220dac63f2a2c90ae67da2",
+      "trial_id": "358e57979e4b4a8693d537d09b373b2d"
+    },
+    {
+      "finish_sha256": "aeda7cd057185d9bf77b84a2a1c23cbeb7ba06641d98ab196e55ec4795ae92e3",
+      "trial_id": "fab4e88c5dab456d811b2c85975748aa"
+    },
+    {
+      "finish_sha256": "fefdf62a29e812a91182e3133b4211f58b56e98f3bfc61be388f8be25b7d966f",
+      "trial_id": "65201672502544b78817275ad4f26696"
+    },
+    {
+      "finish_sha256": "949e81e7f9e284c58df3a4964931325541861acbc9a1664e84972df62c8cacf8",
+      "trial_id": "9f1649d0b11d48d4be5819ac565d1305"
+    },
+    {
+      "finish_sha256": "40db5d84c025eec93ca7ab1307cdf823ed086d42baae3e1cb743fffb446cab94",
+      "trial_id": "3413ea96a9ad470889dc230cf73cd45e"
+    },
+    {
+      "finish_sha256": "99d0a13d86a94717b1bc2d553169bf950b749a177edbcd611dfdb97617caf587",
+      "trial_id": "4ac7da67fa6840019a94b1c649ac3b72"
+    },
+    {
+      "finish_sha256": "ae4d6b69a4077c2e9801729db3aff63f1836ffd748f781d0e78f4525b87b6cb8",
+      "trial_id": "194033909b1245ae8835822ebafed618"
+    },
+    {
+      "finish_sha256": "287d447ffd97521e4ba5999bda337f82e5b5f35d1d1d294505537a90687b22eb",
+      "trial_id": "397281f6d9b24f91b07a9fd85ab81eff"
+    },
+    {
+      "finish_sha256": "8a5551459ee5e282387a9ce2ab8adaf7bab5efc7b97f32e9269ae7e269f146f7",
+      "trial_id": "be1522d7f8c14dee882b3d3271ac2ffc"
+    },
+    {
+      "finish_sha256": "e2b80dbbdb5eb2b89035f015f0e9368d63607d0f2a856e83bf0b73e36951b4cb",
+      "trial_id": "5f5f197510f6490a8021e1da4cbb8fde"
+    },
+    {
+      "finish_sha256": "fd1791e04702ff9388edc59d82c741b24efadf68c4cc9c1bc4da5c407d8473d4",
+      "trial_id": "51f88b52c78f4707816ef3b4b2c16678"
+    },
+    {
+      "finish_sha256": "0b3fa0d8f7dfb1540557737716829325befa7029776ce93e514359b584ccff0d",
+      "trial_id": "ad7106b16ab0470db613a7f7adad9b99"
+    },
+    {
+      "finish_sha256": "e074f381f5d405969a00f55e19171414263542d7f25d535081db321eac5771c5",
+      "trial_id": "eab177e39ade48af9e8a971f07beef08"
+    },
+    {
+      "finish_sha256": "534e8c142155c3f836b80f352eb03816d1f69103e998413f41a7cb08b71002a8",
+      "trial_id": "6d3671e92d9a4fa49b3a42cc8be8596a"
+    },
+    {
+      "finish_sha256": "af07a3a632cf10df8ea268be309242d8dc3e8ddd1eee5ef5fc133d581078108e",
+      "trial_id": "943edb1296bc4c248a0909ac96d31828"
+    },
+    {
+      "finish_sha256": "7c811795c73ef450f66a3d0b38ef0cb62a13f8db4d7bc60773c8604519f3d39d",
+      "trial_id": "8ad7cdfcd3d74e589960aaf209302ed0"
+    },
+    {
+      "finish_sha256": "b6db9663e2988138b56985320218e3b23c5bd3411cc202a59c0fc2b7ff5f0ce9",
+      "trial_id": "d2b70a52d72f41eba2cf4b3e8e1e5645"
+    },
+    {
+      "finish_sha256": "a0d116d6ac804e68320e1c1d783eb0b1c0b83f22d0e351240f15e4fb98169d25",
+      "trial_id": "e27603d903ea4f74b2ed4f27960e6722"
+    },
+    {
+      "finish_sha256": "6b73e6397b82b74beb810c18ff6037e6efaf7a93a20ddcfe5eeb05129b80c272",
+      "trial_id": "b004c953f68644cbb8f0a7d760012740"
+    },
+    {
+      "finish_sha256": "735d9cf40d5c58c732a6b16a3a633bfad8ae4799b412e43f04754dd9e27c0925",
+      "trial_id": "ce9f743a344a49a889801c082066aa2e"
+    }
+  ],
+  "referenced_inputs": {},
+  "scope": "Consolidate numerical reproductions of the two 289313 windows, the seven H2S lines and the NH3 pair. Keep a separate result for byte identity and the maximum keyed numerical difference.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "original_trials": 20,
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-22T00:33:01.850376Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "4b195013b75441a9aba2985bf104b8d8"
+}

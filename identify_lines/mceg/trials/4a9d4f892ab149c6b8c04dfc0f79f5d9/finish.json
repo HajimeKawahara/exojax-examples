@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:48:59.836417Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 67.0
+    },
+    "water": {
+      "unit": "1",
+      "value": 17261.0
+    }
+  },
+  "outputs": {
+    "btDisk_A.npz": "120829b076fcd0e05d6c05e9a5cf13be65fe72c97ec95ece9885169092c38d68",
+    "btDisk_B.npz": "d8ecc51c3ffca9da41ee41d9ac5f17c81f0a081a9518ac5db318e6dba1fe63a5",
+    "btDisk_lines.csv": "5eedea8d785f4f10a982da24049bf72874db1949431468798d68bf2177e567b1"
+  },
+  "referenced_outputs": {
+    "btDisk_A.npz": 1802315,
+    "btDisk_B.npz": 1800610
+  },
+  "start_sha256": "0ae6efa0c09ca7307ee641e3ee1bb4f0dc015102613e9ca8180a9002ecb039fd",
+  "summary": "The control-only medians are 0.90994, 0.91008, 0.90968 and 0.92210 at lower J 10 through 13 using 67 distinct transitions. Before instrument convolution the branch prediction at 2.34201 is +0.00533 and +0.00566. Adding the UCL probability raises these to +0.00699 and +0.00714. A common change to all main water lines is nearly identical locally.",
+  "trial_id": "4a9d4f892ab149c6b8c04dfc0f79f5d9"
+}

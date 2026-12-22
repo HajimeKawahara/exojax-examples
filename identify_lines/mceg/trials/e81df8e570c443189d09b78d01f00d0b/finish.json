@@ -1,0 +1,46 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:56:13.937522Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "improved": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "median_gain": {
+      "unit": "1",
+      "value": 6.27
+    },
+    "over_omission": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "peak": {
+      "unit": "1",
+      "value": 0.14
+    },
+    "targets": {
+      "unit": "1",
+      "value": 5.0
+    }
+  },
+  "outputs": {
+    "freqS_lines.csv": "877d29d6a891cde183f1014650a9c1271d550abde072af81512660d3bce758ec",
+    "freqS_scores.csv": "77348e59fecb143b63133f63f2a34da8a5331c6d56b37539e4f5032d0a96f2de"
+  },
+  "referenced_outputs": {
+    "freqS_scores.csv": 1805543
+  },
+  "start_sha256": "417c33c9a2fa5da2fb65b4ee1a90af86ff6315413165e7547e3c265dbcf29af1",
+  "summary": "5/5 unique covered targets favor the registered change over the starting frequency and 5/5 over omission. Median gain 6.27 exceeds all 10 comparison lines with at least four stars. The grid pooled over stars peaks at 0.14 cm-1. Selection, blending and small samples prevent false-alarm interpretation.",
+  "trial_id": "e81df8e570c443189d09b78d01f00d0b"
+}

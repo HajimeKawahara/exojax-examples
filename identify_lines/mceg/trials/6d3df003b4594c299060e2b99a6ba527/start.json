@@ -1,0 +1,70 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u branch_wings.py",
+  "expected_outputs": [
+    "wing_lines.csv",
+    "wing_scores.csv",
+    "wing_transfer.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "branch_wings.py": "2c04f1236a689568d0861a27c40049d9d31e355e6252a682ae50525118e6a765",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.def": "50d2248b1fba7ac095b7306864c7a2556d24f989c58494c87ce16f83e7c50c87",
+    "data/1H2-16O__UCLH2O296.trans.bz2": "c15f9beefb56dd8691ecee847fd262a6a4df584cf1d03951b15548c352d98167",
+    "data/bt203500.dat": "6f48ff199ffe39286dd04cf7070b330a35cae04b70c06c09d42bfe1943283ba1",
+    "data/bt205500.dat": "7b0b762c2462400a2dbb1358ae665181341f113c13e2b788fe2fc479fce0020c",
+    "data/edges.dat": "312ad302a3c7b294d8fe67422ce2520506916cb2df399a598e5905dfcddf1e76",
+    "data/hitran/H2O.par": "bb4b0ada6a3df37ffdb88febb7cdbcb1ee2ff8cdb328f3773cbf32b6fd1ac03a",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "mceg/evidence/rrSeries103_profiles.csv": "cba9d549c337cca0702a906b1dd48d3268113d89af5c72928a31c79c85b2ca63",
+    "mceg/evidence/rrSeries76_profiles.csv": "d9b8de433fcde7e0c3b16256c014e3b2dc96d5820fb8dd91f26992d87e5026fc",
+    "mceg/evidence/rrSeries77_profiles.csv": "0c11ef8a64e9d260bda6e23d466b0552e2c6db7d8a8eee39032f77c9dd6786ad",
+    "mceg/evidence/rrSeries79_profiles.csv": "8b79f13b71a74b3560466fac7819ab599e2777f2cbf75a4152e4f49044c6a382",
+    "mceg/evidence/series103_lines.csv": "8139c953512555ac3613e57972d82412c4383bc87683613d4ca11c97b0d480cc",
+    "mceg/evidence/series76_lines.csv": "1e7a53811829517ae22085904fc6721a60a0924ef11ff291daff69204bf58392",
+    "mceg/evidence/series77_lines.csv": "4185c53fac669fdf71401e1f9b59e7a80924d8268e33ab6614cd95520f32b1db",
+    "mceg/evidence/series79_lines.csv": "971f0ff930ede48dd406043930b0d9a2269eab2b93a6fe08ace4c4a1a9c94518",
+    "mceg/evidence/ucl.csv": "e71c7b86cff8d5342694597bce469d2a959b38bac16b85d85f41420b92e3adfe"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "596ed9c1e97ed10269656b9b5b0c296100799c2f6c112b778597475e0d3672dc",
+      "trial_id": "72b2864fc3974f87be047f756bfb5737"
+    },
+    {
+      "finish_sha256": "46c7aa5da6e4f7a8e209cb310bde4faa63fc826d5f2461a7ed0788578410cdca",
+      "trial_id": "4b054968c96e4a4d8a5135bae6d38ece"
+    }
+  ],
+  "referenced_inputs": {
+    "data/1H2-16O__UCLH2O296.trans.bz2": 6370114,
+    "data/bt203500.dat": 2422421,
+    "data/bt205500.dat": 2553846,
+    "data/edges.dat": 16661951,
+    "data/hitran/H2O.par": 10693781,
+    "data/levels.npz": 16650480,
+    "mceg/evidence/rrSeries103_profiles.csv": 3434751,
+    "mceg/evidence/rrSeries76_profiles.csv": 5954933,
+    "mceg/evidence/rrSeries77_profiles.csv": 8591071,
+    "mceg/evidence/rrSeries79_profiles.csv": 4810451
+  },
+  "scope": "Match both rotational and vibrational labels to independent water tables. Do proposals trained in the opposite wing in other years improve both wings of five blends? Check fixed and continuum-projected scores.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "minimum_pixels": 8,
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "scale": 0.02,
+    "transmission": "0.65,0.85,0.95",
+    "wing_kms": "6 - 44"
+  },
+  "started_at": "2026-12-21T14:28:31.089262Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "6d3df003b4594c299060e2b99a6ba527"
+}

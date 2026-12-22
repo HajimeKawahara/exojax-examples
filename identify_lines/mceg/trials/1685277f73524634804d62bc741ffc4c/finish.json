@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:58:25.016108Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "narrow": {
+      "unit": "1",
+      "value": 52.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "weaken": {
+      "unit": "1",
+      "value": 54.0
+    }
+  },
+  "outputs": {
+    "rrExact76_fits.csv": "ed78ae39a95f74bf0536e832a81775aa5222f566108b4d8ffab90c27011e9cb4",
+    "rrExact76_profiles.csv": "7184a20a4f71a1388b3597e75e44c7f9ec3cb49b25d1a7810874ce86655f02e0",
+    "rrExact76_scores.csv": "b7edbd7a3ac216cdba1ec699a485027388dd13fdbf5b18f3597405d57d3396d5"
+  },
+  "referenced_outputs": {
+    "rrExact76_profiles.csv": 5379130,
+    "rrExact76_scores.csv": 3454948
+  },
+  "start_sha256": "bc4c3825b56f59fe056157de4b64852954f164de9d20c171d2e2180de0cf4842",
+  "summary": "At 2.34201 micron, a smaller width for 137511 helps 52/56 spectra and reduced intensity 54/56, both on all 20 date medians. The width change gives a larger gain in 45/56. Neither omitting the line nor increasing its intensity helps. Other order 76 lines need mixed signs.",
+  "trial_id": "1685277f73524634804d62bc741ffc4c"
+}

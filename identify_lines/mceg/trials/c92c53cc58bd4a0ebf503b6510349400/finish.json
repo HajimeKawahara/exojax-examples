@@ -1,0 +1,42 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:51:51.108619Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "over_omit": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "peak": {
+      "unit": "1",
+      "value": -0.14
+    },
+    "stars": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "wins": {
+      "unit": "1",
+      "value": 13.0
+    }
+  },
+  "outputs": {
+    "freqH_lines.csv": "bd434bbdf26c102427a462972ab7f525f05ad75b7585a5bcd7a25bf001c8f5b3",
+    "freqH_scores.csv": "077087691262b2d0fba8e281e7b814a78334c22ae93c67250a961bfcee46a1ab"
+  },
+  "referenced_outputs": {
+    "freqH_scores.csv": 1790017
+  },
+  "start_sha256": "6616b0cef7208b5935b6330767786281544c03f35eeaf47396eb68df7ce9b7a9",
+  "summary": "With at least two pixels at both positions, all 13 narrow sources favor -0.14 cm-1 over no upper shift and over omission. The summed scan peaks at -0.14. Three of 15 controls measured on at least four sources gain under an imposed -0.14, one by more than the target. Blending alone can yield strong apparent offsets.",
+  "trial_id": "c92c53cc58bd4a0ebf503b6510349400"
+}

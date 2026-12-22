@@ -1,0 +1,64 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u trace_opacity.py NH3 81",
+  "expected_outputs": [
+    "traceNH3_81_A.npz",
+    "traceNH3_81_B.npz",
+    "traceNH3_81_lines.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/Luhman16A_m81_dataandbestfitmodel.dat": "8be322cf72422dab18a70004c314e5e498ed31046c1df5fd93de8db67888acbd",
+    "data/Luhman16B_m81_dataandbestfitmodel.dat": "e4562642cc10c4c74477a85abacac5e1df8f16e7169bcc241bf447cb5278bea7",
+    "data/NH3_45.npz": "820d3f22d330961d74fe947d38843767f0e724cfbbe6dd02a7108fbd9f7a3d6f",
+    "data/exomol/14N-1H3__CoYuTe.pf": "671bcb85a59500feaee1898f49c64e590c5cb0bbe565b12bf00df0e460627b68",
+    "data/exomol/14N-1H3__H2.broad": "7124fd73993c736542ded26a1b0eeb7ae07792c453947686e6125c073675e8bb",
+    "data/exomol/14N-1H3__He.broad": "f2d86928b26821bf341da02b18fb6cf6ab704d370678a4e31eeb9e5037d59150",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/op_A81.npz": "8f66deed24db1734db0209a0dc5c4f3687092b661e966870fcce5763abc95394",
+    "data/op_B81.npz": "ba48a47da63df969f4d8577fe244f9fbf30f28f134006ec416827ac3735851f0",
+    "data/water45.npz": "2114231c1450dd15152ae606e1adb51e1ced30630b89f1ee92ed33fec1175932",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hotparts.py": "66900dfe61f2dfb22f66c1535c14e07c9b76138c61fba742a6959cb70c429011",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "trace_opacity.py": "f6d2a2659a3a85238c99f6671026564a16599d3853e85a686207d0e41486fe62",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "793655c504dab00deae77a7538dcc81fde05fa0781e1020cfa6400b4bc489a1e",
+      "trial_id": "0490c57d3d45427e8d7713f6fd1f03d0"
+    },
+    {
+      "finish_sha256": "2268ae7e0fbeca67cd9e83e99455cf00ae4c138919b3e28ad678aea0e38e8327",
+      "trial_id": "4b8631c89a9549e2b555b73b906d1379"
+    }
+  ],
+  "scope": "Compute NH3 opacity for order 81 using ExoJAX MODIT on the same gas column and grid as H2O, CO and CIA. For ExoMol split lines by the quadrature state uncertainty.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "order": 81,
+    "python": "3.12.2",
+    "species": "NH3",
+    "threshold": 0.01
+  },
+  "started_at": "2026-12-21T04:41:55.741689Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "63f786491f6d4b709c4462a032f7b30b"
+}

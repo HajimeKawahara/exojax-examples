@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:44:53.995978Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 551.0
+    },
+    "targets": {
+      "unit": "1",
+      "value": 192.0
+    },
+    "targets_4": {
+      "unit": "1",
+      "value": 66.0
+    }
+  },
+  "outputs": {
+    "umbra43_fits.csv": "c9f74ecf96b0d161a1804ebbc6347b51e8ed775b8b0f3792c1bfc442ed78b60b",
+    "umbra43_targets.csv": "d711d3356f8cf3212c720da27dfda65a4464ca82992bb8930a181051013480a4",
+    "umbra43_tests.csv": "cbbae5fdfa996c4ff6b9b468b274f589c866d8413b7e44cd45e1522fc06685fb"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "d43905fdd064df2624e296b74ab01327ce45151d8195447b323b5fa266ca5de3",
+  "summary": "192 target and 551 control comparisons over the two FTS spectra, three temperatures and two absorption models, with 66 target comparisons in spectrum 4. In spectrum 4 removing 426250 to 395348 improves all six comparisons, with a median gain of 49.29. Check this prediction in other objects.",
+  "trial_id": "5f718a592a2547a3ab88e9878ef6c4c5"
+}

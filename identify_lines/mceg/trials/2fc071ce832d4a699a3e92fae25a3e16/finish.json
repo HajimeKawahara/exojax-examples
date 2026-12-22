@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:15:19.959323Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 1.2622682385
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 55.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrCtrl72_fits.csv": "b5bd218ae45df2da99fee7fd3d1495096e6c4c783d3b52af3a45371a64c94cba",
+    "rrCtrl72_profiles.csv": "e720e1f0a3bc972a052be39300af65e9b34996f15cb8e5e2441182fa800e3fc8",
+    "rrCtrl72_scores.csv": "6c8977d864116f7fe882fa35d90de6a830828f9d783db439e6ec0842ebbcd7a4"
+  },
+  "start_sha256": "2b477f11b4a7f336576b1f88626ad8df474e71cc5c5d22643f2367c1451bc7e5",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.4571021 w24 55/56 (19/20 nights), 55 and 1.26. The profile improves despite an opposite center discrepancy. There are 13 active bounds and incomplete methane coverage at the red edge.",
+  "trial_id": "2fc071ce832d4a699a3e92fae25a3e16"
+}

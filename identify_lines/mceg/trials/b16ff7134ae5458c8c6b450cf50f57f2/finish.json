@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:55:02.118157Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "covered": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "isotope_wavenumber": {
+      "unit": "1",
+      "value": 4269.83905
+    },
+    "strict": {
+      "unit": "1",
+      "value": 310.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 18.0
+    }
+  },
+  "outputs": {
+    "methane_coverage.csv": "8e9f3587b04cbd4e436b137f0fbf904bab828543d61585b4c1f5bec4f13e46e7"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "c3027e2cb628bd5c215709fa30eb2ed2a341d09990c55f4ca5ef9cab831d1ec4",
+  "summary": "There are 310 strict records counted within 35 km/s across fifteen sites, including any overlap. The 13CH4 line at 4269.83905 lies 0.17 km/s from 2.34201 microns. Integrated HITRAN2024 13CH4 intensity there is five times the retained HITEMP value but below 0.2 percent of the latter main isotope at 1300 K. The coverage of weak hot lines differs.",
+  "trial_id": "b16ff7134ae5458c8c6b450cf50f57f2"
+}

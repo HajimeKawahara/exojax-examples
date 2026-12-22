@@ -1,0 +1,58 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u spin_prior.py",
+  "expected_outputs": [
+    "spin_prior.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/1H2-16O__UCLH2O296.trans.bz2": "c15f9beefb56dd8691ecee847fd262a6a4df584cf1d03951b15548c352d98167",
+    "data/S0022407324000475-mmc1.csv": "82ad3f8fb058599542d22fbc6caf3a217cded05109799c9fdaee6d3748ff9531",
+    "data/S002240732500175X-mmc1.csv": "e5aa45e994043ce464f73cebb1a8d54debf362a59a9d27ec840f4f35b1e2573b",
+    "data/S0022407326000270-mmc1.zip": "cef1f61dd9de7b148b5d94d8f70943141174952670019d5136b91ddedbc1cdd8",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "spin_prior.py": "929cc76d73ea09c173517b18568333228ac7b9d0aebb55ef7f089252815ca493",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "548a6aac14f1ac271441662070ac049f2a66b3e54065c21fb3b56eb79174c136",
+      "trial_id": "057eac7188454a25b7579dae26873569"
+    },
+    {
+      "finish_sha256": "061cd2da208cc5ec8eb39c4c4a2965f805cfbc2df26cd3775147a20f20addf1d",
+      "trial_id": "ecb45d941eed48c8ac1eec80e7a25ef4"
+    },
+    {
+      "finish_sha256": "fd8f0bd16600a2dcf383205244f5316609a91561f0cc74d070ca94fa73f2a663",
+      "trial_id": "c2d2df63567a49fa9b7f24a8d1acd0be"
+    }
+  ],
+  "referenced_inputs": {
+    "data/1H2-16O__UCLH2O296.trans.bz2": 6370114,
+    "data/S0022407324000475-mmc1.csv": 10215403,
+    "data/S002240732500175X-mmc1.csv": 11670191,
+    "data/S0022407326000270-mmc1.zip": 7232220,
+    "data/levels.npz": 16650480
+  },
+  "scope": "Compare the 2024 dual-comb list to its 2025 revision and the 2026 state file. Predict positions of five ortho-para pairs under a conditional interpretation of line 19324 as an unresolved blend. Use only spectroscopic data to determine the offsets.",
+  "settings": {
+    "backend": "CPU float64",
+    "center_cm1": 7045.043786,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "line_strength_temperature": 296,
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "source": "Egbert 2024 row 19324 and Furtenbacher 2025 action table",
+    "spin_gap": "POKAZATEL calculated"
+  },
+  "started_at": "2026-12-21T12:54:13.094427Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "b5c26a2fadc446cf97aeb90d23531203"
+}

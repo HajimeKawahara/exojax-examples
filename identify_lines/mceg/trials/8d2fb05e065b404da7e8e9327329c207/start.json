@@ -1,0 +1,52 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 10 taskset --cpu-list 32-35 python -u methane_match.py mmHits45 45 46",
+  "expected_outputs": [
+    "mmHits45.csv",
+    "mmHits45.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/CH4_45.npz": "c7aeadc4a56c9a32f8965bcf70d1e8930f33e92d2293fc484f14953cdf75c727",
+    "data/CH4_46.npz": "194cb1bc6fd72dac2ad3ac9973fbd2d9c0448c54ebe063a48d039588f47bb2a1",
+    "data/exomol/12C-1H4__MM.pf": "b399c44980d139b11bfb374a033f8c51bb42c12e5ba9bfd1726156b9d441bb7d",
+    "data/hitran/CH4.par": "60fc5c96e7acf336b61dfcffdc20a7b675f9e83a2bc7c6fbe8981661561e8172",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "methane_match.py": "d63d410ea4f28a8cfe69525f5bafab3ce216a48322e0cbfc5b297efc1c9497b8",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "22ee9165cf084c7e1eac564fdb14c4e6e2c5947f5a28f34cdf574f0c355c4bc3",
+      "trial_id": "a23e32427dd34299a61be3da396fe7ac"
+    },
+    {
+      "finish_sha256": "b5708496d7bce588649f8f0fbf90eb757366f2459e7f399032d3aa441ac81b5e",
+      "trial_id": "7a68bb63676843cc99c970ad04bb6683"
+    }
+  ],
+  "referenced_inputs": {
+    "data/CH4_45.npz": 244073472,
+    "data/CH4_46.npz": 83067702,
+    "data/hitran/CH4.par": 21483357
+  },
+  "scope": "Check unique rotational matches of HITRAN2024 to hot CH4 MM. Count frequency-shifted coincidences at fixed lower term and degeneracy.",
+  "settings": {
+    "backend": "CPU float64",
+    "energy": 0.03,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "hot_floor": 1e-26,
+    "jax": "0.10.0",
+    "max_delta": 0.15,
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "temperature_K": 1300
+  },
+  "started_at": "2026-12-21T21:50:55.868692Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "8d2fb05e065b404da7e8e9327329c207"
+}

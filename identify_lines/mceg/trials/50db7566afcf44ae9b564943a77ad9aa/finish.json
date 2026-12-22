@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:03:40.138538Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "eso": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "eso_n": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "later": {
+      "unit": "1",
+      "value": 27.0
+    },
+    "later_n": {
+      "unit": "1",
+      "value": 32.0
+    },
+    "masked_n": {
+      "unit": "1",
+      "value": 44.0
+    },
+    "near": {
+      "unit": "1",
+      "value": 35.0
+    },
+    "row": {
+      "unit": "1",
+      "value": 36.0
+    }
+  },
+  "outputs": {
+    "branch_areas.csv": "d2b3b9a410956105a9f622cc5fcf4e957809d98225001905ef60f18065f04aa8",
+    "branch_profiles.pdf": "4f29d56e074b1d70f4470e6df52b4e492c44132d8f2ecbb459be672863dc0897"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "fe46882ef1c3eeab75a294114b998d0092f60b3f07517050819946dc044bae68",
+  "summary": "Projecting out the rest profile at 2.14736, doubling three hot water transitions reduces the absolute area at -12 km/s in 35/44 and 36/44 clean masked profiles, 27/32 later spectra and 5/8 CRIRES+ dual extractions. These are differential deficits against a fitted local baseline. The +6 km/s area at 2.34201 has insufficient sampling in most later spectra.",
+  "trial_id": "50db7566afcf44ae9b564943a77ad9aa"
+}

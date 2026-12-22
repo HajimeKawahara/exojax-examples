@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:16:28.168769Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "files": {
+      "unit": "1",
+      "value": 53.0
+    },
+    "m118_1000": {
+      "unit": "1",
+      "value": 11.24
+    },
+    "m118_1100": {
+      "unit": "1",
+      "value": 16.59
+    },
+    "m121_1000": {
+      "unit": "1",
+      "value": 14.91
+    },
+    "m121_1100": {
+      "unit": "1",
+      "value": 28.08
+    }
+  },
+  "outputs": {
+    "t6check_profiles.csv": "049738074996f6cf6b69040fc9d5979ba8c0b6567699b1e8327208b30a12006a",
+    "t6check_scores.csv": "9f70212b8afd88c040ceb27a60eebded261920cb3e9f495655acc1fb3d3fb925"
+  },
+  "start_sha256": "5f9f9bad87cab6efaf866953c5f290d3b0e8cba10e3bc5a579cb66ec4b89d391",
+  "summary": "All 53 files match the Tannock Dataverse v1.1 checksums. The strongest fixed improvements for both Bobcat temperatures are near 1.48459, 1.52085 and 1.56390 um. OrthRAMP prefers factors of two to five times the approximate response there, so these are shape checks. T6 flags contributed to the published selection.",
+  "trial_id": "7a16676963dc42d7bfa2a975fad0f401"
+}

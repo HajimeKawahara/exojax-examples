@@ -1,0 +1,38 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:51:39.518430Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "rHmax": {
+      "unit": "1",
+      "value": 0.259
+    },
+    "rHmin": {
+      "unit": "1",
+      "value": 0.058
+    },
+    "rKmin": {
+      "unit": "1",
+      "value": 0.961
+    },
+    "validation": {
+      "unit": "1",
+      "value": 608.0
+    }
+  },
+  "outputs": {
+    "nh_high_profiles.csv": "b45ff5d568b24fce6278fa8fc26b904e76f86cf46be7813e8cb57c01fbf0342b",
+    "nh_high_scores.csv": "f4575d0f9df176c1032159ad4038ec3c820e1744a0073eef23a2c9e3bf59795e"
+  },
+  "referenced_outputs": {
+    "nh_high_profiles.csv": 1205836
+  },
+  "start_sha256": "9f6b1b53d7f11eaf1599f7bc5db4c736160013862ec8310cec4ee124fb041365",
+  "summary": "The original 608 K samples reproduce, including model values to 4e-12. The 2.18466 pair has correlations 0.961 to 0.985. The supplementary frequencies above 5500 are outside the published range. In block 65 the off-target correlations are 0.165 to 0.281, beating all displaced controls. At 1.51877 they drop to 0.058 to 0.259 and beat 75 to 89 percent of controls. At 1.62739 they are 0.143 to 0.448. Blocks 56 and 57 have median off-target correlations below 0.03. No individual H-band position follows. A malformed record at 6155.771 and its filter footprint are excluded.",
+  "trial_id": "b8e82cebaa4e46c7adee99866ff17ca2"
+}

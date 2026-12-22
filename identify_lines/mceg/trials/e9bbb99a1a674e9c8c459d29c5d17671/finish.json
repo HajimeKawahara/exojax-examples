@@ -1,0 +1,26 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:27:16.494510Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "nights": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "tests": {
+      "unit": "1",
+      "value": 25.0
+    }
+  },
+  "outputs": {
+    "nightNearby.csv": "5a103700d024996cc60b336b29c20837023834aa03f13e5b3a302a5579ae7269"
+  },
+  "start_sha256": "d791a6fb2b113ad78019471a75c23b277f97338a73dc05b60987af7f751edafe",
+  "summary": "Full blends have positive projections for 29/29 nights in both components at 1.78675 and 1.775353 um, 28/29 A and 29/29 B at 2.05458, and 26/29 and 27/29 at 1.543597. Stellar projections remain positive when varying sky errors. Trials reuse the observations that made the coadd.",
+  "trial_id": "e9bbb99a1a674e9c8c459d29c5d17671"
+}

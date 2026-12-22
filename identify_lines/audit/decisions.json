@@ -1,0 +1,16 @@
+{
+  "assessments": {
+    "contradicted": 54,
+    "supported": 69,
+    "unknown": 21
+  },
+  "checks": 285,
+  "claims": 142,
+  "contract_sha256": "7d011f993d8659d53dc1dcc906d14a5e4b4876e05a2c63a918812e1a4dc1e49b",
+  "decisions": 57,
+  "directly_cited_trials": 1005,
+  "evidence": 146,
+  "failed_direct_citations": 0,
+  "mceg": "0.2.3",
+  "revisions": 57
+}

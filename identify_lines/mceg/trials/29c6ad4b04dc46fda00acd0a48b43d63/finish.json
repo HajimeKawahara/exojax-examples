@@ -1,0 +1,41 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:42:25.704077Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "affected_columns": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "epochs": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "median_missing1173": {
+      "unit": "1",
+      "value": 32.0
+    },
+    "median_missing1176": {
+      "unit": "1",
+      "value": 23.0
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 21.0
+    }
+  },
+  "outputs": {
+    "rr_masks.csv": "a89cb84820ee4b51c266593a19b3826b4a1300b8fd2664dc6f67ad71710c0e49",
+    "rr_pixels.csv": "b3d217dcea002716cdc0785d72afb4b8fad952abb0cccaf498eec11605e7c63a",
+    "rr_pixels.pdf": "c0115e9b23b9c1f3948fc9f9386d8ef1ad535b4afadfa4e7f926e7dc089cdc92",
+    "rr_pixels.png": "d1fdf8a9f6763dd212fb821c34c31c05d6309349e0ca5d86a07b0670e9d5e617"
+  },
+  "start_sha256": "2a94156240c6b06d940151c361a35e2812e621cdc43b95eb822f09e9053608f0",
+  "summary": "For 21 reprocessed pairs the eight most affected interior columns in order 79 are 1170 through 1177. All 21 groups lack at least 15 spatial rows there. The 2018 B input peaks at 1173 and 1176 invert in simple apertures and vanish from the RRISA AB profile. Different spatial extraction and sky subtraction can dominate this region. A physical detector location is not determined.",
+  "trial_id": "29c6ad4b04dc46fda00acd0a48b43d63"
+}

@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:22:04.765791Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "mm_A_gain": {
+      "unit": "1",
+      "value": -89.67
+    },
+    "mm_B_gain": {
+      "unit": "1",
+      "value": 5.45
+    },
+    "off_target_majority": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "omit_better_HITEMP": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "omit_better_MM": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "stars": {
+      "unit": "1",
+      "value": 19.0
+    }
+  },
+  "outputs": {
+    "coH110.csv": "b9b4c08ad26c1ee5f0b9a55a6697d47e45ee510a091e5b41de1d3621d47a51ff",
+    "co_triplet_lines.csv": "6fb4d6352b311110c803f05354e70d9bda48f0fb19dd8ce2add711b3ec6b20b0"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "5533adb1bf22bfa36bc86d7e90b83b747515d086a521d9166200a8bf5df23707",
+  "summary": "The 4-1 P(25), 5-2 P(11) and 6-3 R(9) CO transitions already contribute to 1.62739. Omitting the three helps 16/19 L dwarfs with either methane list after fitting CO off-site, including all 5/5 and 6/6 fits free of active bounds. Deleting the nine lines in this test improves just one of six adjacent branch sites in a majority. A and B disagree. MM removal changes the center by +0.0323 (A) and +0.0198 (B) vs residuals -0.0216 and +0.0050. The opposite signs preclude attributing the atlas residuals to one triplet rescaling.",
+  "trial_id": "249acaecbc9c4baeaaf1e5d5356e163c"
+}

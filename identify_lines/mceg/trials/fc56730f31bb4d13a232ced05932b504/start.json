@@ -1,0 +1,79 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u nights.py nightLast --sky 105 110",
+  "expected_outputs": [
+    "nightLast.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/Luhman16A_m105_dataandbestfitmodel.dat": "4921194317179d74ca83dce26396f56dca5ef5799485ac40e7b30f6502624b05",
+    "data/Luhman16A_m110_dataandbestfitmodel.dat": "1793bdf6a28eb1b9424cbd9d39ece32eb0cf87fcc0f9db64efd85e44c65754b2",
+    "data/Luhman16B_m105_dataandbestfitmodel.dat": "f8750a6d2bb84cf98176501712815b87ef62d97662fb02f1b5b295bdbd9e0846",
+    "data/Luhman16B_m110_dataandbestfitmodel.dat": "b820205ead75592c40f3ce8ce36cb9f778d4871690ce46cee8020a33ec57dbba",
+    "data/each_epoch_spectra.zip": "16977a56576039a1ac69c4991ca68f40455fcf426ea8c6322589100ef77ea03f",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/hitran/CH4.json": "680127524c69d6f71e2b8db42647e044ffee6395096b4b0429c5398216a0e020",
+    "data/hitran/CH4.par": "60fc5c96e7acf336b61dfcffdc20a7b675f9e83a2bc7c6fbe8981661561e8172",
+    "data/hitran/CO.json": "25af61038a53eae73cb453eb6bed5b25723ea204b5948efbdf569c45deccf4a5",
+    "data/hitran/CO.par": "94927450fbfebd6ccb05528fc58a254c875d0464c8225f323249c8c18225f775",
+    "data/hitran/CO2.json": "f3182a057c7c43d51e6faa8b3ce28264c6d90a0316382c7b24217d314423a410",
+    "data/hitran/CO2.par": "23d1508f42885d8c9c68d1a2fb5965763cd85cfcbe3ab2f850c8b1d24a71d1a5",
+    "data/hitran/H2O.json": "12779e6e517ddfaccd554ef9a39e8fb59f207c4def4778b3c6cee175694deef7",
+    "data/hitran/H2O.par": "bb4b0ada6a3df37ffdb88febb7cdbcb1ee2ff8cdb328f3773cbf32b6fd1ac03a",
+    "data/hitran/N2O.json": "3fb77398525fd1739f8f7ef17f104007cb12dc8f78f24c30f01b318650b94914",
+    "data/hitran/N2O.par": "e49afc18be051131ecf17201a08476f8ff08b1b2472e7c3c3c95d60b7afa8308",
+    "data/hitran/O2.json": "8b5129c63c276008014f675f8007e537dbb0b13abb46757f5166b0d4ca134ecc",
+    "data/hitran/O2.par": "5f55e014fffd9e38edb70cb54b4bd6b1b07ff84d6ade35602d6d48636573be66",
+    "data/hitran/O3.json": "b5258541ef38860d16f876d76a71d6ff7f6a551f08dac7e4dc1e535ead8e214e",
+    "data/hitran/O3.par": "4594b6f1326f5f81b59dda4c5950f40e269c394ddb29e69176e7259934cb4980",
+    "data/hitran/standard_atmosphere.json": "51d94a2f018f971e4e5f70fed7c808d431a1a6940d3ae92f81437a3d103683cf",
+    "data/hitran/standard_atmosphere.npz": "ba1291629264bf6841dd646f2ed146b434f87944adaa211b879969afce43dc02",
+    "epochs.py": "67ec35361fa87aeb96b1340ddf306ea02146908be8d8c63b37d1b612f2b59443",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "mceg/evidence/pinEnd_samples.csv": "f74d430678ebfdfaf80b595c36531848fd4253f97a774667c4cc630488152741",
+    "mceg/evidence/sEnd_samples.csv": "7746c637b710e4073e9beae08561860f7a749c13024f8431464d873dba45796e",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "nights.py": "1dde69856cdd4a7c64a0f0fb7bd5c2b14c9a212c881ce81488b42fad485e539a",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "77369f70acb1570b874e467893aa34757ce35ecf0f5c0e2e12154cfa0720aaf8",
+      "trial_id": "556e739578094bdf84f529d8d855536e"
+    },
+    {
+      "finish_sha256": "020e5e1d36a63b41109eeef5c752d367e1e3d3130d4e534416e79fec2c1519e4",
+      "trial_id": "5dc850fb45264ac7a9bbab63d22d8f38"
+    },
+    {
+      "finish_sha256": "a7f27cb266d4f7d3d9f307c2cd57171affb235b3d7dbdec331342f4611f2ca15",
+      "trial_id": "3b28429694134a46b119c9a4a3e277da"
+    }
+  ],
+  "scope": "Compare equal-weight nights with a fixed stellar template and the same template moving by the nightly barycentric correction. Remove arbitrary stationary defects in the motion test. Model seven changing terrestrial columns and the transmission derivative separately for each night. Compare three times wider errors. The time projection uses the original 93 observations.",
+  "settings": {
+    "backend": "CPU float64",
+    "bootstrap": 500,
+    "column_sigma": 0.1,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "min_pixels": 12,
+    "min_response": 0.005,
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "seed": 312,
+    "sigma_flux": 0.02,
+    "velocity_sigma": 0.3
+  },
+  "started_at": "2026-12-21T02:17:16.491973Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "fc56730f31bb4d13a232ced05932b504"
+}

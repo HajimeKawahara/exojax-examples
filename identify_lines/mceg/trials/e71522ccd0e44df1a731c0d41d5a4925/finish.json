@@ -1,0 +1,23 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:29:14.955158Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "rows": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "ladder.pdf": "293b963b4b55ed949accc9a28f945b3c870cca12c63c4f044af6a0d80edcfd7a",
+    "ladder.png": "64e697e07ad09d2af55a8a108b147a7ec768fdc7eabcd4f8c4d8e944236a0498"
+  },
+  "start_sha256": "c99e1197b9001c3c40422c64eda030c5ef985e6f5b55bfa698bc4e6ba69fae9d",
+  "summary": "Four held-out rotational intercepts agree to 1e-7 cm^-1. Both fixed profiles have the line shift sense at 1.56890, but underestimate the positive lobe. The linked 1.742305 proposal matches the two lobes while disagreeing with W2024. The 1.775353 blend has remaining structure on the blue side. PDF checked visually after correcting legend construction.",
+  "trial_id": "e71522ccd0e44df1a731c0d41d5a4925"
+}

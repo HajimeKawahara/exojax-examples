@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:03:19.060262Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "files": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 103.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "upDual103_fits.csv": "100edc53616833933fdc60eeaab803dc6f7b930d4ed5abaeff48471d953f5a13",
+    "upDual103_profiles.csv": "0f7c43ba1823c5a2cc2a4ce72e2aa1096771cf3ce302624b226fd255550586d0",
+    "upDual103_scores.csv": "d1586a8a0f45ec620ea573c604bb53c1365135c52376e4191008bd837bb3391b"
+  },
+  "referenced_outputs": {
+    "upDual103_profiles.csv": 2243041,
+    "upDual103_scores.csv": 2109517
+  },
+  "start_sha256": "bacbc1adf17d1adff7e4b1eed9806f13b60e391764fda0e47ab684b17fd5d51f",
+  "summary": "At 1.73535 um 42/48 PSF and 45/48 narrow comparisons improve, and 40/48 and 42/48 also beat the strength, omission and reversal controls. Counts refer to the midpoint relative to the corrected lower level at transmission 0.85 and unit nuisance scale. The extractions are correlated.",
+  "trial_id": "3d97df30af2a41d5bb1ea92368914725"
+}

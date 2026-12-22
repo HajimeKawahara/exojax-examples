@@ -1,0 +1,78 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u width_transfer.py",
+  "expected_outputs": [
+    "width_days.csv",
+    "width_choices.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "mceg/evidence/rrOther104_scores.csv": "8be1a7add67a82b6e8fce502f2276ac327d135491e4a5a55842466c2b894af3e",
+    "mceg/evidence/rrOther105_scores.csv": "3d29db7d9d1f9db709b87e86d97e825a18415652b812d16e884d786619d4bcfa",
+    "mceg/evidence/rrSeries102_scores.csv": "8156ee29e8e81632ec623c93bb096e952290b395e12c65d9a78dc4c5eb045875",
+    "mceg/evidence/rrSeries103_scores.csv": "35acd21ee14ef92d48deb88b2387626fd90b6fd6093ee1bc9f9dcaafc1c28845",
+    "mceg/evidence/rrSeries76_scores.csv": "fe85e0137e5bb8eb872250025c0ed354e2cc0fb099c9084a73b9cd94952f8f3c",
+    "mceg/evidence/rrSeries77_scores.csv": "f437b9b057b3c9e95c43b80df897e5bcce11945b2a6d5dab800ebe797300d539",
+    "mceg/evidence/rrSeries78_scores.csv": "66ffea1464c3a8c512692d48de6b68900f0d06fd827824610f1248e3dc7370e4",
+    "mceg/evidence/rrSeries79_scores.csv": "62925253c7708e7a924aaff4fc4fea7461066883c9263d881393f07179d20050",
+    "mceg/evidence/series102_lines.csv": "f8e4d447d5551e9528706a8f30ea2a79388546d34d2df6f0714863f264282a4d",
+    "mceg/evidence/series103_lines.csv": "8139c953512555ac3613e57972d82412c4383bc87683613d4ca11c97b0d480cc",
+    "mceg/evidence/series104_lines.csv": "b4a759d9ac36c4bc609eb8c2bbc7b670651ad5562a15959e2c94d07d7a8f514a",
+    "mceg/evidence/series105_lines.csv": "7a471486739e6d1b8134397034d4d6907e1f467d4b98a5db0a7a468dffa3b327",
+    "mceg/evidence/series76_lines.csv": "1e7a53811829517ae22085904fc6721a60a0924ef11ff291daff69204bf58392",
+    "mceg/evidence/series77_lines.csv": "4185c53fac669fdf71401e1f9b59e7a80924d8268e33ab6614cd95520f32b1db",
+    "mceg/evidence/series78_lines.csv": "31366600e302b17c42ddc3afff54052a14e499af84be5bf07cdbc994760d8ad2",
+    "mceg/evidence/series79_lines.csv": "971f0ff930ede48dd406043930b0d9a2269eab2b93a6fe08ace4c4a1a9c94518",
+    "width_transfer.py": "7e16e5b01f9cb19bcf17d717f1b229fa54d0d5778c6b110bd24a2c4531398b9e"
+  },
+  "parents": [
+    {
+      "finish_sha256": "b000f6466b7b6976e7ccfd0209d324a41dc5fbd31b8959daa8c9d41c73823629",
+      "trial_id": "3c1330af452b499e8d20a10eec2817d9"
+    },
+    {
+      "finish_sha256": "dfc93aab145f0d97ccdff8a6d9d79b1fc226cc49025c01399edc69f0058f774b",
+      "trial_id": "84e62d1098394dd2b2e655e141c71698"
+    },
+    {
+      "finish_sha256": "1730f9efdc5892b6b52f6727d23e9a6c1e9e9c073eb0cb63624f1883dc04ae8a",
+      "trial_id": "022446a9d0a0496b8fd321d55e7c9f7e"
+    },
+    {
+      "finish_sha256": "8ded87464e9eb903802e6070e97a873d2b62949074b0c06ea32c8a586d7ab965",
+      "trial_id": "417c6257b99e45d6b671b258d5c8a8e7"
+    },
+    {
+      "finish_sha256": "6aa662f76b4bd2f8de2ba37bd30ead198f408a1de75d5e002786d8506715eef7",
+      "trial_id": "38e027737f234b85bbeab9f288c62ebc"
+    },
+    {
+      "finish_sha256": "a9e4ee2f18e982c6b75bc4107b6ea3e3bc51a936e0453a4098e8ed486c0e8d37",
+      "trial_id": "f28a1be236ca46a49bb9566595ccd740"
+    },
+    {
+      "finish_sha256": "24b8b4df20eb2722bd4b90a111f899493e930db0841650c194bf50d6fd370bbe",
+      "trial_id": "cab8cbc3eb5b4e75b1929664f99f0424"
+    },
+    {
+      "finish_sha256": "bb054d4016776ff1f93bd5d5c45f3e3d7650e11d6d8e8ef7a1ebcd8241f0cfa3",
+      "trial_id": "9c9a79a0545148db84096875eaaa4011"
+    }
+  ],
+  "scope": "Choose one common width or intensity multiplier on the other members of a water branch, then test the five withheld regions. Exclude the CO 4-2 head. Compare same-date training with training outside the test season. Give each window equal weight and permit an unchanged solution.",
+  "settings": {
+    "backend": "CPU float64",
+    "calibration": "RRISA",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "held": 5,
+    "jax": "0.10.0",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "min_core": 2,
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "weight": "night then window"
+  },
+  "started_at": "2026-12-21T10:49:08.613770Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "72b2864fc3974f87be047f756bfb5737"
+}

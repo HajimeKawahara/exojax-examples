@@ -1,0 +1,54 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u inventory.py oxide full",
+  "expected_outputs": [
+    "oxide_counts.csv",
+    "oxide_limits.csv",
+    "oxide.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/exomol.all.json": "ab70291e4c8f8e81ed7b117a43ae47771af60a6549747a853b3e4caa2b1ef140",
+    "data/exomol/14N-32S__SNaSH.def": "0b0b614329f8b2620a37a0d6ed2c3ec84ba5e32fe5df2614742ce813de05f98a",
+    "data/exomol/14N-32S__SNaSH.pf": "252f4d834945e2dc33eea0ce6353dcf3d18babbf565c63c960847e355139db61",
+    "data/exomol/14N-32S__SNaSH.states.bz2": "f39fd65761268567b4b6b3c9ccb62b20e6ac449488473017f6dd06dc308fe9cc",
+    "data/exomol/14N-32S__SNaSH.trans.bz2": "fa250e824b8b7ed1b615e918fd84ba8d5030c1fdd0ad82eb8449a13fa7705794",
+    "data/exomol/23Na-16O__NaOUCMe.def": "3a5cc773c989a6bfc9a3deb0e31581a5ceb844226a53e05598473009ea6d09ce",
+    "data/exomol/23Na-16O__NaOUCMe.pf": "522f512b5ca308c8da69a8c0a3c77a260af81c8db4b6e28df4d981a0ee3723c9",
+    "data/exomol/23Na-16O__NaOUCMe.states.bz2": "ce9d76af7dc3e20db19b460c74b178b2cc5bc538489c3b544529e1e8fde68a62",
+    "data/exomol/23Na-16O__NaOUCMe.trans.bz2": "6e70e47dde5ebfe94d9ad916f03e21ad254e89c2f1901b1d5a4e183d25195cd7",
+    "data/exomol/31P-16O__POPS.def": "e7978eeb05a48dab36deaa46da8c26b946f78d1b7e97de3f87447c5caa8b03df",
+    "data/exomol/31P-16O__POPS.pf": "123a3745c9fff58bfdf49591e7541699b639a6df4b934d6a4572465f4c2f46e6",
+    "data/exomol/31P-16O__POPS.states.bz2": "54705811e6b030b534e8f582bee0c2ec396d157a8bb9cc6b24594fc1478814f5",
+    "data/exomol/31P-16O__POPS.trans.bz2": "4d73cb360400ec7b24da2e52f42b209957ce10679cf40f739816bbe8224e9149",
+    "inventory.py": "0c3206383d3f55527667f0ba3cea7af22185a0285c9c10ce14dac409269e993a",
+    "mceg/evidence/gas_abundances.csv": "65efed4cad3854a5acdf4b511fcaca58dd801bd72da9e8facc917433be7c8a5e",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "38b84283efd2f0d0c9966013b760d6d39ec83086efc55e561387b2a8f99e03e3",
+      "trial_id": "fa7d88c76c5d419c8d4add54509108e6"
+    },
+    {
+      "finish_sha256": "0f8bf61bd98677cd38da7e06cc9ffd5cd503296734d22dc5aae73102e7b1387f",
+      "trial_id": "17a8c85bea724e98ab7f15aa3eef8c7f"
+    }
+  ],
+  "scope": "Check the additional ExoMol files for in-band transitions and hot strengths across all 18 open targets. H2+ is represented by HD+ only when present.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "sources": "PO,NS,NaO",
+    "temps": "1000,1500,2000"
+  },
+  "started_at": "2026-12-21T07:05:41.125692Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "824dae04a48c45dab8d375fff8692662"
+}

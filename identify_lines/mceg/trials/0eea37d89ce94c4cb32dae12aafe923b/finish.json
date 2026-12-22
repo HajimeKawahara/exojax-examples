@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T07:46:55.042055Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "ch4A": {
+      "unit": "1",
+      "value": 11.78551207
+    },
+    "ch4B": {
+      "unit": "1",
+      "value": 25.98490228
+    },
+    "nh3A": {
+      "unit": "1",
+      "value": 1.567656969
+    },
+    "nh3B": {
+      "unit": "1",
+      "value": 2.688097105
+    },
+    "seam": {
+      "unit": "1",
+      "value": 0.004468527689
+    }
+  },
+  "outputs": {
+    "commonFull_A.npz": "1ce26f3c5ed43dc6f5c55c821b11b940017df3e9000807862655ed3fb096f3c4",
+    "commonFull_B.npz": "ce315a933f48f85fc862b0d4200cdf1526324d2d125178b15c045b926aa7f2da",
+    "commonFull_joint.csv": "1d6d8be8b66c515f13f1eb9968b1f269740be090d1214518ff884262694be257"
+  },
+  "start_sha256": "46842c98b7459a6a38c4567802ba5c2b2ce831e09abe1281dc592029d9858e8c",
+  "summary": "The off-site atmosphere is shared across orders 81 and 82. Fitted NH3 is 1.568 and 2.688 ppm. The largest seam mismatch is 0.00447 outside the target. The two branch updates add to within 2e-6.",
+  "trial_id": "0eea37d89ce94c4cb32dae12aafe923b"
+}

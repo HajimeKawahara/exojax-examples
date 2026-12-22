@@ -1,0 +1,48 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u epochs.py epochs 118 120 82",
+  "expected_outputs": [
+    "epochs.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/Luhman16A_m118_dataandbestfitmodel.dat": "6eff87feb6c9ff970f5ce9fe225d50f54f28f82db96a400c252993ca67e86883",
+    "data/Luhman16A_m120_dataandbestfitmodel.dat": "f143809377d88bcca5e04c0bb7f7a0873316b926585a3ed15600575cded1ebd5",
+    "data/Luhman16A_m82_dataandbestfitmodel.dat": "4af4ebce4559431910ab6a10071989c6e1d9051ab3fb0ece4b0b3a6e25da12bb",
+    "data/Luhman16B_m118_dataandbestfitmodel.dat": "a7ddb8a25f6c7189c89b8e9d99d365a5b4098986a7fe1ab60dbd73e6826d6a22",
+    "data/Luhman16B_m120_dataandbestfitmodel.dat": "9ea3abe12327a33de68ede9a2d1d1a5190b33c4faac437daa396fc75ea8c7e3e",
+    "data/Luhman16B_m82_dataandbestfitmodel.dat": "159dc6b83b9ed20f03c4813a791c3d70914001fb160e0993c039db714cbe76cd",
+    "data/each_epoch_spectra.zip": "16977a56576039a1ac69c4991ca68f40455fcf426ea8c6322589100ef77ea03f",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "epochs.py": "67ec35361fa87aeb96b1340ddf306ea02146908be8d8c63b37d1b612f2b59443",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f"
+  },
+  "parents": [
+    {
+      "finish_sha256": "fa20320d48f0895717c99c4023ec94e3ccb7784f41c15a3153eef03f85fc51e0",
+      "trial_id": "f5fa77a948d54eab8e0b8abbdae184c2"
+    },
+    {
+      "finish_sha256": "73389441e05937572815cdee76ab54e9818d9e4bafd1f5a12d31e8dd85a6666c",
+      "trial_id": "a42b27dc0ca8496889e7757f889f4219"
+    }
+  ],
+  "scope": "Measure residual motion between opposing barycentric velocity terciles in the 93 original spectra. Refit calibration outside Table 4 and estimate uncertainty by night resampling.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "night_replicates": 300,
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "seed": 215,
+    "tercile_size": 31
+  },
+  "started_at": "2026-12-20T23:43:56.148757Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "89417d9bda624f33aaa3bec726c435bf"
+}

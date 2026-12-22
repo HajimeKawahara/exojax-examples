@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:05:57.656947Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "discrepant_A": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "missing_A": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 45.0
+    }
+  },
+  "outputs": {
+    "signs.csv": "f700faa33d78a8c22d52e1acf16af3d539894df1cf3c7c7903545b83bbc509ce"
+  },
+  "start_sha256": "885a9458b5406b81d223d08c516ffba21c45d24d3d25e7764d142291a2402149",
+  "summary": "Central data minus model is positive in A for four rows labelled absorption (2.34465, 2.34201, 1.78081, 1.51877 um), in the coadd and all three constituent exposure groups. All 93 A exposures give positive centers at each m76 location. The A center at 2.07405 um is masked. A profile label need not describe its exact center.",
+  "trial_id": "0bb58009db6046c8b468e1c1d4eecda3"
+}

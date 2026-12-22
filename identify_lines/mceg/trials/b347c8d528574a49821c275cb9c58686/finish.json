@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:50:38.471299Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": -5.2964020535
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrMeth79_fits.csv": "b87d17960a982069ea462e8a1e7abb0f747368623df01031b896d46e8aa590bd",
+    "rrMeth79_profiles.csv": "1f504df2740cc3ac5bec76df35e5243014e33cc74d7a22a0d0a3b58a76a9c0d1",
+    "rrMeth79_scores.csv": "29950ef805a9f716497028df30dca222a47521d2184233413cc2a8f0eaf65e2b"
+  },
+  "start_sha256": "937ef38b3dd8d0236f7f583f0a8768d52bfee6faac19fac02c5ee2a45a02ce5a",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.24378 no_ch4 0/56 (0/20 nights), 0 and -5.30. 2.24378 HITEMP 17/56 (4/20 nights), 14 and -0.211. 2.25475 no_ch4 4/56 (0/20 nights), 0 and -6.21. The atlas 2.25475 detector anomaly does not repeat in the raw RRISA pixels. Order 79 requires methane in both windows.",
+  "trial_id": "b347c8d528574a49821c275cb9c58686"
+}

@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:53:17.747719Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "orders": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "lH_100.npz": "855ec01e95f99abc94691ee65ca2cfb2be81d7f4085d316d604e96d520a22b66",
+    "lH_101.npz": "4f7efa4745cdcfb432f58aed8803ba4f0ca20bd3aedeb4435dfc5fee4bd1e4c0",
+    "lH_102.npz": "ad1c3535add704aa337085a36e4895536bfcf9d6fef8e63b57a7044522dd2abb",
+    "lH_103.npz": "14dac00608e2bc7359f02f544bc741f44cbc1b1dc55472f246a292805951b839"
+  },
+  "referenced_outputs": {
+    "lH_100.npz": 3649856,
+    "lH_101.npz": 2158084,
+    "lH_102.npz": 3367610,
+    "lH_103.npz": 2466942
+  },
+  "start_sha256": "f3340f55789252c60fee8df19fa123e2033fcfd10411defb446a32478c9a3069",
+  "summary": "The maximum unbroadened 289313 and 282830 shifts in this column give flux changes of 0.585 and 0.395. Full MM changes less than 0.006 in each H order with both methane lists. The fixed composition does not describe every L dwarf.",
+  "trial_id": "e9b9404c15ef46a896f6eadd5856b39a"
+}

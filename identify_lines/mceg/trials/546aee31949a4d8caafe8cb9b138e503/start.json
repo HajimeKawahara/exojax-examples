@@ -1,0 +1,89 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 12 taskset --cpu-list 48-55 python -u bt2_disk.py waterBand92 92 btDepth92 1.94519",
+  "expected_outputs": [
+    "waterBand92_A.npz",
+    "waterBand92_B.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.def": "c2cfadbe2b9fac47fcf8314687ed2552c022a49ff3d47994f291918349243ce9",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.pf": "786beaca5627d4f318324983de8bc8104a2f11d33890657260adc610374910a3",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.states.bz2": "52cf071aee6af131bcf2dc950434e7e7b4756cdaf893a4a0e5fcb91d9b4cda13",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.states.h5": "f56ef6533992bbb463815371f9c56dce4c24c17b06ed8e5c0861c4a11c5785ce",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__04000-05000.trans.bz2": "9ad9eb58125494de60ebbabd72f93b89d2b09319e474e0ef30247d6f17d6ecec",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__05000-06000.trans.bz2": "5e4ef5a4ddbef3011d7f68c8edafe6ae7c7485d9c405ea07652349930df74987",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__05000-06000.trans.h5": "416509c880582434d4955a62ccc4ab4c27ad22ebb71ebe682518281cfb97263a",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__06000-07000.trans.bz2": "08e14df85339e19995644e5057adb279e518b35c401d43e34b4098c8d14e3937",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__06000-07000.trans.h5": "28a067662b92b793a6677de252e12e90cdc8ec8d640be7fded2a2aec850af50d",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__07000-08000.trans.bz2": "01e411211e41c89dd856d1ddcef886430f9f630309b017fa866ef406e1147271",
+    "bt2_cluster.py": "b23d8963dff2880eb064da45cad46aa550c5a32bb49ec6b2ba60d6047f5c084e",
+    "bt2_disk.py": "55eb6dab68905da97a68f7ebd4abcba05a72b775d480f2509d092c300ebc69c1",
+    "bt2_local.py": "fe11d1a14bd95b3a42bdb4a0323d28fd7f362cad664c5d0ace681ad7f6a8c7b1",
+    "bt2_rotation.py": "80c30ed55bed5726029561e90d79535f6e3ae9cecc7fadaf16957feb56c18031",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/1H2-32S__AYT2.pf": "786beaca5627d4f318324983de8bc8104a2f11d33890657260adc610374910a3",
+    "data/1H2-32S__AYT2.states.bz2": "52cf071aee6af131bcf2dc950434e7e7b4756cdaf893a4a0e5fcb91d9b4cda13",
+    "data/ayt.npz": "f073fe4644f478425e30bc82e2c44901f98457659688caf6fb46ae094c2f908b",
+    "data/btDepth92_A_layers.npz": "c6878c5da5dd31e95404f03c799830cd0d55ec4957492a193ccef7d91947924a",
+    "data/btDepth92_B_layers.npz": "3919f86449525881cc353289a2595cca407c7fc77997dabb35659632767b8cf0",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/tan92_A.npz": "ee263768c15a761d4438fa8a6fbc091a2376a5158a82e83cc3a2d4e72cb7a5e6",
+    "data/tan92_B.npz": "afa6587495b7595ddd3077cca1e2c81434aca9cd9dda35d847b3a19cbc5d6547",
+    "data/water51.npz": "76b655e241d981195766c4a5c475458693145c31dafc118becbde586684fcde7",
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626",
+    "mceg/evidence/bt2_rotation.csv": "e86a5d58a5c465e8b1a92bbaa151c49cf41b0f2a604eb812274b6bb6963e764a",
+    "mceg/evidence/sulfide_links.csv": "e3fa2c64d6434b112a15d33ac5c81dbb65c6fb8d6eb4b941178028e61a810e36",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "sulfide_law.py": "f148647249164d23822edfe276ee09ec755de26c91292a0282d12d9cefe5d32e",
+    "sulfide_pressure.py": "a28523ea78156a81d939a4a6664da259f83d7c671b62fd08d868851b74f8d2ef",
+    "sulfide_profiles.py": "3eb0e6c80ebe4e9778a060f14c28f8a87ca69796d81981dbee5a43a0a2b98b95",
+    "sulfur.py": "5d6486e8bda4e95189e43d287c4f62ec60be3e6ad378686f5f752b4fd0024f97",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "d20cc8f1819f4fed94b78a445ee09ca584cad82cbd709f67ac653f50ea016604",
+      "trial_id": "7f1b4e4ded2f4b768bf4d61569719f11"
+    },
+    {
+      "finish_sha256": "aa912b75ce6bb9542bf0abe9f80bacc18d044a017b0ff1a86b6fc5358acfa63c",
+      "trial_id": "866a0980aeb2411180df9109fcf9d91f"
+    }
+  ],
+  "referenced_inputs": {
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.states.bz2": 3290381,
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.states.h5": 1626323,
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__05000-06000.trans.bz2": 2447728,
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__05000-06000.trans.h5": 16188638,
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__06000-07000.trans.bz2": 1663798,
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__06000-07000.trans.h5": 11184888,
+    "data/1H2-32S__AYT2.states.bz2": 3290381,
+    "data/ayt.npz": 22103074,
+    "data/btDepth92_A_layers.npz": 3265303,
+    "data/btDepth92_B_layers.npz": 3266992,
+    "data/levels.npz": 16650480,
+    "data/water51.npz": 4814500
+  },
+  "scope": "Propagate water widths from separated BT2 bands through exact 48-layer disk emission and compare the neighboring carrier variants.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "sites": "1.94519",
+    "slab": 92,
+    "temperature_planes": 2,
+    "window_invcm": 2.5
+  },
+  "started_at": "2026-12-21T21:45:26.989722Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "546aee31949a4d8caafe8cb9b138e503"
+}

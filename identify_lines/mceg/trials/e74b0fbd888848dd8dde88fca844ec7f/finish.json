@@ -1,0 +1,21 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "a1_edges.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/a1Nods/a1_edges.csv'",
+    "a1_gamma.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/a1Nods/a1_gamma.csv'",
+    "a1_nods.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/a1Nods/a1_nods.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T18:27:05.159198Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "referenced_outputs": {},
+  "start_sha256": "2c3e82e5aa4e001a16f148c91088bd13d41dfcace98f9e544085a7d47249ea30",
+  "summary": "a1Nods command failed. See recorded output capture.",
+  "trial_id": "e74b0fbd888848dd8dde88fca844ec7f"
+}

@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:45:27.255433Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "components": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 77.0
+    }
+  },
+  "outputs": {
+    "traceHITEMP_77_A.npz": "16d89e8ac38ac8e2d5c4b9706fb46e3fe3a84d62eb37c4fd0fb4e4f41d2d2b56",
+    "traceHITEMP_77_B.npz": "7423a19ab8f9e6f70df8aac173253da2116cbe6593fc36512f96d85c47b1e5d3"
+  },
+  "start_sha256": "ca8bde2fd49e5b70e7e98840d2e5d9bbd31e57b1560ceacc3fbf934a13e7ec4c",
+  "summary": "HITEMP in order 77 has finite, nonnegative layer optical depths for A and B. The methane broadening is an air-width proxy.",
+  "trial_id": "7a99442aba78433c94ec48c586da958b"
+}

@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:02:47.937495Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "free": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "prior": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "qualified_prior": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "esoHold92_fits.csv": "b17f9d6b799e5ada654110374031e4c21c26c37df52ca8dca0dfafcb7c185e0d",
+    "esoHold92_profiles.csv": "4060cea84a96490c93443d3e6d44387a4c7edcf45353b2220333d969077c31a3",
+    "esoHold92_scores.csv": "fc4571584aa94f40e3ff60df77de7fb2f8b45d6a9af877feb43786d176ff7abf"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "45bb1f147c7ddf84c13bac68abdc94ba6cf12e77fc5926451f17d8170255d3dd",
+  "summary": "No CRIRES+ trace meets the 0.85 cut with two core samples. At 0.65 the ten-line group improves 7/8 dual profiles with 10 percent priors and 5/8 with free intensities. The median center change is only 0.00165. The water width reversion improves 7/8 with priors.",
+  "trial_id": "5cd3d3873bfc4f3ea9026eb1e5be0450"
+}

@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:38:10.323440Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "gain_152595": {
+      "unit": "1",
+      "value": -0.28199
+    },
+    "gain_153353": {
+      "unit": "1",
+      "value": 98.63027
+    },
+    "gain_332907": {
+      "unit": "1",
+      "value": 13.15078
+    }
+  },
+  "outputs": {
+    "transfer_fit.csv": "182999df25962d70b0042adce21916b5f2f7f5916c7f1c75d9cb6cc41994dce6",
+    "transfer_profiles.csv": "cdd421a1919a37001787ebe59e8ec8cdbbbbbbc119ee7117a9bf6e3e0a10952b",
+    "transfer_scores.csv": "425ecb07a0307f5d9ace14e7333301a59e4fb39d792c68abaae0a612c104f867"
+  },
+  "start_sha256": "3e22851d86092dc36d93894a05c185533379c7a2c619db39860b9b4549c7dbe7",
+  "summary": "On the B cores, fixed 153353 and 332907 improve both the calibrated published and physical predictions. Correlated gains are +98.63 and +13.15 on the former. 1.52595 remains unexplained by large W2024 changes (-0.28). The cloud parameter reaches its upper bound for B120. Test atmosphere sensitivity and alternative line strengths.",
+  "trial_id": "f5fa77a948d54eab8e0b8abbdae184c2"
+}

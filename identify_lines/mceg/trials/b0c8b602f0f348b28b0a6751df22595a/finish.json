@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:09:39.478249Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 32.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": -0.15001632905
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "esoMeth76_fits.csv": "8ed5f41bcfc58bb1e0e4ce635c274229656029a7f52f6f5c55e790264205209e",
+    "esoMeth76_profiles.csv": "e8902c1811738e3b4cd3e265ef139830b4624bc61fc59e002e39654dd0ba539b",
+    "esoMeth76_scores.csv": "8f805081342725d318fe192ca5caa3ae644094ebbb648cb73cfce862d34f018b"
+  },
+  "start_sha256": "0b6b7b68376bea498397f82ae6b98a5c6fe2f367ebc148d6b8009c76c78d9cdd",
+  "summary": "One CRIRES+ night, dual extraction at R=60000. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.34201 no_other 2/8, 0 and -0.150. 2.34465 no_other 4/8, 0 and 0.0300. 2.34465 no_precise 1/8, 0 and -0.168. Full omission of the uncertain and weak MM lines produces large positive centers with no fixed improvement on this calibration. The weaker 2.34465 projected effect is split by component.",
+  "trial_id": "b0c8b602f0f348b28b0a6751df22595a"
+}

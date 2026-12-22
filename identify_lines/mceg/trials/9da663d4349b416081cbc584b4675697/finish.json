@@ -1,0 +1,20 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "hotLines.npz": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/hotLines/hotLines.npz'",
+    "hotLines_counts.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/hotLines/hotLines_counts.csv'",
+    "hotLines_limits.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/hotLines/hotLines_limits.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T04:13:49.046783Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "start_sha256": "f4620249f9cc181917a90ed33ff8096f952ebcec91bb7eec422485fa90617f04",
+  "summary": "hotLines command failed. See recorded output capture.",
+  "trial_id": "9da663d4349b416081cbc584b4675697"
+}

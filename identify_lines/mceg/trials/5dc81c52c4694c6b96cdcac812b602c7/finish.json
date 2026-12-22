@@ -1,0 +1,38 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:50:23.274968Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "H_A": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "H_B": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "K_A": {
+      "unit": "1",
+      "value": 28.0
+    },
+    "K_B": {
+      "unit": "1",
+      "value": 27.0
+    },
+    "usable": {
+      "unit": "1",
+      "value": 39.0
+    }
+  },
+  "outputs": {
+    "nightOther.csv": "24a94c3377011f1678e4f45f6e9dbd6ba66c08f48fcfdc829271f27cf8056b8b"
+  },
+  "start_sha256": "8440ee63ccbde20cd21bf4a66d58d88c17898b55104aaf2d4ac37b1bffb9c318",
+  "summary": "All 39 strong enough series yield common-night estimates. The 289313 H/K projections are positive on 29/29 and 28/27 nights and remain positive allowing terrestrial motion. For B at 1.798287 the implied stationary response drops to 0.17, and at 2.02351 the mean projection changes sign when allowing sky uncertainty. These visits form the coadds.",
+  "trial_id": "5dc81c52c4694c6b96cdcac812b602c7"
+}

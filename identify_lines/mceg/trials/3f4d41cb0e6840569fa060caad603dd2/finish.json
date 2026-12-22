@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:40:40.095000Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "positive_1000": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "positive_1100": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "t6_checked102.csv": "edee1c6118eb489157fa1df95e1c325b24512159673ad8443e3e6ae8a83744ef"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "cf2fb6c941365d23c8ccffcc75c160d41822523169c766d4901dbc3a23173064",
+  "summary": "With full coverage the 13 control lines and target have finite nonzero sensitivity. 2/13 artificial displacements improve the T6 observation at each temperature with unit local uncertainties. At 1.75665 moving 282830 gives -6.16 and -4.76 and remains unfavorable for all three nuisance scales. Half shifts also lose. The unbroadened synthetic references favor the original position. This is one T6 observation and a calibrated thermal surrogate.",
+  "trial_id": "3f4d41cb0e6840569fa060caad603dd2"
+}

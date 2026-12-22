@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:49:16.548621Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "catalog": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "max_leave_one": {
+      "unit": "1",
+      "value": 0.45052
+    },
+    "median_abs": {
+      "unit": "1",
+      "value": 0.46236
+    },
+    "stars": {
+      "unit": "1",
+      "value": 19.0
+    }
+  },
+  "outputs": {
+    "analog_register.csv": "82f79104baa3f4bee39e619d7917b1d2e7488efb9471d40ef62ceada98bcc9fd"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "f53f0ba03347d7ace6d55c7afe33c76a3e83291f106baf6e71238c6141fbc9d7",
+  "summary": "Across 19 objects, 4 to 7 orders pass each registration. Withholding any retained order changes RV by at most 0.451 km/s and the median peak over all orders differs by at most 0.902. The strongest typical H order and the K median differ by 1.28 km/s in median and 2.99 at most. For 13 catalog matches the median absolute deviation is 0.46 and the maximum 4.96. Use these empirical alignments as initial values. The width includes instrumental broadening and template systematics.",
+  "trial_id": "decf3b245f84450e8243230a82387603"
+}

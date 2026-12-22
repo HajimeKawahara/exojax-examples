@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:22:49.929510Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "kept": {
+      "unit": "1",
+      "value": 209950.0
+    },
+    "max_omitted": {
+      "unit": "1",
+      "value": 0.00042547647633027686
+    }
+  },
+  "outputs": {
+    "hot65.csv": "8712286e56e7c99b7af644d3eff6e00f18a54a2f0c9740455d9176d452967e56",
+    "water65.npz": "9f72f4840ad3f2c3019954be41d355ce5af566c10aed46e48beea8028fbb565f"
+  },
+  "start_sha256": "d0b2a36566b54c0d557ee405bdb1cfa5aa41965c5ce39d02adee0bdb54599093",
+  "summary": "Kept 209950 transitions (blocks 65). Maximum omitted integrated intensity fraction 0.000425 for the tested temperatures. This bound is global per block, not a bound on individual pixel errors.",
+  "trial_id": "42fa4a379e3a48708bd331dbde4bbf91"
+}

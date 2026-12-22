@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:58:14.270510Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 190.0
+    }
+  },
+  "outputs": {
+    "seqWater_fits.csv": "53b4dd0c028d9ec0ec8a387d812a4af24cee26f9f4ad7c94df0768099a9a7ac9",
+    "seqWater_profiles.csv": "8c619e2f2b46bea3a2bad1eaee0477d881ab168ae9912b03d8d4f58a2de9c1da",
+    "seqWater_scores.csv": "87e0a7ac1f07cec2acec50bed7585875e526d5b60a9b1a90166da22334a8f74e"
+  },
+  "referenced_outputs": {
+    "seqWater_profiles.csv": 7377322,
+    "seqWater_scores.csv": 4484586
+  },
+  "start_sha256": "a72815be577c14d7638078ecbdba0412de32d2bcec9b59285b955ae1167d92d9",
+  "summary": "All 190 calibration fits finish inside bounds. At transmission >=0.85 and unit scale the projected shifts at 2.08420, 2.08698 and 2.09493 improve both calibrations in 18, 19 and 18 of 19 L analogs. At 2.02351 the count is 13 of 19. For 289313 in K only 10 spectra have enough pixels and two have core coverage. For 282830 in K 6 of 19 favor it in both reductions. Interpret these weak K tests cautiously.",
+  "trial_id": "27dfba8bbc9a48d3a74b920610916b3f"
+}

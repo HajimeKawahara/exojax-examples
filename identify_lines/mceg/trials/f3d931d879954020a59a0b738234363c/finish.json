@@ -1,0 +1,25 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:51:14.944085Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "steps": {
+      "unit": "1",
+      "value": 15.0
+    }
+  },
+  "outputs": {
+    "nhGridA_A.npz": "0f8836b2a1d60d860dc379be97b60991157eeac97304cc1bd504ea3386a6ce6d"
+  },
+  "referenced_outputs": {
+    "nhGridA_A.npz": 7328745
+  },
+  "start_sha256": "10c8807fac5dba46297706f31e2ec8eb67a7bffc65823e441e55af7047d2638f",
+  "summary": "15 positions for A at fixed, +20 percent strength and +30 percent width on two water backgrounds. Recomputed old, current and omitted responses match the previous disk within 1e-8.",
+  "trial_id": "f3d931d879954020a59a0b738234363c"
+}

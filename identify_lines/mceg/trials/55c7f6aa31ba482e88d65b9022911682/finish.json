@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:47:55.752147Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "fits": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "nights": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "eso_fits.csv": "11195c0c13d8d2009bc0ec84f49c74424afb4f90296f36fa4de1bd6b2d098449",
+    "eso_samples.csv": "36790da0aa77f6bad483dfb3011b87f60e08868bb91594e892f42389695193bd",
+    "eso_scores.csv": "63b8f8dc369cd65eb4f7500706aef6c4fb32557508876a0dfd08276cff5e57a4"
+  },
+  "start_sha256": "17dd00f9c332c201a24dd7021c8d16746954edee8f2eb31251eed7b0649b053b",
+  "summary": "A scale-only transfer reproduces the HF control and positive m76 centers on both nights, but overpredicts line depth across entire chips. The standard-corrected flux versus the IGRINS component A flux has slopes 0.55 to 0.85 with positive offsets on inspected controls. Quantitative scores superseded by the contrast refit. No m77 solution with 75 controls.",
+  "trial_id": "55c7f6aa31ba482e88d65b9022911682"
+}

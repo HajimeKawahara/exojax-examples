@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T07:03:24.736033Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "A_ratio": {
+      "unit": "1",
+      "value": 1.259
+    },
+    "B_ratio": {
+      "unit": "1",
+      "value": 1.244
+    },
+    "order": {
+      "unit": "1",
+      "value": 78.0
+    }
+  },
+  "outputs": {
+    "width78_A.npz": "a9ff2090ea644fb294ec4a59834b7c10dcef767899daae331b2e20b57a3e36e0",
+    "width78_B.npz": "7e7066da7299839ee1f71210f3268268c0a90b132f53c5ea5147b6ba90429c73",
+    "width78_fits.csv": "5cf03c7f4ea6d29c96620d10a66ca622f7dbc69c77098064a0f3284e9ae3f9f4",
+    "width78_samples.csv": "d0591f8d35e60673d41836d21943ad3035f23e830c9eb1958a1bd4b6a3ef73e6",
+    "width78_scores.csv": "fe21d5043a5805458ebd749a38e7da390fafe06cbdeedb43a48af696c7b579a9",
+    "width78_widths.csv": "c0f2ca3c2e7687a9e25d35ca1c5a534d9aa821c7a0b5614859c1c23c573ae0ad"
+  },
+  "start_sha256": "fe86bbca39e7708441960c74cd27f0da77a3163b6aa34ca473cb78b851d35d2a",
+  "summary": "The reference CO optical depth and both emergent spectra match the previous arrays. Near one bar the Pad\u00e9 extrapolation increases the median J=48 to 52 R half-width by 26/24 percent for A/B. The 2.29338 model core falls by 0.0107/0.0106 while a negative pressure shift raises it by 0.0030/0.0033. Neither explains the positive residual.",
+  "trial_id": "e3b85272808e499389621a4f34b9289e"
+}

@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:12:07.374697Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "at_bound": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "local10_improve": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "reference_worse": {
+      "unit": "1",
+      "value": 93.0
+    },
+    "single10_improve": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "fehT18_profiles.csv": "1ca3f7530fc924b011816c47b240e608ce2ada7b24d318f8a79199d0526d612b",
+    "fehT18_scores.csv": "677bef63f84fd53fc48397fc442d89a539e6eea74fbf5594f0b7619d1d64c46d"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "c7e9fb0b743f26bfaa183bc22792121ecf884d0ef2b085eb2fe5c702ce5c3a46",
+  "summary": "1800 K at 1 bar, no ammonia and HITEMP methane. Modify E-A line strength before MODIT with all F-X retained. Omitting FeH reference groups hurts 93/95 comparison windows. A tenfold nearest-line strength improves two L dwarfs, worsens B, and changes A by -0.00249 against -0.03552. Increasing the local group tenfold worsens the two objects and every comparison star. 7/19 fits reach a bound.",
+  "trial_id": "9cc97a5e037641e3bfb55d8d1e499fdc"
+}

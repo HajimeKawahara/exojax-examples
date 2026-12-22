@@ -1,0 +1,48 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 12 taskset --cpu-list 0-3 python -u bt2_local.py btAll03500 03500",
+  "expected_outputs": [
+    "btAll03500.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "bt2_local.py": "fe11d1a14bd95b3a42bdb4a0323d28fd7f362cad664c5d0ace681ad7f6a8c7b1",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__BT2.states.bz2": "15e119705130615c5703a53c51b2dd3f2818afc240a25e01a4cc74fd606f6ac6",
+    "data/1H2-16O__BT2__03500-04500.trans.bz2": "ffa7689fa9590f8b83b6802688972528367939a4874c0140867ac154d589e638",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "5bfb1a89ddad2b6f87d5701c569bf86fc8661f6a526a74ce13c5e819b5bda1e4",
+      "trial_id": "0d1a3e20162949c6a5ea66437e106c0a"
+    },
+    {
+      "finish_sha256": "2c23b4a2d26756f04345720bbeb067f598cc1159f204ba4c2169d0eb41d8937f",
+      "trial_id": "3109442fa92049e7b2c9e81240d8d75b"
+    }
+  ],
+  "referenced_inputs": {
+    "data/1H2-16O__BT2.states.bz2": 2388473,
+    "data/1H2-16O__BT2__03500-04500.trans.bz2": 349274778
+  },
+  "scope": "Retain hot BT2 transitions around the published wavelengths without requiring a POKAZATEL counterpart, block 03500.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "floor": 1e-27,
+    "jax": "0.10.0",
+    "margin_invcm": 5,
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "temperature_K": 1800
+  },
+  "started_at": "2026-12-21T21:37:37.871709Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "740cda3b235e4d13bc8485b2242965e9"
+}

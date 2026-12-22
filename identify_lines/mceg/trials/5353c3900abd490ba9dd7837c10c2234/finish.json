@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:58:49.464419Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": -1.2843053705
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrHotNH83_fits.csv": "cc881cf8832ffb433315e36e9230d9c5420897c9413520cff823cf4039e061d4",
+    "rrHotNH83_profiles.csv": "6cc777a7b90d49c62bd4f47aecc4bde3cbb3e1e24f9ba1aa80a0f7ba8c124ad2",
+    "rrHotNH83_scores.csv": "4cd9a37123ee4f80343fef22fca671910d94a127606cbc90bfa12476f2c426e0"
+  },
+  "start_sha256": "768fdd3bb1d19e05b021b57ca572ebdd3aee0e910e18d6823710f5a226c08e71",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.14736 no_eight 2/56 (0/20 nights), 6 and -1.28. 2.14736 more_eight 41/56 (18/20 nights), 21 and 0.241. 2.14736 no_highj 8/56 (0/20 nights), 22 and -0.177. 2.14736 no_nh_other 9/56 (0/20 nights), 26 and -0.204. The 2020 and 2021 A medians at center are -0.0008 and +0.0013. The eight lines are supported as absorbers. Increasing them by 50 percent lacks fixed support.",
+  "trial_id": "5353c3900abd490ba9dd7837c10c2234"
+}

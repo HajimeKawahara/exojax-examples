@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:47:59.664988Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "drop_A": {
+      "unit": "1",
+      "value": 0.007606
+    },
+    "drop_B": {
+      "unit": "1",
+      "value": 0.00847
+    },
+    "torch_A": {
+      "unit": "1",
+      "value": 0.006824
+    },
+    "torch_B": {
+      "unit": "1",
+      "value": 0.00559
+    }
+  },
+  "outputs": {
+    "r22Disk_A.npz": "bf12c0e0a49b8c9b8010178c294602506ffa97fbb9da7fcf1c5f25f153ccbf74",
+    "r22Disk_B.npz": "0861eb3e608544bce01560763da722436cf3a644684f08299e3ec5019e4d1702"
+  },
+  "referenced_outputs": {
+    "r22Disk_A.npz": 1105365,
+    "r22Disk_B.npz": 1108405
+  },
+  "start_sha256": "b6f564e509ff3bf01e98ce8d294cea515ef603811ea4190cd1283ffacb411af9",
+  "summary": "Omitting 426250 to 395348 raises the disk core by 0.00761 and 0.00847 in A and B. Moving its strength to the first unassigned torch peak at 4306.07002 per cm predicts +0.00682 and +0.00559. The W2024 update predicts the other sign at the center. These are separate tests, not a laboratory assignment.",
+  "trial_id": "c4a57115c96b4a558a0635d0a98f512e"
+}

@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:53:10.561805Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "region19_crires": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "region19_igrins": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "region3_crires": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "region3_igrins": {
+      "unit": "1",
+      "value": 17.0
+    }
+  },
+  "outputs": {
+    "bt2_disk.csv": "491bbe0c704d6c8e75a25728f3499b93a03a81e2f48a25f473800d37953ed229"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "3e37998f3b8db9588260b25d1b582d83fcd6b6ab4a389272092f7f34bbb0f7cf",
+  "summary": "Transferred water widths improve 17/17 dates and 7/8 traces at 2.34201. At 1.94519 they give the right order of magnitude but improve only 1/3 dates and 1/8 traces after projection. Both ammonia pair omissions are disfavored in both orders at 2.18466. Only proposals evaluated on their intended targets have a physical interpretation.",
+  "trial_id": "80888c6372ca412cbabe4620b44db156"
+}

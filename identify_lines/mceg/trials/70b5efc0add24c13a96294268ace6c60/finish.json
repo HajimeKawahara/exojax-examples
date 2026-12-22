@@ -1,0 +1,20 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "eso_fits.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/esoMatch/eso_fits.csv'",
+    "eso_samples.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/esoMatch/eso_samples.csv'",
+    "eso_scores.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/esoMatch/eso_scores.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T02:46:33.551509Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "start_sha256": "a79346473c812b5a6820c931ff456848b362dab8be447ec5f0e112d1ba97b98d",
+  "summary": "esoMatch command failed. See recorded output capture.",
+  "trial_id": "70b5efc0add24c13a96294268ace6c60"
+}

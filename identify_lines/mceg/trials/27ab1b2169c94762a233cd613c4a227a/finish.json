@@ -1,0 +1,29 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:54:54.096525Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "gains": {
+      "unit": "1",
+      "value": 144.0
+    },
+    "steps": {
+      "unit": "1",
+      "value": 15.0
+    }
+  },
+  "outputs": {
+    "nhFitSpring.csv": "26c514cd6f0fc0722cf2c4e01eb08015abe0fb8290e9d5f653499670763d166b"
+  },
+  "referenced_outputs": {
+    "nhFitSpring.csv": 463198
+  },
+  "start_sha256": "3a07ae482f722c4c66e23ba836ce986281b1c677c8184d16ef714f127959d807",
+  "summary": "Profile on Spring with whitening after the water width correction. All 144 fixed-shape end point gains reproduced within 1e-6.",
+  "trial_id": "27ab1b2169c94762a233cd613c4a227a"
+}

@@ -1,0 +1,23 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:18:29.531476Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "rows": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "t6pinEnd_profiles.csv": "3bd0ad9f99f2b4b50570583d60952d8810f319e6170e6bd38aef4ff5111e8d23",
+    "t6pinEnd_scores.csv": "c7653dd1ae6e1379cf78502f75085ad6d9db561836079718f5a474bf0d840d6e"
+  },
+  "start_sha256": "4170496e0946723b92730ae44e2b99ca939090b3043c14f7e8ad8bf52e238f23",
+  "summary": "Absolute gains are below 0.5 for both temperatures at 1.7097823 and 1.62739 um. Methane limits usable information on water under this test.",
+  "trial_id": "d3320bdce6594488b3ac659311d30adb"
+}

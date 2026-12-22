@@ -1,0 +1,286 @@
+decision,check,status,message
+ammonia,structure,PASS,v0.4 structure and local references are consistent
+ammonia,source_audit,PASS,2/2 evidence records have complete declared source traces
+ammonia,decision_basis,PASS,Decision ammonia@1: 3/3 basis snapshots match
+ammonia,selected_files,PASS,6/6 recorded hashes match
+ammonia,artifact_hashes,PASS,28/28 recorded hashes match
+ammonia_lab,structure,PASS,v0.4 structure and local references are consistent
+ammonia_lab,source_audit,PASS,3/3 evidence records have complete declared source traces
+ammonia_lab,decision_basis,PASS,Decision ammonia_lab@1: 3/3 basis snapshots match
+ammonia_lab,selected_files,PASS,7/7 recorded hashes match
+ammonia_lab,artifact_hashes,PASS,23/23 recorded hashes match
+ammonia_overlap,structure,PASS,v0.4 structure and local references are consistent
+ammonia_overlap,source_audit,PASS,2/2 evidence records have complete declared source traces
+ammonia_overlap,decision_basis,PASS,Decision ammonia_overlap@1: 2/2 basis snapshots match
+ammonia_overlap,selected_files,PASS,3/3 recorded hashes match
+ammonia_overlap,artifact_hashes,PASS,16/16 recorded hashes match
+ammonia_pair,structure,PASS,v0.4 structure and local references are consistent
+ammonia_pair,source_audit,PASS,3/3 evidence records have complete declared source traces
+ammonia_pair,decision_basis,PASS,Decision ammonia_pair@1: 3/3 basis snapshots match
+ammonia_pair,selected_files,PASS,6/6 recorded hashes match
+ammonia_pair,artifact_hashes,PASS,44/44 recorded hashes match
+apogee_h_controls,structure,PASS,v0.4 structure and local references are consistent
+apogee_h_controls,source_audit,PASS,3/3 evidence records have complete declared source traces
+apogee_h_controls,decision_basis,PASS,Decision apogee_h_controls@1: 3/3 basis snapshots match
+apogee_h_controls,selected_files,PASS,7/7 recorded hashes match
+apogee_h_controls,artifact_hashes,PASS,32/32 recorded hashes match
+blue_offsets,structure,PASS,v0.4 structure and local references are consistent
+blue_offsets,source_audit,PASS,2/2 evidence records have complete declared source traces
+blue_offsets,decision_basis,PASS,Decision blue_offsets@1: 2/2 basis snapshots match
+blue_offsets,selected_files,PASS,5/5 recorded hashes match
+blue_offsets,artifact_hashes,PASS,26/26 recorded hashes match
+br_substitution,structure,PASS,v0.4 structure and local references are consistent
+br_substitution,source_audit,PASS,3/3 evidence records have complete declared source traces
+br_substitution,decision_basis,PASS,Decision br_substitution@1: 3/3 basis snapshots match
+br_substitution,selected_files,PASS,4/4 recorded hashes match
+br_substitution,artifact_hashes,PASS,17/17 recorded hashes match
+branch_heads,structure,PASS,v0.4 structure and local references are consistent
+branch_heads,source_audit,PASS,3/3 evidence records have complete declared source traces
+branch_heads,decision_basis,PASS,Decision branch_heads@1: 3/3 basis snapshots match
+branch_heads,selected_files,PASS,4/4 recorded hashes match
+branch_heads,artifact_hashes,PASS,53/53 recorded hashes match
+broaden,structure,PASS,v0.4 structure and local references are consistent
+broaden,source_audit,PASS,4/4 evidence records have complete declared source traces
+broaden,decision_basis,PASS,Decision broaden@2: 5/5 basis snapshots match
+broaden,selected_files,PASS,13/13 recorded hashes match
+broaden,artifact_hashes,PASS,56/56 recorded hashes match
+bt2_transfer,structure,PASS,v0.4 structure and local references are consistent
+bt2_transfer,source_audit,PASS,3/3 evidence records have complete declared source traces
+bt2_transfer,decision_basis,PASS,Decision bt2_transfer@1: 3/3 basis snapshots match
+bt2_transfer,selected_files,PASS,5/5 recorded hashes match
+bt2_transfer,artifact_hashes,PASS,30/30 recorded hashes match
+carriers,structure,PASS,v0.4 structure and local references are consistent
+carriers,source_audit,PASS,2/2 evidence records have complete declared source traces
+carriers,decision_basis,PASS,Decision carriers@1: 3/3 basis snapshots match
+carriers,selected_files,PASS,6/6 recorded hashes match
+carriers,artifact_hashes,PASS,30/30 recorded hashes match
+co_blend,structure,PASS,v0.4 structure and local references are consistent
+co_blend,source_audit,PASS,4/4 evidence records have complete declared source traces
+co_blend,decision_basis,PASS,Decision co_blend@1: 4/4 basis snapshots match
+co_blend,selected_files,PASS,9/9 recorded hashes match
+co_blend,artifact_hashes,PASS,46/46 recorded hashes match
+co_heads,structure,PASS,v0.4 structure and local references are consistent
+co_heads,source_audit,PASS,3/3 evidence records have complete declared source traces
+co_heads,decision_basis,PASS,Decision co_heads@1: 3/3 basis snapshots match
+co_heads,selected_files,PASS,6/6 recorded hashes match
+co_heads,artifact_hashes,PASS,32/32 recorded hashes match
+companions,structure,PASS,v0.4 structure and local references are consistent
+companions,source_audit,PASS,3/3 evidence records have complete declared source traces
+companions,decision_basis,PASS,Decision companions@1: 3/3 basis snapshots match
+companions,selected_files,PASS,7/7 recorded hashes match
+companions,artifact_hashes,PASS,42/42 recorded hashes match
+cross_band_widths,structure,PASS,v0.4 structure and local references are consistent
+cross_band_widths,source_audit,PASS,2/2 evidence records have complete declared source traces
+cross_band_widths,decision_basis,PASS,Decision cross_band_widths@1: 2/2 basis snapshots match
+cross_band_widths,selected_files,PASS,4/4 recorded hashes match
+cross_band_widths,artifact_hashes,PASS,59/59 recorded hashes match
+discriminate,structure,PASS,v0.4 structure and local references are consistent
+discriminate,source_audit,PASS,2/2 evidence records have complete declared source traces
+discriminate,decision_basis,PASS,Decision discriminate@1: 2/2 basis snapshots match
+discriminate,selected_files,PASS,10/10 recorded hashes match
+discriminate,artifact_hashes,PASS,21/21 recorded hashes match
+edge_sky,structure,PASS,v0.4 structure and local references are consistent
+edge_sky,source_audit,PASS,3/3 evidence records have complete declared source traces
+edge_sky,decision_basis,PASS,Decision edge_sky@1: 3/3 basis snapshots match
+edge_sky,selected_files,PASS,3/3 recorded hashes match
+edge_sky,artifact_hashes,PASS,48/48 recorded hashes match
+expand,structure,PASS,v0.4 structure and local references are consistent
+expand,source_audit,PASS,4/4 evidence records have complete declared source traces
+expand,decision_basis,PASS,Decision expand@2: 3/3 basis snapshots match
+expand,selected_files,PASS,13/13 recorded hashes match
+expand,artifact_hashes,PASS,35/35 recorded hashes match
+feh_level_test,structure,PASS,v0.4 structure and local references are consistent
+feh_level_test,source_audit,PASS,1/1 evidence records have complete declared source traces
+feh_level_test,decision_basis,PASS,Decision feh_level_test@1: 1/1 basis snapshots match
+feh_level_test,selected_files,PASS,4/4 recorded hashes match
+feh_level_test,artifact_hashes,PASS,16/16 recorded hashes match
+h_methane,structure,PASS,v0.4 structure and local references are consistent
+h_methane,source_audit,PASS,3/3 evidence records have complete declared source traces
+h_methane,decision_basis,PASS,Decision h_methane@1: 3/3 basis snapshots match
+h_methane,selected_files,PASS,5/5 recorded hashes match
+h_methane,artifact_hashes,PASS,29/29 recorded hashes match
+high_j_water,structure,PASS,v0.4 structure and local references are consistent
+high_j_water,source_audit,PASS,3/3 evidence records have complete declared source traces
+high_j_water,decision_basis,PASS,Decision high_j_water@1: 3/3 basis snapshots match
+high_j_water,selected_files,PASS,10/10 recorded hashes match
+high_j_water,artifact_hashes,PASS,65/65 recorded hashes match
+hot_ammonia,structure,PASS,v0.4 structure and local references are consistent
+hot_ammonia,source_audit,PASS,2/2 evidence records have complete declared source traces
+hot_ammonia,decision_basis,PASS,Decision hot_ammonia@1: 2/2 basis snapshots match
+hot_ammonia,selected_files,PASS,1/1 recorded hashes match
+hot_ammonia,artifact_hashes,PASS,9/9 recorded hashes match
+hot_offset,structure,PASS,v0.4 structure and local references are consistent
+hot_offset,source_audit,PASS,3/3 evidence records have complete declared source traces
+hot_offset,decision_basis,PASS,Decision hot_offset@1: 3/3 basis snapshots match
+hot_offset,selected_files,PASS,6/6 recorded hashes match
+hot_offset,artifact_hashes,PASS,60/60 recorded hashes match
+l_levels,structure,PASS,v0.4 structure and local references are consistent
+l_levels,source_audit,PASS,2/2 evidence records have complete declared source traces
+l_levels,decision_basis,PASS,Decision l_levels@1: 2/2 basis snapshots match
+l_levels,selected_files,PASS,3/3 recorded hashes match
+l_levels,artifact_hashes,PASS,21/21 recorded hashes match
+l_sequence,structure,PASS,v0.4 structure and local references are consistent
+l_sequence,source_audit,PASS,3/3 evidence records have complete declared source traces
+l_sequence,decision_basis,PASS,Decision l_sequence@1: 3/3 basis snapshots match
+l_sequence,selected_files,PASS,10/10 recorded hashes match
+l_sequence,artifact_hashes,PASS,34/34 recorded hashes match
+legacy_crires_transfer,structure,PASS,v0.4 structure and local references are consistent
+legacy_crires_transfer,source_audit,PASS,2/2 evidence records have complete declared source traces
+legacy_crires_transfer,decision_basis,PASS,Decision legacy_crires_transfer@1: 2/2 basis snapshots match
+legacy_crires_transfer,selected_files,PASS,9/9 recorded hashes match
+legacy_crires_transfer,artifact_hashes,PASS,50/50 recorded hashes match
+methane_exchange,structure,PASS,v0.4 structure and local references are consistent
+methane_exchange,source_audit,PASS,2/2 evidence records have complete declared source traces
+methane_exchange,decision_basis,PASS,Decision methane_exchange@1: 2/2 basis snapshots match
+methane_exchange,selected_files,PASS,3/3 recorded hashes match
+methane_exchange,artifact_hashes,PASS,29/29 recorded hashes match
+methane_shape,structure,PASS,v0.4 structure and local references are consistent
+methane_shape,source_audit,PASS,3/3 evidence records have complete declared source traces
+methane_shape,decision_basis,PASS,Decision methane_shape@1: 3/3 basis snapshots match
+methane_shape,selected_files,PASS,4/4 recorded hashes match
+methane_shape,artifact_hashes,PASS,58/58 recorded hashes match
+nh3_external_check,structure,PASS,v0.4 structure and local references are consistent
+nh3_external_check,source_audit,PASS,1/1 evidence records have complete declared source traces
+nh3_external_check,decision_basis,PASS,Decision nh3_external_check@1: 1/1 basis snapshots match
+nh3_external_check,selected_files,PASS,3/3 recorded hashes match
+nh3_external_check,artifact_hashes,PASS,6/6 recorded hashes match
+nh3_order_calibration,structure,PASS,v0.4 structure and local references are consistent
+nh3_order_calibration,source_audit,PASS,2/2 evidence records have complete declared source traces
+nh3_order_calibration,decision_basis,PASS,Decision nh3_order_calibration@1: 2/2 basis snapshots match
+nh3_order_calibration,selected_files,PASS,5/5 recorded hashes match
+nh3_order_calibration,artifact_hashes,PASS,30/30 recorded hashes match
+nh3_position_scan,structure,PASS,v0.4 structure and local references are consistent
+nh3_position_scan,source_audit,PASS,1/1 evidence records have complete declared source traces
+nh3_position_scan,decision_basis,PASS,Decision nh3_position_scan@1: 1/1 basis snapshots match
+nh3_position_scan,selected_files,PASS,5/5 recorded hashes match
+nh3_position_scan,artifact_hashes,PASS,19/19 recorded hashes match
+nod_response,structure,PASS,v0.4 structure and local references are consistent
+nod_response,source_audit,PASS,4/4 evidence records have complete declared source traces
+nod_response,decision_basis,PASS,Decision nod_response@1: 4/4 basis snapshots match
+nod_response,selected_files,PASS,11/11 recorded hashes match
+nod_response,artifact_hashes,PASS,70/70 recorded hashes match
+nonwater_transfer,structure,PASS,v0.4 structure and local references are consistent
+nonwater_transfer,source_audit,PASS,4/4 evidence records have complete declared source traces
+nonwater_transfer,decision_basis,PASS,Decision nonwater_transfer@1: 4/4 basis snapshots match
+nonwater_transfer,selected_files,PASS,6/6 recorded hashes match
+nonwater_transfer,artifact_hashes,PASS,52/52 recorded hashes match
+other_sulfide_widths,structure,PASS,v0.4 structure and local references are consistent
+other_sulfide_widths,source_audit,PASS,1/1 evidence records have complete declared source traces
+other_sulfide_widths,decision_basis,PASS,Decision other_sulfide_widths@1: 1/1 basis snapshots match
+other_sulfide_widths,selected_files,PASS,3/3 recorded hashes match
+other_sulfide_widths,artifact_hashes,PASS,12/12 recorded hashes match
+paired_trace_test,structure,PASS,v0.4 structure and local references are consistent
+paired_trace_test,source_audit,PASS,2/2 evidence records have complete declared source traces
+paired_trace_test,decision_basis,PASS,Decision paired_trace_test@1: 2/2 basis snapshots match
+paired_trace_test,selected_files,PASS,2/2 recorded hashes match
+paired_trace_test,artifact_hashes,PASS,39/39 recorded hashes match
+pilot,structure,PASS,v0.4 structure and local references are consistent
+pilot,source_audit,PASS,3/3 evidence records have complete declared source traces
+pilot,decision_basis,PASS,Decision pilot@1: 1/1 basis snapshots match
+pilot,selected_files,PASS,3/3 recorded hashes match
+pilot,artifact_hashes,PASS,7/7 recorded hashes match
+principal_replays,structure,PASS,v0.4 structure and local references are consistent
+principal_replays,source_audit,PASS,1/1 evidence records have complete declared source traces
+principal_replays,decision_basis,PASS,Decision principal_replays@1: 1/1 basis snapshots match
+principal_replays,selected_files,PASS,3/3 recorded hashes match
+principal_replays,artifact_hashes,PASS,42/42 recorded hashes match
+ratios,structure,PASS,v0.4 structure and local references are consistent
+ratios,source_audit,PASS,2/2 evidence records have complete declared source traces
+ratios,decision_basis,PASS,Decision ratios@1: 2/2 basis snapshots match
+ratios,selected_files,PASS,2/2 recorded hashes match
+ratios,artifact_hashes,PASS,24/24 recorded hashes match
+regional_closeout,structure,PASS,v0.4 structure and local references are consistent
+regional_closeout,source_audit,PASS,2/2 evidence records have complete declared source traces
+regional_closeout,decision_basis,PASS,Decision regional_closeout@1: 2/2 basis snapshots match
+regional_closeout,selected_files,PASS,8/8 recorded hashes match
+regional_closeout,artifact_hashes,PASS,25/25 recorded hashes match
+resolve,structure,PASS,v0.4 structure and local references are consistent
+resolve,source_audit,PASS,3/3 evidence records have complete declared source traces
+resolve,decision_basis,PASS,Decision resolve@1: 3/3 basis snapshots match
+resolve,selected_files,PASS,7/7 recorded hashes match
+resolve,artifact_hashes,PASS,39/39 recorded hashes match
+revised_overtone_test,structure,PASS,v0.4 structure and local references are consistent
+revised_overtone_test,source_audit,PASS,2/2 evidence records have complete declared source traces
+revised_overtone_test,decision_basis,PASS,Decision revised_overtone_test@1: 2/2 basis snapshots match
+revised_overtone_test,selected_files,PASS,6/6 recorded hashes match
+revised_overtone_test,artifact_hashes,PASS,24/24 recorded hashes match
+selection_scope,structure,PASS,v0.4 structure and local references are consistent
+selection_scope,source_audit,PASS,2/2 evidence records have complete declared source traces
+selection_scope,decision_basis,PASS,Decision selection_scope@1: 2/2 basis snapshots match
+selection_scope,selected_files,PASS,3/3 recorded hashes match
+selection_scope,artifact_hashes,PASS,10/10 recorded hashes match
+separate,structure,PASS,v0.4 structure and local references are consistent
+separate,source_audit,PASS,3/3 evidence records have complete declared source traces
+separate,decision_basis,PASS,Decision separate@1: 3/3 basis snapshots match
+separate,selected_files,PASS,9/9 recorded hashes match
+separate,artifact_hashes,PASS,27/27 recorded hashes match
+spatial_rejection,structure,PASS,v0.4 structure and local references are consistent
+spatial_rejection,source_audit,PASS,4/4 evidence records have complete declared source traces
+spatial_rejection,decision_basis,PASS,Decision spatial_rejection@1: 4/4 basis snapshots match
+spatial_rejection,selected_files,PASS,4/4 recorded hashes match
+spatial_rejection,artifact_hashes,PASS,30/30 recorded hashes match
+spin_blends,structure,PASS,v0.4 structure and local references are consistent
+spin_blends,source_audit,PASS,3/3 evidence records have complete declared source traces
+spin_blends,decision_basis,PASS,Decision spin_blends@1: 3/3 basis snapshots match
+spin_blends,selected_files,PASS,4/4 recorded hashes match
+spin_blends,artifact_hashes,PASS,26/26 recorded hashes match
+sulfide,structure,PASS,v0.4 structure and local references are consistent
+sulfide,source_audit,PASS,4/4 evidence records have complete declared source traces
+sulfide,decision_basis,PASS,Decision sulfide@1: 4/4 basis snapshots match
+sulfide,selected_files,PASS,4/4 recorded hashes match
+sulfide,artifact_hashes,PASS,23/23 recorded hashes match
+sulfide_comparisons,structure,PASS,v0.4 structure and local references are consistent
+sulfide_comparisons,source_audit,PASS,2/2 evidence records have complete declared source traces
+sulfide_comparisons,decision_basis,PASS,Decision sulfide_comparisons@1: 2/2 basis snapshots match
+sulfide_comparisons,selected_files,PASS,6/6 recorded hashes match
+sulfide_comparisons,artifact_hashes,PASS,37/37 recorded hashes match
+sulfide_compensation,structure,PASS,v0.4 structure and local references are consistent
+sulfide_compensation,source_audit,PASS,2/2 evidence records have complete declared source traces
+sulfide_compensation,decision_basis,PASS,Decision sulfide_compensation@1: 2/2 basis snapshots match
+sulfide_compensation,selected_files,PASS,4/4 recorded hashes match
+sulfide_compensation,artifact_hashes,PASS,71/71 recorded hashes match
+sulfide_widths,structure,PASS,v0.4 structure and local references are consistent
+sulfide_widths,source_audit,PASS,2/2 evidence records have complete declared source traces
+sulfide_widths,decision_basis,PASS,Decision sulfide_widths@1: 2/2 basis snapshots match
+sulfide_widths,selected_files,PASS,4/4 recorded hashes match
+sulfide_widths,artifact_hashes,PASS,29/29 recorded hashes match
+sulfur_overlap,structure,PASS,v0.4 structure and local references are consistent
+sulfur_overlap,source_audit,PASS,2/2 evidence records have complete declared source traces
+sulfur_overlap,decision_basis,PASS,Decision sulfur_overlap@1: 2/2 basis snapshots match
+sulfur_overlap,selected_files,PASS,4/4 recorded hashes match
+sulfur_overlap,artifact_hashes,PASS,30/30 recorded hashes match
+temperature,structure,PASS,v0.4 structure and local references are consistent
+temperature,source_audit,PASS,3/3 evidence records have complete declared source traces
+temperature,decision_basis,PASS,Decision temperature@1: 3/3 basis snapshots match
+temperature,selected_files,PASS,4/4 recorded hashes match
+temperature,artifact_hashes,PASS,42/42 recorded hashes match
+umbral_shifts,structure,PASS,v0.4 structure and local references are consistent
+umbral_shifts,source_audit,PASS,3/3 evidence records have complete declared source traces
+umbral_shifts,decision_basis,PASS,Decision umbral_shifts@1: 3/3 basis snapshots match
+umbral_shifts,selected_files,PASS,7/7 recorded hashes match
+umbral_shifts,artifact_hashes,PASS,56/56 recorded hashes match
+virtual_levels,structure,PASS,v0.4 structure and local references are consistent
+virtual_levels,source_audit,PASS,3/3 evidence records have complete declared source traces
+virtual_levels,decision_basis,PASS,Decision virtual_levels@1: 3/3 basis snapshots match
+virtual_levels,selected_files,PASS,5/5 recorded hashes match
+virtual_levels,artifact_hashes,PASS,40/40 recorded hashes match
+water_quartet,structure,PASS,v0.4 structure and local references are consistent
+water_quartet,source_audit,PASS,3/3 evidence records have complete declared source traces
+water_quartet,decision_basis,PASS,Decision water_quartet@1: 3/3 basis snapshots match
+water_quartet,selected_files,PASS,8/8 recorded hashes match
+water_quartet,artifact_hashes,PASS,62/62 recorded hashes match
+water_width,structure,PASS,v0.4 structure and local references are consistent
+water_width,source_audit,PASS,3/3 evidence records have complete declared source traces
+water_width,decision_basis,PASS,Decision water_width@1: 3/3 basis snapshots match
+water_width,selected_files,PASS,9/9 recorded hashes match
+water_width,artifact_hashes,PASS,70/70 recorded hashes match
+wing_test,structure,PASS,v0.4 structure and local references are consistent
+wing_test,source_audit,PASS,2/2 evidence records have complete declared source traces
+wing_test,decision_basis,PASS,Decision wing_test@1: 2/2 basis snapshots match
+wing_test,selected_files,PASS,3/3 recorded hashes match
+wing_test,artifact_hashes,PASS,16/16 recorded hashes match
+xcheck,structure,PASS,v0.4 structure and local references are consistent
+xcheck,source_audit,PASS,2/2 evidence records have complete declared source traces
+xcheck,decision_basis,PASS,Decision xcheck@1: 2/2 basis snapshots match
+xcheck,selected_files,PASS,3/3 recorded hashes match
+xcheck,artifact_hashes,PASS,20/20 recorded hashes match

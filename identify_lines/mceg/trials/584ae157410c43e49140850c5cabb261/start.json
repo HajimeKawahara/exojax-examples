@@ -1,0 +1,113 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u width_series.py series78 78 HITEMP",
+  "expected_outputs": [
+    "series78_A.npz",
+    "series78_B.npz",
+    "series78_controls.csv",
+    "series78_lines.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.def": "c2cfadbe2b9fac47fcf8314687ed2552c022a49ff3d47994f291918349243ce9",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.pf": "786beaca5627d4f318324983de8bc8104a2f11d33890657260adc610374910a3",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.states.bz2": "52cf071aee6af131bcf2dc950434e7e7b4756cdaf893a4a0e5fcb91d9b4cda13",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.states.h5": "22057b42358f0c862385f046dea6b2db402221b90858eeff268d37d09921f119",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__03000-04000.trans.bz2": "187d6f348b9b4f21d04c336aad2256084f44b07504ab4d9fb1112f37b450d555",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__04000-05000.trans.bz2": "4b40502dedeef27af1127726f6049745562e12b1240f4a22a4206b75ffb17207",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__04000-05000.trans.h5": "b26fb92057bad228a66de15928a1cb0a2f7683a0d777a88f31c342d09a3e4321",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__05000-06000.trans.bz2": "f6c85f5ffea587150341c3fa31c9073d946378774fb3cc4b8f17d5e72dc89750",
+    "absorbers.py": "b05e2241c3e918d84b4b86686e973eafccba9e10ff573b2639d221a1cab6185d",
+    "alternatives.py": "0efa8fff51319353166d0ae3decee3890c229b1d3313812558c731b123cf087e",
+    "ammonia_family.py": "dfb152f1702f970776d9b0b964559d8afad165d1c3a00f40867ad0cc4f22c8c8",
+    "ammonia_transfer.py": "9e7d5950cb7d460fb67872541fa8093c7f9fa99b36b62aac977514a598efd4d8",
+    "anchors.csv": "f9fa2512256850494db6134ca99d0d7a2dd9fe9f78674c8efc87e39618f79d59",
+    "anchors.py": "5aef82040c1d74298a73c86016df8230ca14744c9266bac4ac986c78a368bc94",
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "crowding.py": "ea8661ef42f8cc0b2cfa159193961e41b0fde2497422decb2362cb1de2fb9a3c",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/1H2-32S__AYT2.def": "c2cfadbe2b9fac47fcf8314687ed2552c022a49ff3d47994f291918349243ce9",
+    "data/1H2-32S__AYT2.pf": "786beaca5627d4f318324983de8bc8104a2f11d33890657260adc610374910a3",
+    "data/1H2-32S__AYT2.states.bz2": "52cf071aee6af131bcf2dc950434e7e7b4756cdaf893a4a0e5fcb91d9b4cda13",
+    "data/Luhman16A_m78_dataandbestfitmodel.dat": "2337a03fdf030137e2d9748d02b757492d139d12c6fdf73afd2250fe6bdf7d73",
+    "data/Luhman16B_m78_dataandbestfitmodel.dat": "9f755768e90d77ab82e78dff99c49a2577a8b889fb7f2fed9fbe84ff267df000",
+    "data/aytK.npz": "0d01f2b79d68ad0b402d2485b317c07af6c14a2817840239c9dc878209bda405",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/op_A78.npz": "7d14527e296a55769bf02661d390d6d25a4e4d2dd010a6132ff1017349391169",
+    "data/op_B78.npz": "69cd314d40bd896e3ed9dc4beb60cd180dae321a82b8187b418e561a6248a283",
+    "data/traceHITEMP_78_A.npz": "72629f1e83e3c5abb7564f0c01af627b68a10dc1466ba10290ce07a85da96365",
+    "data/traceHITEMP_78_B.npz": "d5fd6d3c44988f7acab3db32af2045762914ee7b30705924f45419288c8ae08c",
+    "data/traceNHfull_78_A.npz": "000dd96a5bb3c36b59dc10d3babb5830c05055e478788c65f9de99aadba044cf",
+    "data/traceNHfull_78_B.npz": "ee173698fe2cdf64e6b226f004b0f3c50d41cfca03dc6ce3f428ce28ce6a781c",
+    "data/water43.npz": "925a4691b4f2f1940994c0ab5193f94d424901510bee435654d5c8857a45fd0e",
+    "data/water44.npz": "5c26528fa52e2894e91b50fd25e01505b2ebb182c8d4d0bec694ce725b8646db",
+    "explore.py": "deec7b2a94e847710701f20a972e429d5963fe2c725982b9c50f7364de65d4fd",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hotparts.py": "65469680f47438c83f1ad967e88a25cfacc04f639ddb287f7d2b96325b6f71ab",
+    "hydrides.py": "1b422c9d115785ce9e5825293c9c5efe6ecd8dbc55ffbda83848f96784d027fc",
+    "joint.py": "8a82a5b389bb32e3cc00dfa966bbe3333cfd06cae328039f1b6e7c8169817c02",
+    "mceg/evidence/ladder.csv": "14b2923684987c6b57b794ee443264d0fad9689a2511eb8900d1ec7d1b401924",
+    "mceg/evidence/network.csv": "e8a40f304f0b4152d44a6633a8224bfa3aff95f7a9286bd0ad307e489aef0a49",
+    "mceg/evidence/revisions.csv": "be8df79310dc87ccd27b82a28409fc80ebbc32df5ffb41448c136d1e091ec4da",
+    "mceg/evidence/ucl.csv": "e71c7b86cff8d5342694597bce469d2a959b38bac16b85d85f41420b92e3adfe",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "pilot.py": "f74218bd8ec2f0eb4be854ecc17a36de2d88ad21c04f6eaac5b32a793fef5a91",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "rr_register.py": "d337b1b5a8a75351d6e627012e5ccb5bf3749aa2c1698356a1b7d534e3304732",
+    "rr_science.py": "980e079c1c59b2e0f6b96528462808914e8ebfce63dd7c9e635949ed9ae89197",
+    "source_library.py": "570303f94ea7b0fc8935a1686c2852eef0cd9615da9b47f0094f73dcf3bab5e9",
+    "sulfur.py": "6792d74f3dc1b4cbf28ba907fcbd82fc062c6aa99f6e601ee5bc059edb7bbfc3",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "trace_fit.py": "7af3efacdab7467b2da78a784228df9c88113c48e652dbf53b0c398678ba55bc",
+    "trace_opacity.py": "615ed768b6e511213030c3c4e0ff78e0fda4321d19f3b8f1265889af6454d984",
+    "volatiles.py": "a50baf2656725806ca21c9864b69a30ce5a987efbb999a8b9a689669cdd5445b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b",
+    "width_series.py": "34faf4b9c849bc264351a054f37ef989875ac050ada288c3b90438615803f136"
+  },
+  "parents": [
+    {
+      "finish_sha256": "61c99638d19898989f43360ca09e312622d73a2df53fcbef6da771af0ae31d10",
+      "trial_id": "5d41fb5a76da4e7fb8efe507a0435994"
+    },
+    {
+      "finish_sha256": "548a6aac14f1ac271441662070ac049f2a66b3e54065c21fb3b56eb79174c136",
+      "trial_id": "057eac7188454a25b7579dae26873569"
+    },
+    {
+      "finish_sha256": "eae516dd09da2c562c91128426d0d10bbff9ab2816479cd79d5745f87e65e57b",
+      "trial_id": "9598ea66f1ea4a7aa896eb09ec9b04b7"
+    },
+    {
+      "finish_sha256": "57fb91096332c83b7ef904ca25bfb2f4e6ba3285631e7c205e4e10451ac9ad4c",
+      "trial_id": "942181a661694e8aaa06f7229f760cf3"
+    },
+    {
+      "finish_sha256": "80c6dbe91ea5bd395175a3645d57a40c0bb2df7c6f98c4426aff02108102fd21",
+      "trial_id": "ce0c47e5647a4b60b97656133c3394ba"
+    }
+  ],
+  "scope": "Apply joint changes to the pressure widths or intensities of selected water ladders. Exclude every comparison window from the gas fit. Use both spin components where present. Predictions are made at fixed temperature and abundances.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "gas": "HITEMP",
+    "holdout_kms": 100,
+    "jax": "0.10.0",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "numpy": "2.1.0",
+    "order": 78,
+    "python": "3.12.2",
+    "strength": 1e-23
+  },
+  "started_at": "2026-12-21T10:24:04.530940Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "584ae157410c43e49140850c5cabb261"
+}

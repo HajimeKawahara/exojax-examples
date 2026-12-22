@@ -1,0 +1,19 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "motion76.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/motion76/motion76.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T15:36:53.916305Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "referenced_outputs": {},
+  "start_sha256": "d16286b36a6248b83f5bc39c400c17a641cdcad9e4457368ceb795034636c589",
+  "summary": "motion76 command failed. See recorded output capture.",
+  "trial_id": "9625836317e540fc8731a763ef5e339c"
+}

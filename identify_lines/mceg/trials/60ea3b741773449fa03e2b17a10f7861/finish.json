@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:59:18.322957Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "m73_A": {
+      "unit": "1",
+      "value": 163.32
+    },
+    "m73_B": {
+      "unit": "1",
+      "value": 81.1
+    },
+    "m74_A": {
+      "unit": "1",
+      "value": 7.48
+    },
+    "m74_B": {
+      "unit": "1",
+      "value": 4.6
+    }
+  },
+  "outputs": {
+    "pinMore_fixed.csv": "5c6cb28d9a6743fe70f47d7ab66a8d0c2a709142ebb88dceb06158182bfb0da8",
+    "pinMore_samples.csv": "6aede2913d51454570c159b9b2ef8a1bdc1eeb30b8cff6b87a4f30d32e6c0935",
+    "pinMore_scans.csv": "bc04d27dd25d59b2860049eb010192786bbce0f53a69e3b0310478e32f195bd8"
+  },
+  "start_sha256": "814f08136407f62ac2a9437fca458dae6e74af62806b2097cbb50b7fb65c76bb",
+  "summary": "At 2.44152 the W2024 two-endpoint change improves the reference in A and B by 163.32 and 81.10 and the direct model by 102.50 and 22.98. A second 395357 line is mixed. The separate 198257 prediction at 2.411589 gives small positive gains in both backgrounds. The 1.72719 blend is reproduced.",
+  "trial_id": "60ea3b741773449fa03e2b17a10f7861"
+}

@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:44:55.047004Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 718.0
+    },
+    "targets": {
+      "unit": "1",
+      "value": 54.0
+    },
+    "targets_4": {
+      "unit": "1",
+      "value": 24.0
+    }
+  },
+  "outputs": {
+    "umbra45_fits.csv": "65b286c8ad502cad285fd791c33bbb4329369f32a77da3252a9bfe6179c28a32",
+    "umbra45_targets.csv": "f030d0057006d90ddb3f94bfb679f12973b6d72acb3bef043a954393a8b3cf5b",
+    "umbra45_tests.csv": "acdde991d412b772e732e360e390cb16c6878a5b2286be60afca0084cc457b01"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "4f4b4951d6f88c713011dab9a0efc3b25056ebd9d716beaaa9b073bba42a407c",
+  "summary": "54 target and 718 control comparisons over the two FTS spectra, three temperatures and two absorption models, with 24 target comparisons in spectrum 4. Water velocity registration varies with the excitation model. The ammonia hypothesis requires other checks.",
+  "trial_id": "46d386da2eb843d094b613afe4b01a85"
+}

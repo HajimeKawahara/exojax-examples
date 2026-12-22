@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:51:57.038421Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "more13": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "omit13": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "traces": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "esoRevK77_fits.csv": "4ce5156cfac3c1e6c0d91ec845721316fbd4696d14507f84cffcf29aed6e2050",
+    "esoRevK77_profiles.csv": "b7741bf6da33e43730d1afbb74537fbfda300f4905a0a9a3bdb4db7c89035cbe",
+    "esoRevK77_scores.csv": "c6131b1b13bab8ba9c20a86139b89f568cb603742a0a93a3292715545e0c442a"
+  },
+  "referenced_outputs": {
+    "esoRevK77_profiles.csv": 1816191
+  },
+  "start_sha256": "2fc8f233cbe2749ffb8d2c96fac41767adc4100c749168e363609e0c0105e77f",
+  "summary": "At the measured resolution with dual extraction, additional 13CO improves 0/8 tests at 2.34465 and omission improves 7/8. The main isotope change has little central leverage at either 2.32248 or 2.32392. Treat component exposures as correlated.",
+  "trial_id": "5f2177b0477c409a99144bc3098ed56f"
+}

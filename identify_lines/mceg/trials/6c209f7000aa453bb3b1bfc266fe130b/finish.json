@@ -1,0 +1,26 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:00:16.410663Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "m73_A": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "m73_B": {
+      "unit": "1",
+      "value": 29.0
+    }
+  },
+  "outputs": {
+    "nightEdge.csv": "a9aeb9243688a492bc0aadec9b0a782307b51bf4e9bf12871f068bc36b5fa914"
+  },
+  "start_sha256": "5ecda4c14a6c3521ab3acb42428a1d096f6b54ed6a107e70f415037121b0df72",
+  "summary": "2.44152 and 1.72719 project positively on all 29 nights in both components. After allowing time-dependent sky errors and a moving contaminant the 2.44152 stationary projections are 1.06 and 0.77. The two additional K lines are much less stable.",
+  "trial_id": "6c209f7000aa453bb3b1bfc266fe130b"
+}

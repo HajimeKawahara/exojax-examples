@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:58:53.485609Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 32.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": -0.6294246759
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "esoHotNH83_fits.csv": "36dd7cf838368b81c9a73f8d31f76b0896c974809c4a37c13249c38d3e1b1114",
+    "esoHotNH83_profiles.csv": "771edc37560157058afc8178dda31592a853ae062d4d1fe4cfff17d9ca7ce297",
+    "esoHotNH83_scores.csv": "97177d2be84b5e18fc01687f3ca150f14747c81ee7fa27cea7656f9551b54ff9"
+  },
+  "start_sha256": "7373e6f6d90f2ff3d49191379b3063dd83a9d5eb4b961636f8b9430cdc180953",
+  "summary": "One CRIRES+ night, dual extraction at R=60000. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.14736 no_eight 2/8, 7 and -0.629. 2.14736 more_eight 5/8, 0 and 0.0392. 2.14736 no_highj 2/8, 8 and -0.0639. 2.14736 no_nh_other 1/8, 7 and -0.108. Neither the high-J ammonia line nor the methane group explains the original deficit by itself. The large fixed and projected differences limit interpretation.",
+  "trial_id": "33b1a5f8f89c45aaa486bdae064d7548"
+}

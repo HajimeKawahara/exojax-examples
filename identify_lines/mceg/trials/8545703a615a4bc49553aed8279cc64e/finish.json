@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:29:05.934048Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "peak_A": {
+      "unit": "1",
+      "value": 0.00775
+    },
+    "peak_B": {
+      "unit": "1",
+      "value": 0.00465
+    },
+    "quartet_A": {
+      "unit": "1",
+      "value": 0.00404
+    },
+    "quartet_B": {
+      "unit": "1",
+      "value": 0.00412
+    }
+  },
+  "outputs": {
+    "wsul86_A.npz": "c7a4c9677cfa6ba440f2b22e475f60eaf50462842ad633c2c78ccdfbc1756846",
+    "wsul86_B.npz": "81a0f11020cfe287e8dd66cdae0d1bf9a6cb77250dd238d086f2d7ca40db5de2"
+  },
+  "referenced_outputs": {
+    "wsul86_A.npz": 1383174,
+    "wsul86_B.npz": 1381947
+  },
+  "start_sha256": "be9b74609c80bfde1c9f56552db5434a4d026d826340942587cdab385e584443",
+  "summary": "At fixed abundance the peak movement response of water 276896 to -0.14 cm-1 is 0.00775 (A) or 0.00465 (B) in the normalized disks. The H2S quartet omission peaks at 0.00404 and 0.00412. The unmodified models, all H2S and quartet omission reproduce the earlier native spectra within 1e-9. Similar scales require a joint test.",
+  "trial_id": "8545703a615a4bc49553aed8279cc64e"
+}

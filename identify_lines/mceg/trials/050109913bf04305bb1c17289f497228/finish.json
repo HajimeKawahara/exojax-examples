@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:44:55.571769Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 354.0
+    },
+    "targets": {
+      "unit": "1",
+      "value": 168.0
+    },
+    "targets_4": {
+      "unit": "1",
+      "value": 84.0
+    }
+  },
+  "outputs": {
+    "umbra46_fits.csv": "eb7c449ccea06f49b45cfb87d9250b3f6f1a6a2f0b11b3659b8e7b3327b88775",
+    "umbra46_targets.csv": "6e1a0e36db050a459872e822fbd4c800b01d22f22e33eb97935124342a57b86e",
+    "umbra46_tests.csv": "dda16eac52c2fecfb7f92506d26ea59a581c0f87d17b5458e0d4816f26a960c2"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "b7503686a9e9a79f4c859a2823e9f5f480ebcea6f7216fcadc4e435b78d14413",
+  "summary": "168 target and 354 control comparisons over the two FTS spectra, three temperatures and two absorption models, with 84 target comparisons in spectrum 4. The 320534 component of the blue blend is visible. Its strength is uncertain.",
+  "trial_id": "050109913bf04305bb1c17289f497228"
+}

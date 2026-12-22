@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:20:24.330759Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "central": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 32.0
+    },
+    "visits": {
+      "unit": "1",
+      "value": 16.0
+    }
+  },
+  "outputs": {
+    "nodFit92b_fits.csv": "cb2af9fe53d7e2ad59ed5ef9c5e7c193295411fe655dc876080ba8df6967862d",
+    "nodFit92b_profiles.csv": "1e10e57171310b35b998ce2b893da31084db19cfb151365b55c94f97f92af1ff",
+    "nodFit92b_scores.csv": "745c715540a9a4775b119622a7771da1fc2bbb66cc90e34b6eaf54be04bc3ee9"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "75f8bae6d75a9dd0c51326f7956c020dc946853c3273c60f257bdda39a818ad1",
+  "summary": "At 1.94519 none of the three calibrations supplies central pixels at transmission 0.85. There are 32 spectra from 16 matched visits with acceptable standard fits. No assignment from this test. A missing module in the initial trial is included here. Counts follow common, separation-scaled and full nod response in that order at transmission at least 0.85.",
+  "trial_id": "7d188fcc385b4c9f99c4ec83bc54840a"
+}

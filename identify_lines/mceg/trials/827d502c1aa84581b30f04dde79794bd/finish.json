@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:24:18.112648Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls_A": {
+      "unit": "1",
+      "value": 741.0
+    },
+    "controls_B": {
+      "unit": "1",
+      "value": 743.0
+    },
+    "ppm_A": {
+      "unit": "1",
+      "value": 459.0
+    },
+    "ppm_B": {
+      "unit": "1",
+      "value": 585.0
+    }
+  },
+  "outputs": {
+    "coSource110_A.npz": "9fa1977b7fb302b9d1f08c63c4f9eb34921ef8b2c63dfad8dba05baba5b30444",
+    "coSource110_B.npz": "6199fbaf37b8e54b319991176c9f1f2974161c4089d5d9e212df0b183375ac24",
+    "coSource110_controls.csv": "4560945a048f28c88841a0625b4924d49564248f5e36297598cb0ebbd861bbc8"
+  },
+  "referenced_outputs": {
+    "coSource110_A.npz": 2082384,
+    "coSource110_B.npz": 2047088
+  },
+  "start_sha256": "19cd9ac4abac28a5657edd0dcdea45af267b8dd4f18310d67695b9c5f622ee05",
+  "summary": "741 A and 743 B control pixels remain after withholding the seven sites. The fitted CO columns correspond to 459 and 585 ppm. Removing all nine lines has a 0.0219 and 0.0235 maximum effect. Changing those widths by +25 percent has <0.001 peak effect. A flexible cloud and a single thermal profile per component limit the abundance interpretation.",
+  "trial_id": "827d502c1aa84581b30f04dde79794bd"
+}

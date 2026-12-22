@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:16:06.693933Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "comparisons": {
+      "unit": "1",
+      "value": 72.0
+    },
+    "other": {
+      "unit": "1",
+      "value": 50.0
+    },
+    "robust_positive": {
+      "unit": "1",
+      "value": 9.0
+    }
+  },
+  "outputs": {
+    "newBlue_predictions.csv": "96afec42ac1c51a8e81d671174ca49db9910a3cbf3542c7dc764a2e4feb04bf2"
+  },
+  "start_sha256": "44821d59c0af0b013ddf3328b2aebf2558f205cdf9cad53f941f6e38b4290e3f",
+  "summary": "Tested 72 paired site/method combinations, 50 outside reserved windows. 9 outside combinations have sensitivity at least one and over half clear pixels in both components with positive gains on both references in both. The ladder predicts 1.593945 at +10.58/+8.17. Do not treat multiple methods as independent.",
+  "trial_id": "98cedf4a209145778bc1e0bc50537466"
+}

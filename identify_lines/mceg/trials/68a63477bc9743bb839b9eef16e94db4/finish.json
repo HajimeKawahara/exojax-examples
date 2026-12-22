@@ -1,0 +1,41 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:14:45.286212Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "baseline_error": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "max_matched": {
+      "unit": "1",
+      "value": 0.45837
+    },
+    "max_shape_change": {
+      "unit": "1",
+      "value": 0.000823
+    },
+    "max_unscaled": {
+      "unit": "1",
+      "value": 0.73961
+    }
+  },
+  "outputs": {
+    "condH2_A.npz": "d92ad211816ea0500d7f5f8101161c8becef25456f822713454cec4cae15807f",
+    "condH2_B.npz": "33112940dc5758d227ceb4a8001bf6bd147a8bd88570fd719106fc70680f6cb5",
+    "condH2_audit.csv": "00659d97585ad9d0052cd7c7bb1f9ed466bde7e079a62a06571545b13cde00f6",
+    "condH2_secondary.csv": "389afc8750310fc78a7d523f16cb2bfb8673e3b180dbb9f66b0fc906bfff9a0a"
+  },
+  "referenced_outputs": {
+    "condH2_A.npz": 2533159,
+    "condH2_B.npz": 2538447
+  },
+  "start_sha256": "1e236e783649d873e75a92f312ec74295ded914aa0c1e7ab7ceae033c1dbd1c6",
+  "summary": "Across 288 CO band/layer combinations the off-diagonal spectral radius relative to the widths before matching lies between 0.491 and 0.740. Matched strengths reproduce all previous condMM arrays exactly. Varying the H2 rate extrapolation changes normalized spectra by at most 0.000155, and changing the step weights relative to the self-collision proxy by 0.000823. The matched scale ranges from 0.046 to 0.646.",
+  "trial_id": "68a63477bc9743bb839b9eef16e94db4"
+}

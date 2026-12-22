@@ -1,0 +1,37 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u rr_flat.py",
+  "expected_outputs": [
+    "rr_lamp.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "data/cal_20200209.tar.gz": "3c5a0775be95a86cb763a7790a200e282be934042b2c5908bd16f1c48ecb667a",
+    "data/cal_20200211.tar.gz": "d4cbbdbf7a66e3ef16321089f9340cd4b5edc58f6fdf994a668b53de05a62ad9",
+    "data/cal_20210311.tar.gz": "6e44abe9271aa4859fdb010e7fa74bba15c609d4060c7bdc814d4b52be0bd74d",
+    "data/cal_20210312.tar.gz": "11a3dc1f000b494afe86cad5d898877a4ff586cdcdf993e5a858c61e53bd70c2",
+    "data/cal_20210313.tar.gz": "634a3f6b90994a74fe1ab18951d072778d99aa6bcc73efaa86d5c4742ee43215",
+    "data/cal_20210317.tar.gz": "e76c7f006de599df7a98fc9aae7cad5059df615b9b42df8cbc0b7deb893bb311",
+    "data/reduced_log.csv": "24675ce77e23139bf43309e4fcf9a9dc9487dae561697cee9d039516636a736a",
+    "rr_flat.py": "83341f3778f94147e0796d4a141c7e383a8d917b74f2c9b3b12dcfbb4a58ef6d"
+  },
+  "parent": {
+    "finish_sha256": "79ae971261748600c353f8fdd3de1e75d43b644a8463b529b8025e47a49716d4",
+    "trial_id": "d9f282d93c7e4a3e85b22c17647b8741"
+  },
+  "scope": "Recover a smooth lamp profile near K order edges without using the standard-star spectrum. Check the order convention against the nightly calibration header.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "nights": 6,
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "rows": 27,
+    "width_pixels": 9
+  },
+  "started_at": "2026-12-21T06:07:42.019516Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "c167c097b4c6429a914ad80fa3bf9774"
+}

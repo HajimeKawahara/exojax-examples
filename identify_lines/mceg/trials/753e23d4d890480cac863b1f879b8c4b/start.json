@@ -1,0 +1,72 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python selection_audit.py",
+  "expected_outputs": [
+    "contrast_dates.csv",
+    "contrast_seasons.csv",
+    "sign_sensitivity.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "mceg/evidence/beamCalMarch.csv": "55423a1bbefeca73a69178c2210932043326a62ea701289b3a5e83f0493b835a",
+    "mceg/evidence/beamCalOuter.csv": "72e979806060425064d371613e5a7e52fecb337d48266d2effacea84be0a9e76",
+    "mceg/evidence/beamCalSpring.csv": "a95f1164c92ca36f24c4f4d34acf9c92f7e946fc65427aea2c0e7eed70cac471",
+    "mceg/evidence/pairNull_paired.csv": "05a49bb293b4a40e48f6730b3541f2cb9eb92e8a7423c81ad6ab0fe06b5f9a29",
+    "mceg/evidence/pinOther_null.csv": "0ef062b9594512dba580670450e301a40c0e287617d475af70641c56a542d18d",
+    "mceg/evidence/rrLocal100_scores.csv": "cf18240dc24acbb481a6eea71b793f32ea055e69cc1e373f0cf7006e8cb1ac92",
+    "mceg/evidence/rrSulfur_scores.csv": "e9d32123c684e1987fd51d3d842f147b8f6d7497714a62d096b2a201fa417b9c",
+    "selection_audit.py": "d12be3461b357e5de57fdd368bb203379706676d0eaefcb1756ff8179277edde"
+  },
+  "max_object_bytes": 262144,
+  "parents": [
+    {
+      "finish_sha256": "43a8b9baf667a28f2160c680e56cc3ed59ee90aa51d28e374ebde2c9e501bb95",
+      "trial_id": "b106776ec60040b3949df273953bf32f"
+    },
+    {
+      "finish_sha256": "1e25eaea17cdb03d85cb1d90ddc4cb5d7a915ed1d301da22484d6cb0773ed8a0",
+      "trial_id": "1c208c9dd3b940dba68def15a0f36e47"
+    },
+    {
+      "finish_sha256": "457d9a7b82837e3b7b06fa7f48bb25295f8e9bf0e68461bed486f9505b79f75b",
+      "trial_id": "21c676fbe4a941edbd5d56783ad0354f"
+    },
+    {
+      "finish_sha256": "bcaa585db647c5d6d9a5b4b6d3598401bf13ebb7f8d97a2b612eba471f6f03d5",
+      "trial_id": "b2ba4158d52849129acc76acd5e7762e"
+    },
+    {
+      "finish_sha256": "df0bb6636c5df802e349659515acce4580c971698f0f7293ab00acddf9da5051",
+      "trial_id": "431349887e9a4e559a093cf70f30036d"
+    },
+    {
+      "finish_sha256": "136781703a1205d06d1f0b618f173faef0cc9208cea7f4dd559ec417b830137f",
+      "trial_id": "a84b1c4fdde540328fef9ab1064d1787"
+    },
+    {
+      "finish_sha256": "b960dddc09ca2607942c5d5c93821155e71fd2bd8319557e0361616d37d76dab",
+      "trial_id": "4a99da6a810245cdb59e8b35727c6278"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/beamCalOuter.csv": 329955,
+    "mceg/evidence/beamCalSpring.csv": 271121,
+    "mceg/evidence/rrLocal100_scores.csv": 2667641,
+    "mceg/evidence/rrSulfur_scores.csv": 16451226
+  },
+  "scope": "Retrospective sensitivity of the signs of four reported comparisons. Keep matched outcomes together. Contrast independent date signs with shared season signs and check earlier translated control counts. No global error-rate interpretation.",
+  "settings": {
+    "backend": "CPU float64",
+    "cut": 0.85,
+    "date_count": 20,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "scope": "Four selected contrasts only, diagnostic"
+  },
+  "started_at": "2026-12-22T00:22:55.500064Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "753e23d4d890480cac863b1f879b8c4b"
+}

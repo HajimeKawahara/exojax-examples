@@ -1,0 +1,41 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:04:18.810040Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "exposures": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "log_error": {
+      "unit": "1",
+      "value": 0.253
+    },
+    "log_flux": {
+      "unit": "1",
+      "value": 0.2809
+    },
+    "log_snr": {
+      "unit": "1",
+      "value": 0.0276
+    },
+    "nights": {
+      "unit": "1",
+      "value": 12.0
+    }
+  },
+  "outputs": {
+    "edge_response.csv": "c5610085b8fc3d9dceb67543316560526255ff940d1c1fb07c85d8977029b7f4",
+    "edge_response.pdf": "a691807163d8836b763c8d9a722b46104cd06da4c3d88af5620820928f1d6d6d",
+    "edge_response_day.csv": "ee584ab1aeaf9481c4c88c14eca7f519b14d54db5501703374b6ef84d0684fa7"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "77c2bffd33b84ec0a1a8dc80525998286b72c215ac9c569039d8c2d1f674fea1",
+  "summary": "For 42 matched exposures, the mean-core log contrast on common samples changes by median +0.2809 from PSF to published. The propagated error ratio changes by +0.2530 and signal-to-noise by +0.0276. At matched column indices the medians are +0.2823, +0.2526 and +0.0239. All 12 daily medians have opposite signs between reductions. The standard itself loses about 0.81 log units in order 101 relative to 100. A throughput or error-model contribution is plausible. A shared standard alone cancels in A/B and these data do not establish a unique mechanism.",
+  "trial_id": "049178bec77e4dcdbb19ac354a3dd50d"
+}

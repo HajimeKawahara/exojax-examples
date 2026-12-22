@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:12:13.730990Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls_min": {
+      "unit": "1",
+      "value": 610.0
+    },
+    "cross_dynamic_A86": {
+      "unit": "1",
+      "value": 0.43024
+    },
+    "cross_dynamic_B86": {
+      "unit": "1",
+      "value": 0.40528
+    },
+    "fits": {
+      "unit": "1",
+      "value": 104.0
+    }
+  },
+  "outputs": {
+    "foreground.csv": "83464101eb1cb05ca3cdb4fc6205c51d33254fc0b84c4ea0b42e4f58ca40cf6b",
+    "foreground_fit.csv": "f819f0f521a88e950039f7c1737236321f25a8ab52507750ebd5dcbe2b9ab210",
+    "foreground_nights.csv": "20f0573f653469db1e4725c4434d231a827b37414f3c1a2a1efd67a4d3f0f590"
+  },
+  "start_sha256": "145fc9861ae7cf03411283bfd41c4ff23956092b1cb12e69f4f180a2f6f7b3f3",
+  "summary": "Across 18 open regions, four overlaps and four checks, each exposure used at least 610 controls. At 2.07405 the same-component predictions explain 62% and 59% of night variation, mostly via the terrestrial shift. Opposite-component predictions explain 43% and 41%. At 1.94519 about 25% transfers but the average predicted core has the wrong sign. Neither test identifies a stellar absorber.",
+  "trial_id": "fbf21e4d188a425c9bccd2967fca51ee"
+}

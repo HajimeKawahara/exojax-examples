@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:29:03.350231Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "H2": {
+      "unit": "1",
+      "value": 31723.0
+    },
+    "He": {
+      "unit": "1",
+      "value": 32008.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 32008.0
+    },
+    "sites": {
+      "unit": "1",
+      "value": 20.0
+    }
+  },
+  "outputs": {
+    "sulfide_endpoint.csv": "6479b79996bd463a352b812992099b4a99fc9abeebfd9aad54823cec6676ff98",
+    "sulfide_law.csv": "790175365867d5280c655970471f8ca2efa950cb1a298a11cfaa17e1c6dfd8ee"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "88e2912e70ca594268dd2ef0af7e862104f607186fe09d0476c6c42f8dc35628",
+  "summary": "Tan's He fit passes at tabular rounding for every H2S transition. H2 passes for J>=2 but has 285 low-J discrepancies. At 1300 K the S-weighted mean mixture width in 12 km/s is 0.31 to 0.61 of the seven-hundredths default. Intensities only, before convolution.",
+  "trial_id": "08f802774ed14fa1bb661dccbe0291ac"
+}

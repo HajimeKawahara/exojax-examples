@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:51:40.492537Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dual": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "masked": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "narrow": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "primary": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "withSky": {
+      "unit": "1",
+      "value": 0.0
+    }
+  },
+  "outputs": {
+    "paired_edge.csv": "b3b91b0bf91bf3c52b107bbf2cc7ad7c3e6927b277c229e953d56ad18b126be1"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "e3bd65cd832adb276fad230aa13381866bfc1e28c06ad2a40f41a699fd74ad80",
+  "summary": "At 1.51877 the two orders favor narrowing the shared water pair together on 0/16 dates with the OH line included. Excluding 16 km/s on either side gives 7/16. The dual and narrow extractions both change from 0/14 to 12/14. Methane omission also helps in 13/16 masked date pairs but predicts only 0.00032 against 0.0291. This equal-weight comparison uses a linear baseline on correlated velocity samples.",
+  "trial_id": "7526488aab094b4b949d8f44e58e11ea"
+}

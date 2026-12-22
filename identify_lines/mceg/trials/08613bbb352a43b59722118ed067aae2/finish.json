@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:20:23.157376Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "central": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "full_wing": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 42.0
+    }
+  },
+  "outputs": {
+    "nodFit86_fits.csv": "0a79876b152983ed3d3f54094fca0e38f8846e70042ef59b186daab2d6fadff4",
+    "nodFit86_profiles.csv": "6116ab1af081340c3a043be51e1d05aa81e4275fd9c85befe8ae981692608d67",
+    "nodFit86_scores.csv": "20c297ada4b9039f50eca1030c384879d8c1f7f3c12bacf5c0b46ed9ae5b46af"
+  },
+  "referenced_outputs": {
+    "nodFit86_profiles.csv": 2396362
+  },
+  "start_sha256": "2b6b7cb197c6b2e0ef85aadf009fdaeaf7706ac3875b657419a287164f1c9428",
+  "summary": "Common throughput matches the parent PSF scores. At 2.07405 none of the 42 profiles has two usable central pixels. Over the unmasked wings, omitting the four H2S lines helps 0, 4 and 4 out of 42 profiles. These tests cannot separate water from H2S in the core. Counts follow common, separation-scaled and full nod response in that order at transmission at least 0.85.",
+  "trial_id": "08613bbb352a43b59722118ed067aae2"
+}

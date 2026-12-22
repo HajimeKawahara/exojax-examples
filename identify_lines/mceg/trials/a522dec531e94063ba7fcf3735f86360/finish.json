@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:54:55.586862Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "gains": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "steps": {
+      "unit": "1",
+      "value": 15.0
+    }
+  },
+  "outputs": {
+    "nhFitMarch.csv": "03ffae04d4ce4243082d5e6eff33672540ec6b17a9469ab8dbe2c21c1a0eb2ac"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "d30d64390237d011b9b82f05f74e445de8d1ccf3cee069e32e83f02afa5c9ef1",
+  "summary": "Profile on March with whitening after the water width correction. All 56 fixed-shape end point gains reproduced within 1e-6.",
+  "trial_id": "a522dec531e94063ba7fcf3735f86360"
+}

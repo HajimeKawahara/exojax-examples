@@ -1,0 +1,63 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u strength_transfer.py",
+  "expected_outputs": [
+    "strength_days.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "mceg/evidence/norm76_profiles.csv": "2de78829e672ae0311077396ab45c48d018c48b6d14e72c68238869b3e138973",
+    "mceg/evidence/norm76_scores.csv": "d5f3703964f7009f77ce79808649cd5e1733a295ed893ae66473427393557183",
+    "mceg/evidence/norm77_profiles.csv": "4c60ad42ee762b587e571d66b54d053c4e05a06f045fad8c0528f1757099340b",
+    "mceg/evidence/norm77_scores.csv": "c1a99728dbd23b3faa081b960cd893a71848042a1f7faa644e59e21c3f7b0bc1",
+    "mceg/evidence/norm78_profiles.csv": "b754e8d84db130306349aa3935165774a0ae57106d1388e4dd6695be75687bb3",
+    "mceg/evidence/norm78_scores.csv": "a3b28ae93941c8917cd774bd586e1d07bdb57be82d827150923bfacbb8aef3d7",
+    "mceg/evidence/rrScale76_scores.csv": "4484827fa721e9efb5f0161ffba4f74a6a8770b43ecff42717f8e5dcddc5e07c",
+    "mceg/evidence/rrScale77_scores.csv": "3d8c00404a6cdafea3e4b56aa8ca53541ad16c6f4de3a6d872ccf16043e598c9",
+    "mceg/evidence/rrScale78_scores.csv": "29de21f185282bd8f0024bde35e45c26adb990c329422fb1e2875bfa7c6a75c8",
+    "strength_transfer.py": "48e416865c7fd10e109efb9a109bcf32244ffe2705963af79da354482b5e12ac"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "7a5524bf5433662223e14e14221cba35b7729b30a42e8a756fe9363d5b353187",
+      "trial_id": "8a78c5beba7c4052a2d2cf161099710a"
+    },
+    {
+      "finish_sha256": "0f00548800d45ecaf9ec0875ba237156a518dd3b564df8dfe31c9b1b54325441",
+      "trial_id": "550e484bbff14ced887b7133137c24f1"
+    },
+    {
+      "finish_sha256": "65b8812b76606f7c6d405d1b996ba7c59abf72c5148b7d161153a52f21af3104",
+      "trial_id": "8622a12da9f740b292f449a8b41d1b2b"
+    },
+    {
+      "finish_sha256": "201c159e32fc9b1b40aaea38f5496c42be98ffde739aaabe34b5aa4fb97ec015",
+      "trial_id": "4441e5350f4d4c1184bb9357edd3a5d1"
+    },
+    {
+      "finish_sha256": "f79d3d90b19a548364039cfcca16885dc73539e12c2def1feddcd0a9b58d164d",
+      "trial_id": "b8c6e0e5b8444134b84db1e70718e674"
+    },
+    {
+      "finish_sha256": "4a1249825c25756bf431a15bc36255dbb0a4efa679251181a8ca1ea1a93e1845",
+      "trial_id": "c1ff88da5ba7423393fd7d70c9f9b34d"
+    }
+  ],
+  "referenced_inputs": {},
+  "scope": "Predict each of fourteen sites in a given exposure from other sites or other orders alone. Compare bounded response models and test an additional local change.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "max_methane_change": 0.3,
+    "max_strength_change": 0.1,
+    "max_width_change": 0.2,
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T16:50:51.647617Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "82666de25cb040a6b40fc51c1c031208"
+}

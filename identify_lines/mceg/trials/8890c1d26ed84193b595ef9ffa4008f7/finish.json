@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T07:09:18.000848Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "max_gain": {
+      "unit": "1",
+      "value": 0.251835
+    },
+    "templates": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "tests": {
+      "unit": "1",
+      "value": 792.0
+    }
+  },
+  "outputs": {
+    "carrierIons.csv": "8628aee5e95c761c91ed4164c4edff546751d8f8d75f2eb92eff63041041d812"
+  },
+  "start_sha256": "236667bac5a6e87d86d0e37c5edba026d769efb3afb1b179aa0b73c7ec8cb54e",
+  "summary": "Six extra templates give 792 component tests including overlaps. No off-order transfer gain exceeds 0.252 even before isotope cuts. The HeH+ feature at +20.82 km/s near 1.73535 gives at most +0.0039 for A after transfer. The equilibrium limits suppress the OH+ and HD+ proxies.",
+  "trial_id": "8890c1d26ed84193b595ef9ffa4008f7"
+}

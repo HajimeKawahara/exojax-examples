@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:50:40.705811Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 64.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": -1.0438249776
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "esoMeth79_fits.csv": "fe435dbfea3a4d35690ac3b2e361a20c02f97cdd409b4e1e464f3b238b396ec8",
+    "esoMeth79_profiles.csv": "04babdbfaad9fe8c39feeb14157b036325ed313b918af932043ab63857a8c69a",
+    "esoMeth79_scores.csv": "f751b6f9897a9d9155c8fbf00fd0448ca8164283a012d0e98605dba0525c5e02"
+  },
+  "start_sha256": "3c5fcd3172f475c3b82b44721b7054f336de3532ff06dada26f16a4e7a770ae2",
+  "summary": "One CRIRES+ night, dual extraction at R=60000. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.24378 no_other 0/8, 0 and -1.04. 2.25475 no_other 1/8, 0 and -0.352. 2.25475 HITEMP 6/8, 5 and 0.204. A small shift in the methane line list cannot account for the large atlas B spikes. The measured widths and alternative aperture are repeated fits.",
+  "trial_id": "48998fb0673e4537b88d99c7f3f79d9d"
+}

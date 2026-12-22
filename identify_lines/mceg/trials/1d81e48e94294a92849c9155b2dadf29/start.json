@@ -1,0 +1,85 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 11 taskset --cpu-list 16-19 python -u crires_fit.py stripsFit classicStrips",
+  "expected_outputs": [
+    "stripsFit.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "absorbers.py": "b05e2241c3e918d84b4b86686e973eafccba9e10ff573b2639d221a1cab6185d",
+    "alternatives.py": "0efa8fff51319353166d0ae3decee3890c229b1d3313812558c731b123cf087e",
+    "ammonia_family.py": "dfb152f1702f970776d9b0b964559d8afad165d1c3a00f40867ad0cc4f22c8c8",
+    "ammonia_transfer.py": "9e7d5950cb7d460fb67872541fa8093c7f9fa99b36b62aac977514a598efd4d8",
+    "anchors.py": "5aef82040c1d74298a73c86016df8230ca14744c9266bac4ac986c78a368bc94",
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "crires_fit.py": "40ac03775dbf1137d0c13c2c6576860cefd3b0678d73441f83ac64b416ce2d2a",
+    "crires_seed.py": "dd509b5eca13c1639473e834fb5453be4f4ff159e236257596b0d259e8682b48",
+    "crowding.py": "ea8661ef42f8cc0b2cfa159193961e41b0fde2497422decb2362cb1de2fb9a3c",
+    "data/classicSky.npz": "e50efd643a0f485603bc12840f66578d013d98b2142c0f36e3dfbacc5cb32841",
+    "data/classicStrips.npz": "fee081fed888d462403160bbebaab2b06a9addf57b1ea2d3dace749d97e51bb2",
+    "data/condRZ_A.npz": "a5be7524d7c3293499b78f359e1d2fbc6223e6fd71658f1df1c31e152f108554",
+    "data/condRZ_B.npz": "eab1ccc5bd778c3404fb2e695e00834144650badf3956da7e6e0f67a65e16bec",
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626",
+    "explore.py": "deec7b2a94e847710701f20a972e429d5963fe2c725982b9c50f7364de65d4fd",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hotparts.py": "65469680f47438c83f1ad967e88a25cfacc04f639ddb287f7d2b96325b6f71ab",
+    "joint.py": "8a82a5b389bb32e3cc00dfa966bbe3333cfd06cae328039f1b6e7c8169817c02",
+    "k_heads.py": "8ba89671ca020dafa2a5a4792db94f37a70b72775efde8a61411d244a26078c3",
+    "mceg/evidence/classicSeed.csv": "5cae733ffb5c9c61cc323d524f88145678738a5f8c1cb6cc276792eecb39e279",
+    "mceg/evidence/classicStrips.csv": "74e638ee63dc520f32da9c34ea7c82cd43c0e517dce5a5b8c62c28653fd4438d",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "pilot.py": "f74218bd8ec2f0eb4be854ecc17a36de2d88ad21c04f6eaac5b32a793fef5a91",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "rr_flat.py": "a25183ef83ccc54965697769a2a9982403afca2ab28e282fa69ad8eedd1f80ad",
+    "rr_heads.py": "a4ae2e2f26d16d7b2edc4791bca97b5bca0ac5b31c9a95f45e0576e8f8578c96",
+    "rr_register.py": "d337b1b5a8a75351d6e627012e5ccb5bf3749aa2c1698356a1b7d534e3304732",
+    "rr_science.py": "980e079c1c59b2e0f6b96528462808914e8ebfce63dd7c9e635949ed9ae89197",
+    "sulfur.py": "5d6486e8bda4e95189e43d287c4f62ec60be3e6ad378686f5f752b4fd0024f97",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "trace_fit.py": "7af3efacdab7467b2da78a784228df9c88113c48e652dbf53b0c398678ba55bc",
+    "trace_opacity.py": "615ed768b6e511213030c3c4e0ff78e0fda4321d19f3b8f1265889af6454d984",
+    "volatiles.py": "a50baf2656725806ca21c9864b69a30ce5a987efbb999a8b9a689669cdd5445b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b",
+    "window_scores.py": "8b481ad5c8da421b93a8b8f87ecc1d130f30148afa1f510ad4411c80e5eecefb"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "3454ab2f8186162c1f441f13e8de5cc3dbff608a7f21ed5fc9e61644b2d24e24",
+      "trial_id": "8571b01e95f74643b02cc2ea0e29ac1c"
+    },
+    {
+      "finish_sha256": "290b5e97ce90a6ad187da15e3a722fbd223ee30ea12e95c107689f2d537a7782",
+      "trial_id": "b9a4f9394d074d7b989d7e853547ad2e"
+    },
+    {
+      "finish_sha256": "4ac8dcc8be1786ee8f888681b32ca1e8efee76e1555a294a394144e38f37d421",
+      "trial_id": "a478d64e9cfd4811a37397fc554cf503"
+    }
+  ],
+  "referenced_inputs": {
+    "data/classicStrips.npz": 6111680,
+    "data/condRZ_A.npz": 1935301,
+    "data/condRZ_B.npz": 1939639
+  },
+  "scope": "Fit a smooth dispersion correction and the resolution of the old CRIRES frames outside candidate windows. Compare both trace identities on the same training mask.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "guard": 130,
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "method": "cubic",
+    "numpy": "2.1.0",
+    "parent": "classicStrips",
+    "python": "3.12.2",
+    "selection": "control PSF and SNR"
+  },
+  "started_at": "2026-12-21T22:28:09.667946Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "1d81e48e94294a92849c9155b2dadf29"
+}

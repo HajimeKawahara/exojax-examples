@@ -1,0 +1,88 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u sulfide_common.py",
+  "expected_outputs": [
+    "sulfide_common.csv",
+    "sulfide_water.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "data/1H2-16O__UCLH2O296.trans.bz2": "c15f9beefb56dd8691ecee847fd262a6a4df584cf1d03951b15548c352d98167",
+    "data/bt203500.dat": "6f48ff199ffe39286dd04cf7070b330a35cae04b70c06c09d42bfe1943283ba1",
+    "data/bt204500.dat": "db75bdc8fc6db79509cc7a45024dc61e70e220a73f0ef72bd42306a34eee4520",
+    "data/bt205500.dat": "7b0b762c2462400a2dbb1358ae665181341f113c13e2b788fe2fc479fce0020c",
+    "mceg/evidence/dualGram86_profiles.csv": "c3d03d1ecfd69baab01cda034dacfd700b9120a1128592d5e5a003d72896888f",
+    "mceg/evidence/dualGram90_profiles.csv": "d806c626fd0f49332f9dae413198094015f19cf75b3da680ec10df5648843a40",
+    "mceg/evidence/esoGram86_profiles.csv": "982804793bad91d7ad95d2fecf00be54818b1e7ca69a6d8d58a961a59ff3dc96",
+    "mceg/evidence/esoGram92_profiles.csv": "14031d9e9da994e5c822e13654cadefdefc0ba08d78bfd6d4be5bb6ec80ade1d",
+    "mceg/evidence/rrGram86_profiles.csv": "c0a254dd52618fb853e2317a0e649ba32740b730a9d2408445a3b35f5014c8f9",
+    "mceg/evidence/rrGram90_profiles.csv": "0fc814d7303c801545563b417acb2c9c4f102d75a04ee3c4c7a337a78f189daa",
+    "mceg/evidence/rrGram92_profiles.csv": "c674d4d02ca08504656fc62b8ddcce8c801dccd77e4338f2dd99b93f728c64c3",
+    "mceg/evidence/sMesh86_lines.csv": "268158d406247dffcc003d47d35bbc9d7931b2a0d8f9aeb79cf62f55b78a6e65",
+    "mceg/evidence/sMesh90_lines.csv": "068daab1e0e8b31cada733465c4bab3a692343929b4ed0442cbb5ef639293921",
+    "mceg/evidence/sMesh92_lines.csv": "24e1c44c150c8f7ff6b81d0853c0e241a2d6d6b4f1c59d29eabb560d8eef5253",
+    "mceg/evidence/stdGram86_profiles.csv": "1ccedcf603a4f00a501d532bcdc4fbd05f98c38aad4fd6309fb724cff1084680",
+    "mceg/evidence/stdGram90_profiles.csv": "cf560f3d8a8e2636057745014cbcf2023639624536e41cd20d07ca1e5b0332a4",
+    "mceg/evidence/ucl.csv": "e71c7b86cff8d5342694597bce469d2a959b38bac16b85d85f41420b92e3adfe",
+    "sulfide_common.py": "9de9732bc234559ae4c0892b989e247e64cb4321a9a2a97f545935517f58b64c"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "f7ac857ab9002d9a097ade2c293ff395525fce01f024a2bd6a479de924e487be",
+      "trial_id": "2486ccd8100d4d79988d5cf14167b3a8"
+    },
+    {
+      "finish_sha256": "f900a2906e91dda55afdc415525a9c6afbeb3611ff632b8f93e7081437312522",
+      "trial_id": "683193f0695f495f8e37ce5a1e6b649c"
+    },
+    {
+      "finish_sha256": "022e7695ad24113778e5affb834e5c5cbbc74c4372def2dd771dd6075cb62518",
+      "trial_id": "6bbd5bb0c564410ab4741fd3acc152f3"
+    },
+    {
+      "finish_sha256": "78ea1b5d729a1365b5fe338bd796a5b12a831bc30987e5fcdc6bdd2b6f1d5c7d",
+      "trial_id": "2f9874433b344349bb9970c128548987"
+    },
+    {
+      "finish_sha256": "c2925a580834643ba05ff1c9d7a2f316571201c404a9c2c859d729dfb34b54aa",
+      "trial_id": "a2fc7a0ec72848ab9f9811485732c6a9"
+    },
+    {
+      "finish_sha256": "be757ff1563de1588158fa6b9a9c2342629500f09002dbb4b36f67a3cf7e7ae1",
+      "trial_id": "f93c959aac1d41fd9b839c9ff425dffc"
+    },
+    {
+      "finish_sha256": "07af518212da1fdf0d1926e0d7ffdf973d2adbad51da25646a92337a6217b014",
+      "trial_id": "fbe9504932b74bba9b0741764141bcf3"
+    },
+    {
+      "finish_sha256": "3918580e3d9a1ec449c52cf6981be90ccdc2ded66d24ce53f027bd382c5a8586",
+      "trial_id": "33f9427ee428447887a013b87e7a6ad5"
+    },
+    {
+      "finish_sha256": "c603398cbf67c95d98734242434dbfbb948d74e258d61f4111c82240fcd8d4d7",
+      "trial_id": "808ce42dbd5e462794505d461864030e"
+    }
+  ],
+  "referenced_inputs": {
+    "data/1H2-16O__UCLH2O296.trans.bz2": 6370114,
+    "data/bt203500.dat": 2422421,
+    "data/bt204500.dat": 2259648,
+    "data/bt205500.dat": 2553846
+  },
+  "scope": "Bound the degree to which six water intensity changes common to every exposure and both objects can imitate removal of H2S. Use only model responses in fitting the weights. Test on residuals and other extractions.",
+  "settings": {
+    "backend": "CPU float64",
+    "bounds": "3, 10, 30 and 100 percent",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "fit": "Equal date means of projected squared distances. Linearized strength perturbations.",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T19:04:38.698433Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "3a34e4f0e2614d09b896ef4d53c2a45a"
+}

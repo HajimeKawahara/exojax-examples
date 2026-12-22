@@ -1,0 +1,56 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:41:32.216662Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "both86": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "both90": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "both92": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 113.0
+    },
+    "matched86": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "matched90": {
+      "unit": "1",
+      "value": 18.0
+    },
+    "matched92": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "orders": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "otherWidthB_fits.csv": "2147ff8a80e20096ad17eabecfd302ccc93adf7e65c3f9ce509b88475c12c31b",
+    "otherWidthB_profiles.csv": "c8d5700b1910e5fe363b01fd57102b8cfc3496187446fe6b0345a975c195911e",
+    "otherWidthB_scores.csv": "2cdfde11a919e3b13658874cb6b62684e6f15c4f10e64d572702a3ec4a5401ed"
+  },
+  "referenced_outputs": {
+    "otherWidthB_profiles.csv": 2736078,
+    "otherWidthB_scores.csv": 1819110
+  },
+  "start_sha256": "8199145c816ae6910cbfac69171495fd1612021326d9942ff6e26d5f6b152291",
+  "summary": "For the B reference the 1.94519 matched H2S group improves 6/7 continuum fits and 5/8 standard fits at 0.65. Only four of seven common objects prefer it in both reductions with no active bounds. At 0.85 the 2.07405 quartet helps in both reductions for all 12 common objects but falls well short of the residual. The seven at 1.98139 never improve both reductions in the 18-object sample. Luhman 16 columns need not hold for the other sources.",
+  "trial_id": "c96e267d90054ca3aad66f2da4cc4810"
+}

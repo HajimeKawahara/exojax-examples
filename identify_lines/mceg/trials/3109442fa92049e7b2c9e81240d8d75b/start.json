@@ -1,0 +1,28 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u bt2_grid.py",
+  "expected_outputs": [
+    "bt2_grid.csv",
+    "bt2_grid.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "bt2_grid.py": "c6624f3be7bdf5eedc8a61bd4eb871fc54f1b96854888269a230451296b2e086"
+  },
+  "max_object_bytes": 1048576,
+  "referenced_inputs": {},
+  "scope": "Acquire the 4000 to 6700 per cm portion of twelve public BT2 cross sections by byte range to estimate pressure widths independently of the stellar spectrum.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "gas": "H2 0.85 He 0.15",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "source": "https://www.exomol.com/data/molecules/H2O/1H2-16O/BT2/"
+  },
+  "started_at": "2026-12-21T18:37:41.671771Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "3109442fa92049e7b2c9e81240d8d75b"
+}

@@ -1,0 +1,34 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u analog_register.py",
+  "expected_outputs": [
+    "analog_register.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "analog_register.py": "34baabb1acf706ce430adc569c51f79c03a7bf307fe4715a97e0cae2086c085e",
+    "mceg/evidence/analog_archive.csv": "09123160276871273b08963504984f981071ec7f914d33dcef98a8ae6b7a39a6",
+    "mceg/evidence/analog_orders.csv": "34a7b7d1cde8e151ad65030fb59a535425a5efe65643308560bce61b37595a0f"
+  },
+  "max_object_bytes": 1048576,
+  "parent": {
+    "finish_sha256": "0dfba196ba97f3e3b836ea9e8fe0e6ef1950f52b2604ff5c75785b718555a630",
+    "trial_id": "1bd699f449384497bb2d4ae7f4614549"
+  },
+  "referenced_inputs": {},
+  "scope": "Use median peak locations in individual orders above the reliability cuts. Check sensitivity to leaving out any one order, using all orders, K orders, the strongest H order and the log crossmatch.",
+  "settings": {
+    "H_check": 105,
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "min_peak": 0.5,
+    "min_pix": 300,
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T13:49:01.078223Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "decf3b245f84450e8243230a82387603"
+}

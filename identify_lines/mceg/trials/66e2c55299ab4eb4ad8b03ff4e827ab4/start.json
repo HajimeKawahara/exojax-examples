@@ -1,0 +1,100 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u companion_review.py",
+  "expected_outputs": [
+    "companion_nights.csv",
+    "companion_stars.csv",
+    "companion.pdf"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "companion_review.py": "8af7efcab1d70d314f61014adfb2400f7b2e8f1ec0b1758de310992d8393dd31",
+    "mceg/evidence/cool351_scores.csv": "1b93ef9be18db1acbf9c6a842c06ce4bc8e59ff725cc44c9e883392ba6ac37c7",
+    "mceg/evidence/hot351_scores.csv": "5af1404067fc198022b6a7b1edcfb49ab84500f8e2b178c6ee5566cdd8113c58",
+    "mceg/evidence/star351_scores.csv": "26fef6f60f84d4a34a276a55c4b8dcd21e413190285ebdbac8183db5bad88e2f",
+    "mceg/evidence/upDual103_profiles.csv": "0f7c43ba1823c5a2cc2a4ce72e2aa1096771cf3ce302624b226fd255550586d0",
+    "mceg/evidence/upDual103_scores.csv": "d1586a8a0f45ec620ea573c604bb53c1365135c52376e4191008bd837bb3391b",
+    "mceg/evidence/upDual117_scores.csv": "aaed8bce5f1d978186c14fcd9104fa67baa286fe4af986f55e68a13f9c2c6794",
+    "mceg/evidence/upDual72_scores.csv": "5700cc06114e32793e1c66ca76eb8a8abc3cf6dbf24fc533b475df19367dc82c",
+    "mceg/evidence/upDual86_profiles.csv": "8d2184e493a8996f152d744ccd304b9071c5fafdda913e2ccd498bca9926b906",
+    "mceg/evidence/upDual86_scores.csv": "2159e73999baa5324169f76e6609a267faaff62e08cf6fd9881116bc57af6078",
+    "mceg/evidence/upRR103_scores.csv": "33c7944e76fc7c51e07d2fb16334a9aff8621f6e606e1fcf16a8675274a54a35",
+    "mceg/evidence/upRR117_scores.csv": "4ed2cb61be3172513b66652b52dae32420b786b1a4852c97765b8f0a106f59e4",
+    "mceg/evidence/upRR72_scores.csv": "d2577c7391b7eb8f2e29c568724651e8203c2bb027ccc4005e7d44a2dc8db8a1",
+    "mceg/evidence/upRR86_scores.csv": "39c728154dfe84b7bc5a65df025a497a147b12e91463d9ed4cb9d98563f5c2c6"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "5ddcd458f2069f4110e594234647195cb81a7343bedc6d50f866ce35a35d84bc",
+      "trial_id": "f53a2a64bdaa4d0486be24505c7367f8"
+    },
+    {
+      "finish_sha256": "63b93b00b08e45a7c60c3a0cff5215f26172d79293a04dbc10289467f0eed0b8",
+      "trial_id": "3e43568014e141c6a93afda32bc7ce6e"
+    },
+    {
+      "finish_sha256": "6d0d6d58066218bfad58196f29796a3b15dbfe34cccc87022ce06adf5de4d4e2",
+      "trial_id": "dc0dd1cbd1274a18b0eb3ef567f013f5"
+    },
+    {
+      "finish_sha256": "c61629f869143ed2465b5b614ddcbbd1e38791c2d4f8b93011517dbf2ca77c4d",
+      "trial_id": "2663cde6366644ec8c1efd8026d6b8f7"
+    },
+    {
+      "finish_sha256": "a5342854c82654f44dcc258a6a8fec05e987f8c2903084402d1bb9db5cdbd846",
+      "trial_id": "d0ace77b886f45bcaa57bacff9a2a911"
+    },
+    {
+      "finish_sha256": "f08e46862c4522a5f09143e473647c6702ec2543e31bd9aede87600c3f62b4db",
+      "trial_id": "3d97df30af2a41d5bb1ea92368914725"
+    },
+    {
+      "finish_sha256": "d80e603ffc94abcba606d594aec36f6648f2b8cfd2f241d555d098725e12809a",
+      "trial_id": "9ed1be00eeba43ea9f69f1304b9b00d7"
+    },
+    {
+      "finish_sha256": "441d8b54ada699b57eb86c2a025acb5d2d98482acb008e351415b5fc1ed02e3f",
+      "trial_id": "d2603798b7d04d30a2b6d2e802ec315b"
+    },
+    {
+      "finish_sha256": "0293002d53422516c0f3270b9487dc1231ca5acc20a3e15b0c3efb41276b91f1",
+      "trial_id": "3e55ec7963984836bd36cfb5d928f796"
+    },
+    {
+      "finish_sha256": "a0c3b56b5874f473e99abe886f37b0b3535d268f336c73ebed2cda89efaae611",
+      "trial_id": "0d36a9b6fec6484fbb6687d880c265a9"
+    },
+    {
+      "finish_sha256": "93d99d91895c0080eef8047d2f078ee62f16bda1e1bce98b80bad6fd7ea1f857",
+      "trial_id": "6b01909f79be49be912e796a6ec36c33"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/upDual103_profiles.csv": 2243041,
+    "mceg/evidence/upDual103_scores.csv": 2109517,
+    "mceg/evidence/upDual117_scores.csv": 1999813,
+    "mceg/evidence/upDual72_scores.csv": 3649581,
+    "mceg/evidence/upDual86_profiles.csv": 2448734,
+    "mceg/evidence/upDual86_scores.csv": 1960382,
+    "mceg/evidence/upRR103_scores.csv": 1268642,
+    "mceg/evidence/upRR117_scores.csv": 1199074,
+    "mceg/evidence/upRR72_scores.csv": 2182332,
+    "mceg/evidence/upRR86_scores.csv": 1163721
+  },
+  "scope": "Keep the individual series, component assignments and calendar dates separate. Evaluate narrowing, reversal and deletion controls and plot the median scan of the independently selected comparison stars. Sunspots do not count as independent stars.",
+  "settings": {
+    "backend": "CPU float64",
+    "cut": 0.85,
+    "delta": -0.24,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "scale": 1
+  },
+  "started_at": "2026-12-21T15:12:37.218004Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "66e2c55299ab4eb4ad8b03ff4e827ab4"
+}

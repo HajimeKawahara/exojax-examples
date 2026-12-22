@@ -1,0 +1,20 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "atomN.npz": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/atomN/atomN.npz'",
+    "atomN_coverage.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/atomN/atomN_coverage.csv'",
+    "atomN_near.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/atomN/atomN_near.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T03:47:15.036349Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "start_sha256": "f11f5d101a1c93492fb76d9b0bd8cd17dd501dd4d5f3041eaa56963db7c43fee",
+  "summary": "atomN command failed. See recorded output capture.",
+  "trial_id": "455a81e746d44472b08dd43dd93bd9b5"
+}

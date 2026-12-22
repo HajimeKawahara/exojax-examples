@@ -1,0 +1,25 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:58:15.013766Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "group": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "sMesh86_A.npz": "40ae8c6ef9f9d2891ee696e87b55ef2b96401517331eb272d08b724745d58bc0",
+    "sMesh86_B.npz": "e3773e5725672d249d789eb872b26a3aa3b177f66a46818bfaf9c7f91ab70f9a",
+    "sMesh86_lines.csv": "268158d406247dffcc003d47d35bbc9d7931b2a0d8f9aeb79cf62f55b78a6e65"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "7d01e0a06500ec507946f22dd7e217e63cdcabe40664832d23ac0bad71f88aac",
+  "summary": "Four matched AYT2 transitions were omitted by zeroing only their strengths on the full MODIT grid. Restoring them with direct opacity differs by less than 0.000018 in normalized flux. The largest effect of the alternative widths near 2.07405 is 0.00088. The strongest high-J water line keeps its nominal width because only two independent transitions pass.",
+  "trial_id": "bbe2a26731a94a048499a69d3ae635d1"
+}

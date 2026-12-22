@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:02:38.838455Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "L": {
+      "unit": "1",
+      "value": 19.0
+    },
+    "all_omit_better": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "feh_peak_r": {
+      "unit": "1",
+      "value": 0.88554
+    },
+    "feh_scale": {
+      "unit": "1",
+      "value": 10.3256
+    },
+    "line_omit_better": {
+      "unit": "1",
+      "value": 16.0
+    }
+  },
+  "outputs": {
+    "feh_scales.csv": "1bada6455595ed831b31298d0507e9fa4d51999d80654fad47bf8587056d53dd",
+    "feh_velocity.csv": "bbc2924cf3be93166d9761a5dd7af34a21d53559208a18857a8a395df9a5e213"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "f3eec051c7a4609a2e18e0bd0e82206d81cd237efed69d80db34546534223019",
+  "summary": "FeH is measured in L-star controls. The median partial correlation peaks at 0 km/s (r=0.886) with 10.33 times the reference log contrast. Removing FeH worsens all 19 at 1.62739, while removing just the nearest line improves 16. That line changes A by only -0.00030 on doubling, versus a core residual -0.0371. Reassess saturation before assigning a carrier.",
+  "trial_id": "5a6194a0c0d649d1a73ac2a8f715e404"
+}

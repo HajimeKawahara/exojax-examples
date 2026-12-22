@@ -1,0 +1,23 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:08:27.088780Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "alternatives": {
+      "unit": "1",
+      "value": 101.0
+    }
+  },
+  "outputs": {
+    "wide106_A.csv": "5f24e2efce42f265cc72124e0e94d4f6de5b5833efc22ae56f147d947d88a216",
+    "wide106_chosen.csv": "a1e08cc0cd955fe70278018de32eb6d6895e51154b91d1d91c588c39f2083dbc"
+  },
+  "start_sha256": "0f19081b1e9d838f77a5907d655c36a784ff671eac97f64044a86eb59ab90bc6",
+  "summary": "Screened 101 alternatives. The network gives no new candidate. The best A gain is a free line strength of +7.4 for 1.69776 um.",
+  "trial_id": "77831d5efcfc4d38b29eabd8144da8dd"
+}

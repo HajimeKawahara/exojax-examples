@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:37:38.542400Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "candidates": {
+      "unit": "1",
+      "value": 1449.0
+    },
+    "gain_245991": {
+      "unit": "1",
+      "value": 32.94788
+    }
+  },
+  "outputs": {
+    "alternative_A.csv": "a5f08f8888b1ad0e4ef6a725c151b993c4498ef99e09079d9dadb576b669da2b",
+    "shortlist.csv": "f75057ba5c4c2d70dc1bed34adf3c3cf7d6dd9fd946ae094e8714217d0c1aeef"
+  },
+  "start_sha256": "a563b372d4cd66162717a314185f5a435618df3fe07f60432388f6d95615e736",
+  "summary": "On 1449 discrete alternatives across three A windows, single-line shifts rank first in each. Freeze the nine category winners. IDs 153353 and 332907 are consistent with the W2024 corrections. A diagnostic -0.30 cm^-1 change to 245991 -> 276775 improves A at 1.52595 but conflicts with the +0.010 cm^-1 W2024 difference. Do not call that identification established.",
+  "trial_id": "b040826920b94b5ebfd01570b7815b3f"
+}

@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:39:02.598505Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "records": {
+      "unit": "1",
+      "value": 147961.0
+    },
+    "species": {
+      "unit": "1",
+      "value": 14.0
+    }
+  },
+  "outputs": {
+    "traces.csv": "4c29335c3b62e62cc6d061c3649d1c38ba5dae9d15dd3a5c183b553d152deb46",
+    "traces.npz": "207e7d2d710bf49d6fb5d199798f65e13eb0d4620e6e5ff4ec2f7472c7d03f97"
+  },
+  "start_sha256": "a2964a6942c07e7a036f38df23bc58fe7a0fca0b764471caa848e445118bb910",
+  "summary": "Prepared 14 finite MODIT templates for abundance screening. The two full downloads of candidate HITRAN lines have the same digest. The API advertised 162 bytes per record but returned 161 including LF. All 147961 records parse. Use this library for a thin-column test only.",
+  "trial_id": "f551ed3469794e98a438a0fb63f8c1b0"
+}

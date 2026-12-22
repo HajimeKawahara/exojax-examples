@@ -1,0 +1,52 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 MPLBACKEND=Agg python plot_ladder.py",
+  "expected_outputs": [
+    "ladder.pdf",
+    "ladder.png"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "mceg/evidence/ladder.csv": "14b2923684987c6b57b794ee443264d0fad9689a2511eb8900d1ec7d1b401924",
+    "mceg/evidence/pinLink_fixed.csv": "bd6658e745dfd1d234753f0188aafbb0633f2889ee2fe76c5a58ed5c0a20c203",
+    "mceg/evidence/pinLink_samples.csv": "2457f211b02c8ced04c51c92bca7bc78997a3965072c15d92cf900656ba402b8",
+    "mceg/evidence/pinRev_fixed.csv": "66b57356b8f08b4022196a53ab97ca9dd64ef50168fbc533898074473e09b92e",
+    "mceg/evidence/pinRev_samples.csv": "14f210639859e422ae87d320cbbc522b6906dad61f819b97aa64758ebf274700",
+    "mceg/evidence/pinSpin_fixed.csv": "03678a91601852054834d1197ae2f69582a9f658b258351281095789373f3964",
+    "mceg/evidence/pinSpin_samples.csv": "9ba8ec1b60361db488c7e2ff5e4a92ceaff8ddafa2479190599ab84fcd6e3cf6",
+    "plot_ladder.py": "8174ab370e6951e11c188fa57a89f45fd7cbab5730a292b7df98168d05959a6a",
+    "plot_pairs.py": "6188dbeeb2e55caff82d4208b82e2a3741541551a4e54565ee77b8692b43a05f"
+  },
+  "parents": [
+    {
+      "finish_sha256": "4c187574dacaf5b279324d5e4a7adfb4d496d17578c74f8c99c2002d0b933def",
+      "trial_id": "ed9731875b1948e1963f1b00247c47a5"
+    },
+    {
+      "finish_sha256": "2a0f9fd1c8c9852eef5311c71ef2a755270c71c93a65ebd2e27effec865b6d22",
+      "trial_id": "40c14f09de9f486abfab48ea158e2925"
+    },
+    {
+      "finish_sha256": "a978ae5ff17682a464caa08eb3cd5271745f469b3cb1a2405ce19f164daf2b4f",
+      "trial_id": "5a7007b204b2478a8a3d818ddda85d0a"
+    },
+    {
+      "finish_sha256": "a6aa7b840a18cd90d6dab0d61fba48f5616bab955e7b1b7b3297136ef3484ada",
+      "trial_id": "1d704d1c894545bea398ff10022350ac"
+    }
+  ],
+  "scope": "Compare four rotational progressions and fixed A and B blend profiles. Draw the held-out trend with the recorded neighbor IDs and verify its intercept. Only the linked case uses a proposed trend as an energy origin.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "rows": 4
+  },
+  "started_at": "2026-12-21T02:28:47.396149Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "5d2aa70fa59f4275a8bc212672573e91"
+}

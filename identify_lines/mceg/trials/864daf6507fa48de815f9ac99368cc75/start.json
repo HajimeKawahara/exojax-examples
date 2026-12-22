@@ -1,0 +1,54 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u term_checks.py",
+  "expected_outputs": [
+    "term_checks.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__BT2.states.bz2": "15e119705130615c5703a53c51b2dd3f2818afc240a25e01a4cc74fd606f6ac6",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "mceg/evidence/neighbor_lines.csv": "47f294eb94ca5f5a86a6ba9dcbf7f10d2d8eb0e8034db42e427e2ebc69aa04fd",
+    "mceg/evidence/network.csv": "e8a40f304f0b4152d44a6633a8224bfa3aff95f7a9286bd0ad307e489aef0a49",
+    "mceg/evidence/revisions.csv": "be8df79310dc87ccd27b82a28409fc80ebbc32df5ffb41448c136d1e091ec4da",
+    "mceg/evidence/transitions.csv": "4cae80531839fdb1ac8f9079a74ff3f94d473af00464e3fedd2325171e96636b",
+    "term_checks.py": "1468f62c5b6c05cbdcf40e1d5f757d4e56090a6997a4e574368cea350885793b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "a6aa7b840a18cd90d6dab0d61fba48f5616bab955e7b1b7b3297136ef3484ada",
+      "trial_id": "1d704d1c894545bea398ff10022350ac"
+    },
+    {
+      "finish_sha256": "22459f4452c6d88c7bb8e313fdf3e8ac5cb2ce2022fced3cdf959a36da7e65b7",
+      "trial_id": "fd8f10c0f643437b9e0d269edddd76c3"
+    },
+    {
+      "finish_sha256": "a9a3f210f8b2549aae87e1a6e94839cbb89826f2eb10cd96804862239a8035c8",
+      "trial_id": "17c8e06c8bb14ba2989dfe66c648e603"
+    },
+    {
+      "finish_sha256": "3fa1168182e820c7078fea53d544c3509cf4dcdeab8707c64ff815224556464c",
+      "trial_id": "b044aec885064ed4aa311a43c8832053"
+    }
+  ],
+  "scope": "Predict POKAZATEL corrections from neighboring well-constrained W2024 terms at fixed Ka or Kc using calculated POKAZATEL and BT2 energies separately. Hold out all proposed uppers and 2025 revisions, and omit the test J in validation. Check symmetry and weight. Report failures against tight W2024 assignments as calibration, not as an independent laboratory test.",
+  "settings": {
+    "backend": "CPU float64",
+    "bracket_required": true,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "min_controls": 4,
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "uncertainty_limit": 0.01,
+    "window_J": 6
+  },
+  "started_at": "2026-12-21T03:11:37.718812Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "864daf6507fa48de815f9ac99368cc75"
+}

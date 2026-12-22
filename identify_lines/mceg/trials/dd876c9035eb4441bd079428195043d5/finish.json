@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:56:43.943415Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": -3.7256742210000002
+    },
+    "psf": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dual79_fits.csv": "0ee3c5c68f0b49978d0febfbe7e3492f7e056bdbdf7368c982dd6cb950d09aba",
+    "dual79_profiles.csv": "b3d9dbd6b591dac207446609712cf5bef156bf160005d9f6e2abb76823ef84c1",
+    "dual79_scores.csv": "5444b7d1b987a019ade8300877e6e677d9e8a7426dfbed3e67f4363f7f9b7453"
+  },
+  "start_sha256": "d5dffedf449abeabee0033e744643bf05040c98771de14fbdd0017067d29ddbf",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 2.24378 no_ch4 5/48 (3 A, 1/14 nights, 0 fixed), 4/48, -3.73. 2.24378 no_other 3/48 (0 A, 2/14 nights, 4 fixed), 5/48, -1.15. 2.25475 no_other 19/48 (16 A, 5/14 nights, 2 fixed), 20/48, -0.0387. Methane omission does not explain the excesses. The spikes at 2.25475 um require a detector check.",
+  "trial_id": "dd876c9035eb4441bd079428195043d5"
+}

@@ -1,0 +1,55 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u explore.py wideCO B 78 79",
+  "expected_outputs": [
+    "wideCO_B.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "alternatives.py": "0efa8fff51319353166d0ae3decee3890c229b1d3313812558c731b123cf087e",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/Luhman16B_m78_dataandbestfitmodel.dat": "9f755768e90d77ab82e78dff99c49a2577a8b889fb7f2fed9fbe84ff267df000",
+    "data/Luhman16B_m79_dataandbestfitmodel.dat": "0792067954d498064c98dc01b6a1a5007d0e763f7474c958fab44e3ab980ffce",
+    "data/bt203500.dat": "6f48ff199ffe39286dd04cf7070b330a35cae04b70c06c09d42bfe1943283ba1",
+    "data/bt204500.dat": "db75bdc8fc6db79509cc7a45024dc61e70e220a73f0ef72bd42306a34eee4520",
+    "data/bt205500.dat": "7b0b762c2462400a2dbb1358ae665181341f113c13e2b788fe2fc479fce0020c",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/op_B78.npz": "69cd314d40bd896e3ed9dc4beb60cd180dae321a82b8187b418e561a6248a283",
+    "data/op_B79.npz": "0a08967d53a7f791cca48c5e88178b637ce3b66914c00da4f33dfa9504e97e04",
+    "data/water43.npz": "925a4691b4f2f1940994c0ab5193f94d424901510bee435654d5c8857a45fd0e",
+    "data/water44.npz": "5c26528fa52e2894e91b50fd25e01505b2ebb182c8d4d0bec694ce725b8646db",
+    "explore.py": "deec7b2a94e847710701f20a972e429d5963fe2c725982b9c50f7364de65d4fd",
+    "mceg/evidence/network.csv": "e8a40f304f0b4152d44a6633a8224bfa3aff95f7a9286bd0ad307e489aef0a49",
+    "mceg/evidence/wideCO_chosen.csv": "04c744311307030563f9694539ceb81a96fbdb3e60197360c0bddf5f56f53888",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "pilot.py": "f74218bd8ec2f0eb4be854ecc17a36de2d88ad21c04f6eaac5b32a793fef5a91",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parent": {
+    "finish_sha256": "6d572cb766f4b5226c415a3e84fc39bded7b41ad33525fffa78721a29749e06d",
+    "trial_id": "efdc1264675e48578fb17d0d2f692b5a"
+  },
+  "scope": "Apply the A selection with no adjustment on B. Test all network shifts including provisional single-edge and conflicted assignments. Each overlapping lobe pair uses a common window.",
+  "settings": {
+    "backend": "CPU float64",
+    "empirical_limit": 12,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "min_strength": 2e-24,
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "window_kms": 50
+  },
+  "started_at": "2026-12-21T00:55:44.874762Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "58f42ba7c06f4053a90e7210e3113620"
+}

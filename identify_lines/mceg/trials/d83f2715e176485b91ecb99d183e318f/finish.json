@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:44:57.170613Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "targets": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "targets_4": {
+      "unit": "1",
+      "value": 0.0
+    }
+  },
+  "outputs": {
+    "spotEdge51_fits.csv": "338439af67cc75c8fc5f196f260ede2f9018a6742e8bd91b591d84d259bfcd7e",
+    "spotEdge51_targets.csv": "05617670f17eca6444f91b67baf76fece9ef99d9f19631fdeaeaea742b3e84da",
+    "spotEdge51_tests.csv": "103345e2e13634eb2bd75d54f90fe7e61607370867b4fe160534c36d682e4454"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "5c95f5da655a23a608a5efddf9fe580288e4b7a7bc27f2d7b44ead0430843d93",
+  "summary": "0 target and 0 control comparisons over the two FTS spectra, three temperatures and two absorption models, with 0 target comparisons in spectrum 4. No comparison passes the required number of training samples. Neither spectrum has a central measurement in region 19.",
+  "trial_id": "d83f2715e176485b91ecb99d183e318f"
+}

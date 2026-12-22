@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:47:57.849390Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "narrow": {
+      "unit": "1",
+      "value": 21.0
+    },
+    "other": {
+      "unit": "1",
+      "value": 41.0
+    },
+    "usable": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "weak": {
+      "unit": "1",
+      "value": 14.0
+    }
+  },
+  "outputs": {
+    "dualJ79_fits.csv": "f7fd7e1b55141659bf79e6cee4fbb30977e5ad85fda0896f1f29c7fa7dee05bb",
+    "dualJ79_profiles.csv": "0c00a7011b99de54df7fd4013f5158e7ad570d744af60b08adf2e5760654b5d8",
+    "dualJ79_scores.csv": "a5ae229c1fc883686e65a811ed1734eb0e552a667714b6260bcef03c94b82941"
+  },
+  "referenced_outputs": {
+    "dualJ79_profiles.csv": 1975522,
+    "dualJ79_scores.csv": 1893905
+  },
+  "start_sha256": "f71bae63b1a2ef0238b0e95f1109fbb422e3b2045ea8d6565d2eda56e1e4872e",
+  "summary": "For the 48 rrSlit dual spectra at 2.24378, narrowing helps 21 and weakening helps 14. Weakening the rest of the local water improves 41. Removing methane improves only three profiles. The median residual is 0.0340.",
+  "trial_id": "db5f9e9e71ff40bda385d94f80170928"
+}

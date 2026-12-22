@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:36:16.166706Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "modes_A": {
+      "unit": "1",
+      "value": 83.0
+    },
+    "modes_B": {
+      "unit": "1",
+      "value": 83.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 119.0
+    },
+    "peak": {
+      "unit": "1",
+      "value": 0.03214239698588828
+    }
+  },
+  "outputs": {
+    "local119_A.npz": "a071d7845b9bd38a9dfdc6d5b65f267ae90d98fca8d7d4df7527896ab8dc46c5",
+    "local119_B.npz": "97d4cb247dfaf0ac7eeab198b491f631ed1e289bdbd214508a64398265ea5379",
+    "local119_controls.csv": "22e561a1c3b48a5c78b3c46ea3fcc31c3403ae6b6bbc405feed00fa1e1e5a3b7"
+  },
+  "start_sha256": "3754944d3802e4dcf4104fff864abadc16c8c403d8a4c9a418c428ab46dcba47",
+  "summary": "Order 119 preserves 83 and 83 local response modes for A and B. Maximum normalized flux changes relative to dry119 are 0.0321 and 0.0299. The contributing abundances and pressure widths are nuisance fits, and different components can have different calibration errors.",
+  "trial_id": "6b618078a7874d6e9b7942b8e5a397b8"
+}

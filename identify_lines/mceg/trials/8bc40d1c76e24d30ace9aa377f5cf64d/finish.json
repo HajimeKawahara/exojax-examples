@@ -1,0 +1,37 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:33:17.805162Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "crires_information": {
+      "unit": "1",
+      "value": 0.10653
+    },
+    "igrins_information": {
+      "unit": "1",
+      "value": 0.07067
+    },
+    "linked": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "main": {
+      "unit": "1",
+      "value": 13.0
+    }
+  },
+  "outputs": {
+    "r22_review.pdf": "000fc9bb62de4d6e228d024ffe59b12a3a08012da4e38d6796407630b461d0fa",
+    "r22_stars.csv": "787cf460742456d318f5cb2ab1d12c80f7e46a8578651076789c3ef69204a9dc",
+    "r22_transfer.csv": "b5a3a8cebf698cbb6ef2656f3c7d8ea0514446070de68afdc46623648bed6769"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "82ef3a54812bcf2cdfd302e7aa0433e04cedb9003e3a61eefb753db9f3206555",
+  "summary": "With one vote per star the first three transitions favor reassignment for 13/17, 15/17 and 11/16. The fourth reverses at much lower sensitivity. Ten IGRINS dates and eight CRIRES+ traces have useful primary coverage. Free mixing and abundance alternatives leave median retained fractions of 0.071 and 0.107. The fixed water change cannot explain the full signal.",
+  "trial_id": "8bc40d1c76e24d30ace9aa377f5cf64d"
+}

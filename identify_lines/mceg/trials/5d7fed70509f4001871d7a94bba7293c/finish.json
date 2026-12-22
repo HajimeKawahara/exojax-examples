@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:46:24.474435Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 5220.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "ctCOAll.csv": "7292fcd1d68ff22f6abac222a203abad592284723cfe27febc520751cd91b307"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "cc421cc98cbb60bd4b5ac4d5e9a02d4c0f82135788e68494f13920c1a3dce033",
+  "summary": "All-transmission stress test on simultaneous flux ratios using common original samples. At 2.24378 um HITEMP removal improves only 3/29 nights. The large 2.25475 um contrast coincides with a known detector problem. These include terrestrial features and the same exposures as the restricted tests.",
+  "trial_id": "5d7fed70509f4001871d7a94bba7293c"
+}

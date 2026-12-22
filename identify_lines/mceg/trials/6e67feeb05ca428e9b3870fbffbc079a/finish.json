@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:14:20.050319Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.19049881385
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrHot77_fits.csv": "219bbd074922686ef28c08ad95f2cc6849709159d45b2412cc61b38ba7ecc5f0",
+    "rrHot77_profiles.csv": "51c589e1440d84b5b759fa2c5cf6c3cc5da27d119b6237ba126afcfd0b8edf28",
+    "rrHot77_scores.csv": "e8217cfb4fbeb91be5bcbd1c7ef5abc97e6639e071220e5b3631a20aa5626c7f"
+  },
+  "start_sha256": "b4b58353c0538bde9ba14f712d143de52d3ec7e1f145ff4e8cddafce356d2c0d",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.32248 no_seen 48/56 (20/20 nights), 11 and 0.190. 2.32248 no_missed 10/56 (1/20 nights), 7 and -0.214. 2.32248 no_small 40/56 (14/20 nights), 1 and 0.146. 2.32392 no_other 1/56 (0/20 nights), 2 and -0.753. The apparent 2.32248 benefit is dominated by removing observed features or a collective background. It fails fixed scoring. Removing unmatched strong transitions is unfavorable.",
+  "trial_id": "6e67feeb05ca428e9b3870fbffbc079a"
+}

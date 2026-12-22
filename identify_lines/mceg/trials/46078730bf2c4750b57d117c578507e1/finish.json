@@ -1,0 +1,20 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "diatomic.npz": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/diatomic/diatomic.npz'",
+    "diatomic_counts.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/diatomic/diatomic_counts.csv'",
+    "diatomic_limits.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/diatomic/diatomic_limits.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T04:08:03.319752Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "start_sha256": "83a89d5fae0159f0a042d1c834c5a903e2fb4fb275757dceb326a7924c38a85b",
+  "summary": "diatomic command failed. See recorded output capture.",
+  "trial_id": "46078730bf2c4750b57d117c578507e1"
+}

@@ -1,0 +1,81 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u r22_links.py",
+  "expected_outputs": [
+    "r22_lines.csv",
+    "r22_links.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/S0022285206000646-mmc1.txt": "bb86342e594d50c99b48f15c0f79017759facedff3a3607d2d85d47006586c9c",
+    "data/laboratory.dat": "6b92bbf7040f3b3818be3456857c021cb04e3d19b79aa632fba98165c3198cd3",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/spot42.npz": "333ded45e31714ac33cf790100e9177161897f5e6405d86d2b8fe20203635c8a",
+    "data/spot43.npz": "1dcd38b901d8732844927af32f4691cb04b1e5420bbba22eabf3296dfdeb64ac",
+    "data/spot44.npz": "4bf20750a64631fcff235e30cb39993ae2658a27182eb6ab7a8c2dbedbe6fea8",
+    "data/spot45.npz": "6320476b3faee82773192432878b06a08a27a208ae110129f3c4822d1930a7da",
+    "data/spot46.npz": "559f0c161854729ff83ba0c27e52a50ac9cecf553a7aef222f191ecd122f0cda",
+    "data/torch15.npz": "dfae031b40714d9d4066ffb97ce990168847a39fad7169382a5386de1113bbf6",
+    "data/torch27.npz": "1dc34d75c8c62d81137c2a2357f06ffb86b7323c7758c6e98eb62044968dd4d1",
+    "data/torch32.npz": "36cc5e77188e4a94decc6b965f3b38a417e87b2ceeece7f7a7430f1d8acbf634",
+    "data/torch7.npz": "f98cc1b2b6fba85435014b4ff6656d7d246ee2770276b1ab0a2ab3469ca73176",
+    "data/torch8.npz": "9f30b6810fde391518f232715b04f487b3130fbbf46bed9629a1d4af0e37fcd5",
+    "data/torch9.npz": "e152ca445654971bf7e52ef4419d903416f3b6cdb452bfc6a1a1f7dcafe75239",
+    "r22_links.py": "fd5518bf6d2df01f26a68f463c2c2e87e5b3fc185c6cf9824bfbec423364cc93",
+    "r22_stream.py": "5dae70d367c60883b208d8f7eb72ee5ed101a85b19f47ef18bfaaa83ea85d44d",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "f85a7a447053071d909a8d6a95d7ccbc405c270a4f070984ec01bea65e7271b3",
+      "trial_id": "3e45db95bc3544bda633e05759ccacf0"
+    },
+    {
+      "finish_sha256": "6817eadfb3d5d502ccde02a2b275bf236e53a006885e1c6257d8ac4264988fce",
+      "trial_id": "44b12e89e0d0456a9105fd846ae40e60"
+    },
+    {
+      "finish_sha256": "1f7732a3ae9a62757d5f3528c590c47b433b37b3ec60958e4402bc33a58d0223",
+      "trial_id": "5f718a592a2547a3ab88e9878ef6c4c5"
+    },
+    {
+      "finish_sha256": "7a53d5d1aa22a27fa19aa5e286312fb0bc6f7e4d322d38e67f8ad61b0fe23e35",
+      "trial_id": "e1f4db8234d14602be4a59039ec4f079"
+    }
+  ],
+  "referenced_inputs": {
+    "data/S0022285206000646-mmc1.txt": 1137543,
+    "data/laboratory.dat": 13863943,
+    "data/levels.npz": 16650480,
+    "data/spot44.npz": 1100254,
+    "data/spot45.npz": 1152097,
+    "data/spot46.npz": 1148862,
+    "data/torch15.npz": 1660099,
+    "data/torch27.npz": 1476380,
+    "data/torch32.npz": 1389417,
+    "data/torch7.npz": 4662440,
+    "data/torch8.npz": 5679030,
+    "data/torch9.npz": 5798193
+  },
+  "scope": "Predict linked transitions from the first torch peak at 4306.07002 before consulting three new NSO intervals starting at 729, 933 and 951 cm-1. A common offset retains four internal spacings and challenges external assignments.",
+  "settings": {
+    "backend": "CPU float64",
+    "count": 5,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "lower": 395348,
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "new_bands": "729 933 951",
+    "numpy": "2.1.0",
+    "peak": 4306.07002,
+    "python": "3.12.2",
+    "upper": 426250
+  },
+  "started_at": "2026-12-21T20:00:39.392222Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "f4e91404aab54cf8884fa240bd402a6e"
+}

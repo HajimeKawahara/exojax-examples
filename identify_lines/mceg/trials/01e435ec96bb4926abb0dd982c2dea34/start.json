@@ -1,0 +1,83 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u airglow.py",
+  "expected_outputs": [
+    "airglow_slit.csv",
+    "airglow_tests.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "airglow.py": "ff32cd6c7bf7a04d1de1fa51ad2301ad416af3a9d994d19ce3ac16df1d667774",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/rousselot.dat": "77f8f7eaa42cda15009b2a13197b35cbd3d61684ffd939b0fdfc541c704fc5af",
+    "lab_transfer.py": "36480d07c1e7068a99c139c17e848932fda82fe9d0fabf2fcd4612d3f9bda2a0",
+    "mceg/evidence/dual100_fits.csv": "ab0b06b4ca5b1362068cc4cba15a9f700244015be01d8a99c3d593b1adf7fa2e",
+    "mceg/evidence/dual100_profiles.csv": "9bb1dc0c023955d030e7de729f0d97cd9182bef1e3e62d4030ad46b53496fc0d",
+    "mceg/evidence/dual101_fits.csv": "7a8101ec5969e4d0239f804327cfdcf7ca7f4c6cba95c26252ef37b8b6b034a9",
+    "mceg/evidence/dual101_profiles.csv": "8d1d8da7946d278164c2f0c1a94e311b0b738d64a2b0ce40a4020133be475ad5",
+    "mceg/evidence/dual118_fits.csv": "3b84d0a3081bb13b807f49c367994d7d2de604f258a6bf4271ff5342036f7bdc",
+    "mceg/evidence/dual118_profiles.csv": "1bff00a3fb0c1d62998ee49af530fbc045b12f09d31dd46b08a3e387aac559a5",
+    "mceg/evidence/dual119_fits.csv": "99578eb785c3032b5160e4e3e06500dae1f635dfb18286cebc451b65783ca7aa",
+    "mceg/evidence/dual119_profiles.csv": "71823403640c4a776eaedf23a6246a91330a5be3f0e0bd447d844f058102ab90",
+    "mceg/evidence/rrFlux118_fits.csv": "3d5e9adbcbb9b62fda2f03aabb539fd8d49eaf3982256093d5f9bcb9fdac50d1",
+    "mceg/evidence/rrFlux118_profiles.csv": "e924255fa18a8c61f132ced715ba1b11287cb755d70f990c3adb4e6ff1df20e1",
+    "mceg/evidence/rrSeam100_fits.csv": "6d01a46702126b9c71133a3d22465263a031d020ac98cd0dd027641710cc5634",
+    "mceg/evidence/rrSeam100_profiles.csv": "4c6c90dea708081c37e99d75c6a8eac4b11f04f79c7be40cf566def28535cbdf",
+    "mceg/evidence/rrSeam101_fits.csv": "2a43ef7190ad4001a5bf78547aaad5daaf5353fbbe6e76220e3925df760c62a1",
+    "mceg/evidence/rrSeam101_profiles.csv": "e1ef66876cf204cfae1f9051a915c6bfc33f24a592f5535f7219d3d34865a045",
+    "mceg/evidence/rrSeam119_fits.csv": "9f7302db0664325f13be48b484a211924b649fc391087a80cf5b6c83a00627aa",
+    "mceg/evidence/rrSeam119_profiles.csv": "9cd5b397d19a60d0442fc8d6b00ab54a60cb8be635b8d9c07af3fb31f770bf4d",
+    "mceg/evidence/rrSlit_sky.csv": "be3a32c550b653a9a27bf67299049fbc5175253fd00cf4eae6c6f9650c020343",
+    "mceg/evidence/rrSpring_archive.csv": "d51b21a44c097e0270008f7e77fd05475faaaa05eb2b06a534a223e5e995aedb"
+  },
+  "parents": [
+    {
+      "finish_sha256": "39b0ebd478b3ece2da11a576ee3ca865d6052803008b50fa887d63191bb7b9c2",
+      "trial_id": "e169db96940b4fe991f287a7f106a6cf"
+    },
+    {
+      "finish_sha256": "b5f91c7e872b7434d411499360bf0a0fa9c778ddfcbc96c8b0cfdd4c4e98467b",
+      "trial_id": "dc87aefa093d43e794b895c235fc7c50"
+    },
+    {
+      "finish_sha256": "abc31c6c458be7c418091bd9752b3e88d28a258613e2ee01ef743e0b473d444d",
+      "trial_id": "fd6b7f357e054bfe817fbea756568feb"
+    },
+    {
+      "finish_sha256": "228a693bf194f3ff188142cf4fb65a7acf3b853ff247ef56258b55b832c0cecf",
+      "trial_id": "735d9747563f41ff885bb8c296e848f6"
+    },
+    {
+      "finish_sha256": "9e53fbe4ed297ca993fcb9ed1def873359fec63f34c56a96ded59352268200c0",
+      "trial_id": "1587b376c9b244adb90e0136405c71b2"
+    },
+    {
+      "finish_sha256": "901062bc5acdb1d5ec137774673eba446754705271e1e335287b291a2d2b862d",
+      "trial_id": "a8ffe29a513147b9b99e34f852ff9b38"
+    },
+    {
+      "finish_sha256": "44c92fcc351fa691c3f4397662a4b4cce3e5d46c5176b248cdcbfb43fc7db50f",
+      "trial_id": "f6a937e64642422f978c9980d0c29850"
+    },
+    {
+      "finish_sha256": "fa7adf4116cedd64dfd4c8ce7a764d09cba12a336ce936e2dc0be8cd6680cc66",
+      "trial_id": "e14949431cc2400791913707be5ee473"
+    }
+  ],
+  "scope": "Fit the OH peak on independent sky rows and compare residuals at its predicted observer-frame location with the Table 4 core. Test the preprocessed combined spectrum and two extractions with sky subtraction on the original 2018 RRISA frames.",
+  "settings": {
+    "backend": "CPU float64",
+    "core": 6,
+    "exclude": 16,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "numpy": "2.1.0",
+    "peak": 5,
+    "python": "3.12.2",
+    "width_kms": 26
+  },
+  "started_at": "2026-12-21T10:57:34.734202Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "01e435ec96bb4926abb0dd982c2dea34"
+}

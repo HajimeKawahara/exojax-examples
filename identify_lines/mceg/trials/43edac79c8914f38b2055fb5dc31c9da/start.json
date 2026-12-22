@@ -1,0 +1,48 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u hot_ammonia.py --pair",
+  "expected_outputs": [
+    "nh_hot_pair.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/NH3_45.npz": "820d3f22d330961d74fe947d38843767f0e724cfbbe6dd02a7108fbd9f7a3d6f",
+    "data/NH3_45_weak.npz": "6d9662f5197d487421114adfdeadd22c51a0d6c781f2a7bd201f262862400da5",
+    "data/S0022407316306173-mmc1.zip": "2ce8f18d0ea9acfb81ec1163689e0f856a993672481d4ca721e18d9a728ea1f4",
+    "data/coyute.npz": "7f07c765d2cdad3b481de71fad77781de4a1eaa2d7df9afb2ab6434cacc0c09f",
+    "data/exomol/14N-1H3__CoYuTe.pf": "671bcb85a59500feaee1898f49c64e590c5cb0bbe565b12bf00df0e460627b68",
+    "hot_ammonia.py": "48933addc3e30caed31110d3b65ca12bc7664f8abc151ce91d2a9d8d5fa54211",
+    "mceg/evidence/lab_lines.csv": "5cd5045acc7c5a3acb7c2bd35e4c91364f15a82202848a3238a302a0d46962b0",
+    "mceg/evidence/nh_anchor_fit.csv": "6b97f3b3fb409471cf223d7281c6bbce8139db76ce744efd2a78788ab9340a36",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "7e765dfa99c57547ffbdbcc718042268abc77ed5c5b44e665d4f969b8be19b48",
+      "trial_id": "d148bc5389c040bbb7d4f6dc0db5814c"
+    },
+    {
+      "finish_sha256": "48de268ac53e736bda9de532a1be28db6bda5981535735e39585fba33e793ea1",
+      "trial_id": "ead7e6c1e99f48e48ee500fbcf9d5d94"
+    }
+  ],
+  "scope": "Using hot FTIR data at fixed off-site calibration, revert the two dominant ammonia lines, four others and all six to earlier positions at fixed intensity. Test a further plus or minus 0.015 cm^-1 systematic offset. Use block 45 for this interior site.",
+  "settings": {
+    "backend": "CPU float64",
+    "doi": "10.1016/j.jqsrt.2016.11.009",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "numpy": "2.1.0",
+    "offset": 0.015,
+    "python": "3.12.2",
+    "temperature": 1300,
+    "velocity": 55
+  },
+  "started_at": "2026-12-21T11:55:37.899857Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "43edac79c8914f38b2055fb5dc31c9da"
+}

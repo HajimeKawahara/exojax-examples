@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:45:39.383772Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "sdA": {
+      "unit": "1",
+      "value": 0.0022
+    },
+    "sdB": {
+      "unit": "1",
+      "value": 0.0047
+    }
+  },
+  "outputs": {
+    "jOverlap_A.npz": "5674aebbda20ab45dc1f8d6a0ecb415413f4c4dc09a6b4dc8acb70b046738fc0",
+    "jOverlap_B.npz": "9aa8336f82bf816e297b677c58327b74a6f228f7c6e4258bd4210a0c9410bb97"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "295e0c1f0a4331e5ea9bbfb1c08df09f06578488b2d4759aaec3ec68a999d865",
+  "summary": "All base and test spectra match order 118 to 1e-10 across the central 200 km/s. The model differences after scaling have standard deviations of 0.0022 in A and 0.0047 in B in the matching interval.",
+  "trial_id": "84be7161564745399c29bc4baba9d1b6"
+}

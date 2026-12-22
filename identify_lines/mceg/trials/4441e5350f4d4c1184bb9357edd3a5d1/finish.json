@@ -1,0 +1,43 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:45:54.291103Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "c17_positive": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "controls_positive": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "dates_positive": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "ht_positive": {
+      "unit": "1",
+      "value": 54.0
+    },
+    "positive": {
+      "unit": "1",
+      "value": 54.0
+    }
+  },
+  "outputs": {
+    "rrScale76_fits.csv": "ed78ae39a95f74bf0536e832a81775aa5222f566108b4d8ffab90c27011e9cb4",
+    "rrScale76_profiles.csv": "d4cf4fa2fd366a0fe76de00733f35464e1842e7ecb269e46d4ee180e1c3bf110",
+    "rrScale76_scores.csv": "4484827fa721e9efb5f0161ffba4f74a6a8770b43ecff42717f8e5dcddc5e07c"
+  },
+  "referenced_outputs": {
+    "rrScale76_profiles.csv": 2386327
+  },
+  "start_sha256": "6e216c5f1d82787f2ee3e78fcd52861023e8b8eebda9476a298cc0c9625f333c",
+  "summary": "With all five order 76 sites masked for fitting, weakening 137511 by 10 percent improves 54/56 profiles on either methane list and 20/20 daily medians with MM. Lowering all cool-water strengths gives a nearly identical shape. The corresponding free projection leaves only 1.10e-6 of the median squared norm and width plus position leaves 0.030. Adding C-17O at its ceiling helps 2/56 and moves the core by -0.00130. Only one of four off-target lines improves on a majority of dates.",
+  "trial_id": "4441e5350f4d4c1184bb9357edd3a5d1"
+}

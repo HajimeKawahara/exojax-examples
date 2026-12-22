@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:22:56.308668Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "chosen": {
+      "unit": "1",
+      "value": 87.0
+    },
+    "sites": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "tested": {
+      "unit": "1",
+      "value": 2704.0
+    }
+  },
+  "outputs": {
+    "missing_A.csv": "36d374195cc611811d6a54a410ebc78caf37dc464bda3c8b77b7963b6c52bbe5",
+    "missing_chosen.csv": "66016ef779d46b0bc765aff1cd400d274c2e0218b3701bbcb7dbf9f56542f957"
+  },
+  "start_sha256": "a162d2ab440ff2aa8ff572009dba9dbe58e556129fd499f12a0a8a83e7f460fd",
+  "summary": "Full J and symmetry matching brings strong indexed predictions at 1.55114, 1.53842 and 1.516945 on A, including the second extraction in m118. The largest empirical shifts are at 1.56890 and 1.742305. All indexed moves and one A winner per family are pinned for B.",
+  "trial_id": "79d85200703f4adf896fd9972804ab8b"
+}

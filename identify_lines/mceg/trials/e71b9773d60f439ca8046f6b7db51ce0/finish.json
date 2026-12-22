@@ -1,0 +1,43 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T07:52:02.149817Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "R": {
+      "unit": "1",
+      "value": 69867.0
+    },
+    "chips": {
+      "unit": "1",
+      "value": 19.0
+    },
+    "dual_A": {
+      "unit": "1",
+      "value": 84.0
+    },
+    "dual_B": {
+      "unit": "1",
+      "value": 76.0
+    },
+    "model_matches": {
+      "unit": "1",
+      "value": 336.0
+    },
+    "standard_ok": {
+      "unit": "1",
+      "value": 27.0
+    }
+  },
+  "outputs": {
+    "eso_id.csv": "6d515b3d9065ca9471a13e4c86987ac3b12661e6614025bd28207c08e8ee1373",
+    "eso_lsf.csv": "b2e337285f356626c4219cae9eb97017ad83e253e1a4687282d80b8dd27931b2"
+  },
+  "start_sha256": "df9ff8953c1f0311a86f421ff2c58307c3610965b66152ccde11dc2f7689a972",
+  "summary": "All four exposures, both methods and both extraction apertures give median ratios identifying trace 0 as A and 1 as B. Each published model matched all 84 order-chip comparisons per trace and aperture. The coadd matches are 84/84 and 76/84 for the dual extraction. The standard passes 27/38 width diagnostics with median effective R=69867. The raw velocity centroids include a common wavelength error.",
+  "trial_id": "e71b9773d60f439ca8046f6b7db51ce0"
+}

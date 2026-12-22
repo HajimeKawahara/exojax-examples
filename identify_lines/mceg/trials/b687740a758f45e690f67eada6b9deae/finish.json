@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:52:09.669779Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "assigned": {
+      "unit": "1",
+      "value": 10677.0
+    },
+    "consistent": {
+      "unit": "1",
+      "value": 4798.0
+    },
+    "identified": {
+      "unit": "1",
+      "value": 6200.0
+    },
+    "off": {
+      "unit": "1",
+      "value": 221.0
+    },
+    "tight": {
+      "unit": "1",
+      "value": 4137.0
+    }
+  },
+  "outputs": {
+    "mmHits43.csv": "22d46c446c20ee4619b12a18be38aea90e7a69347eab5f36161e840a3f5a5a8a",
+    "mmHits43.npz": "d88012a0d1cebb088fb2702567c46c3c259040ff34e9ef32853a9fbe12b920ed"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "8480202c6d7b5237717497532455892c3a705e5da17b70b35c5325fd4c20d5e2",
+  "summary": "From 10677 assigned HITRAN2024 records with usable A and weights, 6200 have a single MM match after the lower-energy and rotation cuts and duplicate rejection. The factor-of-two A cut retains 4798 versus at most 221 under the six frequency displacements. The restricted set has 4137 candidate transitions. This does not prove the matches are unique outside the search.",
+  "trial_id": "b687740a758f45e690f67eada6b9deae"
+}

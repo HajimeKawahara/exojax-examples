@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T00:11:42.378172Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "core": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "models": {
+      "unit": "1",
+      "value": 30.0
+    },
+    "selected_nh3": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "coldJoin.csv": "9eb7d70ce97f15c684b9f18cf2e3b9856d4df21137d7623aecc2949d207a60b2"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "a0f9f6a608a2024f3dfda97bc548c02f25b0b9c68cf5af0e7d90d8039f02d803",
+  "summary": "Both control segments have their lowest clipped RMS at 500 ppm H2O, 250 ppm CH4 and 3 ppm NH3. Neither provides a reliable position test. The fitted terrestrial shift hits -3 km/s and no core pixels survive the 0.85 cut. Check broader offsets.",
+  "trial_id": "aada5a789f604114abe67f799657c915"
+}

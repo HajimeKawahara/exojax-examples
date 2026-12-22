@@ -1,0 +1,31 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u hitran_lines.py",
+  "expected_outputs": [
+    "methane.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "data/06_HITEMP2020.par.bz2": "d467147849b61fe07efb2d68f3f174406e7c7fd33e537932ed3d13cc1969eacf",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43"
+  },
+  "parent": {
+    "finish_sha256": "6d4d2b60ed8d434675e503c66d5f8ad0bac7c8209abb6cee0633ce6a8c1e54af",
+    "trial_id": "42bcb763154f47fbaea46691b3358824"
+  },
+  "scope": "Extract HITEMP2020 methane as a competing background. Keep the natural isotope abundances of HITRAN. Effective lines will not be interpreted as individual state assignments.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "intensity_threshold_cm": 1e-26,
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "temperature_K": "1100,1700",
+    "wavenumber_cm_1": "4050-6800"
+  },
+  "started_at": "2026-12-20T23:51:49.972084Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "cf7eee81284b45f693d851400411d65b"
+}

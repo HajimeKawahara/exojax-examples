@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:05:57.191400Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "checks": {
+      "unit": "1",
+      "value": 2016.0
+    },
+    "max_radius": {
+      "unit": "1",
+      "value": 0.498041
+    },
+    "models": {
+      "unit": "1",
+      "value": 7.0
+    }
+  },
+  "outputs": {
+    "condReach_A.npz": "1a0ebb1a05e1b88211452e11f0fb9de782d039cada7b0e48db8dd07377c1b463",
+    "condReach_B.npz": "455731696a281c43ec8f330bfffcb7304c87cd9852e4fb0875cb1c9c3c17806e",
+    "condReach_audit.csv": "c3eeaef1c92ee03a1bcc13d4070a0c7316c3af93b56693e6069c617a433b4dcd"
+  },
+  "referenced_outputs": {
+    "condReach_A.npz": 1457319,
+    "condReach_B.npz": 1461587
+  },
+  "start_sha256": "439aa4c50575cd36be568ccfbd321ca6a987586326f33b55c4a94cc75dc078b0",
+  "summary": "Independent reconstruction from MM layers matches the parent flux and the normalized alternative of condMM. All 2016 band/layer/model tests give positive damping. The three scale choices are 0.04275, 0.44073 and 0.59247. The intermediate response peaks at 0.01377 in A and 0.01109 in B. Changing the coupling interval alone has a maximum effect of 0.00228. This is conditional on the rate extrapolation.",
+  "trial_id": "28291de2282b4e8cb8c086538dab34ab"
+}

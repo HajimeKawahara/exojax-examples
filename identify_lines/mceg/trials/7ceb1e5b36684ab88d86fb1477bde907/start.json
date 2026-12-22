@@ -1,0 +1,69 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python catalog.py kprior 2.09493 2.08698 2.0842 2.34465 2.34201",
+  "expected_outputs": [
+    "kprior_lines.csv",
+    "kprior_linked.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/water42.npz": "2975a1e7a8727f950276124c531d58aa6c0cd2be912fca4472b6d8783b5046fe",
+    "data/water43.npz": "925a4691b4f2f1940994c0ab5193f94d424901510bee435654d5c8857a45fd0e",
+    "data/water46.npz": "deb0212826c9586044477ab3e925d571ee7ffc4814364200291af76780118683",
+    "data/water47.npz": "dcd9cb7941a0e4b9ce2083debe0aacdcd17c9890fba8837d6a44f491b91a7cd2",
+    "data/water48.npz": "eb7cb2f3fca8eacfc0c04848eef9a02dc22c08e9c4cd85a76f6ddb3ceab801f2",
+    "data/water49.npz": "57b4ea82cd202a25c199cf7c3ffa50e0a699cab9dcf95802aceb639aa98365d5",
+    "data/water63.npz": "a139e94a4ffef39f92aae8948072b78350a466fdbcc09195c8aa068158324622",
+    "data/water64.npz": "51e61623e6d1d9be4980b3e5deb3b359b1cc4231f56a5e55adfb281fe067f5cb",
+    "data/water65.npz": "9f72f4840ad3f2c3019954be41d355ce5af566c10aed46e48beea8028fbb565f",
+    "data/water66.npz": "00a3a71f84bd238cc74db3ca331bc4053fe4b99f54004aa1b7fb527174ca7b8e",
+    "data/water67.npz": "42e1a2cda95331f9c92cf0f580bae971580b158ac4c4f113e3900bacb6dda803",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "43cf8fb6d060149ef8981dc95c2c4161ab4ce0d3f3c360d2eef8dad7839bc8f4",
+      "trial_id": "723b94685b1445c793978e6923b6c313"
+    },
+    {
+      "finish_sha256": "3867af3ce01be9c5d31e0b3d365438c2c59640378bc02ea316f6a5e12061bc1b",
+      "trial_id": "7a8c170accc341af8b907b38a751b786"
+    },
+    {
+      "finish_sha256": "d4bb223d81a43faa5db5143090b287e20fbbd6155cd09e2d413d61edd08f6233",
+      "trial_id": "cc2233e7a1f24ecbbaf97fbedbe542ec"
+    },
+    {
+      "finish_sha256": "b308c2d04f089491015bf4a563f915ccd4a0fc32f41f472459e6b6bf606e2ed7",
+      "trial_id": "f0d97e10d4064047beeabfd87e53e74c"
+    },
+    {
+      "finish_sha256": "6f7a1b9c2dc69ee25559db0bb04a0fc1c2c32becb1bc48e1342fe7ff721fd523",
+      "trial_id": "f17cd001764546bf9c51f3a8cc7a187d"
+    },
+    {
+      "finish_sha256": "1913b8860f212616d1e5e29f2c34c8ef2968769002a4711acbf7b07ef787e75f",
+      "trial_id": "15e671ed57ef4925bd1af9f8eba3fd6b"
+    }
+  ],
+  "scope": "Find W2024 line changes and forecast additional accessible transitions using coordinates and molecular physics only. No spectral flux inputs.",
+  "settings": {
+    "backend": "CPU float64",
+    "correction_cm_1": 0.03,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "temperature": 1500,
+    "threshold": 2e-24
+  },
+  "started_at": "2026-12-20T23:47:27.158524Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "7ceb1e5b36684ab88d86fb1477bde907"
+}

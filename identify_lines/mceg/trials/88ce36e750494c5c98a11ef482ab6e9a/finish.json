@@ -1,0 +1,34 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:56:32.177635Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "deep_peak": {
+      "unit": "1",
+      "value": 0.0001652529885
+    },
+    "layers": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "tau_min": {
+      "unit": "1",
+      "value": 143.4495411
+    }
+  },
+  "outputs": {
+    "slabMM_A.npz": "c2f8090906721a712c9a8ff806741baef56606e332c12438b9c7ed6c69c03d55",
+    "slabMM_A_layers.npz": "4dab23d8cab0e7d655143989bb88c1a2cae4ff9643f6d95285631296b54ecd10",
+    "slabMM_B.npz": "12982cf401b4300358d315836e1e115f0759739d68677fc46393ba57a91a9b6f",
+    "slabMM_B_layers.npz": "761f33816e0fb6c7a7ad4760553a07984f6a95b21d94233729c10773f56fc77d",
+    "slabMM_column.csv": "d4715a57231ee44bce870d377613089641b0e40864a44611a0450ee0969f65dd"
+  },
+  "start_sha256": "e029bb135198b4cfb4311bdcd63bd2c219e7fd4185eb5baa1c17308638777ec8",
+  "summary": "A continuous 0.75 km/s grid for each component with 48 layers and 12 emission angles. All depths are nonnegative. Minimum integrated optical depth 143.45. Suppressing the source below T = 2000 K in pressure order (the hotter layers) changes normalized flux by at most 0.0001653. Upper limits and minor gas proxies make this a sensitivity check. Use the temperature profile and gas abundances as a transfer from the same CRIRES+ spectra, not as an independent fit.",
+  "trial_id": "88ce36e750494c5c98a11ef482ab6e9a"
+}

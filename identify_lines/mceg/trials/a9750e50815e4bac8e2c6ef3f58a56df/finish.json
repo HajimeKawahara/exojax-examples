@@ -1,0 +1,41 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:00:46.737647Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "line_A": {
+      "unit": "1",
+      "value": -5.9035e-05
+    },
+    "line_B": {
+      "unit": "1",
+      "value": -2.3351e-05
+    },
+    "nu": {
+      "unit": "1",
+      "value": 6144.8097
+    },
+    "pure_limit": {
+      "unit": "1",
+      "value": 0.0014
+    },
+    "velocity": {
+      "unit": "1",
+      "value": -0.055692
+    }
+  },
+  "outputs": {
+    "sulfur34_A.npz": "8ca9db8d922bc27e3a0ce8e54c7cad98c05ffbaa07c16bce7042ce48eb7aa63e",
+    "sulfur34_B.npz": "aec7764e53041e90d809b0cd6ef600022305831b256e01054fc1dad2ae7fe1f7",
+    "sulfur34_controls.csv": "2e0aa946712978e143eaa5eeed0eef765a81b45d45bb966001ff564ed649bdb6",
+    "sulfur34_isotope.csv": "e904a4e50314165823c5febd8e537d3b0385bcf83a2317e44d0986b9d6ac89f6"
+  },
+  "start_sha256": "5fce15e5bf39223be115fe17f4b6a3a60f7087554e721ad09487c0c95d24c2ce",
+  "summary": "The 6144.809700 cm^-1 H2-34S transition falls -0.056 km/s from the reported center. The isolated line changes normalized flux by -0.000059 and -0.000023 in A and B. Even giving this one isotopologue an additional 45 ppm changes the center by less than 0.0014 in magnitude. Air widths and the provisional HITEMP atmosphere are approximations. All baseline spectra and reference responses match the parent.",
+  "trial_id": "a9750e50815e4bac8e2c6ef3f58a56df"
+}

@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:07:49.691850Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "better_nights": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "positive": {
+      "unit": "1",
+      "value": 31.0
+    }
+  },
+  "outputs": {
+    "rrExtent77_fits.csv": "219bbd074922686ef28c08ad95f2cc6849709159d45b2412cc61b38ba7ecc5f0",
+    "rrExtent77_profiles.csv": "2d3976f1c240977ef218b92316905432246f333ce4723629269f2c9fbeb5719c",
+    "rrExtent77_scores.csv": "d87f44b70963bde5c3d69855d30736ee0c8831cea36f45824bf7c9a57c207f05"
+  },
+  "referenced_outputs": {
+    "rrExtent77_profiles.csv": 7468017,
+    "rrExtent77_scores.csv": 6477011
+  },
+  "start_sha256": "d1e32d8949e157d30f006b23e45faa61e94fea4c888799fe1e407a21669e4bc2",
+  "summary": "At T >= 0.85 and unit blend scale the intermediate mixing proxy improves the 3-1 lobe at 2.32248 in 31/56 spectra and 10/20 nights. Of the resolved 2020-2021 spectra 16/16 A and 7/16 B improve. Near 2.32392 the median gain switches from -0.01023 to +0.00143 with extended J limits. The effect on the core is tiny.",
+  "trial_id": "6806da250a824e0aa91bebc1c428da2e"
+}

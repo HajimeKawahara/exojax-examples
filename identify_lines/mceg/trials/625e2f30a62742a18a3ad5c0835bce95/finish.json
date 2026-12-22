@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:33:18.917263Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "gain_152595": {
+      "unit": "1",
+      "value": 0.39218
+    },
+    "gain_153353": {
+      "unit": "1",
+      "value": 89.0935
+    },
+    "gain_332907": {
+      "unit": "1",
+      "value": 23.5826
+    }
+  },
+  "outputs": {
+    "train_fit.csv": "de7480d9262aad7a54aa03cb778f60735583ee64bac424e30595bb836729e3e9",
+    "train_profiles.csv": "06e09c4a5f6b6678842b62eaa4ab4d3396260e7e40b36c2776bc718ca96ca9f9",
+    "train_scores.csv": "7613eda2f8930706a4f694d2c3bdc8c722f5dc2d8ce553980a71ede3533782b6"
+  },
+  "start_sha256": "50e27757dbea88689ee39c32aee7a0a6974a0a70e3e6cdc5f6b2a70648344f4c",
+  "summary": "Fixed W2024 upper-state corrections 153353 and 332907 give correlated core gains of 89.09 and 23.58 on A and positive direct RT gains. Freeze both for B with exactly the laboratory energy changes, no multiplier. Also test 76267 and 169575 as secondary changes. All large changes give only 0.39 at 1.52595 um. The multi-state OrthRAMP score includes off-target responses and is not a core-only improvement.",
+  "trial_id": "625e2f30a62742a18a3ad5c0835bce95"
+}

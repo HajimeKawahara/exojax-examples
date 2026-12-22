@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:11:41.167557Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "A_core": {
+      "unit": "1",
+      "value": -0.02321
+    },
+    "reference_worse": {
+      "unit": "1",
+      "value": 93.0
+    },
+    "remainder_difference_limit": {
+      "unit": "1",
+      "value": 2.5e-05
+    },
+    "single10_improve": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "fehT13_profiles.csv": "db973f128066b3c8a70f64556925598ebf00f360cb8657e459b8f9446ed499cc",
+    "fehT13_scores.csv": "5186967458b0b5f5e0499bd8a344ce2d1b75363ef7bce5994cef05a6e1e2c44c"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "e4f683918bc1c2838f7f5568ea1bd0aef6dc0e095e69f5f44f2b9735938b6b84",
+  "summary": "Modify E-A strengths before MODIT with HITEMP methane. At 1300 K the largest log-profile change versus the earlier floor treatment is below 0.000025. The nearest line at tenfold strength improves 3/19 comparison stars. A changes by less than 0.0024 for a core residual of -0.02321. Strengthening the entire local group worsens A and B and all 19 comparison stars.",
+  "trial_id": "6c32e169b64d44978bde21b93ae6754a"
+}

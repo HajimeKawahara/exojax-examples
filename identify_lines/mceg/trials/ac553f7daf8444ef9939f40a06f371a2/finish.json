@@ -1,0 +1,29 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:54:07.390400Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "gain_153353_A": {
+      "unit": "1",
+      "value": 19.37
+    },
+    "gain_153353_B": {
+      "unit": "1",
+      "value": 14.26
+    }
+  },
+  "outputs": {
+    "moreK_fit.csv": "6c05f537ddafa1ec06a2e8c393f0783f6f944a58deeec1b53c2d7502e08e61da",
+    "moreK_profiles.csv": "c606467e68934f272f825ac3d38d658455f95beea2a92afb9ada990387c86d7b",
+    "moreK_scores.csv": "57811e1c87a4351035802cc09069da9c0a852d0a5e69b8c7068fe8ce516779bc",
+    "moreK_tests.csv": "de79bcbff8970270237fa823c15365886b91b9fba07d0e9a92d2764cf84cdcd8"
+  },
+  "start_sha256": "1ce9170da529d74aea2a75884c7ed2ae7d307a27588de987c421b59ad3ca59cf",
+  "summary": "The 1.52085 candidate 153353 also predicts a large positive gain at the separate 2.02351 feature, identified in a later block outside the original companion scan. Both baselines improve in A and B. This feature is masked and has a possible telluric CO2 contribution. No comparable W2024 success in orders 77, 83 or 86.",
+  "trial_id": "ac553f7daf8444ef9939f40a06f371a2"
+}

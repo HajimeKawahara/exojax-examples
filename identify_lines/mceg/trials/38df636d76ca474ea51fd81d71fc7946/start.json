@@ -1,0 +1,57 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u rrisa.py rrSpring 'SDCH_2018*.tar.gz'",
+  "expected_outputs": [
+    "rrSpring_archive.csv",
+    "rrSpring.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "data/native.npz": "b3e8f7e403110aa4346ca6ea21a8bc6aa772af99199dd1f74383634d1ac7562b",
+    "data/rrisa.csv": "cddc13026e32a1cbded420306ee39a87ded95a42f4da6d35478482efe88362e3",
+    "data/rrisa/SDCH_20180421_0035.tar.gz": "cbd9db2c9afa068e0b556c4e3ee9442324b183e24de0faedbfbbf81bbf697357",
+    "data/rrisa/SDCH_20180421_0157.tar.gz": "aa84440e95720e20294d8d3bf347d5a3c5d70583903c7cdc418556c60037edcb",
+    "data/rrisa/SDCH_20180422_0051.tar.gz": "d31077568a9385e071741a735cadea0e50897269dddd91a8a262dac81621e703",
+    "data/rrisa/SDCH_20180422_0100.tar.gz": "a0454e56021103a203650e17ac393c37d68f9cdc8638ead79968c0105dfd0501",
+    "data/rrisa/SDCH_20180423_0039.tar.gz": "0e636a0263eb7945e02aa916d50a7c40fcfa17c1c7deff80e3dd5e89a18d4d43",
+    "data/rrisa/SDCH_20180424_0037.tar.gz": "57c3ac5dd577d63099c66be0e91d7097b288ef76c8c4ec275401ee4e43115a7f",
+    "data/rrisa/SDCH_20180424_0099.tar.gz": "d7d89f5887dd2d484cc260e2bfbd78cbe710777a3bfa282292684305e48003a4",
+    "data/rrisa/SDCH_20180426_0035.tar.gz": "15a62f52e0231d2e828083695d8aac999ddb10bf5dc2e30a40763f00b0b612dc",
+    "data/rrisa/SDCH_20180426_0138.tar.gz": "80caa28bf94bd77e62908bf8c2afa186ab58acaf24e6293f2841e67cc06e93c9",
+    "data/rrisa/SDCH_20180427_0035.tar.gz": "1e1d0b615ecea89661ff4cbcb3eb727b6769da8f0bb316fce6371e4217d06415",
+    "data/rrisa/SDCH_20180427_0097.tar.gz": "cad96ffc241a7908c771d82f8ec2088088bb35e3f56fe8e95e93bb3e02b65ee7",
+    "data/rrisa/SDCH_20180428_0041.tar.gz": "07528b720af6f6abf2f2f50df5397279fa51f50c75a2a2fb5a3567c6d22bd561",
+    "data/rrisa/SDCH_20180501_0035.tar.gz": "6260ee36799da0865c116275d38f8a5bd32d5985bcb817e1de1623bab9d02cd1",
+    "data/rrisa/SDCH_20180502_0035.tar.gz": "cc5527af9bd12314cfec46a5c0462b71b7c2da9633d4a86b21d550c8b53be07e",
+    "data/rrisa/SDCH_20180502_0107.tar.gz": "f1ca0affa20faafb18d606c9eedaf4006846234343b6bad14ac4f2885f09a64a",
+    "data/rrisa/SDCH_20180503_0001.tar.gz": "3d7dcb2f544b4b97e1d8969702b9568c167c10537017c952d7fcb409544c750b",
+    "data/rrisa/SDCH_20180503_0079.tar.gz": "855c90d851cafa34b66197b1ab9fd0da5ecaf1bf464b8692c73add2306af2839",
+    "data/rrisa/SDCH_20180504_0047.tar.gz": "9908320c9eb4ae0e7e2273971b2614c2b0b56ac777962664ff21f2d6e4eeb92e",
+    "data/rrisa/SDCH_20180504_0101.tar.gz": "66e6dfeea79b4646f03e2ab861b0dc06949e39c9d61c00550ae00a240622c45e",
+    "data/rrisa/SDCH_20180505_0039.tar.gz": "808a6840683a6755fc79b2bc17c260ba3c1598a85c0ca2e7e682d272c56b9037",
+    "data/rrisa/SDCH_20180505_0151.tar.gz": "ad571dbd36829151aa6f9cc53fe32962281f4363e3adfbc91e7e4ec6e9d79dd2",
+    "data/rrisa/SDCH_20180506_0049.tar.gz": "a090aadbb7db5b94f1635eddf482fcc4912a983544a790967a90d0949e6db12c",
+    "data/rrisa/SDCH_20180507_0050.tar.gz": "4ff107eccb2e2016640414511815eea3ff996a129044282e308b44d7f6525704",
+    "data/rrisa/SDCH_20180507_0086.tar.gz": "cd4abedf6a52370fafeee77b7da714dbed76bd4e5afed3a096c9f7d993d328e8",
+    "rrisa.py": "218419089ffaa26f6ba4ae6f233621d65c7c814167c90d1d69c07a3e40f36cfe"
+  },
+  "parent": {
+    "finish_sha256": "ff7cc787ff1e4052ebeff0b14dc0b3f0fc092b2dc04c85241dfb36cb10092490",
+    "trial_id": "3efed8b6e9c441659e30ab3d350eb0eb"
+  },
+  "scope": "Check the public RRISA FITS wavelengths, dates, component labels, standard and Vega correction identity in both bands. Record overlap with the 2018 study by date and barycentric velocity.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "period": "2018",
+    "python": "3.12.2",
+    "survey": "IGRINS RRISA v3",
+    "xmatch": "5734fc359a55be16e8d9a94328c6f4ff4cfba021"
+  },
+  "started_at": "2026-12-21T05:29:31.844624Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "38df636d76ca474ea51fd81d71fc7946"
+}

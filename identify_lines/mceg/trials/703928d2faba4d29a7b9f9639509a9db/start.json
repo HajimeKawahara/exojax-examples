@@ -1,0 +1,80 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u bandheads.py",
+  "expected_outputs": [
+    "bandheads.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "bandheads.py": "d75be15581144cc23d7ffdf4dad6f007a7690204a9b33a811c9b73301021a72e",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/12C-16O__Li2015.pf": "0a6c56318875a4cf6bfc7f8aa9b5609865025c922bf0ccf42f6b017c1ed29b43",
+    "data/12C-16O__Li2015.states.bz2": "13af2d92a1e462232a5d8eda96c24a5099f57ed7685b03ce3628d277656f2fdc",
+    "data/12C-16O__Li2015.trans.bz2": "20a9aa869fdede362300a26f818bad21130f1f2b73f477d38b2d39d8bb361410",
+    "data/12C-17O__Li2015.pf": "b33a3df77a0fc54be9280670def22cc3cf3e615978cc8e4fd3d63d0b70bb9be2",
+    "data/12C-17O__Li2015.states.bz2": "9abf43e63afd984342b25402512e8135962d4354d6512edd5bf5a295be22cec9",
+    "data/12C-17O__Li2015.trans.bz2": "c19d8679e21123627b65c6f503930e2a0fe0387dc35a65c45b33f016f46c7e56",
+    "data/12C-18O__Li2015.pf": "94a73ee2089b0f7664fba910d5f18ae9f276a947abbd5a3459062ecdd3602ef6",
+    "data/12C-18O__Li2015.states.bz2": "809e2083c5839435ab60ec512da18532e6bf92598a3fb4e11bbf814a1412bd31",
+    "data/12C-18O__Li2015.trans.bz2": "09c0ad5533f1ec2d30706aceec4dbeb5cabdc652c5076525c9e9ac9759463d96",
+    "data/Luhman16A_m111_dataandbestfitmodel.dat": "9beef29f7fe429009ffad8cc7fcfbad78263b07cb70d46fbaf3b35001c2cb116",
+    "data/Luhman16A_m112_dataandbestfitmodel.dat": "3483a8a41d288d8911abe55aa903e839ff0adb75169dd1acf57b9f896e89029f",
+    "data/Luhman16A_m113_dataandbestfitmodel.dat": "ba653518f23a7d4ac6acf9918215f26165f63084501d5f74e26a181e65d3fb42",
+    "data/Luhman16A_m114_dataandbestfitmodel.dat": "da1db326d5f2f45e7bd6670074b744c3e453b36f012eebd62ddf8abe2f4c212a",
+    "data/Luhman16A_m115_dataandbestfitmodel.dat": "48df67312f53f85302fd459dca6e3377f20c18bac8988e968f926ea316440ceb",
+    "data/Luhman16A_m73_dataandbestfitmodel.dat": "1fea4cd52263c1c0febb2e798c29703d6b6e6fb70c3dcc719736ea53cfcaa9bb",
+    "data/Luhman16A_m74_dataandbestfitmodel.dat": "16b1c6f336209283c43ae8b3c4d31a5899e7d261cce61f320c43d6c76388bf1d",
+    "data/Luhman16A_m75_dataandbestfitmodel.dat": "c1d50730ba52bf4c1378c63a28d84ca298c718371146612ebb1706beeb39cd7f",
+    "data/Luhman16A_m76_dataandbestfitmodel.dat": "a708f849d9d908d0943454d4d62eae5ff12bf90a9b8f0215bc0fca9ecb1626de",
+    "data/Luhman16A_m77_dataandbestfitmodel.dat": "4ae73723f937a0d858af2560da606fb2473a9bbf5de56c73c88cc858e7f53a51",
+    "data/Luhman16A_m78_dataandbestfitmodel.dat": "2337a03fdf030137e2d9748d02b757492d139d12c6fdf73afd2250fe6bdf7d73",
+    "data/Luhman16B_m111_dataandbestfitmodel.dat": "92e708f224fea6afa138008183ff081eee7f28c7abd08d4bec9b799758425c3a",
+    "data/Luhman16B_m112_dataandbestfitmodel.dat": "eaaba78515b1f2136368242e392eebc775e3afba9cd77113b146cdbbc43ee153",
+    "data/Luhman16B_m113_dataandbestfitmodel.dat": "a7b0fd87ae22f4b2f58524d4df6c5fb5cb25873626c49bc1294072ceddebb092",
+    "data/Luhman16B_m114_dataandbestfitmodel.dat": "c2fc84fa2d21ede4f7fdc288776f2eab1ed7072d5321071bede7a7a8eb2a09fb",
+    "data/Luhman16B_m115_dataandbestfitmodel.dat": "01ed009b51aba77401bec09be6c8791bef1cb832800c096783f64efb66cda1be",
+    "data/Luhman16B_m73_dataandbestfitmodel.dat": "4893632eef92d022b4b718f70b80bb34fefdacb85eddf15f88d3e28629b39ae0",
+    "data/Luhman16B_m74_dataandbestfitmodel.dat": "779934c812b225e181c702a7332dda7921a4977537dd595ebc853db009d09a8a",
+    "data/Luhman16B_m75_dataandbestfitmodel.dat": "0d4297dfa9f597ea5a22a2de2b3dea076a82e7a77bf5b8cb5562ba753637d9e1",
+    "data/Luhman16B_m76_dataandbestfitmodel.dat": "f2b772fcdae0ffd8e7bde01734b4802352a0fa4ae3ff3dedf87e1e47c57864a1",
+    "data/Luhman16B_m77_dataandbestfitmodel.dat": "13149cec102c18922e92d7592c042e4155fc4ddf712fa8a8418ae8eda5241903",
+    "data/Luhman16B_m78_dataandbestfitmodel.dat": "9f755768e90d77ab82e78dff99c49a2577a8b889fb7f2fed9fbe84ff267df000",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "c506ba1c2d2ff861eb64a1c8396485e9e072ae662e3eb74eec3bc93f73e8200f",
+      "trial_id": "58f42ba7c06f4053a90e7210e3113620"
+    },
+    {
+      "finish_sha256": "1c0f6b10b0ceec3668dcd7445e889ababdcd149b8252e5111fd64504d30fec0f",
+      "trial_id": "b0a4624746bc41e38bb2ac760ea6874e"
+    },
+    {
+      "finish_sha256": "22ee30ae0154fc3c1ccbea5970e22d596eb64cb831cce34eadeb707dfe811134",
+      "trial_id": "d92a10b6a9bd4147a60c2150a8d36825"
+    }
+  ],
+  "scope": "The blue positive residuals at 2.29338 and 2.32248 lie at -19 and -23 km/s from the 2-0 and 3-1 CO heads. Predict a positive residual at -21 km/s from 4-2 (2.352295) and search the remaining heads with declining strengths. Separately check the negative 2-0 feature projected to +53 km/s. Freeze the centers before inspecting the other profiles.",
+  "settings": {
+    "backend": "CPU float64",
+    "blue_kms": -21,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "peak_halfwidth": 7,
+    "python": "3.12.2",
+    "red_kms": 53
+  },
+  "started_at": "2026-12-21T01:00:17.781633Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "703928d2faba4d29a7b9f9639509a9db"
+}

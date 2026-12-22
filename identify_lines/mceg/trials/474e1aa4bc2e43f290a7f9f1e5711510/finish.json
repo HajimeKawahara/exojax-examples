@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:20:24.613970Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "retained": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "tested": {
+      "unit": "1",
+      "value": 186.0
+    }
+  },
+  "outputs": {
+    "other104_A.csv": "7f2fdeb219a837039043570989086d93d1b0fb07dac990ecd1b1c4507dd158bd",
+    "other104_chosen.csv": "22c06e0550750d1b254233cac7e2a6f2fca32479f9a8ae4d3ef8ab157d82aabd"
+  },
+  "start_sha256": "4e099b85dd2508b518933e5513827abe26e9d09e75a3f633498c38722fe73c19",
+  "summary": "The A search yields three plausible overlapping network moves at 1.72719 um. 395436 has no original normal-mode labels and supplies the strongest individual network gain. Test all three on B.",
+  "trial_id": "474e1aa4bc2e43f290a7f9f1e5711510"
+}

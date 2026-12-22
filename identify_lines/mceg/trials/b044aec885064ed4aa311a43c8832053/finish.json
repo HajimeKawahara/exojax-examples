@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:36:29.149274Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "deleted": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 114.0
+    },
+    "matched": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "revised": {
+      "unit": "1",
+      "value": 37.0
+    }
+  },
+  "outputs": {
+    "revision_lines.csv": "527666330984591aaa46d638ff5f68910107edf9dd4fef7443c2e3197f076f6a",
+    "revisions.csv": "be8df79310dc87ccd27b82a28409fc80ebbc32df5ffb41448c136d1e091ec4da"
+  },
+  "start_sha256": "2f6e923e0501716244d02338a5f740d6da4ae1ad9861f311444cd20f3522f068",
+  "summary": "Cross-matched 37 changed and 5 deleted W2024 levels by all six labels. The 203837 and 192709 upper states at 1.56890 um are revised by -0.1853 cm^-1 from W2024, close to a previous ladder forecast. The deleted 227978 state is near 1.62739 um. Deleting a term from an empirical network does not remove its transitions.",
+  "trial_id": "b044aec885064ed4aa311a43c8832053"
+}

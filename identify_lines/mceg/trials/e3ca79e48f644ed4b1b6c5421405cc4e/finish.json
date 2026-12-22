@@ -1,0 +1,107 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:09:32.164666Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "control_pairs": {
+      "unit": "1",
+      "value": 80.0
+    },
+    "count1": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "count2": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "count3": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "count4": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "count5": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "count6": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "gain1": {
+      "unit": "1",
+      "value": -0.029103724110000003
+    },
+    "gain2": {
+      "unit": "1",
+      "value": 0.011233975234
+    },
+    "gain3": {
+      "unit": "1",
+      "value": -0.038155005665
+    },
+    "gain4": {
+      "unit": "1",
+      "value": 2.940239682873
+    },
+    "gain5": {
+      "unit": "1",
+      "value": 0.815392176385
+    },
+    "gain6": {
+      "unit": "1",
+      "value": 0.38538862597699997
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 80.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 5120.0
+    },
+    "wins1": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "wins2": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "wins3": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "wins4": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "wins5": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "wins6": {
+      "unit": "1",
+      "value": 12.0
+    }
+  },
+  "outputs": {
+    "rrContrast82_fits.csv": "bc5b5b4ff1ec4aebe2be020961c7cae23cb94397b0d4af2d43f3f13d36326936",
+    "rrContrast82_profiles.csv": "6119e38b0020996512cdc2d6295825df11aced9d3fea13fbd59cc8af97d22b0d",
+    "rrContrast82_scores.csv": "a233190e475deb6bb4a76848acd2178e3bad194c44e998906d40a7b57de54269"
+  },
+  "referenced_outputs": {
+    "rrContrast82_scores.csv": 1073976
+  },
+  "start_sha256": "b5695c2a24d34c36539af9ddf53b450387373b500f4c744ca8b0352a31523e47",
+  "summary": "Native column log ratios. Count exposures for CRIRES+ and dates within each IGRINS sample. Restrict to radius 50 km/s and transmission 0.85 except at 1.94519 (0.65). Zero denotes the original model. rrMarch 2.16681 far vs 0 gives 2/4 positive, median -0.0291. rrOuter 2.16681 far vs 0 gives 2/2 positive, median +0.0112. rrSlit 2.16681 far vs 0 gives 4/14 positive, median -0.0382. rrMarch 2.18466 far vs far_pair_old gives 4/4 positive, median +2.94. rrOuter 2.18466 far vs far_pair_old gives 2/2 positive, median +0.815. rrSlit 2.18466 far vs far_pair_old gives 12/14 positive, median +0.385.",
+  "trial_id": "e3ca79e48f644ed4b1b6c5421405cc4e"
+}

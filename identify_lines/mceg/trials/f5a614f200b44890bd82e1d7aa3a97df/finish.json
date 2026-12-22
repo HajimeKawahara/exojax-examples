@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:22:07.103437Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "files": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 4887872.0
+    }
+  },
+  "outputs": {
+    "fullRest.npz": "9b0c6045d9877dcd1d8720df9e0a2a251db0c0417f192a40f84e3e8aad41e19d",
+    "fullRest_counts.csv": "9269556174656ba8216b3a04e1b6677784fc1b69ac0a4f0b9055f4045e021394",
+    "fullRest_limits.csv": "9f28c291987ed09be9a52f7ce705e9abd9e4a2ec46e64d5d1e1ce9c2ae1d038e"
+  },
+  "start_sha256": "c62aee3ab53ea6351175973028da8313a349ea712b8d3e378c396f004d2e5da9",
+  "summary": "Among 4887872 in-band transitions, 4223491 come from the Harris HCN/HNC file. The ARLR hydrogen electronic list has no in-band lines. Use RACPPK and HITRAN for H2. Changes to OH positions of up to 7.97 cm^-1 make a match of individual calculated lines uncertain.",
+  "trial_id": "f5a614f200b44890bd82e1d7aa3a97df"
+}

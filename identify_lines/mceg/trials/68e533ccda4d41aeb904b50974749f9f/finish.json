@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:48:37.809448Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "epochs": {
+      "unit": "1",
+      "value": 93.0
+    },
+    "insufficient": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "usable": {
+      "unit": "1",
+      "value": 75.0
+    }
+  },
+  "outputs": {
+    "motion.csv": "f42ffb5bfddd58c80c60bae3411034521b77682095cbb2ca2d90e340ba2da091"
+  },
+  "start_sha256": "cc488a80b7a6459d46d6f27377e3593130b58983aeb47db458b4499ace0e8d52",
+  "summary": "All 28 orders have 93 paired spectra. First-order motion measurable in 75 of 90 component windows. Exclude 15 undersampled or gapped windows. The control slopes reach absolute 0.126, so use shifts only as contamination flags. Bootstrap intervals can differ slightly between order batches.",
+  "trial_id": "68e533ccda4d41aeb904b50974749f9f"
+}

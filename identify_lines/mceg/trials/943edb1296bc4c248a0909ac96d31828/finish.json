@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T00:22:26.566765Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "byte_identical": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "max_abs": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "products": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "repNhFitSpring.csv": "47547df2c28a8ad7b73b38683c95e2a8efbf28e34bb27f581933632e14b20a98"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "397945859712c57e499bc2964658f23b8dfb65b09b64ad52bbe27a1b8ba06618",
+  "summary": "Recalculated nhFitSpring with the original source tree. 1 of 1 products have identical SHA-256 digests. Maximum absolute numerical difference 0.0.",
+  "trial_id": "943edb1296bc4c248a0909ac96d31828"
+}

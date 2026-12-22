@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:21:28.974523Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "covered": {
+      "unit": "1",
+      "value": 18.0
+    },
+    "positive": {
+      "unit": "1",
+      "value": 9.0
+    }
+  },
+  "outputs": {
+    "coStar76.csv": "82f3c0e55d4296c42176fa50bdf4032607a358532a18145cdc1ea1a81645915c"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "0488410da00014c22924d35ea1bba34daeeb4fc87d0a19f97091f2a3fb091383",
+  "summary": "The CO 4-2 proxy improves 9/18 covered L spectra at 2.352295 for either methane list. Median q 0.016 and three HITEMP control fits at bounds. No robust cross-band confirmation.",
+  "trial_id": "4b5a409c7ce149aab7106ee6072593f2"
+}

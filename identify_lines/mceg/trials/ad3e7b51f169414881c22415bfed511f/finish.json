@@ -1,0 +1,42 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:24:21.517198Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "common_matches": {
+      "unit": "1",
+      "value": 265.0
+    },
+    "covered": {
+      "unit": "1",
+      "value": 402.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 310.0
+    },
+    "sources": {
+      "unit": "1",
+      "value": 21.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 474.0
+    }
+  },
+  "outputs": {
+    "thermal.pdf": "3d5f31d6d3781778b3d3b440cacc6472917350f31922284289a432b99ba25d6a",
+    "thermal_fits.csv": "b543c9acae4e4397f140f5756057825736460fef196b8e8cba39b79d4d736361",
+    "thermal_selected.csv": "8f66b9c29c81d4e62cd728e46331011189b68d5f51560832bad36f46853c38b3",
+    "thermal_summary.csv": "e0455622bc5db361d1f22c31158143ef5207f973b9db4f7c4316e2ca9dbf1637"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "2a2bd8bb4618152497f7330cf50f3524c35420f705b8474ffccd20a85ebeaf6d",
+  "summary": "310 complete order and source fits give 474 selected windows. Among 19 L dwarfs the predicted deficit near -12 km/s at 2.14736 um remains in all 19 with a common temperature selected outside targets, 16/19 with selection per order. Positive excesses recur near the 2-0 and 3-1 CO heads. The 1.62739 um L-dwarf excess is opposite to the A coadd and 15/19 of these order fits reach a bound. No L-dwarf prediction at 1.94519 um.",
+  "trial_id": "ad3e7b51f169414881c22415bfed511f"
+}

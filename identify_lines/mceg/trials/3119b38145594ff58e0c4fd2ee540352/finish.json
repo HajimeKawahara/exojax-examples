@@ -1,0 +1,49 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:50:29.583051Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "core1": {
+      "unit": "1",
+      "value": 0.00033793395615
+    },
+    "core2": {
+      "unit": "1",
+      "value": 0.00012059187665000001
+    },
+    "fits": {
+      "unit": "1",
+      "value": 64.0
+    },
+    "positive1": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "positive2": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "sites1": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "sites2": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "esoWBand81_fits.csv": "e0b1b895b7fa29a4161d7822c5d610682a5824c984d2126e5c6e86fab66139ec",
+    "esoWBand81_profiles.csv": "dd551413c647f939f5f713e52d3b770e104afb194fdb880b9049f1c5744046a0",
+    "esoWBand81_scores.csv": "023eab58ab5c3dc3d2e18b7a0c2f5f49316f2e88872959ac9c6b9747cff7bf72"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "56a98ee83dbf302aae9877fd3016977bccc562a6d5a307fa1a204cee6c64c718",
+  "summary": "Water widths transferred across the 100 cm-1 exclusion. With two core samples per exposure, report the dual extraction at R=60000. At 2.16681 and cut 0.85, median change 0.00034, positive gain in 5/8 traces. At 2.18466 and cut 0.85, median change 0.00012, positive gain in 4/8 traces.",
+  "trial_id": "3119b38145594ff58e0c4fd2ee540352"
+}

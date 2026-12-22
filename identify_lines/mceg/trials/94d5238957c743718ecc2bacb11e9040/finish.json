@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:53:05.747665Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "individual": {
+      "unit": "1",
+      "value": 71564.0
+    },
+    "summaries": {
+      "unit": "1",
+      "value": 3376.0
+    },
+    "visits": {
+      "unit": "1",
+      "value": 11.0
+    }
+  },
+  "outputs": {
+    "crires_limits.csv": "3c18dd370d89092653f5789dcb7e1307d664a3e14310d57911a33d6cac0173c8"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "b379b30d02f974adbfbbda92aa7f1f27bf1a2de1ce47714049d23b4cdcf22094",
+  "summary": "The reserve 2.34201 width gains survive finite changes on 8/11 visits for each component, with 92 to 95 percent of the squared response. Fully free competing gases, line shapes and broadening consume nearly all of the information. At 2.32248 the linked response in A falls to 0.2 percent with free intensity. Requiring four pixels on each wing leaves only 3 and 2 visits at 2.303749.",
+  "trial_id": "94d5238957c743718ecc2bacb11e9040"
+}

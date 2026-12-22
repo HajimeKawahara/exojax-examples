@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:56:04.284468Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "A_NH3": {
+      "unit": "1",
+      "value": 1.3911
+    },
+    "B_NH3": {
+      "unit": "1",
+      "value": 2.0894
+    },
+    "controls": {
+      "unit": "1",
+      "value": 1567.0
+    }
+  },
+  "outputs": {
+    "kHot79_A.npz": "dec1c9bf4ff4c08267f00d457124e4a81a6253d04be90e943e2ef3a22cf44488",
+    "kHot79_B.npz": "b6546d1195faff407842080627f65ba655900f4c2fd5da92911f2c65d2ad6c8d",
+    "kHot79_controls.csv": "911bd4cb8e129b354742a6c2f46004ab5bddfcffe1447ead66ff39da273ef214"
+  },
+  "start_sha256": "480b07ea7ab96992efc7061a635a7a870575f0547a443919081a7c1e846abb99",
+  "summary": "Order 79 uses the full ammonia background on the control fit. The 1567 control pixels per component give RMS 0.01154 and 0.01574 in A and B. Fitted ammonia is 1.39 and 2.09 ppm. The cloud pressure in A is near its upper bound.",
+  "trial_id": "789d2a9d123342c4a20ce4211029eba8"
+}

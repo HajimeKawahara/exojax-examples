@@ -1,0 +1,51 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u rrisa.py rrFeb 'SDCH_2020*.tar.gz'",
+  "expected_outputs": [
+    "rrFeb_archive.csv",
+    "rrFeb.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "data/native.npz": "b3e8f7e403110aa4346ca6ea21a8bc6aa772af99199dd1f74383634d1ac7562b",
+    "data/rrisa.csv": "cddc13026e32a1cbded420306ee39a87ded95a42f4da6d35478482efe88362e3",
+    "data/rrisa/SDCH_20200209_0050.tar.gz": "b75e4155ad2b8fe9c7b1b5c5baf957f93f9ca05517a678db2687ce5d795fca79",
+    "data/rrisa/SDCH_20200209_0064.tar.gz": "b10c5f543a0cfd767f57a258727c9f466ced92442d7f51307002e0ae605d8d1e",
+    "data/rrisa/SDCH_20200209_0076.tar.gz": "ca92642bc52613bab78dbf9aba0cded06364dfa380321910db3bd7ea6a54e09d",
+    "data/rrisa/SDCH_20200209_0078.tar.gz": "eb84924f4f1c0098de8f3be930780c23ab1be6733775630badf917a484863687",
+    "data/rrisa/SDCH_20200209_0090.tar.gz": "b34c96cb29467e1134f12e02607cffacf957f6982363d7430094e60075e73926",
+    "data/rrisa/SDCH_20200209_0102.tar.gz": "9e5bfac359deb694c61d0b784b37f3b835c0a3344ad719d562f780f5b9da421a",
+    "data/rrisa/SDCH_20200211_0051.tar.gz": "17355e962b88b5a0d0f885ca2e60b6790b61d7761b47a4d778e0a18403143aef",
+    "data/rrisa/SDCH_20200211_0065.tar.gz": "710a2d7d8bbdcf26bac6256474e8e7ff1f08d96fb0a900082a3dc0673c75478b",
+    "data/rrisa/SDCH_20200211_0079.tar.gz": "cdb62324fa5046d8e134bcc63777b19ace13233647e7845e12d5ab6cd5367126",
+    "data/rrisa/SDCH_20200211_0094.tar.gz": "397f1da10a6965401c82276075c9a2c1c70e6408f474c44fa7d12a4aba2c9402",
+    "data/rrisa/SDCH_20200211_0104.tar.gz": "f1effa902c54e6ae7304e567296c18b9cb050c5ab764961ab0aeee3c4876b9c1",
+    "data/rrisa/SDCH_20200211_0106.tar.gz": "96bf1a50ffcb9ba912e106fa5d54b7336cea4217cb69d0b029cc8274a090a3d0",
+    "rrisa.py": "218419089ffaa26f6ba4ae6f233621d65c7c814167c90d1d69c07a3e40f36cfe"
+  },
+  "parents": [
+    {
+      "finish_sha256": "ff7cc787ff1e4052ebeff0b14dc0b3f0fc092b2dc04c85241dfb36cb10092490",
+      "trial_id": "3efed8b6e9c441659e30ab3d350eb0eb"
+    },
+    {
+      "finish_sha256": "af485579a727f4d3774f87b09f1f38f04d132eaee7871c475be16c714b170f0c",
+      "trial_id": "61113649ba934d48850d745224cb6496"
+    }
+  ],
+  "scope": "Select exactly the 46 atlas orders, correcting the initial 47-order subset that omitted m94 and included m98 and m122. Check the public RRISA FITS wavelengths, dates, component labels, standard and Vega correction identity in both bands. Record overlap with the 2018 study by date and barycentric velocity.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "period": "2020",
+    "python": "3.12.2",
+    "survey": "IGRINS RRISA v3",
+    "xmatch": "5734fc359a55be16e8d9a94328c6f4ff4cfba021"
+  },
+  "started_at": "2026-12-21T05:28:50.679908Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "d71b164cb0a5425ca92bf59313c5a2b7"
+}

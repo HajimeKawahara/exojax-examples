@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:26:41.508351Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "nights": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "orders": {
+      "unit": "1",
+      "value": 46.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "rr21.npz": "fed5c6f7a9c85f09f78f8b791d74c241a78239392c05120c02b9f209dd388252",
+    "rr21_archive.csv": "d17e00b34ba11c854608ceba3793956420690d0f011812ce344e13bb69b0940b"
+  },
+  "start_sha256": "91ddd12074a93e699b2eb744f63b7460ac0e7b7d150097970a792417cf31a720",
+  "summary": "Eight RRISA extractions of 16A and 16B pass the pixel and metadata checks on all 46 orders. These four observing nights in March 2021 are separate from 2018. Three nights use HIP 53836 and one uses HIP 51422.",
+  "trial_id": "275bba8393854bd29f568569fd1399bd"
+}

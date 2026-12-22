@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:52:08.546567Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "anchor_sum": {
+      "unit": "1",
+      "value": 133.8
+    },
+    "ref_ppm": {
+      "unit": "1",
+      "value": 90.0
+    }
+  },
+  "outputs": {
+    "sAnchor_samples.csv": "d46fa447546c9f653196d8545eef7c87b84da93ad564e54f68cc86326585f7b0",
+    "sAnchor_scores.csv": "4ed0da7b7fa1c158d4787d5940fe52637136c774945dbdf6fd41438500bc1803"
+  },
+  "start_sha256": "0a3e960fa0b4fca6964a13df55e25c8f40b27cf19e49f4c76b03927d64e59274",
+  "summary": "The section 4.2.7 positive control alone selects 90 ppm from marginal A+B (+63/+71). This compensates for the simple atmosphere and is not an abundance retrieval. Carry 90 and the original 25 ppm unchanged. H2S alone worsens the 1.592589 water companion (-10/-19).",
+  "trial_id": "3bc6f5753504402985cc8d6b10f851bd"
+}

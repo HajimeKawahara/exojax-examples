@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:15:17.179680Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "failed_A": {
+      "unit": "1",
+      "value": -7.23
+    },
+    "failed_B": {
+      "unit": "1",
+      "value": -4.31
+    },
+    "new_A": {
+      "unit": "1",
+      "value": 76.69
+    },
+    "new_B": {
+      "unit": "1",
+      "value": 68.23
+    }
+  },
+  "outputs": {
+    "testLinks_fixed.csv": "478efbb6005763ef735cd8459548dfecc2fa13d66f75e2a328197c87e5df4a45",
+    "testLinks_samples.csv": "a96271aea9daecb574ce935d4332f4b7015c1301e1bfcd7c62a4c4566385198f",
+    "testLinks_scans.csv": "a5330f866dce790a2b8fd93bef1eb28bf798a8fc766bef7f005f48d6a0198a58"
+  },
+  "start_sha256": "975d3f1d7ed37a3e5cd5b6225d538fe57c557086644663da54baabe551180b13",
+  "summary": "The prelocated 1.798287 companion strongly supports 153353 (+76.69/+68.23 joint, +75.05/+58.87 conditional on clear pixels). In m94 the blend fails (-7.23/-4.31) and fewer than eight clear pixels remain. The weak 289313 line near 1.782616 helps the reference but not the direct model.",
+  "trial_id": "0e4c9fca0b9349e7a7cc6c48929d4459"
+}

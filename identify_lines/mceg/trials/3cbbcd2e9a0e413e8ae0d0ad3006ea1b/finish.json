@@ -1,0 +1,34 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:29:03.274314Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "co_cm": {
+      "unit": "1",
+      "value": 4265.398458
+    },
+    "solar_usable": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "water_cm": {
+      "unit": "1",
+      "value": 4265.391061
+    }
+  },
+  "outputs": {
+    "blue_co.csv": "7e9022ede831ae817955f6f99c72973e484f3b4f35a52f83960d6ae93aabd8b5",
+    "blue_edges.csv": "5f4490cd3a2c7e8ca806f42b46f2daa6a81a869109e1d17eb0fbb753c402d27d",
+    "blue_spot.csv": "bfbf264f086d72b964f5588e221cbe844676217d80b922ce6c8968ecbc66a71b",
+    "blue_water.csv": "be787582b24d0ab2c0a709f3402009560bb6c622a1d811dc9a790404ece1330f"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "690fdc2f917592f7a77c70318a3dbbb1c37eea8e2a9403839f54a4b64117d554",
+  "summary": "The 1500 K W2024 intensity-weighted centroid is 4265.391061 cm^-1, -25.456 km/s. The 363984 splitting has a virtual constraint. The shared 2006 feature is 0.053 cm^-1 below its predicted position. CO 3-1 R(82) at -25.976 is weaker per molecule by a factor of 1322 at 1500 K but only 10 at 3200 K. NSO spectrum 1 has neighboring R(83) and R(81) depths of 0.233 and 0.250. All four central profiles have at most 75 percent support on the interpolation grid. No clean solar line center.",
+  "trial_id": "3cbbcd2e9a0e413e8ae0d0ad3006ea1b"
+}

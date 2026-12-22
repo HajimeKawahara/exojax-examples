@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:38:58.331468Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": -3.9673908654999996
+    },
+    "psf": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dualSulfGrad_fits.csv": "ab6cb96ed0de0ca9989f3f28fd109669c27282218186f25ef3dbb06e6a8a6f25",
+    "dualSulfGrad_profiles.csv": "c80f931af8ebf091c71bbb059dd88102de50b92c99d8098921e9ab5338d06e76",
+    "dualSulfGrad_scores.csv": "86b39c1a404ab8293241fb66eb861ce415a651a55898e90b558bc275ef2247c5"
+  },
+  "start_sha256": "84cca51eb4905de3ad16ee441f6d75ddef2b36c525b014b3c85b019faab68f4a",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 1.98139 no_seven 1/48 (0 A, 0/14 nights, 1 fixed), 3/48, -3.97. 1.98139 width_seven 20/48 (14 A, 4/14 nights, 5 fixed), 25/48, -0.00854. 1.98139 alt_seven 31/48 (9 A, 12/14 nights, 4 fixed), 27/48, 0.0137. The preference for keeping the blend persists in the separated 2018 traces. Changing only its widths has little effect.",
+  "trial_id": "a184582a0dc74ce09b6cefaf0258b865"
+}

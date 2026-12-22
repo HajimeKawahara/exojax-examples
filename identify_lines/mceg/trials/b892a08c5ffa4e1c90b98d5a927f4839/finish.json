@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:44:53.474732Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 437.0
+    },
+    "targets": {
+      "unit": "1",
+      "value": 54.0
+    },
+    "targets_4": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "umbra42_fits.csv": "e45b958ac858ab84aa6e27651d8268c4e46f5db808e1e0a642557ea65617fd78",
+    "umbra42_targets.csv": "05b53c75510770cd0f46a009bda47ec31874b8aababd76912e986c96784bb6be",
+    "umbra42_tests.csv": "e7f539c95f3706dacfa5ff9b3c06aaefc6cb6fb04f353d226ed64b03cca6fff2"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "0189231c0a68cfcadafbc64913354bb5bfa2406b2e2cdf343239125ea912e69b",
+  "summary": "54 target and 437 control comparisons over the two FTS spectra, three temperatures and two absorption models, with 6 target comparisons in spectrum 4. The blue water component is supported in spectrum 4. Region 3 has poor atmospheric transmission.",
+  "trial_id": "b892a08c5ffa4e1c90b98d5a927f4839"
+}

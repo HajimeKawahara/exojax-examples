@@ -1,0 +1,43 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:51:28.288086Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "full_sites": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "local_extra": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "matched": {
+      "unit": "1",
+      "value": 6016.0
+    },
+    "strength_better": {
+      "unit": "1",
+      "value": 18.0
+    },
+    "width_better": {
+      "unit": "1",
+      "value": 18.0
+    },
+    "width_bound": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "strength_days.csv": "f466d25c6b799314f1bff3933481c428cd66efc0e75af1530eebc6607869c968"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "dde026028b60c8d795fca0179f166dee985319f0ca791abcbc2154f2b85c1fc9",
+  "summary": "The 6016 original response pairs reproduce to 5e-10. With the target order excluded from the local response fit, either line strength or width alone predicts improvement at 2.34201 on 18/20 dates. The width coefficient median is -0.9225 times the +20 percent finite response. Its predicted core is +0.0101 vs +0.0136. Eight daily coefficients touch a bound. Joint transfer improves all dates but only 3/14 site medians overall, and an additional 10 percent local weakening helps 16/20 dates at 2.34201. Width and intensity are not separated and the negative width step is linearized.",
+  "trial_id": "82666de25cb040a6b40fc51c1c031208"
+}

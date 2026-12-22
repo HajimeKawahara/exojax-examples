@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T00:23:06.828601Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "comparisons": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "dates": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "seasons": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "contrast_dates.csv": "45deee652b03c13046566250a02ca8e79391f78278038b2b49e16dc7280f9698",
+    "contrast_seasons.csv": "f6cd46b2ebe53a97217e3811fbcf15a8474527f4c81d3ef7d29c553356dde971",
+    "sign_sensitivity.csv": "2775f1897e38573e942670ded9553af58d0c08360d24c8a6bee886da449645ad"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "71704ccab9fa68c8bbcb59f9af45488916df48ad5b2da301dfee1425e2f47246",
+  "summary": "Exact illustrative sign enumeration gives 20/20 dates for the selected H2O and H2S comparisons and 14/17 and 16/17 for NH3. All four are 3/3 at the season level, with a smallest one-sided tail of 1/8. The assumptions and selection history preclude using these tails as global significance.",
+  "trial_id": "753e23d4d890480cac863b1f879b8c4b"
+}

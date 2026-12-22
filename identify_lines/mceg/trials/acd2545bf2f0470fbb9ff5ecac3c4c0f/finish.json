@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:56:41.936352Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 40.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": 0.1495956105
+    },
+    "psf": {
+      "unit": "1",
+      "value": 39.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 23.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dual78_fits.csv": "88528af79d93e3281d639ed991b830d45a499d00b5367edcd8a5bf2e22d487e0",
+    "dual78_profiles.csv": "877c0ca66eedb035fccdf6624d31fe7f67fb0684a77a0a4abc7f46a4740336b9",
+    "dual78_scores.csv": "364df2ae7e9d9158745508b9c224991dd2e8905ff42a3a6bd9a5bc20d1cc4f60"
+  },
+  "start_sha256": "ba022744022943ac7964c6a4c0f2507f74cc334aa2b4772c0eaa30b33fefe1f7",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 2.29338 mix 39/48 (23 A, 13/14 nights, 47 fixed), 40/48, 0.150. 2.29393 mix 40/48 (18 A, 11/14 nights, 27 fixed), 33/48, 0.0774. 2.29338 no_ch4 21/48 (12 A, 5/14 nights, 11 fixed), 31/48, -0.0284. The mixing response improves the 2-0 blue shoulder. Its median core response of 0.010 is smaller than the 0.032 residual. The red window changes by less than 0.001 in the core.",
+  "trial_id": "acd2545bf2f0470fbb9ff5ecac3c4c0f"
+}

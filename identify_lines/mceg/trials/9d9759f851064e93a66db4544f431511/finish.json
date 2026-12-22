@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:49:58.155948Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "K1000": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "K1100": {
+      "unit": "1",
+      "value": 6.2
+    }
+  },
+  "outputs": {
+    "t6pinK_profiles.csv": "08bbdc5b980726455185070cb098b5a1b730b341d34f7a717ed9d92cc8bb853b",
+    "t6pinK_scores.csv": "781a3666571c07cc9b41ddcdc66599bef9350b7c41614f7f5f6dca515c2c5649"
+  },
+  "start_sha256": "67fd57e15a5f0fe18f277104bcf7aafad068fe08ff0d462ac18f2f8421943b82",
+  "summary": "The 289313 K transfer remains positive in the T6 spectrum under both Bobcat backgrounds. The 2.02351, 2.08698 and 2.08420 tests give small gains. The trend update for 2.057805 slightly worsens both.",
+  "trial_id": "9d9759f851064e93a66db4544f431511"
+}

@@ -1,0 +1,57 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -c '\nimport pandas as pd\nfrom pathlib import Path\np=Path(\"mceg/evidence\")\nd=pd.read_csv(p/\"identifications.csv\")\nq=d[d.count_once & (d.assessment==\"unresolved\")].copy()\nassert len(q)==q.target.nunique()==18\nassert q.target.eq(q.rest_um).all()\na=pd.read_csv(p/\"absorbers.csv\")\na=a[~a.gas.isin([\"H218O\",\"H217O\",\"HDO\"])]\nm=a.pivot(index=[\"order\",\"target\",\"gas\"],columns=\"component\",values=\"predicted\").reset_index()\nm=m[m.target.isin(q.target)].copy()\nm[\"min_gain\"]=m[[\"A\",\"B\"]].min(axis=1,skipna=False)\nq=q[[\"region\",\"order\",\"target\",\"shape\",\"flag_A\",\"flag_B\",\"note\",\"raw_A\",\"raw_B\",\"pixels_A\",\"pixels_B\",\"truncated_A\",\"truncated_B\",\"edge_nm_A\",\"edge_nm_B\"]]\nq.to_csv(\"open.csv\",index=False)\nm.to_csv(\"prior_gases.csv\",index=False)\nprint(len(m),m.gas.nunique(),m.min_gain.max(),(q.raw_A>0).sum(),(q.raw_B>0).sum())\n'",
+  "expected_outputs": [
+    "open.csv",
+    "prior_gases.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "mceg/evidence/absorbers.csv": "8745a147830dae3d49c6e3f2e9d00ed4701d247f000c7bb9771827365c6d9c47",
+    "mceg/evidence/identifications.csv": "6a6300ee87d78a0b78bdc6da6ac51be614dd97f0394872f4aaaf72b3db499dd4"
+  },
+  "parents": [
+    {
+      "finish_sha256": "4b738e8862b73492c92460b53f099ecac7091eef62e42e3b7bbb27763debdb6a",
+      "trial_id": "9b4c9f1238544e719c2602c20e0848df"
+    },
+    {
+      "finish_sha256": "96cf3f49c817d0436115e4375191452bb0f50fc21206d207f94138dd7b9bd74a",
+      "trial_id": "907d3500dde5487f999d2b0bbd74ae3b"
+    },
+    {
+      "finish_sha256": "6817ca00f5e604178c8dbfcb6bd9b71871464a39afe694208612e4194dd89e02",
+      "trial_id": "f551ed3469794e98a438a0fb63f8c1b0"
+    },
+    {
+      "finish_sha256": "d7690a4a42da22a3b172cb10423c66cef73cae5bec89853c1a29953bbd0a7690",
+      "trial_id": "77dc5ad5e32147bf93adb9fcd7ac157f"
+    },
+    {
+      "finish_sha256": "353fb204c56966e64dedb1c4b98a190eb9c447e6c4fd79bc96a2251fe66823a0",
+      "trial_id": "11a6dc8f48084e38996e0556820d0c0e"
+    },
+    {
+      "finish_sha256": "c9173f004de5e872790887ca7ab2295b8357957d6432977542b3d6f6430e97ee",
+      "trial_id": "0b0422666064433e972fe946d1f99962"
+    },
+    {
+      "finish_sha256": "b17c7b8bc5ecf3bc40f365f45d30a1d45e32d6f163fcdc61bba0e4884cb95ed8",
+      "trial_id": "8fc938fd6eec4a30bb0ae22404ba283b"
+    }
+  ],
+  "scope": "Freeze all 18 unresolved Table 4 regions for a separate search. Retain published classifications, available center signs and truncation indicators. Audit the earlier optically thin non-water predictions, which used only the off-target amplitudes. Do not use this audit to drop any region.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "original_frozen_selection": true,
+    "python": "3.12.2",
+    "regions": 18
+  },
+  "started_at": "2026-12-21T03:39:17.813354Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "7d9d0209057d4ed1afea43d123a7a5a8"
+}

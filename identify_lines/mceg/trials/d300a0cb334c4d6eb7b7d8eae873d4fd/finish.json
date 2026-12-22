@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:25:24.091000Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "median_seeing": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "nights": {
+      "unit": "1",
+      "value": 11.0
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 41.0
+    }
+  },
+  "outputs": {
+    "classic_reserve.csv": "a4b99e6973b380b02bfd56d88602655c4177244995559cefef415eeb488677a1"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "275344a9838ec8f70d4613d3b4e395d45217bda7107f7378edc4a18fc1139c92",
+  "summary": "Reserved 41 additional full pairs across eleven nights with no frame overlap with the pilot. Median of the worse seeing in each pair is 1.00 arcsec. The nights and calibrations overlap the pilot.",
+  "trial_id": "d300a0cb334c4d6eb7b7d8eae873d4fd"
+}

@@ -1,0 +1,37 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:52:37.100008Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "jointA": {
+      "unit": "1",
+      "value": 4.39762
+    },
+    "jointB": {
+      "unit": "1",
+      "value": 7.14568
+    },
+    "projectedA": {
+      "unit": "1",
+      "value": 2.634
+    },
+    "projectedB": {
+      "unit": "1",
+      "value": 3.76975
+    }
+  },
+  "outputs": {
+    "compareNH381_positions.csv": "f3b675de1cdd69c3753166195e467742c8423d70f406e2687db94d5a1d912bd7",
+    "compareNH381_profiles.csv": "5e5eeab941a31756daa062c9cad06c146f3e7f5a0af7e1cc8e109ea6337f3807",
+    "compareNH381_scores.csv": "704bfc0c336906636eab4148dc8422d05b5258df46d34ba8f9f1b36a5dfe338b",
+    "compareNH381_versions.csv": "2120f671d9c1a89c9dee54d07063196eaa1358b87cfb05dd9afd63e9aef687f6"
+  },
+  "start_sha256": "27ca9ebc438ea7e67e1705c83a98ace6315bfe691e50d2fcc5dc420307e14e01",
+  "summary": "Both pre-2025 CoYuTe catalogues overpredict the absorption at 2.18466 micron relative to current positions. The 2020 update gains 4.40 and 7.15 on the atlas, 2.63 and 3.77 after marginalization and projection. It explains only 0.013 and 0.015 of 0.052 and 0.083 in the core. The isolated NH3 spectra favor an earlier release but do not select one consistently.",
+  "trial_id": "17ca913ea6f9455aa585fa4edfb1bbde"
+}

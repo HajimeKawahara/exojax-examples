@@ -1,0 +1,19 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "spot50.npz": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/spot50/spot50.npz'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T19:38:13.514716Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "referenced_outputs": {},
+  "start_sha256": "b96b94fe099c0d68fea041995399c6e6d2669ac4fade90b3aa23051ea93107a2",
+  "summary": "spot50 command failed. See recorded output capture.",
+  "trial_id": "c27c6c016fcf4a8d9b40ed5cbcc6fa0c"
+}

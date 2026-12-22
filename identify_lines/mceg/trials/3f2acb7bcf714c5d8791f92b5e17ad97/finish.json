@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:20:26.576888Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "full": {
+      "unit": "1",
+      "value": 37.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "proposal": {
+      "unit": "1",
+      "value": 37.0
+    },
+    "spatial": {
+      "unit": "1",
+      "value": 37.0
+    }
+  },
+  "outputs": {
+    "nodFit103_fits.csv": "33bd5c56c39cbdedf415b7f1352a6b92f9ea8e42753ad64a4c6f2076fc870e9e",
+    "nodFit103_profiles.csv": "5d175bab644f509b325fac223022812d5e460ebd53d5f126bab21840d037d94b",
+    "nodFit103_scores.csv": "f1e26727ec748bb5baef7a58050efee331f827cf499649c89b7e68cc24dea612"
+  },
+  "referenced_outputs": {
+    "nodFit103_profiles.csv": 2988313
+  },
+  "start_sha256": "e6ca882b636384c6623bd6a15cfea82e9ac5cda8d4968f8aea87ff9e1d4b6a1e",
+  "summary": "Common throughput matches the parent PSF scores. At 1.73535 the 351571 displacement improves 37/42 profiles across all three throughput models. The predicted core change of about -0.0159 is smaller than the -0.0362 to -0.0328 median deficit. The control-spectrum limitations still apply. Counts follow common, separation-scaled and full nod response in that order at transmission at least 0.85.",
+  "trial_id": "3f2acb7bcf714c5d8791f92b5e17ad97"
+}

@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:37:54.395344Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "H": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "K": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "handoff.csv": "9d7bac18d36d9ab4ba7380e20a7dfc2dbaad32cb418c4708e2c2a6754dce5c17",
+    "handoff.txt": "405bfa44511d67b280a92d0ae6432482a0996d9b401a62179ecf9ae1d3e83f19"
+  },
+  "start_sha256": "64ba7824651ca3099c32922dca0a5d41a2118436cb71ad80609cd27f29ac0a59",
+  "summary": "Both restored parents reproduce all 22 supplementary scores for both baselines within 1e-4. Updating both endpoints gives 254.77 and 87.53 in H and 37.88 and 20.12 in K. Only the H pair has a UCLH2O296 column-4 entry in the handoff. The K window does not meet the clear-pixel threshold. This verifies the calculation, not a new detection.",
+  "trial_id": "e8a3cdc22c2d4bbdb2763533ce5aa7bc"
+}

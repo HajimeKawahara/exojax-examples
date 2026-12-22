@@ -1,0 +1,41 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python order_overlap.py jOverlap jThirteen118 jThirteen119 1.51877",
+  "expected_outputs": [
+    "jOverlap_A.npz",
+    "jOverlap_B.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "data/jThirteen118_A.npz": "45a539cb90ee1db8d4a9236fbc83772ac24856a57ce6c2d920112260aac233de",
+    "data/jThirteen118_B.npz": "a3cba8e8c3b09e0090afa46bffd7cedc51c66cfd59a68bdf1801548c5f2b1475",
+    "data/jThirteen119_A.npz": "145a2c68316a933d0d4a92db3ed4ba6c4ecaaaaa26547bbe0113a43d8f23a435",
+    "data/jThirteen119_B.npz": "a8e45d760342ce44d63215bf747758eba3b8e2e7fa7d20a649905fd42448b4ac",
+    "order_overlap.py": "f6edb954cfe89898b5862475a2cecb9f1d7826273e09525e2576aa7c56267f6f"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "4c345cb2bd895fd0405095c6264c8fa16a909b4cb1941efb1820a9df83522cef",
+      "trial_id": "fdedd4ab1fd3474b9a5ad5071f8bd740"
+    },
+    {
+      "finish_sha256": "e1f63af5793f05920740c56ce812b412f6f4aeb89624e370403de9cf4414b0bd",
+      "trial_id": "5bb8fe0604dd415ab77615d457245ab4"
+    }
+  ],
+  "referenced_inputs": {},
+  "scope": "Transfer the red order across 1.51877 and keep individual gas and water responses over the overlap.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "site": 1.51877
+  },
+  "started_at": "2026-12-21T17:45:31.105230Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "84be7161564745399c29bc4baba9d1b6"
+}

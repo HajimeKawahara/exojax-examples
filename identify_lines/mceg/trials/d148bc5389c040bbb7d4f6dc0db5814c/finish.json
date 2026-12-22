@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:53:49.033914Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "box_shift": {
+      "unit": "1",
+      "value": -0.04
+    },
+    "days": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "sites": {
+      "unit": "1",
+      "value": 19.0
+    },
+    "tri_shift": {
+      "unit": "1",
+      "value": -0.045
+    }
+  },
+  "outputs": {
+    "nh_anchor_fit.csv": "6b97f3b3fb409471cf223d7281c6bbce8139db76ce744efd2a78788ab9340a36",
+    "nh_anchor_profiles.csv": "7e8199689bb337435a068e24a477055f792022102053c830ee30e20de40828a9"
+  },
+  "start_sha256": "1659cb2d38d93958dd4cb31eff3b1c9cf423b1e620942e8a02ca46ac18a0d151",
+  "summary": "All effective width and shift fits are interior on precise CoYuTe anchors. The two days give -0.040 cm^-1 for boxcar and -0.045 for triangular. In the 2.18466 um window the current positions reduce pooled high-pass log10 RMS from 0.0262 to 0.00662. Near 2.14736 omitting the uncertain lines improves RMS from 0.00540 to 0.00416. Test this separately on the stars. The apodizations share scans.",
+  "trial_id": "d148bc5389c040bbb7d4f6dc0db5814c"
+}

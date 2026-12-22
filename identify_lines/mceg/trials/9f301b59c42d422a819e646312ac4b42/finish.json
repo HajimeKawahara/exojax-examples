@@ -1,0 +1,45 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:19:42.552045Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "both": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "covered": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "dates": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "order81": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "order82": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "validation": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "pairSlit.csv": "491f5adfc9640f4cf780e9d83116433d5c7b6e7ef7715017eff477f2d8e39158"
+  },
+  "referenced_outputs": {
+    "pairSlit.csv": 1167555
+  },
+  "start_sha256": "98b9edba17b8c3265da7fc0a285388917eecbfb07db225b1afe610303ffe1dfc",
+  "summary": "On identical velocity samples at transmission >=0.85, selecting the calibration by daily median off-site order discrepancy also selects the smallest validation discrepancy on 6/14 dates. With at least two central and two blue samples and a linear local continuum, moving the pair helps 6/10 dates on order 81, 5/10 on order 82 and 3/10 on both. These order comparisons use the same observations.",
+  "trial_id": "9f301b59c42d422a819e646312ac4b42"
+}

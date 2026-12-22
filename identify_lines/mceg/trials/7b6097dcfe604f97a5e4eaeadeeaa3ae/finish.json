@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:20:18.908230Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "full": {
+      "unit": "1",
+      "value": 33.0
+    },
+    "mix": {
+      "unit": "1",
+      "value": 36.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "spatial": {
+      "unit": "1",
+      "value": 35.0
+    }
+  },
+  "outputs": {
+    "nodFit78_fits.csv": "9435c5938a332756d6d2e41566b2b88ba9ee61c8df86cc74432bb91a2a0f41bb",
+    "nodFit78_profiles.csv": "e517f4caa349db8e60c7a304cbb87736c166df7c7637390a19668647be1ff642",
+    "nodFit78_scores.csv": "89e7f965e807851b5a40e5b61758ff712b0b4ca8813f80c6df1f679a3dd9c6ee"
+  },
+  "referenced_outputs": {
+    "nodFit78_profiles.csv": 5156599
+  },
+  "start_sha256": "9a534cec7f79336273fd06bd5f45173132b5600816fc24a7f4bbaa19abd5f861",
+  "summary": "Common throughput matches the parent PSF scores. At 2.29338 CO mixing helps 36, 35 and 33 of 42 profiles. The predicted change near 0.00973 remains much smaller than the median excess of 0.0302 to 0.0331. At 2.29393 the counts are 36, 34 and 32 but the core effect is below 0.0005. Counts follow common, separation-scaled and full nod response in that order at transmission at least 0.85.",
+  "trial_id": "7b6097dcfe604f97a5e4eaeadeeaa3ae"
+}

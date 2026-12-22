@@ -1,0 +1,25 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:05:19.047469Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "lines": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "exact81_A.npz": "5383bbe8c63af20373d577b4653100ee69772822538434b9a0312a96469d7b9e",
+    "exact81_B.npz": "57a809985a559922cc8aac7e9658aedb4c01623b1caad5493a647a59d4406e2c",
+    "exact81_lines.csv": "e0b7ca10e3f272420549b2149c31e30d2c1b74c94921e716687447039afb36ca"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "26746ebf844fd923fa46155da030dd26d83e0a3960e67a216887755f485e451d",
+  "summary": "Reproduced the disk flux with all NH3 positions updated. At 2.197475 and 2.176446 together the peak intensity response reaches +0.00519 for A and +0.00385 for B. The narrower profiles change the flux by up to +0.00204 and +0.00203.",
+  "trial_id": "09b3a62751434055bd8b528a77d9cb28"
+}

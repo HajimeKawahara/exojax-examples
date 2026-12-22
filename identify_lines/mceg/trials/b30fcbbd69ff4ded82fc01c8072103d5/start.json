@@ -1,0 +1,103 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 13 taskset --cpu-list 15-19 python -u spot_shift.py osH 2700,3000,3300 56 57 61 64 65",
+  "expected_outputs": [
+    "osH_scores.csv",
+    "osH_profiles.csv",
+    "osH_fits.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "anchors.csv": "f9fa2512256850494db6134ca99d0d7a2dd9fe9f78674c8efc87e39618f79d59",
+    "anchors.py": "5aef82040c1d74298a73c86016df8230ca14744c9266bac4ac986c78a368bc94",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/12C-16O__Li2015.pf": "0a6c56318875a4cf6bfc7f8aa9b5609865025c922bf0ccf42f6b017c1ed29b43",
+    "data/12C-16O__Li2015.states.bz2": "13af2d92a1e462232a5d8eda96c24a5099f57ed7685b03ce3628d277656f2fdc",
+    "data/12C-16O__Li2015.trans.bz2": "20a9aa869fdede362300a26f818bad21130f1f2b73f477d38b2d39d8bb361410",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/NSO1.README": "c7feadd6c6178b3b224876b5daae04ae8d3e7c3f1e80d8e43af997bdb39d15f5",
+    "data/NSO5.README": "f9097a7146db7a3f1b06bb672031d659806e279a1623d352994039114e5d14bc",
+    "data/S0022285206000646-mmc1.txt": "bb86342e594d50c99b48f15c0f79017759facedff3a3607d2d85d47006586c9c",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/spot56.npz": "8699ed8d962430ad0ba75ce910437a055e75184573f00c4df43aefe93e68203f",
+    "data/spot57.npz": "5c763e723734e0b708163d0fb9c746c330d0ee1dbf08406d5d6a7c68cc1f9b62",
+    "data/spot61.npz": "486da4a795f793330e46ed19261d4be121a50bc9382de29d27b3192ae190f04e",
+    "data/spot64.npz": "01a543a0ad3d2ba61236fa0ef4d5f041c38414c7087751bde8014dd51fc2045b",
+    "data/spot65.npz": "5cc353da35f33e4a89a99f78222ae59efb91645d36f0c61880d9e1516fce99e9",
+    "data/sptr1ascii": "756ef3a9d7213ca90773bff9e0d6268086c204f109d9a5080708caae18df4744",
+    "data/sptr4ascii": "07ac5c16cca344b83f5af24bb561530d2b53693e9f12ce8f917d3198b6b4cd9e",
+    "data/wn5600": "c1466bd63ed3ca05ae33aef770c56ee28090b443182b870bcc7e43af58267c55",
+    "data/wn5620": "8cb702a2263c7a24c153e35b6cf69c437fd9b727a2df7c2c80b9b995ce90954f",
+    "data/wn5640": "0a0a343c81afc30e6f6fa6c4f551fefff3e77ef991fa152b56dac89d291446e7",
+    "data/wn5680": "300dd2f589d4e218037c5e5b6961594169c373d49550620c7e85e08c941ffa04",
+    "data/wn5700": "a085c50bfe769405421a7c376363662d83187c86aaf263d31bcbd9d1c047882b",
+    "data/wn5720": "89f25af8f3e35725cf6fae198289587ea437e35c10d9b8f0d63d7767fd27a5c7",
+    "data/wn5760": "55bf096481f4fa62288f964eb0e85d4fd4245bde8570362742d7403b15a15162",
+    "data/wn5780": "c07548076910bd63492d36ad58d25eb64621d0e9384943729055653bc60ade41",
+    "data/wn6100": "ccefcc3fe3d1335846e31671c67d14e7977278ac7b65b4cf1ecb65f6243ea421",
+    "data/wn6120": "8d55cea9614075f4c0faaa72ffd9d1646e30d963e2a10d100c967e845bdaeeb9",
+    "data/wn6140": "eaea0e1276393afad1e2af3108bb676fd6ff7dc2cbee44a1bbf4cc0cdd2f3ad4",
+    "data/wn6400": "6fb584b2d01b89d20d03faa5147027c99485c7d994f60e99daf0bb276ce6299f",
+    "data/wn6460": "3313a8b49227233af191b658450302cedd789f9396fbfb3246727f090fb22a86",
+    "data/wn6520": "47ca6a236be16a1869843d2c60dd7a1739ea9c81ca64fd9eb20fbde0c1cedf45",
+    "data/wn6560": "054232a7f2df049784284f1da8b7f910a26f478cf8cb2ec9ccae8481c9278376",
+    "data/wn6580": "92ff87cca87e5411c0a6ec0120c0fc11a83e144f6755499a1cfc286fab95858f",
+    "mceg/evidence/ladder.csv": "14b2923684987c6b57b794ee443264d0fad9689a2511eb8900d1ec7d1b401924",
+    "mceg/evidence/network.csv": "e8a40f304f0b4152d44a6633a8224bfa3aff95f7a9286bd0ad307e489aef0a49",
+    "mceg/evidence/revisions.csv": "be8df79310dc87ccd27b82a28409fc80ebbc32df5ffb41448c136d1e091ec4da",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "r22_links.py": "fd5518bf6d2df01f26a68f463c2c2e87e5b3fc185c6cf9824bfbec423364cc93",
+    "spot_fit.py": "946727b568b7465e15497c50ef366a7ba1fcbd77630ad448db6d09b24c6b1188",
+    "spot_shift.py": "4faa1b320ea949c663f584fda09bb869549d9ef40a8bae6e83adac24ea9ecc9f",
+    "spot_water.py": "140769c43011982961ee6a3289d18783353bba5980c2ea678c6846968b4387eb",
+    "sunspot.py": "ee099e1022d052e3173cf5a9a2ddb4778ff9ed9732f1a6ea9b1d7b7f44cb5777",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "torch_water.py": "b5099e1c8501c3550f21dc67163b651ce0ec474438ca0da96ad302c36bba7f71",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "01058e1f3867a0c4357e3434bbce94a09ce93a53f5b3ca6ac005591669ce6e57",
+      "trial_id": "0376b79c432d4d65ac68080ebf745dbd"
+    },
+    {
+      "finish_sha256": "2013967d3051a576afcc63b2256f5d1ffc7234bcb4e89d7fb1ce322678af00a6",
+      "trial_id": "f4e91404aab54cf8884fa240bd402a6e"
+    },
+    {
+      "finish_sha256": "4050b437f7ab553abf6b1169d5808142bb5eeaa8f812cae5ba10152c25da7ab0",
+      "trial_id": "537801740df1410a820b560a6dcfaa56"
+    }
+  ],
+  "referenced_inputs": {
+    "data/12C-16O__Li2015.trans.bz2": 1403037,
+    "data/S0022285206000646-mmc1.txt": 1137543,
+    "data/levels.npz": 16650480,
+    "data/spot61.npz": 1056970,
+    "data/spot64.npz": 1081719,
+    "data/spot65.npz": 1064088,
+    "data/sptr1ascii": 25686535,
+    "data/sptr4ascii": 18871740,
+    "mceg/evidence/ladder.csv": 1654165,
+    "mceg/evidence/network.csv": 1104749
+  },
+  "scope": "Check fixed water term predictions on NSO umbrae and scan offsets against an omitted transition. Treat the older atlas as an alternative reduction.",
+  "settings": {
+    "backend": "CPU float64",
+    "blocks": "56 57 61 64 65",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "step": 0.02,
+    "temps": "2700,3000,3300"
+  },
+  "started_at": "2026-12-21T20:20:56.408635Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "b30fcbbd69ff4ded82fc01c8072103d5"
+}

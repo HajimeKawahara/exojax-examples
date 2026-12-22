@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T00:22:25.747168Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "byte_identical": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "max_abs": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "products": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "repNhFitOuter.csv": "360cb45ff196bdd7735fa6c4f97ca5f22d10191dff707603ec799b5e0871797a"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "57324de6a269dc1a9cf7ae2b9f1c524a27a7e32add68320774e1a56492b760fd",
+  "summary": "Recalculated nhFitOuter with the original source tree. 1 of 1 products have identical SHA-256 digests. Maximum absolute numerical difference 0.0.",
+  "trial_id": "6d3671e92d9a4fa49b3a42cc8be8596a"
+}

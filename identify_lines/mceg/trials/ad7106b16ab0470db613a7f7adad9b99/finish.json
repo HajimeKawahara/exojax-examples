@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T00:22:24.390932Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "byte_identical": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "max_abs": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "products": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "repNhStepCRIRES.csv": "4aa00aa993499b403a4d8de52089a53c982c99a99dab4a9bf49d0286d4c43fa7"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "d40db73e7e1e483da7bd3af810d54a21f13afdc8bf823804cce4a5079bd63f5f",
+  "summary": "Recalculated nhStepCRIRES with the original source tree. 1 of 1 products have identical SHA-256 digests. Maximum absolute numerical difference 0.0.",
+  "trial_id": "ad7106b16ab0470db613a7f7adad9b99"
+}

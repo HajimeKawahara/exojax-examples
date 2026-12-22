@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:38:21.761310Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "checks": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "components": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "intrinsicA_86.npz": "c2c900ae1b85e547420bfb39ae12adc0c8af5077c803c13912410a5cbbf85d8a",
+    "intrinsicB_86.npz": "db680d2d6fd0a6dfcde74a283e360d356456463b9d57f51c759ad2b3f7a249f2"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "100f54052fb05c839998672c4fdef66bf71534173c1d63168be2ac28e96e63a3",
+  "summary": "Both rotated spectra reproduce the 48-layer reference disk for the baseline, cross-interval water update and four changes to the sulfide treatment. Store the same angle-integrated intensities at zero rotation.",
+  "trial_id": "72592882a7f04c6c8560cfee83fdccc1"
+}

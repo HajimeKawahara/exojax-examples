@@ -1,0 +1,47 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:16:23.652390Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "both": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "free": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "linked": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "methane": {
+      "unit": "1",
+      "value": 11.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 22.0
+    },
+    "retained": {
+      "unit": "1",
+      "value": 0.061
+    }
+  },
+  "outputs": {
+    "dualRZ_fits.csv": "890ae58e83fd0ebac84f309caa8fa81157bdcdc2362f7aa5fcdd46f36f81efd1",
+    "dualRZ_profiles.csv": "fc98fe4904bf6f457ef959a252a6ba2faee3d1dc3501debb0f5a0c76c56d81c3",
+    "dualRZ_scores.csv": "b10013f265aa9b686b129badf2ad6764c5b175a1f8d274cb9fd0408eb8a51626"
+  },
+  "referenced_outputs": {
+    "dualRZ_scores.csv": 1133653
+  },
+  "start_sha256": "4aca1bdfb85e95a3188054d91b7c9806663acf5118e533362ccd1bab80cda735",
+  "summary": "At 2.32248 microns with two core pixels above 0.85 transmission, the linked shift helps 8/22 2018 separate IGRINS traces. A 25 percent methane reduction helps 11/22, and combining the two helps 6/22. Freeing CO including mixing, methane and shape leaves a median 6.1 percent of the squared linked response and 9/22 gains. The weaker line improves 14/36 in the fixed comparison.",
+  "trial_id": "0a415e883d2d4586817e5c0ee763e6e4"
+}

@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:54:07.043618Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "sites": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "strength": {
+      "unit": "1",
+      "value": 0.923585
+    },
+    "width": {
+      "unit": "1",
+      "value": 0.815497
+    }
+  },
+  "outputs": {
+    "exact76_A.npz": "68dd2527f4214fa82e207369d7e6656451453806329c60bd1d495dac8dc83995",
+    "exact76_B.npz": "3185b9b56268303735389cecaf0251df0b6505878020051283606178c4e5ea5e",
+    "exact76_lines.csv": "97b32832c881b9f83356fc7ff9e06ded4030db82022107011ced709fd3f3f5b0"
+  },
+  "referenced_outputs": {
+    "exact76_A.npz": 1465495,
+    "exact76_B.npz": 1466811
+  },
+  "start_sha256": "685dff7e6cf6e3f75cc5e179c520153fde68a1d0abbcfb07a758c88543b35d59",
+  "summary": "Recomputed the two held-out predictions before disk integration at all fourteen sites. At 2.34201 the median strength and width factors inferred without its order are 0.92359 and 0.81550. The two perturbations are kept separate and evaluated with their opposite signs. Both parent spectra match.",
+  "trial_id": "0d56769c37e744cd82fb78bb173e5e90"
+}

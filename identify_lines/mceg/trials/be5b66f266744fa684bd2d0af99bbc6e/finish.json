@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:50:49.825163Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.04393586711
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 32.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrMeth82_fits.csv": "99ae7f70377afbcf3d0fc255d961fbc9b9eb206f05be8ef7ea620cedd773d923",
+    "rrMeth82_profiles.csv": "4e3f4cc6f7f711cd36288fc40d0e503f2ca6c5105eded9d697dec613421440c8",
+    "rrMeth82_scores.csv": "e1defb3f3936afc7a73ee1b0119958431a5ac9c51c604d7441066a0afa706b68"
+  },
+  "start_sha256": "443f999ae09c3971e7cc691a7b49064c041058e6d6cca30cee152d4161ccda2a",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.16681 no_other 32/56 (9/20 nights), 34 and 0.0439. 2.16681 HITEMP 34/56 (17/20 nights), 10 and 0.0866. 2.18466 HITEMP 10/56 (4/20 nights), 35 and -0.173. The updated and original methane releases differ too little at both centers to absorb either feature. Methane omission tests near Br gamma vary with the stellar model.",
+  "trial_id": "be5b66f266744fa684bd2d0af99bbc6e"
+}

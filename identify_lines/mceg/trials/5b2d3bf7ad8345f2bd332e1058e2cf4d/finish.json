@@ -1,0 +1,56 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:58:26.623438Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "improved": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "individual": {
+      "unit": "1",
+      "value": 18.0
+    },
+    "median_q": {
+      "unit": "1",
+      "value": 0.03916
+    },
+    "over_omit": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "over_reverse": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "over_strong": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "traces": {
+      "unit": "1",
+      "value": 44.0
+    }
+  },
+  "outputs": {
+    "wRRT101_fits.csv": "538ae4dcadadf49ee9cbe6f6ab8a9477145c2664e4dbef6be3db0b66d78b5e5d",
+    "wRRT101_profiles.csv": "242b2860fbbf46e3d88a4bdb6243ff564dbd777ba77be78ad0cb73424ca1ad77",
+    "wRRT101_scores.csv": "a8c2c6dca7abd2eed374bf69844bf808e413e0e385786ff19f1dde823240bac9"
+  },
+  "referenced_outputs": {
+    "wRRT101_profiles.csv": 1367962,
+    "wRRT101_scores.csv": 1223619
+  },
+  "start_sha256": "629f5df06ae935ac285cffe463f79faa0913e725d152e4db34cb325a91bdb3a6",
+  "summary": "At transmission at least 0.85 with two pixels within 6 km/s of each position and the midpoint, the fixed shift beats no shift on 9/15 daily medians (18/44 individual profiles), omission on 9 and the stronger unshifted line on 7. Coverage and nuisance treatment affect this comparison.",
+  "trial_id": "5b2d3bf7ad8345f2bd332e1058e2cf4d"
+}

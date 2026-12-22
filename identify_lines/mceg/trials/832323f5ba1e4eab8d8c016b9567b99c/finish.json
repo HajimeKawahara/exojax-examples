@@ -1,0 +1,34 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:39:52.700672Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "improve": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "outside": {
+      "unit": "1",
+      "value": 74.0
+    },
+    "paired": {
+      "unit": "1",
+      "value": 84.0
+    },
+    "sensitive": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "newGap_predictions.csv": "75541a5d112fe427782d0bdd51f6f15e33c24a3c65466a55f01e21fe374fd32b"
+  },
+  "start_sha256": "8f778293a17cc009d4778f302835d400f2169304438b6b6ea1f887ef138846da",
+  "summary": "Among 74 out-of-list pairs across forecasts, only three satisfy the sensitivity and transmission cuts. The strongest is 1.995506 um. Shifting the 203836 and 192707 levels by the prior rotational trend improves both components by 14.60 and 6.29 on the reference. These levels connect to the 1.742305 um pair by a measured 642.64077 cm^-1 transition.",
+  "trial_id": "832323f5ba1e4eab8d8c016b9567b99c"
+}

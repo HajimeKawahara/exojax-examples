@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:13:42.067673Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "lines": {
+      "unit": "1",
+      "value": 162353.0
+    },
+    "near": {
+      "unit": "1",
+      "value": 2250.0
+    }
+  },
+  "outputs": {
+    "atomCo.npz": "4c7337d3017deed91a6389d8acf7b745c2361c3b4b3675c33bd01d8673e413e0",
+    "atomCo_coverage.csv": "fd61a8fbe04015b49756026f24b1faea36b1baaf580b921558b1061b3edcb0b1",
+    "atomCo_near.csv": "5a71556d70063cb1e42f14c5d3eb23f0db3e32d90d896a2c54bb00c0a79a0a10"
+  },
+  "start_sha256": "06668825832227a943cdd0085a39f1a6be953bba03f4967b406b194d8ae9f859",
+  "summary": "The 3752335 Co I input transitions give 162353 lines in band, with 2250 near targets. The strongest in-band S1500 is 2.24e-26.",
+  "trial_id": "35962519859445139bb78251261af14d"
+}

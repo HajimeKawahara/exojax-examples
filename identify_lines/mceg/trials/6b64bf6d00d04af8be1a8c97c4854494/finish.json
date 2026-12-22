@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T12:10:53.279995Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "hitemp_positive": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "mm_positive": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "warm_variants": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "cellCompare.csv": "82acf700b3e931938ea4b44aa0f1b3e8f9548814017f6b580283b44287456e6f"
+  },
+  "start_sha256": "887e5d642bd8cf84e8a987fdca1c48ead6fff84b78b5fc1bc13dcb119b64e50e",
+  "summary": "The red-wing contrast reverses sign in MM and agrees better with gas cell data at 1000 K. With smooth modes projected out, including the high-energy component improves 13/48 warm MM variants vs 0/48 HITEMP. These are sensitivity checks on four spectra, with approximate widths and no weak bins in MM.",
+  "trial_id": "6b64bf6d00d04af8be1a8c97c4854494"
+}

@@ -1,0 +1,38 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:01:53.475430Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "direct_A": {
+      "unit": "1",
+      "value": -2.52
+    },
+    "direct_B": {
+      "unit": "1",
+      "value": -3.14
+    },
+    "ref_A": {
+      "unit": "1",
+      "value": 22.85
+    },
+    "ref_B": {
+      "unit": "1",
+      "value": 6.1
+    },
+    "verified": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "crowdEdge.csv": "4309c9b0b2985279cb5e62da3ba465fff3e971aad81aa8dd25481933f7f3d20d"
+  },
+  "start_sha256": "b14cb5362c570acb71fde398c891432cdd74add6d1392d22b604fc8d553c86d6",
+  "summary": "All eight zero-error scores reproduce the projection check within 1e-5. Water-line nuisance terms retain the 2.44152 signal against the published baseline but reverse it against the much poorer direct atmosphere. The minor K companions do not hold up in B.",
+  "trial_id": "8975f75e0ec0436db21ae4ec54112525"
+}

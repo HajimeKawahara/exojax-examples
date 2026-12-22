@@ -1,0 +1,45 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:43:55.155764Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "measured_orders": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "primary_282830": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "primary_289313": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "primary_351571": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "stars": {
+      "unit": "1",
+      "value": 19.0
+    },
+    "test_lines": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "level_sequence.pdf": "1d4155d1ded55fbf3e16177930f9281634b7edcf71dc034fb3d7ba45bd7a9ab0",
+    "level_stars.csv": "fef13e2b339b2e4a50db453c0c887d1be5a9552674eca75b4b38b6c2e2fd2d17",
+    "level_summary.csv": "f0c6ff37ab265e78a9bcd7ed05fc514ff1facc1f5e4bd13aa6ff9fa6ac94e0bb"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "8f945abf54356ebeb83d5119541a3ae0ec2b146910e5b8f37f7922aec45816e2",
+  "summary": "With 70% coverage of both positions, 289313 beats all strength and sign controls in 7/7 primary spectra, 282830 in 6/8 and 351571 in 12/16. For the 351571 line at 2.083184 um the count is 3/17. The 1.529516 um secondary of 282830 improves in only 5/19 in both orders. Both companion-only searches favor the upper grid boundary, incompatible with the primary. The laboratory control 153353 improves 19/19 over zero but beats all controls only 9/19. These scans do not determine precise level energies.",
+  "trial_id": "e1f4db8234d14602be4a59039ec4f079"
+}

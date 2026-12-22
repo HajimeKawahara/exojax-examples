@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:29:34.271730Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "matched": {
+      "unit": "1",
+      "value": 898.0
+    },
+    "rejected": {
+      "unit": "1",
+      "value": 23.0
+    },
+    "repeat": {
+      "unit": "1",
+      "value": 887.0
+    }
+  },
+  "outputs": {
+    "virtual_edges.csv": "c822c2e43416c4efd9939ce9030e4cb13da1ea4f8be69c64ad16acc1cb47042e",
+    "virtual_lines.csv": "c9cc4a5219ab058d854c1abd025ca339f55a81b13963cacdd316207a8da9f900",
+    "virtual_repeat.csv": "d8b04afff4b5c2e88adbabc91a40406282bc3f5b99d2950b440de3b6bd98874f"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "109e841a33ef9a58ef3915be18d0bbec40d71377f6a779f5d3f144df3a1a326f",
+  "summary": "In the mapped W2024 network each level has one positive link and it is virtual. Of 898 distinct transitions with both K sunspot tags 887 agree to 0.00001 cm^-1, including the rejected assignments at 4860.27309 and 4867.17325. Count each of these twice-tabulated lines only once. Of the five rejected records for 282830 one coincides with a positive alternative. The old shifts range from -0.00319 to +0.01462 cm^-1 against -0.16806 from W2024. A coincidence does not establish an assignment.",
+  "trial_id": "cd2ecf7c45d34ca09a5a7a97ed55d6f7"
+}

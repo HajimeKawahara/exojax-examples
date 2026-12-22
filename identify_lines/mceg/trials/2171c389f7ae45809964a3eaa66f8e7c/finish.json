@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T07:15:52.319469Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "active_species": {
+      "unit": "1",
+      "value": 82.0
+    },
+    "entries": {
+      "unit": "1",
+      "value": 21116663.0
+    },
+    "lists": {
+      "unit": "1",
+      "value": 260.0
+    },
+    "templates": {
+      "unit": "1",
+      "value": 165.0
+    },
+    "tests": {
+      "unit": "1",
+      "value": 21780.0
+    }
+  },
+  "outputs": {
+    "expanded_matrix.csv": "55ecef3b8f50319bf4a5b2af26ddb1bd7be006ac1cc26a1a31268336eb918ca4",
+    "expanded_paired.csv": "50926e808a830b5ddef4027a91ba0c95e4ada767ef57941d95e8865b8d867f08",
+    "expanded_sites.csv": "6c52ef7dfeff9e96fc3cb6ebe11d3d05625e78f0bf09505d8f74d3831b7224dc"
+  },
+  "start_sha256": "195ed419ca423e7d3b1523b1cd05c539ba6e128b41b5b9dd284b5caedcb10b22",
+  "summary": "The screen covers 31 atomic and 107 molecular categories. 29 and 69 have in-band entries and 18 and 64 meet the template cutoff. For 18 sites including order checks this gives 21,780 trials of individual templates on component windows. The maximum off-order gain common to both remains 1.599. The H2+ entry at 2.24378 is HD+ only. Empty lists carry no evidence against a species.",
+  "trial_id": "2171c389f7ae45809964a3eaa66f8e7c"
+}

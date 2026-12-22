@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:47:55.957104Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "narrow": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "other": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "usable": {
+      "unit": "1",
+      "value": 49.0
+    },
+    "weak": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "rrJ118_fits.csv": "3d5e9adbcbb9b62fda2f03aabb539fd8d49eaf3982256093d5f9bcb9fdac50d1",
+    "rrJ118_profiles.csv": "48fb9db5ea77fa34bc6045162fab9c4d70c31defc0cade0e2b3a10a0c0fd572c",
+    "rrJ118_scores.csv": "a05c5c6f0e2587b60984dfc01d904c763caf9c94e2bc4adab7bf90e71eb3ee42"
+  },
+  "referenced_outputs": {
+    "rrJ118_profiles.csv": 1250191,
+    "rrJ118_scores.csv": 1238767
+  },
+  "start_sha256": "c247995f4dba12198e26341d38fb953a61a9bd1685d02ab0a82c8507f0985bb4",
+  "summary": "At 1.51877 in order 118, 49 profiles have at least two usable central pixels. Weakening the pair helps 4/16 dates, narrowing helps 8, and weakening other local water helps 14. The methane omission changes the median center by 0.00032 against 0.02056.",
+  "trial_id": "47821deb6a4644a28d200df02f62a49d"
+}

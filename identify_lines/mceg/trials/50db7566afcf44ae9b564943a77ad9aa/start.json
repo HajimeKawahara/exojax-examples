@@ -1,0 +1,100 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 10 taskset --cpu-list 14-19 python -u branch_profiles.py",
+  "expected_outputs": [
+    "branch_profiles.pdf",
+    "branch_areas.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "analog_archive.py": "c4ec9b22daaa33b4c966824c3479cd437b7d9355f83671a59bf80ab90585025a",
+    "analog_velocity.py": "2c5fe59b351a5f028b9fcac3fba88c080d5b27a95d8359c714146eafb7434dce",
+    "branch_profiles.py": "9456acfc53279458188518592b1925f068191e980e4c40220a41ae9df66b738e",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/Luhman16A_m76_dataandbestfitmodel.dat": "a708f849d9d908d0943454d4d62eae5ff12bf90a9b8f0215bc0fca9ecb1626de",
+    "data/Luhman16A_m83_dataandbestfitmodel.dat": "4f13ea1b99b3f921b292aa567adaf12e1c39d3481257c498053418ad8f09cb4f",
+    "data/Luhman16B_m76_dataandbestfitmodel.dat": "f2b772fcdae0ffd8e7bde01734b4802352a0fa4ae3ff3dedf87e1e47c57864a1",
+    "data/Luhman16B_m83_dataandbestfitmodel.dat": "902b2332ea73c238d57c68364f4d5a554ef85e40cd314f16836195d3b0c981fe",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "mceg/evidence/dualExact76_fits.csv": "4b53f55ff8df7052e66a7dd18d44975752aade01f8b650d774791d8ea53a9c1e",
+    "mceg/evidence/dualExact76_profiles.csv": "40c658c796be272930549530571e5ee60120ca1098735e1d713b0f87e87f2ad1",
+    "mceg/evidence/dualExact83_fits.csv": "b4df181c10ddcef9a18435c8f3f8c7d3cdd1322564041a6182c0439393c5963e",
+    "mceg/evidence/dualExact83_profiles.csv": "98ff4475784092f3b051c3ec487547b38d1ea1f9d779a077d78627b6cb9bdc55",
+    "mceg/evidence/esoExact76_fits.csv": "0814c7266e9680ffc15bcfc8b659bce81d677baa9a65a6f4e084e8b3d6cdf928",
+    "mceg/evidence/esoExact76_profiles.csv": "c324e41e74ac982e8fd405b36ee431f36312ec50425671cae5c5d8d17f0dc8fa",
+    "mceg/evidence/esoExact83_fits.csv": "31a5d21918e93283eb579f0276b3bb030524b274fe38f1dad648fd2e08e81a78",
+    "mceg/evidence/esoExact83_profiles.csv": "70b7f2312260e9678bd55357f8aca5a0f2a41b98a9e43eed5162e3bd80567bd7",
+    "mceg/evidence/nearExact83_fits.csv": "4bdf3354354a1b279cfcd186aabb183a7f5e603e98e477e797f54d87e055b1f8",
+    "mceg/evidence/nearExact83_profiles.csv": "ee9cf98682f30187b850572f2ce3a72568448cb95bfd20b432402e056b8065f7",
+    "mceg/evidence/rowExact83_fits.csv": "1bd61f320d61d0a80e0e73153ed458344cc3d2695cffc34aba5b587ed3a85807",
+    "mceg/evidence/rowExact83_profiles.csv": "4843b616725c05fdeeb87017d597d40742a11a017d638dfe3dff8900a80c9670",
+    "mceg/evidence/rrExact76_fits.csv": "ed78ae39a95f74bf0536e832a81775aa5222f566108b4d8ffab90c27011e9cb4",
+    "mceg/evidence/rrExact76_profiles.csv": "7184a20a4f71a1388b3597e75e44c7f9ec3cb49b25d1a7810874ce86655f02e0",
+    "mceg/evidence/rrExact83_fits.csv": "4380adf2356a29969f9d33e2b7914e731e6829f1c09bd2a38fdf236f9959bfc7",
+    "mceg/evidence/rrExact83_profiles.csv": "f33c2a079bb52b205c894657a97e4135e86d206761f0d131428e35b56e554e01",
+    "mceg/evidence/shared_peaks.csv": "ab89a20df05a8e20522cd44eeaf0a7e0ef328589dc8f1316fbb78780bdd78ad6",
+    "offset_test.py": "3dd4b386dcc8f3f94f13d525b5361ead1939548b90ec34c48e267f23e2cff15e",
+    "rrisa.py": "218419089ffaa26f6ba4ae6f233621d65c7c814167c90d1d69c07a3e40f36cfe"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "837fa9e4af2d4a2d099be50e6c1c18a970d4844a98cc134ac9a180ea8098b173",
+      "trial_id": "68d8abd5f275446bb3ed0b5f6776ca92"
+    },
+    {
+      "finish_sha256": "cc920678a377a7ece81a22db04816532c0b9aea85f88f2dfdc6f153c3c922bee",
+      "trial_id": "6838ef158733478ba0a5c2941014f707"
+    },
+    {
+      "finish_sha256": "ac2e4a850ae0e13883d5626dedea0350b17971bcd9e231a7548d8b5c0577a522",
+      "trial_id": "1685277f73524634804d62bc741ffc4c"
+    },
+    {
+      "finish_sha256": "cc6b08893436cb8e7fcf0a757a23945e232377770d5a14a49aa5f844569c0d85",
+      "trial_id": "706f85042c5546ed9476d3d61d7bb668"
+    },
+    {
+      "finish_sha256": "0815f3497200b292d142419573cf4ba836930166ca67564acb37609f933682c1",
+      "trial_id": "675de7cfa1994e77b3a6d8481824d3e0"
+    },
+    {
+      "finish_sha256": "a461f387ab957af8c1f5ae2352c22a306116d984c32238b4942f60223ca70ce4",
+      "trial_id": "276955ec1a65452b9012245843f44b39"
+    },
+    {
+      "finish_sha256": "c9446bb07e4ea496fc653f2baf1be6b02ee12909d1590578c8790ba6f4615f44",
+      "trial_id": "12f866576de44e34a27d65e2b58ab0d6"
+    },
+    {
+      "finish_sha256": "b8ec17db91d6feb420e17ba883a19a362e3d1099102cae779b652a312bfd2e80",
+      "trial_id": "3416c4c349c04fe09facd77429f562de"
+    },
+    {
+      "finish_sha256": "a9117bcb1bb1fe3ea7774858ff5b03d9bd5f942e1a4308d8aa65a1aae5381c3d",
+      "trial_id": "8e8b9301e7104ca4b93005a65c6983b8"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/dualExact76_profiles.csv": 8838286,
+    "mceg/evidence/dualExact83_profiles.csv": 1456534,
+    "mceg/evidence/esoExact76_profiles.csv": 2068931,
+    "mceg/evidence/rrExact76_profiles.csv": 5379130,
+    "mceg/evidence/rrExact83_profiles.csv": 2977210
+  },
+  "scope": "At offsets measured on L-dwarf controls test the matched area of each prediction with and without projecting out the rest component. Plot clean date medians and the CRIRES+ visit.",
+  "settings": {
+    "backend": "CPU float64",
+    "bin_kms": 4,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "transmission": 0.85
+  },
+  "started_at": "2026-12-21T17:02:49.393485Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "50db7566afcf44ae9b564943a77ad9aa"
+}

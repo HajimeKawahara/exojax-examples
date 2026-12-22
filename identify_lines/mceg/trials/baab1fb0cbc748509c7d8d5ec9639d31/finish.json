@@ -1,0 +1,29 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:54:54.865966Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "gains": {
+      "unit": "1",
+      "value": 192.0
+    },
+    "steps": {
+      "unit": "1",
+      "value": 15.0
+    }
+  },
+  "outputs": {
+    "nhFitOuter.csv": "df37daa703c4b01c209069a45e4010f4eaf6c929f909e048e7b8c70a8f182aed"
+  },
+  "referenced_outputs": {
+    "nhFitOuter.csv": 645058
+  },
+  "start_sha256": "004e61015a6a6bbd5548674ccd9946b8376535cd9c5d6cca1f9c192186c6537a",
+  "summary": "Profile on Outer with whitening after the water width correction. All 192 fixed-shape end point gains reproduced within 1e-6.",
+  "trial_id": "baab1fb0cbc748509c7d8d5ec9639d31"
+}

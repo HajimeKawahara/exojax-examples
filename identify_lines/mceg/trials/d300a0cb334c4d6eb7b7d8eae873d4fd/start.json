@@ -1,0 +1,35 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python crires_reserve.py",
+  "expected_outputs": [
+    "classic_reserve.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "crires_reserve.py": "0073fe9f3cf4455f346ebf26cf8537dcdbcc7fb3326263543867d094225dd769",
+    "mceg/evidence/classic_science.csv": "87d4112279371d552b2c3b3caf80a800b228b6bd424e027b22804e110736acdf"
+  },
+  "max_object_bytes": 1048576,
+  "parent": {
+    "finish_sha256": "5c2ce7870d674d4f1df4b78b3534612854d34deb9fe87025a79f8ae759f38ece",
+    "trial_id": "f5223205f01547099f212c2c5f9236c1"
+  },
+  "referenced_inputs": {},
+  "scope": "Choose at most four previously unused pairs per visit. Divide pairs into consecutive equal-count blocks and minimize worst recorded seeing per block. Primary comparisons at transmission 0.85 and radius 50 km/s are the linked move against the native, omission and reduced-methane controls at 2.32248 and 2.303749, water widths at 2.34201 and CO mixing at 2.29338 and 2.29393. Count visit medians, report A and B and common-column ratios separately.",
+  "settings": {
+    "backend": "CPU float64",
+    "core": 2,
+    "cut": 0.85,
+    "design": "off-window selection",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "guard": 130,
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "radius": 50
+  },
+  "started_at": "2026-12-21T22:25:16.200430Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "d300a0cb334c4d6eb7b7d8eae873d4fd"
+}

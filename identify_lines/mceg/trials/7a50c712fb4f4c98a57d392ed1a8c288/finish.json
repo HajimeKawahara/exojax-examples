@@ -1,0 +1,57 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:14:48.967749Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "control_pairs": {
+      "unit": "1",
+      "value": 40.0
+    },
+    "count1": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "count2": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "gain1": {
+      "unit": "1",
+      "value": -0.07229631951
+    },
+    "gain2": {
+      "unit": "1",
+      "value": -0.045101276259999996
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 40.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 2662.0
+    },
+    "wins1": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "wins2": {
+      "unit": "1",
+      "value": 0.0
+    }
+  },
+  "outputs": {
+    "rrLimit86_fits.csv": "255c726ef17c5d4152db0794d9ebe3ef1675f5fd80f947b21a1581b207bc2f38",
+    "rrLimit86_profiles.csv": "62f407d223288192483affea8716aced3e3575cc868d9d4a4c775824740b6ba6",
+    "rrLimit86_scores.csv": "67a0052becb8f26e61166e7709dceab18e54d003f9ebda62063a0a39ef7e5b99"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "1e21c9010f3418ad74ebc0250490925b70eff86b5c3034a67d97cb3fa0e80125",
+  "summary": "Native column log ratios. Count exposures for CRIRES+ and dates within each IGRINS sample. Restrict to radius 50 km/s and transmission 0.85 except at 1.94519 (0.65). Zero denotes the original model. rrMarch 2.07405 revert vs native_bound10 gives 0/4 positive, median -0.0723. rrOuter 2.07405 revert vs native_bound10 gives 0/2 positive, median -0.0451.",
+  "trial_id": "7a50c712fb4f4c98a57d392ed1a8c288"
+}

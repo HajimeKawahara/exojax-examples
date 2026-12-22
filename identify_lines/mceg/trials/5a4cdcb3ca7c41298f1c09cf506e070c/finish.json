@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:08:46.911744Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "alternate": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "native": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "qualified": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "stdBound86_fits.csv": "9e7941d81042906e10f18b46a59046c9bceedaab23939ab3610942dd5073e602",
+    "stdBound86_profiles.csv": "d3f0dc56bfc84309bd9f3bafb914c2a7a7792ba05cecf2d6b88dfe381f3fcad5",
+    "stdBound86_scores.csv": "b503c4d00d1d56ed08d3e1f13c2130af5bbe25fcab0cd8d0c1e9f703adb5fbf0"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "96ffc1d4e39c12d6a77396ce08470316cc6b34aa0f25663262d907033432d69e",
+  "summary": "When omitting the group, the ten percent shared adjustment removes the preference for the quartet on all six dates under either width assumption. Keeping water changes identical in the compared models favors the quartet on all six.",
+  "trial_id": "5a4cdcb3ca7c41298f1c09cf506e070c"
+}

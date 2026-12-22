@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:47:57.501951Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "difference": {
+      "unit": "1",
+      "value": 0.00010183021661612393
+    },
+    "far": {
+      "unit": "1",
+      "value": 0.003064622016539618
+    },
+    "groups": {
+      "unit": "1",
+      "value": 85.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 813.0
+    },
+    "slab": {
+      "unit": "1",
+      "value": 86.0
+    }
+  },
+  "outputs": {
+    "waterBand86_A.npz": "544938995ebd8a081b0fbe0df31334e2f0dfc4ee72019822f61881dc47b8bbe7",
+    "waterBand86_B.npz": "73a1fc3add12f9b4a1d39c3895cfd59aecd160628258dcb48a671be11b9827e2"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "01826f0bd176b5f1bc268f78fe4e7ed024f0c7e10e4ca927560145201e1498e2",
+  "summary": "Reproduced both parent fluxes. Changed the water pressure widths within 2.5 inverse cm of the listed targets before computing the intensities. Used widths estimated outside 100 inverse cm or in the opposite band. Report the larger absolute flux effects across A and B.",
+  "trial_id": "f5d3a76ba2a5426ebbde5b509af4d59c"
+}

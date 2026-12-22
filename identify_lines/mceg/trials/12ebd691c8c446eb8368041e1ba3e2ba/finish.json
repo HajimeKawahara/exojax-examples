@@ -1,0 +1,52 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T12:34:04.711817Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 38.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": 0.4615989576
+    },
+    "psf": {
+      "unit": "1",
+      "value": 37.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dualMeth110_fits.csv": "66d9f897169955375a8f8387248c4f1e21031308ee09782fd2c6d782b6f0031a",
+    "dualMeth110_profiles.csv": "6bae37fcc6a77d173635eed36565fc23c702f6bfe7a2e42626c3eeeb3324a67e",
+    "dualMeth110_scores.csv": "d9a479d1b57bf661db45eb116d41691502d2cf3c30ba9b4d6c7d4359fb8eb8ef"
+  },
+  "referenced_outputs": {
+    "dualMeth110_profiles.csv": 2293579,
+    "dualMeth110_scores.csv": 2302723
+  },
+  "start_sha256": "aba5eaa313d0eaa147b9424dc7914a8f74b51b3b469a0305536f877d36d42a03",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 1.62739 HITEMP 37/48 (15 A, 13/14 nights, 44 fixed), 38/48, 0.462. 1.62739 alternative 38/48 (15 A, 12/14 nights, 48 fixed), 35/48, 0.283. 1.62739 no_ch4 29/48 (11 A, 9/14 nights, 0 fixed), 34/48, 0.116. 1.62739 no_other 27/48 (10 A, 8/14 nights, 0 fixed), 31/48, 0.0854. 1.62739 no_feh 31/48 (12 A, 8/14 nights, 1 fixed), 34/48, 0.217. 1.62739 no_h2s 38/48 (21 A, 13/14 nights, 0 fixed), 32/48, 0.223. The median A residual is -0.0247. Removing methane shifts the center upward by +0.0269 and loses all fixed PSF comparisons.",
+  "trial_id": "12ebd691c8c446eb8368041e1ba3e2ba"
+}

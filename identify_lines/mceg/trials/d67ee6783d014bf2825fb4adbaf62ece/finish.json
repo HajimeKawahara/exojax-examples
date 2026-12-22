@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:21:31.019083Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "lines": {
+      "unit": "1",
+      "value": 296460.0
+    },
+    "near": {
+      "unit": "1",
+      "value": 3933.0
+    }
+  },
+  "outputs": {
+    "atomV.npz": "b04b4b2044a4ff996bc79b85368c1770c2722d5dd7fdfb7e1a3f852597e25d80",
+    "atomV_coverage.csv": "f56271e0bcef95472884300bbea9eb2153684a6cab8f0f1ecfc0975da9da828d",
+    "atomV_near.csv": "de363efe6d1b845b039744376b65c6924fd22655363b2106aa5d74ad357a4259"
+  },
+  "start_sha256": "a0942fe8fb68ccf5938b6fcbdbc3f5d2c974a5932c41d636ecbfbebfe6abcaf5",
+  "summary": "All 7056409 input transitions are present. V I contributes 296460 in the interval, including 3933 near targets. The strongest S1500 in the interval is 1.92e-22.",
+  "trial_id": "d67ee6783d014bf2825fb4adbaf62ece"
+}

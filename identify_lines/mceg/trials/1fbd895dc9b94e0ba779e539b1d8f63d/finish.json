@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:03:45.614825Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "max_self": {
+      "unit": "1",
+      "value": 0.65009
+    },
+    "min_self": {
+      "unit": "1",
+      "value": 0.5865
+    },
+    "rv_offset": {
+      "unit": "1",
+      "value": 3.2
+    }
+  },
+  "outputs": {
+    "co2_branch.csv": "bc471cfb055b82be97135eae1fa6249a758dfc298978c3efaa2e103d97ccf375",
+    "co2_profiles.csv": "89d25d12348e2ebb556fefa00b5b1f466715f8362825d32f1c785ac1559bddbe"
+  },
+  "start_sha256": "244b383f31d8e43a58b2e98a5737bfa42ba4d0c428ad07f1bb8f667dcf97da60",
+  "summary": "Neighboring P profiles at the same stellar velocity explain 59 to 65 percent of P(38)e variation within a component. The cross-component predictions fail with this registration because the two stellar velocities differ by 3.2 km/s. Use this result as a shifted control and repeat on the same terrestrial grid.",
+  "trial_id": "1fbd895dc9b94e0ba779e539b1d8f63d"
+}

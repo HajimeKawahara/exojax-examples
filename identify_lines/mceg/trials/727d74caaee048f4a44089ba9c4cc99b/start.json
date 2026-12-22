@@ -1,0 +1,109 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u source_library.py source100 100 HITEMP 1",
+  "expected_outputs": [
+    "source100_A.npz",
+    "source100_B.npz",
+    "source100_controls.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "absorbers.py": "b05e2241c3e918d84b4b86686e973eafccba9e10ff573b2639d221a1cab6185d",
+    "alternatives.py": "0efa8fff51319353166d0ae3decee3890c229b1d3313812558c731b123cf087e",
+    "ammonia_family.py": "dfb152f1702f970776d9b0b964559d8afad165d1c3a00f40867ad0cc4f22c8c8",
+    "ammonia_transfer.py": "9e7d5950cb7d460fb67872541fa8093c7f9fa99b36b62aac977514a598efd4d8",
+    "anchors.csv": "f9fa2512256850494db6134ca99d0d7a2dd9fe9f78674c8efc87e39618f79d59",
+    "anchors.py": "5aef82040c1d74298a73c86016df8230ca14744c9266bac4ac986c78a368bc94",
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "crowding.py": "ea8661ef42f8cc0b2cfa159193961e41b0fde2497422decb2362cb1de2fb9a3c",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/1H2-32S__AYT2.def": "c2cfadbe2b9fac47fcf8314687ed2552c022a49ff3d47994f291918349243ce9",
+    "data/1H2-32S__AYT2.pf": "786beaca5627d4f318324983de8bc8104a2f11d33890657260adc610374910a3",
+    "data/1H2-32S__AYT2.states.bz2": "52cf071aee6af131bcf2dc950434e7e7b4756cdaf893a4a0e5fcb91d9b4cda13",
+    "data/56Fe-1H__MoLLIST.pf": "46169ea08b0bf07af19a0167df107349ed7a632cabd4d989ec4973e7691118be",
+    "data/56Fe-1H__MoLLIST.states.bz2": "e978d8ece5df65dc30b5952f6bf323fcde8f5ad7a0d2309d20d7ce9b1d56900a",
+    "data/56Fe-1H__MoLLIST.trans.bz2": "47306bfa141be5ff4383dc6169c1a40e74ca72ff88ec495a6fac40f364a6e77e",
+    "data/FeH_Hargreaves2010.csv": "0aac0ea0861638b41f76b6d4a19361ed8142ba25ac71fea52e974901b7a3d37f",
+    "data/Luhman16A_m100_dataandbestfitmodel.dat": "4111676bca9c92c8b328bba5ddfb302757c1d1359cbc9c33b55f06537e5894d5",
+    "data/Luhman16B_m100_dataandbestfitmodel.dat": "bd4a0cddd0367806ecaafe312eae790b27441c4bbbd7408140acc0799e40d659",
+    "data/ayt.npz": "f073fe4644f478425e30bc82e2c44901f98457659688caf6fb46ae094c2f908b",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/op_A100.npz": "d2d5b526188b84de1afe69e1d8acd307f046edd7f041e1a16e0200a74f1343aa",
+    "data/op_B100.npz": "c3a8f0997a92d1a4236ceca9758e6eeac453f0da019c881ceff2aa0ab5b64b10",
+    "data/traceHITEMP_100_A.npz": "d92b450caf575e6b6163fd0ad318d8fe55cdf71591ab4b78d81187e54a8749de",
+    "data/traceHITEMP_100_B.npz": "1809b783c08a1ffaf5dbd6975c112ead8f132ec19cba0f93465b123f1e547fef",
+    "data/traceNH3_100_A.npz": "3b21373239f8c52ace91bf7e1bf6a809774c2ee5a1f0c051894f343f1868960f",
+    "data/traceNH3_100_B.npz": "8ce814e0d8a1bf98ef13a0e57ade54f2c8dcf37468dae1936c9591ec2ed304f8",
+    "data/water55.npz": "fb16dfca4255c9d6f4ca194363cef7a87ba15ffd7eb469f0677d362bfb9942b0",
+    "data/water56.npz": "824ae42dc4108c2ecd50a543775a0fdede1e3f1107be2f1cc7c150dbfa9d2525",
+    "explore.py": "deec7b2a94e847710701f20a972e429d5963fe2c725982b9c50f7364de65d4fd",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hotparts.py": "65469680f47438c83f1ad967e88a25cfacc04f639ddb287f7d2b96325b6f71ab",
+    "hydrides.py": "1b422c9d115785ce9e5825293c9c5efe6ecd8dbc55ffbda83848f96784d027fc",
+    "joint.py": "8a82a5b389bb32e3cc00dfa966bbe3333cfd06cae328039f1b6e7c8169817c02",
+    "mceg/evidence/ladder.csv": "14b2923684987c6b57b794ee443264d0fad9689a2511eb8900d1ec7d1b401924",
+    "mceg/evidence/network.csv": "e8a40f304f0b4152d44a6633a8224bfa3aff95f7a9286bd0ad307e489aef0a49",
+    "mceg/evidence/revisions.csv": "be8df79310dc87ccd27b82a28409fc80ebbc32df5ffb41448c136d1e091ec4da",
+    "mceg/evidence/ucl.csv": "e71c7b86cff8d5342694597bce469d2a959b38bac16b85d85f41420b92e3adfe",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "pilot.py": "f74218bd8ec2f0eb4be854ecc17a36de2d88ad21c04f6eaac5b32a793fef5a91",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "rr_register.py": "d337b1b5a8a75351d6e627012e5ccb5bf3749aa2c1698356a1b7d534e3304732",
+    "rr_science.py": "980e079c1c59b2e0f6b96528462808914e8ebfce63dd7c9e635949ed9ae89197",
+    "source_library.py": "5ff4fe4723fe2df9b6aecd4b53786e946da6ab555be6d8a62652bdb4308c734a",
+    "sulfur.py": "6792d74f3dc1b4cbf28ba907fcbd82fc062c6aa99f6e601ee5bc059edb7bbfc3",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "trace_fit.py": "7af3efacdab7467b2da78a784228df9c88113c48e652dbf53b0c398678ba55bc",
+    "trace_opacity.py": "4fd79154b82427d8867424058fcb84ad384039ff3c5753d427ffcbcdc121e195",
+    "volatiles.py": "a50baf2656725806ca21c9864b69a30ce5a987efbb999a8b9a689669cdd5445b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "dcacf0a7c58eec4879234abce0b711710831e9b3d070a762783cccf22e1c903a",
+      "trial_id": "0f9e0a0e32694ecf9aa3c9036cbf6088"
+    },
+    {
+      "finish_sha256": "548a6aac14f1ac271441662070ac049f2a66b3e54065c21fb3b56eb79174c136",
+      "trial_id": "057eac7188454a25b7579dae26873569"
+    },
+    {
+      "finish_sha256": "eae516dd09da2c562c91128426d0d10bbff9ab2816479cd79d5745f87e65e57b",
+      "trial_id": "9598ea66f1ea4a7aa896eb09ec9b04b7"
+    },
+    {
+      "finish_sha256": "cf49cf38e6426906dfe10b261c59cf895da1de05063b3763d6b29122859c08f0",
+      "trial_id": "4b84237071fd44a9b64a84faf9c3765f"
+    },
+    {
+      "finish_sha256": "89fb74facdac4d3ff046d3ecd596f1c2c14f07ecaa7b7ff3533d9fd2f56201cc",
+      "trial_id": "06e172e1caa14cd582db4702c45e112d"
+    }
+  ],
+  "scope": "Estimate trace abundances outside all test windows and predict one-at-a-time omissions and changes to both water energy endpoints before instrumental convolution. Use state differences for FeH F-X.",
+  "settings": {
+    "FeH": true,
+    "H2S": "AYT2",
+    "NH3": true,
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "max_nfev": 60,
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "methane": "HITEMP",
+    "numpy": "2.1.0",
+    "order": 100,
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T08:53:36.697737Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "727d74caaee048f4a44089ba9c4cc99b"
+}

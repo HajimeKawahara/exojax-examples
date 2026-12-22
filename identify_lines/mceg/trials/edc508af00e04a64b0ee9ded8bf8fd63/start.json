@@ -1,0 +1,134 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 11 taskset --cpu-list 30-34 python -u crires_sites.py slopedNative classicSlope slopeFit native",
+  "expected_outputs": [
+    "slopedNative_scores.csv",
+    "slopedNative_fits.csv",
+    "slopedNative_profiles.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "absorbers.py": "b05e2241c3e918d84b4b86686e973eafccba9e10ff573b2639d221a1cab6185d",
+    "alternatives.py": "0efa8fff51319353166d0ae3decee3890c229b1d3313812558c731b123cf087e",
+    "ammonia_family.py": "dfb152f1702f970776d9b0b964559d8afad165d1c3a00f40867ad0cc4f22c8c8",
+    "ammonia_transfer.py": "9e7d5950cb7d460fb67872541fa8093c7f9fa99b36b62aac977514a598efd4d8",
+    "anchors.py": "5aef82040c1d74298a73c86016df8230ca14744c9266bac4ac986c78a368bc94",
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "crires_fit.py": "40ac03775dbf1137d0c13c2c6576860cefd3b0678d73441f83ac64b416ce2d2a",
+    "crires_seed.py": "dd509b5eca13c1639473e834fb5453be4f4ff159e236257596b0d259e8682b48",
+    "crires_sites.py": "5794d209fd94c04f3f84292dd8bb3467d46db63c66bf2c29602d00bcfc0e55c1",
+    "crowding.py": "ea8661ef42f8cc0b2cfa159193961e41b0fde2497422decb2362cb1de2fb9a3c",
+    "data/btDisk_A.npz": "120829b076fcd0e05d6c05e9a5cf13be65fe72c97ec95ece9885169092c38d68",
+    "data/btDisk_B.npz": "d8ecc51c3ffca9da41ee41d9ac5f17c81f0a081a9518ac5db318e6dba1fe63a5",
+    "data/classicSky.npz": "e50efd643a0f485603bc12840f66578d013d98b2142c0f36e3dfbacc5cb32841",
+    "data/classicSlope.npz": "e342e970d4a75646221baa0ed1b8b19396e1104d50bba15ef37b2df9b8858cd2",
+    "data/condFree_A.npz": "114e4327236d21e766e0ce23d97edea0764a5ed26097dfe3f9272814957150da",
+    "data/condFree_B.npz": "1bf3a7b61e58fc4217bdd924226f73f8e11ba26edd68d062b5e63ea883acad8c",
+    "data/condRZ_A.npz": "a5be7524d7c3293499b78f359e1d2fbc6223e6fd71658f1df1c31e152f108554",
+    "data/condRZ_B.npz": "eab1ccc5bd778c3404fb2e695e00834144650badf3956da7e6e0f67a65e16bec",
+    "data/fullHybrid77_A.npz": "4a7681431a079744bfcacf09d3a6824771cb8eeaec2f4a385e6bcc8555ed86e2",
+    "data/fullHybrid77_B.npz": "a8350248305a6488a56dbede25d623d242e09d581c22f1122bd9c2399215a362",
+    "data/r22Disk_A.npz": "bf12c0e0a49b8c9b8010178c294602506ffa97fbb9da7fcf1c5f25f153ccbf74",
+    "data/r22Disk_B.npz": "0861eb3e608544bce01560763da722436cf3a644684f08299e3ec5019e4d1702",
+    "data/waterBand77_A.npz": "bcc1b7c3eab4e185a964b2073e6b5c69dda3e1f7bd8edfc63b487e734cd896c7",
+    "data/waterBand77_B.npz": "2bb2038e73425f41412b63c1d606a27ff5ccfe7942394d3b886625514a2d0cfb",
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626",
+    "explore.py": "deec7b2a94e847710701f20a972e429d5963fe2c725982b9c50f7364de65d4fd",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hotparts.py": "65469680f47438c83f1ad967e88a25cfacc04f639ddb287f7d2b96325b6f71ab",
+    "joint.py": "8a82a5b389bb32e3cc00dfa966bbe3333cfd06cae328039f1b6e7c8169817c02",
+    "k_heads.py": "8ba89671ca020dafa2a5a4792db94f37a70b72775efde8a61411d244a26078c3",
+    "mceg/evidence/classicSlope.csv": "f723a5204c63ea341841ef88cb567038579606b20ad50013bdd39bd71f40285f",
+    "mceg/evidence/slopeFit.csv": "2ca660f563285bad7dc227eeabed9d279548405c28e16a37dd9e438489cc3352",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "paired_science.py": "1a0703d468085a3d7aed4d8a7bf4556aef8898843d6c064afe7018ba504746e8",
+    "pilot.py": "f74218bd8ec2f0eb4be854ecc17a36de2d88ad21c04f6eaac5b32a793fef5a91",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "r22_joint.py": "1896ede952a5737baec5313ab43822a0bc5403d1219e330a627cc66e0c107a64",
+    "r22_links.py": "fd5518bf6d2df01f26a68f463c2c2e87e5b3fc185c6cf9824bfbec423364cc93",
+    "rr_flat.py": "a25183ef83ccc54965697769a2a9982403afca2ab28e282fa69ad8eedd1f80ad",
+    "rr_heads.py": "a4ae2e2f26d16d7b2edc4791bca97b5bca0ac5b31c9a95f45e0576e8f8578c96",
+    "rr_register.py": "d337b1b5a8a75351d6e627012e5ccb5bf3749aa2c1698356a1b7d534e3304732",
+    "rr_science.py": "980e079c1c59b2e0f6b96528462808914e8ebfce63dd7c9e635949ed9ae89197",
+    "sulfur.py": "5d6486e8bda4e95189e43d287c4f62ec60be3e6ad378686f5f752b4fd0024f97",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "trace_fit.py": "7af3efacdab7467b2da78a784228df9c88113c48e652dbf53b0c398678ba55bc",
+    "trace_opacity.py": "615ed768b6e511213030c3c4e0ff78e0fda4321d19f3b8f1265889af6454d984",
+    "volatiles.py": "a50baf2656725806ca21c9864b69a30ce5a987efbb999a8b9a689669cdd5445b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b",
+    "window_scores.py": "8b481ad5c8da421b93a8b8f87ecc1d130f30148afa1f510ad4411c80e5eecefb"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "369bf2f26e13228dab733145e536e0b3c3d7b5084f71cbe09026c4f81652e288",
+      "trial_id": "1844c304014b4d68a3a8207abc862544"
+    },
+    {
+      "finish_sha256": "5d533fa2eaae029037bf00863a699f933dd39ea2ea1853875b2217c766e90455",
+      "trial_id": "d7d6593fff364244b35e38ac96fd26d5"
+    },
+    {
+      "finish_sha256": "4ac8dcc8be1786ee8f888681b32ca1e8efee76e1555a294a394144e38f37d421",
+      "trial_id": "a478d64e9cfd4811a37397fc554cf503"
+    },
+    {
+      "finish_sha256": "4b58d8e6c852d72e5d225c7b7784ca792d955b2d66bdd95653a41e517407a903",
+      "trial_id": "822bfda84cb94b39acb61d411be0dccf"
+    },
+    {
+      "finish_sha256": "93873ff3a395e2a3084dafd201d0f26c2867109472f84ad11718baab90aea30b",
+      "trial_id": "133f8b03332641109c4ff4d4b19b678c"
+    },
+    {
+      "finish_sha256": "bdba9ca3e1c4c2c32ee2535fc8b400474e4f6cd3f163d0cef6e52747f46c20fd",
+      "trial_id": "8949a52003794d81824109f1fc911a1b"
+    },
+    {
+      "finish_sha256": "760eeb9443ca1088c9c1e27ead729fa69258428411ccea61ab3a5dbd988a180f",
+      "trial_id": "1f5c87e10ac542a2a3eb6a75461611f9"
+    },
+    {
+      "finish_sha256": "e30d00ed97806c256724b85adba83929861c0ca256c848ceb92d0001c51cffc4",
+      "trial_id": "4a9d4f892ab149c6b8c04dfc0f79f5d9"
+    },
+    {
+      "finish_sha256": "156a07a7b492d41ff9e1487fd5c457323902f723ab2dc2d5c694dd06f07907ca",
+      "trial_id": "c4a57115c96b4a558a0635d0a98f512e"
+    }
+  ],
+  "referenced_inputs": {
+    "data/btDisk_A.npz": 1802315,
+    "data/btDisk_B.npz": 1800610,
+    "data/classicSlope.npz": 6111560,
+    "data/condFree_A.npz": 1623433,
+    "data/condFree_B.npz": 1626309,
+    "data/condRZ_A.npz": 1935301,
+    "data/condRZ_B.npz": 1939639,
+    "data/fullHybrid77_A.npz": 2243630,
+    "data/fullHybrid77_B.npz": 2239939,
+    "data/r22Disk_A.npz": 1105365,
+    "data/r22Disk_B.npz": 1108405
+  },
+  "scope": "Test the fixed K proposals on old CRIRES columns. Compare individual sources and paired log ratios on the same detector without retuning on a target window.",
+  "settings": {
+    "backend": "CPU float64",
+    "central": 2,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "guard": 130,
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "parent": "classicSlope",
+    "profile": "native",
+    "python": "3.12.2",
+    "selection": "control PSF and SNR"
+  },
+  "started_at": "2026-12-21T22:29:07.764800Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "edc508af00e04a64b0ee9ded8bf8fd63"
+}

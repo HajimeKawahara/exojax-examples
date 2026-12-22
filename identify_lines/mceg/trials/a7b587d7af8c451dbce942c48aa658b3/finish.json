@@ -1,0 +1,52 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:00:33.144087Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 31.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 11.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": 0.40365504065
+    },
+    "psf": {
+      "unit": "1",
+      "value": 31.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dualPair110_fits.csv": "d7a9a92bfef48aadb360b1d1240659737975013364b57d6af0366f3a3b87b346",
+    "dualPair110_profiles.csv": "20e66542796b43e20042480d305f42b2c25b40764aca0bc81cfe6f5540fa9457",
+    "dualPair110_scores.csv": "f2ab9eb896e0f69507aa187392a36eddb607e6393f5755437c894eed4cf0e8a5"
+  },
+  "referenced_outputs": {
+    "dualPair110_profiles.csv": 4930770,
+    "dualPair110_scores.csv": 5011906
+  },
+  "start_sha256": "17268583fb4d7b83b57f0c8fd09433142dc5134e3d6eb91503e36418e1ced9c8",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 1.62739 blend 31/48 (7 A, 11/14 nights, 48 fixed), 31/48, 0.404. 1.62739 HITEMP 38/48 (15 A, 13/14 nights, 44 fixed), 38/48, 0.468. 1.62739 joint_HITEMP 27/48 (6 A, 11/14 nights, 46 fixed), 28/48, 0.608. 1.6340953 blend 32/48 (22 A, 12/14 nights, 28 fixed), 28/48, 0.0465. At 1.62739 only seven of the 24 A traces improve after projection for the tentative doublet, despite consistent fixed signs. Eleven fits have active bounds.",
+  "trial_id": "a7b587d7af8c451dbce942c48aa658b3"
+}

@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:00:59.623959Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": 19.010684875000003
+    },
+    "psf": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dual103_fits.csv": "100edc53616833933fdc60eeaab803dc6f7b930d4ed5abaeff48471d953f5a13",
+    "dual103_profiles.csv": "32f08e327520513cd3d668e8b43c93a3f6d5a2afc6b32ddf7a56a77d886811da",
+    "dual103_scores.csv": "66e7653ddc7aabc49c3ce6b0de2d1fdd7fa7b6a3317b043562df50efbd6092b5"
+  },
+  "start_sha256": "709b95eaadd04ef557b141ce8aa50753b3ed0c32f49190ea81f859a16584c16b",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 1.742305 alternative 48/48 (24 A, 14/14 nights, 48 fixed), 48/48, 19.0. 1.742305 w24 0/48 (0 A, 0/14 nights, 0 fixed), 0/48, -0.219. 1.73535 wide 33/48 (24 A, 14/14 nights, 40 fixed), 36/48, 0.346. The 1.742305 alternative transfers to both components. The width test at 1.73535 is stronger in A. Check against unrelated water lines.",
+  "trial_id": "4138c3ff988b4856afc8916ec6fd085c"
+}

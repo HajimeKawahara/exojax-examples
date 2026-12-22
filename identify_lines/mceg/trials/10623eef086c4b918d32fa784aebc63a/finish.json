@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:26:30.382973Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "covered": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "more_A": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "more_B": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "omit_HT": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "omit_MM": {
+      "unit": "1",
+      "value": 0.0
+    }
+  },
+  "outputs": {
+    "rrCoh110_fits.csv": "80b6c6d0abe79aa2afd4cf070b3f7374d22b26e68c0a3b7c163c9f8f35b59bdd",
+    "rrCoh110_profiles.csv": "262d5eaada102ebf128f15dddb7bc46b3879e1a2849d5fc9c696cc638449f72b",
+    "rrCoh110_scores.csv": "9ff38b24374ead4c3018e1715e60b0d0947ab3c6b81db87803548f2c67f32088"
+  },
+  "referenced_outputs": {
+    "rrCoh110_profiles.csv": 9722777,
+    "rrCoh110_scores.csv": 9846682
+  },
+  "start_sha256": "5f36353c3ad580231be1ad2163958d64fb895a80a4eed68b02fca313c6a7e15a",
+  "summary": "At transmission >=0.85 and unit blend scale the CO triplet omission worsens all 56 profiles in the three seasons. It improves only 2/56 relative to HITEMP. A strength increase of 50 percent helps only 7/16 A and 0/16 B in 2020-2021. Increasing the CO width by 25 percent gives just +0.0008 on the core vs -0.0311 in A. Four of six neighbouring sites also favor retaining CO on a majority of dates.",
+  "trial_id": "10623eef086c4b918d32fa784aebc63a"
+}

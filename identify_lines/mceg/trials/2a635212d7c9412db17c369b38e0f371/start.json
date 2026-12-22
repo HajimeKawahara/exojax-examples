@@ -1,0 +1,69 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u screen.py midfield 101 102 103",
+  "expected_outputs": [
+    "midfield_scores.csv",
+    "midfield_profiles.csv",
+    "midfield_tests.csv",
+    "midfield_fit.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/Luhman16A_m101_dataandbestfitmodel.dat": "b4d24d026ef5c7ce964055e2ebcc79193173d6b97f5057924c354007f7129118",
+    "data/Luhman16A_m102_dataandbestfitmodel.dat": "b3ebe9e8ae74a7fa6f1f4aa0e55acb3e2edb986f15d9a8dcf86076f021938c90",
+    "data/Luhman16A_m103_dataandbestfitmodel.dat": "9acc04f0f8df32459d4d215dfe31e7aa0ed09e08bd039870a6f7f6776be08189",
+    "data/Luhman16B_m101_dataandbestfitmodel.dat": "524856fa56d09c4e60d9351c95c96f51fc4b09e027488991c1aeb72f89e84fd5",
+    "data/Luhman16B_m102_dataandbestfitmodel.dat": "db60bc0f9c751c527fb0fb5876b02360b73d726edce9140e8d41ceb96021c024",
+    "data/Luhman16B_m103_dataandbestfitmodel.dat": "5c59552151635e36927effc862b8e55354495f47fefb11b5021e1f490929c140",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/op_A101.npz": "49e11d161b851fd03a70d823cf68e4f23236f9cfd83bbac0a8b6943b774ae8c9",
+    "data/op_A102.npz": "f9aa477c8e3c76bb79b571246c19ffff7b6b3f1414712a30166827cbe7feaf8d",
+    "data/op_A103.npz": "333e0b3bc445d8e586d9f55ec1e5d2b00210e77cfda34b64a1a1ac5af397f994",
+    "data/op_B101.npz": "2bbc12031b4dc64e50a0debf695f84acdad7e199f76750b3dd9d7bc9a7377882",
+    "data/op_B102.npz": "b3b967d928655a7e13220a167e59aa18f19c16049ee000a77f7e8bb95aa79fcc",
+    "data/op_B103.npz": "329012aad1d3c1350238b93f1c78ca66ed3d6e62809884c845125f91a0f7c36b",
+    "data/water56.npz": "824ae42dc4108c2ecd50a543775a0fdede1e3f1107be2f1cc7c150dbfa9d2525",
+    "data/water57.npz": "574bc735f850b5b50c7b661657f7eeab500e209a030e91f3d95fce6d92d38c90",
+    "mceg/evidence/kprior_linked.csv": "7d6fafeaea352a5f6ff665ba0a09b29f1260e0d55351a722511c0a6ba38c1c23",
+    "mceg/evidence/pilot_linked.csv": "70d388ee715f0339aa7a71246e9f2dc44135d0383df28cfc5de19947e5dec7d0",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "screen.py": "6588acd1bc54ead11e7d32053844ea7547a770df0388fd442565627ec379a0f5",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "9b24dd1c006603615810e07fcd2ba3b22ca92940dc3867fbaabda27327f7a7b5",
+      "trial_id": "98ae6c9c3dbd4c39923de0ddf79eacf9"
+    },
+    {
+      "finish_sha256": "a1eff7b7c06acdbdc4aa0f6dcfd20d7813ead0e5fbb9c19068e4e0ece84cb18c",
+      "trial_id": "15fbf2c6e69646aba9209ef25abdb90b"
+    }
+  ],
+  "scope": "Test fixed W2024 state changes and their joint effect on Table 4 orders 101, 102, 103. Use the A OrthRAMP scores for comparison and hold all laboratory predictions fixed on B. No line-position fits.",
+  "settings": {
+    "backend": "CPU float64",
+    "core_kms": 50,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "guard_kms": 100,
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "min_pixels": 8,
+    "min_shift_cm_1": 0.03,
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T00:00:29.385751Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "2a635212d7c9412db17c369b38e0f371"
+}

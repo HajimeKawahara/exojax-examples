@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:09:36.419840Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "median_hit": {
+      "unit": "1",
+      "value": 0.8651
+    },
+    "median_mm": {
+      "unit": "1",
+      "value": 0.8491
+    },
+    "scores": {
+      "unit": "1",
+      "value": 5040.0
+    },
+    "temperatures": {
+      "unit": "1",
+      "value": 7.0
+    }
+  },
+  "outputs": {
+    "hot_cross_lines.csv": "bdff3ce5128a7070079f5ed1e7b1d8da1ad4193de19464ae2ab1686830fac1ae",
+    "hot_cross_scores.csv": "1629ddbb49d33aabf2fc8370400baabdf63a68f988f7e262e4f3752884709376"
+  },
+  "start_sha256": "da4a7d3f67b812e5a3b417f95b2968f54d8de4ffcd9f6ec94f02a33121e209b6",
+  "summary": "Combine blocks on a common grid preserving every cross-boundary line, and discard the outermost 11 cm^-1 from calibration. At sigma 0.12 cm^-1 the median high-pass correlations on controls are 0.849 for MM and 0.865 for retained HITEMP. Across temperatures the MM local error exceeds its control RMS at 2.29338 in 1/7, at 2.32248 in 4/7, at 2.352295 in 0/7. The tabulated peaks include HITRAN insertions, miss weak lines, and do not validate whole opacity omissions.",
+  "trial_id": "bbe675f594b0430cb535a1cf55354df5"
+}

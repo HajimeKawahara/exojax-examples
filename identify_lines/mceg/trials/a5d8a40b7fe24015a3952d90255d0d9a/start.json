@@ -1,0 +1,35 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u hotparts.py NH3 43",
+  "expected_outputs": [
+    "NH3_43.npz",
+    "NH3_43_cut.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "data/NH3_states.npz": "cda54e95f3b7245153377a7d3541813a6396dbf15debfe90eabd927a048b8bc6",
+    "data/exomol/14N-1H3__CoYuTe.pf": "671bcb85a59500feaee1898f49c64e590c5cb0bbe565b12bf00df0e460627b68",
+    "data/exomol/14N-1H3__CoYuTe__04300-04400.trans.bz2": "d052eaa3cbdb7a5c41dc0970541e9500558c05d911e9bfb7e9b83ff98b1ac06c",
+    "hotparts.py": "66900dfe61f2dfb22f66c1535c14e07c9b76138c61fba742a6959cb70c429011",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parent": {
+    "finish_sha256": "ad7c62c3e657eefbe3278310e4cdf9570d12e5d89963cc6674af932c29e03d92",
+    "trial_id": "27eca7b7f8e541a2ba26441d565c717e"
+  },
+  "scope": "Extract NH3 transitions by upper and lower IDs using actual state differences. Track the discarded integrated strength at three temperatures for each 100 cm^-1 block.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "gas": "NH3",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "min_strength": 1e-27,
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "temperatures_K": "900,1300,1800"
+  },
+  "started_at": "2026-12-21T05:11:41.567877Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "a5d8a40b7fe24015a3952d90255d0d9a"
+}

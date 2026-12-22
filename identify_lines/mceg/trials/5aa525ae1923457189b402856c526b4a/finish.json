@@ -1,0 +1,26 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:54:18.865518Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "grid": {
+      "unit": "1",
+      "value": 5306.0
+    },
+    "layers": {
+      "unit": "1",
+      "value": 24.0
+    }
+  },
+  "outputs": {
+    "t6Gas81.npz": "135885dec1c647ee5bd48927c311b9e3ecb80b41c82592455a21da70fcf50c54"
+  },
+  "start_sha256": "c1c07bc8ec6f1d0e8b058d12217a9d838cbb036931dd804eb40e1524341faf4a",
+  "summary": "The three CoYuTe alternatives and HITEMP methane yield finite nonnegative opacity per ppm on the same 24 by 5306 grid. CoYuTe peak layer depths are between 0.1028 and 0.1033 per ppm in the T6 atmosphere.",
+  "trial_id": "5aa525ae1923457189b402856c526b4a"
+}

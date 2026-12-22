@@ -1,0 +1,44 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u isotope_caps.py",
+  "expected_outputs": [
+    "expanded_isotopes.csv",
+    "expanded_best.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "data/iso_mn.txt": "097417338b0304a0e1807f42f204fb33947e18b71946b505e38efd92daa44521",
+    "isotope_caps.py": "e21058f4922e2ffc5bc646c1c8f73a4f7b7478d299ca1db3cd5bd04efd84d52f",
+    "mceg/evidence/carrierExtra.csv": "c0c7c6c6e2138e41c3068a9a97be1964f8dde08d2c39df87448df8a5f0c12a0d",
+    "mceg/evidence/carrierFirst.csv": "73d8e4640b2503b230aa236f9c60facc564e2f0e2eb4ea6cbf88bdead3a0577f",
+    "mceg/evidence/carrierIons.csv": "8628aee5e95c761c91ed4164c4edff546751d8f8d75f2eb92eff63041041d812",
+    "mceg/evidence/carrierMore.csv": "a8e4b23d830d29dba84159ae1f6d17db5688447d7835ac19a6fe1c6bdcc8a7ac",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "nonwater.py": "2bf2926db31118e1f6f171462c9a1f3187a878eaf3f629f12e0778450cc59edb"
+  },
+  "parents": [
+    {
+      "finish_sha256": "b3b14446314c6ec3b6af8e49b6952b74711652009565b802aa54dafce64fe4ad",
+      "trial_id": "2171c389f7ae45809964a3eaa66f8e7c"
+    },
+    {
+      "finish_sha256": "b03a0c84dae0b49100a74613e72220bdced0508c39f537230fe22e007a30de87",
+      "trial_id": "fc2467b15b8844c1b956ab5fdb7a1cf3"
+    }
+  ],
+  "scope": "Repeat the transfer for the expanded screen using the published component flags and the isotope mixture. The molecular H2+ group contains HD+ only. Apply its two equivalent-site isotope factor.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "limits": "isotope, rainout, tenfold",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "sites": 18,
+    "templates": 165
+  },
+  "started_at": "2026-12-21T07:15:52.809974Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "d7b7bd7df812493596eacc797b4051d0"
+}

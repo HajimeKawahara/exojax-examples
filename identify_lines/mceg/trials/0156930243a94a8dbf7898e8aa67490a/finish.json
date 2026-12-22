@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:39:42.716633Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "delta_065": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "kept": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "matched": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "measured": {
+      "unit": "1",
+      "value": 0.0165
+    },
+    "predicted": {
+      "unit": "1",
+      "value": -0.0016
+    }
+  },
+  "outputs": {
+    "a0_cores.csv": "2d2406b428f314cc672cb3cc69472f4d968578ee14d626a239b496bb8a3c5f10",
+    "a0_shapes.csv": "4839affaf9e2b6402a8d65cccfce16b1372f26a4d3a76f1ee093bb13edd41e50"
+  },
+  "start_sha256": "78508830bba6cae2c0578f1723664d11ed182452b84172ec6f781ef523a313ff",
+  "summary": "The 42 matched exposures provide all four retained Br gamma standard groups plus flagged controls. The flagged A0 imprint peaks near -100 km/s relative to the target. At the Table 4 center the median predicted excess across the retained sample is -0.0016 vs +0.0165 measured. No Br delta cores survive the 0.65 cut on the standard. A standard-dependent contribution is visible but its sign fails at the Br gamma target.",
+  "trial_id": "0156930243a94a8dbf7898e8aa67490a"
+}

@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:42:37.843237Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.4234871032
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 53.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrMeth77_fits.csv": "e7401a2ac351e498fd7e01c1554165c787ea8256273a51b6fe3df5efade81a7e",
+    "rrMeth77_profiles.csv": "f4a9b8183af63aed464f98d41908ee0e30d66342408e1bb564e22d113818ebb9",
+    "rrMeth77_scores.csv": "f297d450b0a284d38707c42793dd7fdaf0e360d8ca2245484bf1b960c7119005"
+  },
+  "start_sha256": "8cf7b98d0385b0de5cd302e3b67142f484195ca57268ee06252649c1c30b3c87",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.32248 no_other 53/56 (20/20 nights), 36 and 0.423. 2.323068 no_other 1/56 (0/20 nights), 55 and -0.377. 2.32392 no_other 7/56 (0/20 nights), 3 and -0.345. 2.32392 HITEMP 53/56 (20/20 nights), 38 and 0.182. The blue 3-1 test favors omitting the less certain methane features after projection, but the neighboring red interval and water site reject that change. HITEMP gives a small improvement at 2.32392 um.",
+  "trial_id": "e346eede73b64c7ba8d8ece1c018eada"
+}

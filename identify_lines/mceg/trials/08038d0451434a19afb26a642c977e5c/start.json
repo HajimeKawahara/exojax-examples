@@ -1,0 +1,75 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 13 taskset --cpu-list 2-5 python -u edge_contrast.py",
+  "expected_outputs": [
+    "edge_contrast.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/Luhman16A_m100_dataandbestfitmodel.dat": "4111676bca9c92c8b328bba5ddfb302757c1d1359cbc9c33b55f06537e5894d5",
+    "data/Luhman16A_m101_dataandbestfitmodel.dat": "b4d24d026ef5c7ce964055e2ebcc79193173d6b97f5057924c354007f7129118",
+    "data/Luhman16A_m118_dataandbestfitmodel.dat": "6eff87feb6c9ff970f5ce9fe225d50f54f28f82db96a400c252993ca67e86883",
+    "data/Luhman16A_m119_dataandbestfitmodel.dat": "9a32adafc98c1d75d6a63131740b67e0ff2dce9ba4ffdf51a65843aa8e86c415",
+    "data/Luhman16A_m81_dataandbestfitmodel.dat": "8be322cf72422dab18a70004c314e5e498ed31046c1df5fd93de8db67888acbd",
+    "data/Luhman16A_m82_dataandbestfitmodel.dat": "4af4ebce4559431910ab6a10071989c6e1d9051ab3fb0ece4b0b3a6e25da12bb",
+    "data/Luhman16B_m100_dataandbestfitmodel.dat": "bd4a0cddd0367806ecaafe312eae790b27441c4bbbd7408140acc0799e40d659",
+    "data/Luhman16B_m101_dataandbestfitmodel.dat": "524856fa56d09c4e60d9351c95c96f51fc4b09e027488991c1aeb72f89e84fd5",
+    "data/Luhman16B_m118_dataandbestfitmodel.dat": "a7ddb8a25f6c7189c89b8e9d99d365a5b4098986a7fe1ab60dbd73e6826d6a22",
+    "data/Luhman16B_m119_dataandbestfitmodel.dat": "7f2646ed69fb673dabfe3e5e46130bd6f429aeed2da039246bc59e192bc4f083",
+    "data/Luhman16B_m81_dataandbestfitmodel.dat": "e4562642cc10c4c74477a85abacac5e1df8f16e7169bcc241bf447cb5278bea7",
+    "data/Luhman16B_m82_dataandbestfitmodel.dat": "159dc6b83b9ed20f03c4813a791c3d70914001fb160e0993c039db714cbe76cd",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/native.npz": "b3e8f7e403110aa4346ca6ea21a8bc6aa772af99199dd1f74383634d1ac7562b",
+    "data/rrSlit.npz": "43cf15962d9384c7c586b870cdc4282aef99ad0a8923268c4318104f81e025be",
+    "data/rrSpring.npz": "aadfe26e8968252d8c37424f9352d61bfbfdf4960439e586b8a0f0820019bb90",
+    "edge_contrast.py": "67e6a2ad5c15e7bdc56c94b9885e5688d47f039730c6f35674fc0b6d0365f18e",
+    "mceg/evidence/rrSlit_templates.csv": "0fb6239028cafc55304f7ef93c950d2bd70564bb1ee74c3694da9c6cffb73427",
+    "mceg/evidence/rrSpring_archive.csv": "d51b21a44c097e0270008f7e77fd05475faaaa05eb2b06a534a223e5e995aedb"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "2a011ef9b7c13ced4fb41c4f5df8b539aac3829859a3858190333cc729d67dfe",
+      "trial_id": "a60a6dfaa42f4970b3b2dae2caa44b85"
+    },
+    {
+      "finish_sha256": "4b86cbf344655879f06fef12727cc6836d8a9c8202657d2363b5cdf11975f90a",
+      "trial_id": "3061577e33b34b5bb11ca048bf0548dd"
+    },
+    {
+      "finish_sha256": "901062bc5acdb1d5ec137774673eba446754705271e1e335287b291a2d2b862d",
+      "trial_id": "a8ffe29a513147b9b99e34f852ff9b38"
+    },
+    {
+      "finish_sha256": "fa7adf4116cedd64dfd4c8ce7a764d09cba12a336ce936e2dc0be8cd6680cc66",
+      "trial_id": "e14949431cc2400791913707be5ee473"
+    },
+    {
+      "finish_sha256": "69308d882c515a4e6c55240607d11ae6992a4f5fdc944db77024caa92fcfd301",
+      "trial_id": "05a32b5955e1437a8d23016c3a773141"
+    }
+  ],
+  "referenced_inputs": {
+    "data/native.npz": 20715333,
+    "data/rrSlit.npz": 101658574,
+    "data/rrSpring.npz": 113872026
+  },
+  "scope": "Compare log flux ratios between adjacent orders for the coadds, published models, individual native spectra and two independent extraction methods applied to the same RRISA images. Use the simultaneous A/B contrast to reduce common standard errors.",
+  "settings": {
+    "backend": "CPU float64",
+    "core": 6,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "step": 2,
+    "vmax": 60,
+    "vmin": -90
+  },
+  "started_at": "2026-12-21T17:57:14.085147Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "08038d0451434a19afb26a642c977e5c"
+}

@@ -1,0 +1,25 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:54:07.519907Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "sites": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "headCO_fit.csv": "818f4ea916ccefd01c81786e923a30cd92da5265f813a1190bd3a8b3c4b1c38e",
+    "headCO_profiles.csv": "3ce6bf154e517bacfc7d410b8637fc5e919da0d0d6b8fb92d0460e15f538dc27",
+    "headCO_scores.csv": "777b245f600d42a14ddb7f33b0574ee1842c9fd914093d0b973d5a3dcb717802",
+    "headCO_tests.csv": "c470c37ef263a758fd108fbbf78de81fdd3a24d71e1c68035c948fd5554081a3"
+  },
+  "start_sha256": "7333f2b303c51b797103bc555771bc078b02f442f0381391da259120ff2762ae",
+  "summary": "Orders 78 and 79 show no substantial effect from strict multi-edge water changes. Every joint gain is smaller than 0.21 in absolute value. Compare CH4 and carbon monoxide at the bandhead.",
+  "trial_id": "a3b8e27f04234f099f20b9240d8b7547"
+}

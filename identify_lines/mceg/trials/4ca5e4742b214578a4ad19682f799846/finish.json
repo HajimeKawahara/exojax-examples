@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:50:56.974946Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 32.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": -0.61345831045
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "esoMeth83_fits.csv": "36dd7cf838368b81c9a73f8d31f76b0896c974809c4a37c13249c38d3e1b1114",
+    "esoMeth83_profiles.csv": "b6373de04530554fb9b9c80a6cf167bc98ea8f348143cc30b08a48c76685d680",
+    "esoMeth83_scores.csv": "5dbc74259d45fa83d97b809cd35822c051c14dd1c96e728bf1743410b801febd"
+  },
+  "start_sha256": "572b19291f348d5fc30440d519e989f583d9909cfc676c3c5bc1b7d253386f99",
+  "summary": "One CRIRES+ night, dual extraction at R=60000. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.14736 no_ch4 2/8, 4 and -0.613. 2.14736 HITEMP 0/8, 0 and -0.0222. 2.14736 no_nh3 1/8, 7 and -0.128. The HITEMP replacement worsens both components. The observed median residual is positive, opposite to the atlas depression in A.",
+  "trial_id": "4ca5e4742b214578a4ad19682f799846"
+}

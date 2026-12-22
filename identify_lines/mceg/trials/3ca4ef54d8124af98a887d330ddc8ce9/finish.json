@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:21:13.375159Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": -5.2234903720000005
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrGrad90_fits.csv": "32b41584a8a19722c2cec97223e19818e3c566ceb93edbfdf127d0c685ede76f",
+    "rrGrad90_profiles.csv": "3bd1dca57fccb80711995b6c94e10a4fd7080296a5f047420f7cd1a4be97c94e",
+    "rrGrad90_scores.csv": "f99e4db9788ab1b8fe4f9c85a5fb918b0f445857b106e42e6d2502e352b55eee"
+  },
+  "start_sha256": "1c0c6000ab58ad0f451e41f38cbf4e1475a4ca448f35449ee0da95687cce814f",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 1.98139 no_h2s 2/56 (0/20 nights), 0 and -5.22. 1.98139 no_nh3 37/56 (16/20 nights), 0 and 0.0779. 1.98139 no_h218o 31/56 (13/20 nights), 36 and 0.0324. The H2S omission worsens every fixed comparison and the projection on all 20 night medians. The 0.047 central response is larger than the remaining negative residual. This supports significant H2S absorption, with an open abundance question.",
+  "trial_id": "3ca4ef54d8124af98a887d330ddc8ce9"
+}

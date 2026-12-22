@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:53:41.747091Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "better": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "stars": {
+      "unit": "1",
+      "value": 15.0
+    }
+  },
+  "outputs": {
+    "virtHot_fits.csv": "50b202287d5bbebd9a8b67e2b2d421cfb30c037dbe3a37d6f1b0c8edeb9fd109",
+    "virtHot_samples.csv": "092365c85f5c58f2f4f010d3c76aa70af4650bed66e4eda573033ba79f96c352",
+    "virtHot_scores.csv": "fdb719fa22001add0ad441345a57deb09c6c607d4c7f6a7e28669167ff14aeb8"
+  },
+  "referenced_outputs": {
+    "virtHot_samples.csv": 1596436
+  },
+  "start_sha256": "b2faeff8cf4e41f0a8894d7e9462505e6decbcad6e69c6e09600f40cb2724651",
+  "summary": "At 3200 K the 5692 position improves all 15 stellar comparisons. The median of individual optima is -0.16 and the maximum of the median curve is -0.14. At 5597 all 8 improve and 7 beat reversal. The 5609 line from the same term worsens on all 8 stars. At 6662 17/22 improve for J=19. Two temperatures of the same stars are sensitivity tests.",
+  "trial_id": "d171df3cf53642c6ba4385976c625194"
+}

@@ -1,0 +1,49 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:23:55.399066Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "blue_common": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "co_both": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "local_both": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "narrow_both": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "primary": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "red_common": {
+      "unit": "1",
+      "value": 18.0
+    },
+    "repeat": {
+      "unit": "1",
+      "value": 19.0
+    }
+  },
+  "outputs": {
+    "apogee_pairs.csv": "d898ac8a4708357f81d68b49036762065e50f2916492fc04813d1411302aff9d",
+    "apogee_sky.csv": "fc6c999c55d396b81be468673df88824733b4ee57a80a3c02d0e910088fe6600",
+    "apogee_test.csv": "ce9bcdc9c72113a96a6be29978b21b9c6fdf753377484c4191d02ef9927a3166"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "ee84a1b0c2261b908733906b670b8f5a94b7980565990ddbbe4666109785d33a",
+  "summary": "Both first and repeat source medians favor the narrower water pair for 7/8 common stars. Its median flux response is only +0.0024. Removing either local FeH or the CO triplet helps in both samples for 16/18, with the opposite residual sign to Luhman A. The reference shift helps every star. The two observing sets share targets.",
+  "trial_id": "9ae0ed5bcff74fc59d9c24397681d196"
+}

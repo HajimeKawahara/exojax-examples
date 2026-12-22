@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:09:26.873865Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "orders": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "rv_delta": {
+      "unit": "1",
+      "value": 44.1
+    },
+    "rv_gamma": {
+      "unit": "1",
+      "value": 124.06
+    }
+  },
+  "outputs": {
+    "brackett.csv": "86216d264ec8cbe3112b8310245a0657026e202086279d5167142bfdcac0c32e",
+    "brackett_profiles.csv": "307636d5cbeef686266f3589a0778178a51e251d77ece3410c9062e14e25c3ff"
+  },
+  "start_sha256": "17947a730ea7967206cde18ab5d86313644b92ef2604a7058c0354375d1e4deb",
+  "summary": "The two K targets lie about +124 and +44 km/s from Br gamma and Br delta on the mean terrestrial scale in A. Other Brackett lines do not predict their positive cores under either smoothing choice, although the same feature in the companion often follows the mean. Different intrinsic line profiles and the missing standards preclude exclusion.",
+  "trial_id": "058fd628512549d5aa40567dcdce0271"
+}

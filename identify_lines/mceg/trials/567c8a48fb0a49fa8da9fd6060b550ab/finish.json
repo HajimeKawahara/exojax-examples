@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:41:12.623946Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 33.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": -0.37580201545
+    },
+    "psf": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dualCellStar_fits.csv": "7b3794b3607bfef4a97b7d898f01578526bda1196f185cd597722febc69be15b",
+    "dualCellStar_profiles.csv": "45f659dd23970e97048032a7ac5f4984a879451d82d5b001a948c3d8f095c604",
+    "dualCellStar_scores.csv": "bbed414111e9aabb4ceedde3c0266542e90b1ae1971e8d1fa67c6eb38d0e8240"
+  },
+  "start_sha256": "66e049073b803ad41d4e2d73581da09390b10dc346857d697ad29a576df35291",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 1.62739 cell 6/48 (5 A, 1/14 nights, 0 fixed), 14/48, -0.376. 1.62739 cell_red 3/48 (2 A, 0/14 nights, 0 fixed), 5/48, -1.54. 1.62739 cell_blue 32/48 (15 A, 12/14 nights, 12 fixed), 29/48, 0.145. 1.62739 no_blue 39/48 (19 A, 13/14 nights, 44 fixed), 27/48, 0.241. The separate 2018 traces disfavor dropping high-energy methane on the red wing, as found in the merged traces.",
+  "trial_id": "567c8a48fb0a49fa8da9fd6060b550ab"
+}

@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:09:20.899519Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "N_282830": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "N_289313": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "rev_282830": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "rev_289313": {
+      "unit": "1",
+      "value": 5.0
+    }
+  },
+  "outputs": {
+    "virtual_review.csv": "6fdf2508fe03a286189d401eba53d189162bc87fdb290e05f77a8bc56be91184",
+    "virtual_scan.pdf": "67a971bad149ce005f8022020003c9e282be52ac30ed3f0520f8874bee9725b1"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "b74bf8474ea37ff34e3c96506e9fe0a15b957a68a5d959e65287e458dec71da1",
+  "summary": "The exact H window midpoints are 1.7566132064 and 1.7867488 um. Use the target column for the latter rather than the approximate label in the three omission trial summaries. At 2600 K the median individual optima for 282830 and 289313 are -0.16 and +0.29 cm^-1. Multiple peaks and a 2300 K median of +0.20 for 282830 preclude a precise energy determination. All repeated scores match.",
+  "trial_id": "4b054968c96e4a4d8a5135bae6d38ece"
+}

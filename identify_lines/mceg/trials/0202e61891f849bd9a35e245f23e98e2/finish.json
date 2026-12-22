@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:47:58.745202Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "narrow": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "usable": {
+      "unit": "1",
+      "value": 39.0
+    },
+    "weak": {
+      "unit": "1",
+      "value": 12.0
+    }
+  },
+  "outputs": {
+    "dualJ118_fits.csv": "3b84d0a3081bb13b807f49c367994d7d2de604f258a6bf4271ff5342036f7bdc",
+    "dualJ118_profiles.csv": "0c5a18cbcf13b9382166485f527e7add04ca219ee760f86c2b8dd07825cc2cdd",
+    "dualJ118_scores.csv": "9bef9c990954499b54a8c32595ba09765570c3bad44480ad4e8851acc96a770d"
+  },
+  "referenced_outputs": {
+    "dualJ118_profiles.csv": 2151183,
+    "dualJ118_scores.csv": 2017703
+  },
+  "start_sha256": "654f555083d031b39ca563db1d4c150b51e4f2478dbbec02abf958ffa835948e",
+  "summary": "At 1.51877 with two or more clear central pixels, 12/39 rrSlit profiles prefer weakening and 16/39 prefer narrowing. All prefer keeping the water pair. Methane omission helps 39/39 but changes the core by 0.00034 against 0.02678.",
+  "trial_id": "0202e61891f849bd9a35e245f23e98e2"
+}

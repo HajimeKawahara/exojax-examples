@@ -1,0 +1,22 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:22:49.707990Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "transferred": {
+      "unit": "1",
+      "value": 5.0
+    }
+  },
+  "outputs": {
+    "wide90_B.csv": "c3f5a2e0204e3ece8c2e3010f9f3b7392963c57a741ce692abefb04c811171ef"
+  },
+  "start_sha256": "5dff7d39a3d7117350d58ec4ba6e4f8f6fd2ba95063ebc1e688abe20cf2fb6a1",
+  "summary": "The empirical doubling at 5046.816891 gives +29.42 on B and +6.67 direct. The BT2 shift, doubled width of the neighbouring line and displacement of a weaker line give similar gains to H2S. Test shared opacity and compare laboratory intensities.",
+  "trial_id": "9c3fc4d18bff49259dda59bea5747a93"
+}

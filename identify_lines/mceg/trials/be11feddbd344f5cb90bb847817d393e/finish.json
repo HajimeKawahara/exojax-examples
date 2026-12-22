@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:36:36.265902Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "core5": {
+      "unit": "1",
+      "value": 36.0
+    },
+    "dates": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "water4": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "water5": {
+      "unit": "1",
+      "value": 18.0
+    }
+  },
+  "outputs": {
+    "rrBranch77_fits.csv": "219bbd074922686ef28c08ad95f2cc6849709159d45b2412cc61b38ba7ecc5f0",
+    "rrBranch77_profiles.csv": "ec4908dea1090b49c40f2800a065cd03e8b4a7d81e593f20face695f0e2db579",
+    "rrBranch77_scores.csv": "619c5e4a75075b40e56f871e8794f5d1c2da6c638682233bbd6bbdcf15a252e4"
+  },
+  "referenced_outputs": {
+    "rrBranch77_profiles.csv": 8311191,
+    "rrBranch77_scores.csv": 8837108
+  },
+  "start_sha256": "832d10987f0630aa8065904c78b3e4fde9a8c27831ec92c9e16e92e57c9a764e",
+  "summary": "Weakening and narrowing 153283 at 2.32392 improve the profile on 20/20 date medians. The core is slightly negative. Weakening CO R(42) also helps on 20/20. At 2.32248 water improves 18/20, or 22/36 individual profiles with at least two usable central samples. The 672 common scores reproduce.",
+  "trial_id": "be11feddbd344f5cb90bb847817d393e"
+}

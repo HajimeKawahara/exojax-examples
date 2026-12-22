@@ -1,0 +1,41 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:00:39.774008Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "order": {
+      "unit": "1",
+      "value": 86.0
+    },
+    "peak_A": {
+      "unit": "1",
+      "value": 0.022403
+    },
+    "peak_B": {
+      "unit": "1",
+      "value": 0.008283
+    },
+    "sites": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "upper86_A.npz": "9e86be9724507c62e8b1e815960c41bcee690b37070413b4a5a04dec2af30b49",
+    "upper86_B.npz": "474644b1737bb26ecee319e7094c026c6ecab828e19e4a0d445457c6d707853f",
+    "upper86_controls.csv": "fcbe5058fd951db56112503016bdddd2e83d451f93c81352313e1061522174a7",
+    "upper86_sites.csv": "9f72a9574bab081116d20f321d8c24a48d9371b0cda33ff3cfc231495901b86a"
+  },
+  "referenced_outputs": {
+    "upper86_A.npz": 1948178,
+    "upper86_B.npz": 1948178
+  },
+  "start_sha256": "9cb2ae4b1e7942607d07cda3ec585164f6f0a1e0dcdad81c21c5617e3125ca72",
+  "summary": "Positive spectra and finite changes from the off-target ExoJAX solutions for A and B. At order 86 the maximum absolute rotational response at the midpoint is 0.022403 and 0.008283 respectively. The control matches the corrected lower levels exactly.",
+  "trial_id": "6f62136100a742ec8017718cda57964a"
+}

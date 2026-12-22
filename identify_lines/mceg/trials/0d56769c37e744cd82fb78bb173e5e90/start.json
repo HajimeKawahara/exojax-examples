@@ -1,0 +1,64 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 12 taskset --cpu-list 53-59 python -u branch_exact.py exact76 76",
+  "expected_outputs": [
+    "exact76_A.npz",
+    "exact76_B.npz",
+    "exact76_lines.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "branch_exact.py": "5138abcb89ffde1f288152dcd8122b22b0f03fbaa6266a0d2691617ce90ffc9a",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/condHot_A.npz": "6edf6c8c7725d1e3935fdc58efc39e8d7fde501ecc636cd388463c141a41887c",
+    "data/condHot_B.npz": "c227badb878430905c2afde78022baae1f3e9c57d67fb242e02072b179cbf4e3",
+    "data/slabMM_A.npz": "c2f8090906721a712c9a8ff806741baef56606e332c12438b9c7ed6c69c03d55",
+    "data/slabMM_A_layers.npz": "4dab23d8cab0e7d655143989bb88c1a2cae4ff9643f6d95285631296b54ecd10",
+    "data/slabMM_B.npz": "12982cf401b4300358d315836e1e115f0759739d68677fc46393ba57a91a9b6f",
+    "data/slabMM_B_layers.npz": "761f33816e0fb6c7a7ad4760553a07984f6a95b21d94233729c10773f56fc77d",
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626",
+    "mceg/evidence/strength_controls.csv": "a5275dc0b3c40ed992b991680baf84ecbdad957717b171f92b8ddaea5103ecd4",
+    "mceg/evidence/strength_days.csv": "f466d25c6b799314f1bff3933481c428cd66efc0e75af1530eebc6607869c968",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "da01f213ea1cd14183caab0a8ddcc189a5791e38ea7f045f43881cc9415812fa",
+      "trial_id": "82666de25cb040a6b40fc51c1c031208"
+    },
+    {
+      "finish_sha256": "2902762d2f807738f4a34369113ceffb4955ec1e81cda1fc4e5dd264feb62618",
+      "trial_id": "88ce36e750494c5c98a11ef482ab6e9a"
+    },
+    {
+      "finish_sha256": "cdecbe5b623f97211459296e8eb6ff7c520c592c4d5bc88c050ee5ae7f8a86c3",
+      "trial_id": "ee535703d0fd4206bb2e949dfa68ff59"
+    }
+  ],
+  "referenced_inputs": {
+    "data/condHot_A.npz": 1796891,
+    "data/condHot_B.npz": 1795654,
+    "data/slabMM_A_layers.npz": 15472678,
+    "data/slabMM_B_layers.npz": 15480359
+  },
+  "scope": "Recompute intensity and pressure changes in the layer opacities before disk integration. Extend the order 76 prediction to higher J without tuning.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "layers": 48,
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "order": 76,
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T16:53:24.846616Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "0d56769c37e744cd82fb78bb173e5e90"
+}

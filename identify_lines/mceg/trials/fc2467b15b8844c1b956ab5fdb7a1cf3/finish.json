@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T06:09:55.735274Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "chem": {
+      "unit": "1",
+      "value": 1.89683
+    },
+    "isotope": {
+      "unit": "1",
+      "value": 9.8e-05
+    },
+    "sites": {
+      "unit": "1",
+      "value": 18.0
+    },
+    "unconstrained": {
+      "unit": "1",
+      "value": 2.941315
+    }
+  },
+  "outputs": {
+    "isotope_best.csv": "cfdf97bf5331048f0ed392cfb055a00e701a5198150f39655cc42fdaf2a2fe8d",
+    "isotope_tests.csv": "a4a1242c2122bc66279015be853024dcba07e886858a54b02b1639f0a8710c5d"
+  },
+  "start_sha256": "68f6199fc65c8f554de52710dc617f99efb3e234a8194308c23f03a4e2c604bf",
+  "summary": "Under the published flags the strongest unconstrained off-order result is 12C-17O2 at 2.07405 um. It requires 4.16 ppm for A versus 3.97e-8 ppm under a terrestrial mixture and the FastChem rainout envelope. The predicted gain falls from 2.94 to 0.00010 with just the isotope constraint. The best chemistry-clipped score is 1.90 for 13CO at 2.34465 um. Chemistry is a stress test. Entries lacking a rainout abundance remain blank.",
+  "trial_id": "fc2467b15b8844c1b956ab5fdb7a1cf3"
+}

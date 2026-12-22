@@ -1,0 +1,33 @@
+{
+  "command": "python check_water.py > water.csv 2> states.txt",
+  "expected_outputs": [
+    "water.csv",
+    "states.txt"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "check_water.py": "dad2bf71a07020f4fd3f8e0924cb1405a99e6077acaf223b6b266d0617ad08eb",
+    "data/1H2-16O__POKAZATEL.states.bz2": "72e9067baa46884ec7811be329d5e7710adc17f37ad60f8235df3b5ccfdac092",
+    "data/W2024.zip": "8739a8d2bb057f3089148e95ba5f0deb9bc1ad8fae415e8c84f2b60ebd4be5bf"
+  },
+  "parent": {
+    "finish_sha256": "739829c140a8c6b9d88146c3fdf33659fe2707164c6d1c16ae2daf362f21b203",
+    "trial_id": "3c4575db57d642ff8fb5d79cc023607a"
+  },
+  "scope": "Audit laboratory coverage and state label compatibility in the three proposed H-band windows before any ranking on the atlas residuals.",
+  "settings": {
+    "half_width_kms": 50,
+    "laboratory": "10.1016/j.jqsrt.2017.10.016",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "positions": "W2024 segment 18RuFoScJo, positive wavenumbers in cm^-1. Multiple assignments may share a position.",
+    "python": "3.12.2",
+    "state_check": "Require unique W2024 POK_ind and agreement of v1 v2 v3 J Ka Kc for each level. Count assignments with both levels matching.",
+    "states": "https://www.exomol.com/db/H2O/1H2-16O/POKAZATEL/1H2-16O__POKAZATEL.states.bz2",
+    "w2024": "https://osf.io/download/4sgh7/",
+    "w2024_release": "10.17605/OSF.IO/4E237 (SHA-256 verified against OSF metadata)"
+  },
+  "started_at": "2026-12-20T22:31:56.152598Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "a0ddcc50e2ca404b9987f59e6f885001"
+}

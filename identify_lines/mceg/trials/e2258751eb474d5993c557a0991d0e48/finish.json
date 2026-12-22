@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:32:03.951143Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "co50": {
+      "unit": "1",
+      "value": -0.150474
+    },
+    "lines": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "r25": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "sites": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "t2200": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "branch_background.csv": "9465f35b443efb453f2b10ceac4afe19e7a5b21b7bdcc9dbde37e91b004aeda8",
+    "branch_open.csv": "a0b592b638a74035fe1895e5e120b9293adeab4a5f18f8042aa2705fa5a14c5b"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "ba565326015289ff9429c04596dbdd2aa4089431a8fa3a01a91f955eb21358cb",
+  "summary": "At 1500 K the strongest water line shares the (001) from (000), delta J=1, delta Ka=2, delta Kc=-1 branch at 8/8 sites inside 50 km/s. There are seven unique lines. At 25 km/s the count falls to six, and at 2200 K and 50 km/s to four. Shifting paired windows across each order gives 9 to 30 percent with both in the branch at 1500 K and 50 km/s. Conditioning on strong lines increases that fraction. The 3-1 CO R(50) line is just -0.15 km/s from 153279. This is a post hoc selection control.",
+  "trial_id": "e2258751eb474d5993c557a0991d0e48"
+}

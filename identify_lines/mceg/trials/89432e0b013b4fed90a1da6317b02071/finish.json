@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:42:15.021800Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 17.0
+    },
+    "finite_both": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "free_both": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "presence_finite": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "presence_free": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "reproduced": {
+      "unit": "1",
+      "value": 1472.0
+    }
+  },
+  "outputs": {
+    "ammonia_blaze.csv": "d6a0bed2e8fa4545c5106f069baae3e3471328cd0af19eeb0d62db8fef494039",
+    "ammonia_blaze.pdf": "609d98fdc827c1ec60628268a007e75773f1c13e369ead2668e0d064b5c521e4"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "040d03994b64985073ef4452ef724933cd29362fe3d87c8d3ecadbeffd5d4135",
+  "summary": "For the rotating disk model and another star on a different night, finite calibration modes favor the current NH3 pair in both orders on 14/17 dates relative to the old positions and 14/17 against omission. With free modes those counts are 8/17 and 13/17. The 2021-03-12 position gain in 81 is only +0.0033. The two reconstructions overlap. Linear and quadratic controls reproduce 1472 earlier records.",
+  "trial_id": "89432e0b013b4fed90a1da6317b02071"
+}

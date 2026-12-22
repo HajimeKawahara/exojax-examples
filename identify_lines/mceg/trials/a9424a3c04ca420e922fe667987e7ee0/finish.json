@@ -1,0 +1,58 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:27:26.412913Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "chosen": {
+      "unit": "1",
+      "value": 188.0
+    },
+    "co_both": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "control_primary": {
+      "unit": "1",
+      "value": 23.0
+    },
+    "control_repeat": {
+      "unit": "1",
+      "value": 19.0
+    },
+    "local_both": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "narrow_both": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "quiet_first": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "quiet_repeat": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "visits": {
+      "unit": "1",
+      "value": 94.0
+    }
+  },
+  "outputs": {
+    "apogee_chosen.csv": "cb3a6ea5fe65a080d280b3191db145220f49dab31dd113cbbf3a5cde4d932d4f",
+    "apogee_matched.csv": "7513fb74bbf15ae63588bef9ed249db04146f38efb481e2fccedf2df0ce68e3d",
+    "apogee_preferred.csv": "0f0ad3355728b751a430389f719284860a1ba052537fd03ccd845d8836ea8e9f",
+    "apogee_sky.csv": "fc6c999c55d396b81be468673df88824733b4ee57a80a3c02d0e910088fe6600"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "18b9d37691ebe129062bbb9ea5eb2524b10da69e042d221b16d44c7bb723be4e",
+  "summary": "This supersedes the temperature selection and paired counts in apReview. Unique indices and a direct 94 by 3 pivot confirm one choice per visit in each interval. At 1.51877 narrower water helps 6/8 common stars in both groups and changes the first core by only +0.00119. In the quiet subset it helps 3/5 first and 4/5 repeat. At 1.62739 local FeH and CO removals still each help 16/18 in both groups.",
+  "trial_id": "a9424a3c04ca420e922fe667987e7ee0"
+}

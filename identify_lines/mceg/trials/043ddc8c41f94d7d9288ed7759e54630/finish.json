@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:51:41.702828Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "frames": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "leak": {
+      "unit": "1",
+      "value": 0.029
+    },
+    "orders": {
+      "unit": "1",
+      "value": 46.0
+    },
+    "profiles": {
+      "unit": "1",
+      "value": 1104.0
+    },
+    "separation": {
+      "unit": "1",
+      "value": 19.138
+    },
+    "width": {
+      "unit": "1",
+      "value": 14.097
+    }
+  },
+  "outputs": {
+    "rrSlit.npz": "43cf15962d9384c7c586b870cdc4282aef99ad0a8923268c4318104f81e025be",
+    "rrSlit_sky.csv": "be3a32c550b653a9a27bf67299049fbc5175253fd00cf4eae6c6f9650c020343",
+    "rrSlit_trace.csv": "6a86e9238a87f833685fca788c16113f8c13030b2c064226a7b158af8f01a8a4"
+  },
+  "start_sha256": "c1de6e44899c5c79d60284a65f8aa2233be7b906fade0123667f9d1a92d9727f",
+  "summary": "The two extracted profiles and their errors have the expected 24 by 2 by 2048 shape in all 46 orders. The 1104 spatial fits have median separation 19.14 rows and width 14.10. Median predicted contamination of narrow apertures is 0.029 but exceeds 0.2 in broad images. The 10 single-bin fallback profiles are confined to orders 72, 93 and 94. Some seeing fits reach bounds. All four H-band orders show sky emission outside the stars.",
+  "trial_id": "043ddc8c41f94d7d9288ed7759e54630"
+}

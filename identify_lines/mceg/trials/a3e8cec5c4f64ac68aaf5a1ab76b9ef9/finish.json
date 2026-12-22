@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:45:34.660592Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "curves": {
+      "unit": "1",
+      "value": 88.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 11.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 2816.0
+    }
+  },
+  "outputs": {
+    "uHmid.csv": "86076861c247ec47eb35dde64a0a6f5cdc38892ab0aa5a59c65dbffccff96676"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "cc7e41a1909295f327ae51c98dca00883e57481f7b74249f4d39f239a4e6e931",
+  "summary": "All eleven line/order pairs produce full curves in A and B for both models and cuts. The original attempt reached the optimizer evaluation budget in order 109 B. Extending only the evaluation limit to 240 permits convergence.",
+  "trial_id": "a3e8cec5c4f64ac68aaf5a1ab76b9ef9"
+}

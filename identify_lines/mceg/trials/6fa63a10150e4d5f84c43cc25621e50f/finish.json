@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:55:55.037923Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "min_free_244152": {
+      "unit": "1",
+      "value": 3.73
+    },
+    "nights": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "scores": {
+      "unit": "1",
+      "value": 60.0
+    }
+  },
+  "outputs": {
+    "esoRed_fits.csv": "2f207349ac1867d9e5c4c65ff0e1eda7d229d3558f06d4c004b365bd3033c081",
+    "esoRed_samples.csv": "4e12f655722a51b00b3871e81e4b5d0116cedf92641e001a0b92bc6dad246271",
+    "esoRed_scores.csv": "9406e56c2164c9d2efea34db2e6187e87467a5073d63565492b30e687213e3a1"
+  },
+  "start_sha256": "84f86d93f6696ad568a1ef2a42a01ed5ba74b96fa2ae5f8165ad273ffcbc01d3",
+  "summary": "At 2.44152 the direct prediction for 395357 and 376858 improves all reductions at R=40000. Halving the specified water branch widths at 2.34201 and 2.34465 degrades the direct fit in both epochs even after local continuum and velocity projection. AYT2 corrections for 25 ppm are small. This comparison uses shared IGRINS atmospheric controls.",
+  "trial_id": "6fa63a10150e4d5f84c43cc25621e50f"
+}

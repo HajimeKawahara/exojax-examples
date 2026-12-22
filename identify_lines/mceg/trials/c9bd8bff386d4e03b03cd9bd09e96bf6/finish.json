@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:43:57.168673Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.15485728445000002
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 52.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrBlur78_fits.csv": "bda5f78a3b457cd40644c7aa9f0d6c356a49cdf7a1e2a62f91479c98821f56c1",
+    "rrBlur78_profiles.csv": "fd72d4c716fccc5131b651ad93466b11ed6acf8afaf59f0ccb1d844159df7e61",
+    "rrBlur78_scores.csv": "a88217b126ad6163c6766bf9c3207ad93b8e56857638e6ba39fc47bd24fcec3d"
+  },
+  "start_sha256": "3dc5bb005b89e8e0f287b89db2864a2c0968767bf2149d61da866b97787701c9",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.29338 mix 52/56 (17/20 nights), 55 and 0.155. 2.29338 no_ch4 4/56 (3/20 nights), 0 and -0.366. 2.29393 mix 38/56 (11/20 nights), 45 and 0.100. 2.29393 no_ch4 0/56 (0/20 nights), 1 and -2.62. The A0V throughput uses four-pixel smoothing. The larger 2.29338 um response to mixing only explains part of the excess.",
+  "trial_id": "c9bd8bff386d4e03b03cd9bd09e96bf6"
+}

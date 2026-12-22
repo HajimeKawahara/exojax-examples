@@ -1,0 +1,74 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u inventory.py ions full",
+  "expected_outputs": [
+    "ions_counts.csv",
+    "ions_limits.csv",
+    "ions.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/exomol.all.json": "ab70291e4c8f8e81ed7b117a43ae47771af60a6549747a853b3e4caa2b1ef140",
+    "data/exomol/16O-1H_p__MoLLIST.def": "6ad9c31ccdd83a05590a753fc8c4d54c76439de54ea23748ba65575f8247a273",
+    "data/exomol/16O-1H_p__MoLLIST.pf": "505abe558e16b6e9ce7f0586b632bc3c290f942c1d9c4b23167f13299a808a6f",
+    "data/exomol/16O-1H_p__MoLLIST.states.bz2": "ce980ce41937a58d41369e538b4faa8b8a2da9fcdc2e9385f8de24949a0582b5",
+    "data/exomol/16O-1H_p__MoLLIST.trans.bz2": "ebf6c80ee544ce31c5dc6a468bd9138a9d9dab298dfd2bc03f6f50a0a107a879",
+    "data/exomol/1H-2H_p__ADJSAAM.def": "fc4f2e9618bd7947e4389fbe7f9b992b5b9a4045596eee8d8fe169b9306793b0",
+    "data/exomol/1H-2H_p__ADJSAAM.pf": "728aca8e07968711958fb38eb96beaf609fed4aa218b2a2fa1826cd239539206",
+    "data/exomol/1H-2H_p__ADJSAAM.states.bz2": "fde6e77505923a5de97ae168e6e987cce35da35c904c749fc86fc37703866d7b",
+    "data/exomol/1H-2H_p__ADJSAAM.trans.bz2": "ca956d26f38968f77898aaebc18fedb3052bfbf9cf97d14a61e07205536a4f1e",
+    "data/exomol/32S2__Gomez.def": "b213afe3344526dd630cb2a41de0a596ae00869d107bf649e2e0b00e9a7acaba",
+    "data/exomol/32S2__Gomez.pf": "8a4bbdc7c72c47e5e71d64cacfe3a7c6f2174228cf420bacac0dcbe34e2e61b5",
+    "data/exomol/32S2__Gomez.states.bz2": "8c754ddd93fb9fe05544c3ff2beba6314d7c9e08ff79b7070c4fea0225cf1ad0",
+    "data/exomol/32S2__Gomez.trans.bz2": "3cf95d1d1c424a2fc93cf3cd6169c2b5d299df0b6df8790150ef98364e96d1eb",
+    "data/exomol/40Ca-19F__MoLLIST.def": "faae9bb70ce27c01dea4362a616cb7ea176e6ffd4452780e2250b97ea1d0490e",
+    "data/exomol/40Ca-19F__MoLLIST.pf": "d86c7d4d80820f9512eca96e1d191b96375f0bbd83fee0319344b04f9718f734",
+    "data/exomol/40Ca-19F__MoLLIST.states.bz2": "f07a575470d7455cc484dbc93b398278c1b010a772fc9c1d7a0e5ecfe9fcf302",
+    "data/exomol/40Ca-19F__MoLLIST.trans.bz2": "6d7fcac51f24c236ecaad4fb34520a3871dfeb810dbd0c282cd497a7abf88b19",
+    "data/exomol/40Ca-35Cl__MoLLIST-CaCl.def": "c2199165d84f2eab96f2b57f47a798a3cae24844bbde5d7e17705ab884416779",
+    "data/exomol/40Ca-35Cl__MoLLIST-CaCl.pf": "090ac2b4cfdf3cdde87c1e3d63859f31d82d1872da5f14abdf5cab3df26558c2",
+    "data/exomol/40Ca-35Cl__MoLLIST-CaCl.states.bz2": "1bc71f66fc3a44454fd4b80893272c846f1b619356769a1883aae4420ca2a111",
+    "data/exomol/40Ca-35Cl__MoLLIST-CaCl.trans.bz2": "6b58c93907d2ec83fe45ce73e3e21361d6c8630684c8b17360b62130bb4cd3f6",
+    "data/exomol/45Sc-16O__LPB.def": "c4623f784a10885d9cf780c32dbb111b0016a32c24325380acb1a7159883dcd3",
+    "data/exomol/45Sc-16O__LPB.pf": "1aa53e9905996157ae489100d6effd272b9d401bc9e3e263e62ab21dea685e62",
+    "data/exomol/45Sc-16O__LPB.states.bz2": "bdc4e13bb6545bcc6cb517ac161f62a0357630206f38ca2d3e68f6a309bbf29e",
+    "data/exomol/45Sc-16O__LPB.trans.bz2": "19b651d65f2d22b5b158a6a88a3a1d14825d4f7e63912ca5b8bb33eb34df3c97",
+    "data/exomol/4He-1H_p__ADJSAAM.def": "aaead544f008f28dc40322e5d0a971e72bdeb2edc2a44c8032504e3ca996adbb",
+    "data/exomol/4He-1H_p__ADJSAAM.pf": "feae392b2cb1df717bb03097d5c5f3d580f1cb24a77f5bab1f553bdabde5ae69",
+    "data/exomol/4He-1H_p__ADJSAAM.states.bz2": "902e220c1f1869a42ef9c9a9d02d1aa980f679a755ca79769f67353cdf52b670",
+    "data/exomol/4He-1H_p__ADJSAAM.trans.bz2": "cc294ab22bb137deb00050ab1f3e6884482ae091755a70809784e318b31faba9",
+    "data/exomol/7Li-35Cl__MoLLIST.def": "ebaa8fa5053686d95075ab0753711acffc86daa4dee0df389e211f21545d2919",
+    "data/exomol/7Li-35Cl__MoLLIST.pf": "22896977a05a9ba93164d52dc92448cf3993cc07113fe12f35b5710dd6a49906",
+    "data/exomol/7Li-35Cl__MoLLIST.states.bz2": "c6a014524852cfaeb4f276b0d77ad6f050e4369f564425c306720cf2d564db79",
+    "data/exomol/7Li-35Cl__MoLLIST.trans.bz2": "22232922ea6ec8a02ee4e97239751793d9e89a71376596e66daf0aacee61e022",
+    "inventory.py": "0c3206383d3f55527667f0ba3cea7af22185a0285c9c10ce14dac409269e993a",
+    "mceg/evidence/gas_abundances.csv": "65efed4cad3854a5acdf4b511fcaca58dd801bd72da9e8facc917433be7c8a5e",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "38b84283efd2f0d0c9966013b760d6d39ec83086efc55e561387b2a8f99e03e3",
+      "trial_id": "fa7d88c76c5d419c8d4add54509108e6"
+    },
+    {
+      "finish_sha256": "0f8bf61bd98677cd38da7e06cc9ffd5cd503296734d22dc5aae73102e7b1387f",
+      "trial_id": "17a8c85bea724e98ab7f15aa3eef8c7f"
+    }
+  ],
+  "scope": "Check the additional ExoMol files for in-band transitions and hot strengths across all 18 open targets. H2+ is represented by HD+ only when present.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "sources": "CaCl,CaF,H2+,HeH+,OH+,LiCl,S2,ScO",
+    "temps": "1000,1500,2000"
+  },
+  "started_at": "2026-12-21T07:04:12.052133Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "a0f4443a149344beb4cc7827ab117f81"
+}

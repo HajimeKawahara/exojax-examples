@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T07:41:23.232275Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "ch4_ppmA": {
+      "unit": "1",
+      "value": 6.297663
+    },
+    "ch4_ppmB": {
+      "unit": "1",
+      "value": 16.255195
+    },
+    "nh3_ppmA": {
+      "unit": "1",
+      "value": 0.805669
+    },
+    "nh3_ppmB": {
+      "unit": "1",
+      "value": 1.578451
+    },
+    "rms_directA": {
+      "unit": "1",
+      "value": 0.008442
+    },
+    "rms_directB": {
+      "unit": "1",
+      "value": 0.006715
+    }
+  },
+  "outputs": {
+    "trMM202482_fits.csv": "0bfe8bfbb9fed162ede40b66cdc7f11c8012b4a5acca993935c1c8fb212045dd",
+    "trMM202482_samples.csv": "675f275ac7cef349dcc927229402056bfe1a6c7d3710c1f4034b72cb867ca6c8",
+    "trMM202482_tests.csv": "f7b088de4a82986c7d7e80e29ad6adc93795d8dc0ba2f2878cc3356f64bd2f17"
+  },
+  "start_sha256": "1490b6a3bb6281f8ed7ae9684b4022fd206617a053fa5e805c80965d3de4fd85",
+  "summary": "Controls give RMS 0.008442 and 0.006715 for A and B. 2.16681 um, projected gains on the transferred baseline, A then B. no_CH4 0.34,0.37. no_NH3 -0.61,-0.42. no_uncertain_CH4 0.17,0.16. 2.18466 um, projected gains on the transferred baseline, A then B. no_CH4 0.03,-0.12. no_NH3 -2.51,-4.09. no_uncertain_CH4 0.09,0.09. These are fixed opacity omissions under correlated errors. The amplitudes of uncertain blends are not unique.",
+  "trial_id": "b78a7cfe24c74ec69e240bc84c48411e"
+}

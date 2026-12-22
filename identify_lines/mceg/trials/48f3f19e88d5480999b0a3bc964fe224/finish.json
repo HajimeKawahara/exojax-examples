@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:30:26.374091Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "at_155114_1000": {
+      "unit": "1",
+      "value": 14.01
+    },
+    "at_155114_1100": {
+      "unit": "1",
+      "value": 18.01
+    },
+    "scores": {
+      "unit": "1",
+      "value": 110.0
+    }
+  },
+  "outputs": {
+    "t6extra_profiles.csv": "360da8063bde3d372c089068540245d5e2067599ba5d9bab1780574105176005",
+    "t6extra_scores.csv": "a59ed72c08c9f6b395d36e559b3e6bb61d91a3ecd54e040ed973981a1d974b32"
+  },
+  "start_sha256": "a7ec4f46381f0e9b7bddaf3a01329db6024a273afb0d9586c86b623b4d850e1c",
+  "summary": "Both Bobcat temperatures favor the 1.55114 and 1.53842 index-based changes and the 1.516945 proposal in two extractions. Empirical shifts of the 1.742305 and 1.56890 pairs also improve T6 despite contradicting laboratory energies. The rival 158438 shift fails at its 1.731487 partner in both T6 baselines.",
+  "trial_id": "48f3f19e88d5480999b0a3bc964fe224"
+}

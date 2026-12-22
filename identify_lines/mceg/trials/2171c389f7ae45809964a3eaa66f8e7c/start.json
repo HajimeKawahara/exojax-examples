@@ -1,0 +1,79 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u nonwater.py",
+  "expected_outputs": [
+    "expanded_matrix.csv",
+    "expanded_paired.csv",
+    "expanded_sites.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "mceg/evidence/atomNIST_coverage.csv": "b3b8d517e8a4479c21c9f2e64bafa968e2d30fc01c5e79cc64b02042b9bdfdfb",
+    "mceg/evidence/atomic_counts.csv": "4c8ff1bf2d6f6b894c8d62320c0900193fb7b9203189ebd3da71efa1800845e9",
+    "mceg/evidence/atomic_limits.csv": "f68c306fd06437e8de7c58f2d619b148255b6cde4dd44abe8a132a62ab900ffd",
+    "mceg/evidence/carrierExtra.csv": "c0c7c6c6e2138e41c3068a9a97be1964f8dde08d2c39df87448df8a5f0c12a0d",
+    "mceg/evidence/carrierFirst.csv": "73d8e4640b2503b230aa236f9c60facc564e2f0e2eb4ea6cbf88bdead3a0577f",
+    "mceg/evidence/carrierIons.csv": "8628aee5e95c761c91ed4164c4edff546751d8f8d75f2eb92eff63041041d812",
+    "mceg/evidence/carrierMore.csv": "a8e4b23d830d29dba84159ae1f6d17db5688447d7835ac19a6fe1c6bdcc8a7ac",
+    "mceg/evidence/extraHits_counts.csv": "92b1ffd0525dbb340659fd6e75c80cba4e72f04c5f41f25be413a964f51e6b55",
+    "mceg/evidence/extraHits_limits.csv": "c3bd3f1494e20b40cd424930bd7a78fe3b9d7865daec934528e0f76cd5a28edd",
+    "mceg/evidence/fullRest_counts.csv": "9269556174656ba8216b3a04e1b6677784fc1b69ac0a4f0b9055f4045e021394",
+    "mceg/evidence/fullRest_limits.csv": "9f28c291987ed09be9a52f7ce705e9abd9e4a2ec46e64d5d1e1ce9c2ae1d038e",
+    "mceg/evidence/fullSmall_counts.csv": "691d32cc554c8ca2f5632abf5be160631cb66b6a4d1bda6020187f575ffc7cd9",
+    "mceg/evidence/fullSmall_limits.csv": "39a1d795750f8d84ed4d9ac9361e2553dbff801f2fce01512ef5b2f9fc755386",
+    "mceg/evidence/hotLines_counts.csv": "4b1f4cd1e674c0646b47ec2675beeea7b7e5af99873b8c3083135f7931edf52b",
+    "mceg/evidence/hotLines_limits.csv": "7dd6eb24f920122f7773d0ceaadaa57c5b6f2aeab7bbaac3660f47cc80af34aa",
+    "mceg/evidence/hrLast_counts.csv": "1d8d3910f2712bbe2bf8dd67777ed083f034993c6e7c0cec969ab5c8c1d07277",
+    "mceg/evidence/hrLast_limits.csv": "e7fb5c1566357c2ba3b6a0d606d1cb4339f8bf0ab48c8cf9c6d1963f46dfb9d1",
+    "mceg/evidence/hrMinor_counts.csv": "893c3b269358330455ebbc9a0ec52b1ad11cea23db5c31ff1a7b59699887e139",
+    "mceg/evidence/hrMinor_limits.csv": "b852aa3b93c5656cb43104c098055226e65e9549f3a9ba5329af962151cc7ba2",
+    "mceg/evidence/hrPrimary_counts.csv": "099e09e4cc9206517ae491c7185491324429be6cbab13bf8f42f86908f8076f0",
+    "mceg/evidence/hrPrimary_limits.csv": "0f547d69b5724d4566fe31ac052c819696a7ef66891ebd48f5fe5f42ab60315d",
+    "mceg/evidence/ions_counts.csv": "84824c4beb8c71814862932be7bb20dcb852f7fbc367cc1e3a87029d12b4888d",
+    "mceg/evidence/ions_limits.csv": "0df05f24d3e758db84467e3e6fa434f786bd28bbefbd372dbef9cd4cb675239b",
+    "mceg/evidence/lanthanum_counts.csv": "16cdfc8e91e3a96261e743265e6ec548659bf04164ef1aea32407c86bf59834f",
+    "mceg/evidence/lanthanum_limits.csv": "21e56e1d0e2ca2c7bad9e51381f166b67a12b4548b3ac2d4afe5f774b95e8659",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "mceg/evidence/oxide_counts.csv": "a090e478aeeb6589725ddabd0b0f4f596c9473f7c27d79850f17997611d44b60",
+    "mceg/evidence/oxide_limits.csv": "b7fab5631d95fd43764a14e46da5578ca85938a062f354f570140b295bbb4309",
+    "mceg/evidence/rrResolved_scores.csv": "8070b393332396fd2edf79f88b1d404ee4f6063940b51a962fee12721e4d1834",
+    "mceg/evidence/rrSingles_scores.csv": "599dc059673e6e782af6113d7b36f078dc8becca303af0d26d84ce1449c1049b",
+    "mceg/evidence/shape_eso.csv": "71b7a2d1dcd4b92705fa2932ab52bebaaa13e542f276429d31b6f721d7ea9afc",
+    "mceg/evidence/sky_gases.csv": "ae7019ea66254df208075232d5025739cf68b49b2ded396f83820f2bde8c8dc1",
+    "nonwater.py": "2bf2926db31118e1f6f171462c9a1f3187a878eaf3f629f12e0778450cc59edb"
+  },
+  "parents": [
+    {
+      "finish_sha256": "0f8bf61bd98677cd38da7e06cc9ffd5cd503296734d22dc5aae73102e7b1387f",
+      "trial_id": "17a8c85bea724e98ab7f15aa3eef8c7f"
+    },
+    {
+      "finish_sha256": "c0bbaebe1edbc71708db48914130b23dc5a9639c869667bf4f20b29ed21b03df",
+      "trial_id": "8890c1d26ed84193b595ef9ffa4008f7"
+    },
+    {
+      "finish_sha256": "702cff2763a3ceef2a2175f45a841eded9cb0f8841f75e2ded579b2783eb823b",
+      "trial_id": "a9617a82e7c3483aa40cfe1f3ac44a9a"
+    },
+    {
+      "finish_sha256": "d8aadacff43ae06721e4fcd73eae3ed15b6f98445713978d4fa2c0cf06d98c3d",
+      "trial_id": "4bbb6dc439b7443b9747a9a751952c8f"
+    }
+  ],
+  "scope": "Extend the uniform 18-region matrix to additional ExoMol molecules and the HAPI 1.2.2.3 list. Preserve zero coverage entries, overlapping orders and comparisons on both components.",
+  "settings": {
+    "backend": "CPU float64",
+    "components": 2,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "sites": 18,
+    "templates": 165,
+    "windows": 22
+  },
+  "started_at": "2026-12-21T07:15:28.252221Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "2171c389f7ae45809964a3eaa66f8e7c"
+}

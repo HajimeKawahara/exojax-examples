@@ -1,0 +1,47 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:30:36.423048Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "balanced": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "dates": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "low_cut_dates": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "low_cut_shift": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "quartet": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "shift": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "rrW276_fits.csv": "a16fbd2a75fc18494563722785dece09be3646ef9effaa9a1fd1b7d719d079f3",
+    "rrW276_profiles.csv": "9f81a77e74bbcc34576b374c35aa7689e449f5e69e1e03430da7275d08291de3",
+    "rrW276_scores.csv": "63f77875811ac2efd9ee35b4797d6300add6ab08ae3afc75d1e3849d693f9fad"
+  },
+  "referenced_outputs": {
+    "rrW276_scores.csv": 1177541
+  },
+  "start_sha256": "016bff964e4d8cf87a0e68a9acb96618f5b4ea78a496928c62d851bf9d3f57d9",
+  "summary": "At transmission 0.85 and two central pixels the water move gains on 6/6 dates in 2020-21, median 0.508. The quartet also gains on 6/6 after moving water, but on only 1/6 against the model-only balanced alternative. The core change is only -0.0009 for a median residual of -0.0151. All seven extra dates in 2018 lose at 0.65.",
+  "trial_id": "9046f35f9802449ea954702b8064db9b"
+}

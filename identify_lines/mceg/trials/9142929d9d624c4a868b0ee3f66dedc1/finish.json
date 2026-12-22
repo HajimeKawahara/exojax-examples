@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:08:11.332119Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "co_lines": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "edgeH.txt": "2710c51ae1d9647e48a9444588f2bc62c771c70c29d44558e7e08c36cd6d6b85",
+    "edgeH_A100.npz": "d2d5b526188b84de1afe69e1d8acd307f046edd7f041e1a16e0200a74f1343aa",
+    "edgeH_A99.npz": "eb486ff41a7a6f1bd3018ac3331a8ca0cbdc76bfeb72e0dd1ece4d42fbff0d3d",
+    "edgeH_B100.npz": "c3a8f0997a92d1a4236ceca9758e6eeac453f0da019c881ceff2aa0ab5b64b10",
+    "edgeH_B99.npz": "f11b6efe7e24596165dc41145af5fd640d1f25595ad6e74b1f9d4bc749941df0"
+  },
+  "start_sha256": "25fc113b1696025cb7a4b5144ff9b899cc52f719d97cf05495294279ca255429",
+  "summary": "Computed finite nonnegative CIA, H2O and CO optical depths for 4 component/order pairs. ExoMol definition defaults cover high J beyond the broadening tables. No core flux used. m99 is a second extraction of the edge of m100.",
+  "trial_id": "9142929d9d624c4a868b0ee3f66dedc1"
+}

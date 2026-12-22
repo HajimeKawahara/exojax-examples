@@ -1,0 +1,25 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:51:15.565122Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "steps": {
+      "unit": "1",
+      "value": 15.0
+    }
+  },
+  "outputs": {
+    "nhGridB_B.npz": "ca37f0b0b97c6c62822e5b4f117efcedc23ee4ae0e8e7985ae11db8733bdf1a6"
+  },
+  "referenced_outputs": {
+    "nhGridB_B.npz": 7318542
+  },
+  "start_sha256": "3711832799e0b61df471fe744ca15bd8d6d606c76d73e0a77b541010af9c6b4b",
+  "summary": "15 positions for B at fixed, +20 percent strength and +30 percent width on two water backgrounds. Recomputed old, current and omitted responses match the previous disk within 1e-8.",
+  "trial_id": "ef9f71c4c02b48189f4763cb954be465"
+}

@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:01:14.664932Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "held81A": {
+      "unit": "1",
+      "value": 2.720956
+    },
+    "held81B": {
+      "unit": "1",
+      "value": 2.30829
+    },
+    "held82A": {
+      "unit": "1",
+      "value": 0.96996
+    },
+    "held82B": {
+      "unit": "1",
+      "value": 1.66832
+    },
+    "min_jackknife": {
+      "unit": "1",
+      "value": 0.471679
+    }
+  },
+  "outputs": {
+    "familyNH3_profiles.csv": "2a562d3dd650522a2ee0b5ef7c4512b45db85979a648ae0f9f4cc1e2ac42fb67",
+    "familyNH3_scores.csv": "1f20e5a8c06bdf873628ddba7d39c459caa9c75cd0564318022062af82a08b9d"
+  },
+  "start_sha256": "98bec39447b5dee00c26d1429874147bd521f3dfb7ce7e70cd4e4c3c56a3bad5",
+  "summary": "Excluding all six target lines, the 2020 to current R-branch template has positive amplitude for all four combinations in orders 81 and 82, even leaving out any 140 km/s control block. In order 81 its standardized projection exceeds 597 of 597 shifts for A and 596 for B. The control amplitude improves the held-out six-line template in A and B in both orders. Circular shifts are correlated controls and this does not identify the full residual.",
+  "trial_id": "1efc5c172baf4a24bea7aa341fe3b4f1"
+}

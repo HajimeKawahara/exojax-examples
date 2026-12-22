@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T06:41:21.256267Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "ok": {
+      "unit": "1",
+      "value": 337.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 372.0
+    },
+    "standards": {
+      "unit": "1",
+      "value": 31.0
+    }
+  },
+  "outputs": {
+    "instNH.csv": "0afcaf2167f0d3d138d946c1ea0e29ec8843e2ff322f5ef300ff41b991fe1a98"
+  },
+  "start_sha256": "dd62fae7f3bacae7eec7fd989d09aa054f373dd67b53e3c770a16bac4985b092",
+  "summary": "The 2018 standard widths vary from R~29450 on the blue part of m81 to 42300 on the red, with similar trends in adjacent orders. The later blue sections are also broader. Each file uses 31 different standards or standard visits. This is an effective instrumental Gaussian conditional on a finite terrestrial linewidth. The coadd is a separate reduction.",
+  "trial_id": "da7bfffad0e64bfa9965263e170e3b5c"
+}

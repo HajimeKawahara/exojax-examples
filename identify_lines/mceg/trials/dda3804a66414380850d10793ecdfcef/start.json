@@ -1,0 +1,37 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u hotparts.py NH3 weak 48",
+  "expected_outputs": [
+    "NH3_48_weak.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "data/NH3_states.npz": "cda54e95f3b7245153377a7d3541813a6396dbf15debfe90eabd927a048b8bc6",
+    "data/exomol/14N-1H3__CoYuTe.pf": "671bcb85a59500feaee1898f49c64e590c5cb0bbe565b12bf00df0e460627b68",
+    "data/exomol/14N-1H3__CoYuTe__04800-04900.trans.bz2": "4f91e45ba6793a234310d5ae014e716caf67887a6a40d1cbd2e59bed797cbfbd",
+    "hotparts.py": "65469680f47438c83f1ad967e88a25cfacc04f639ddb287f7d2b96325b6f71ab",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b",
+    "weak.py": "df264101616cb55e4d10c6a201f728e99a06de384259720bc4abee4d3a9bbf8c"
+  },
+  "parent": {
+    "finish_sha256": "5a4b9c1bf0072a743a160699cd18058e0aa7ff49c971935df7a18f44763d03a7",
+    "trial_id": "4f021e5707714a1eb5184e86ee98f07e"
+  },
+  "scope": "Accumulate omitted NH3 intensities by wavenumber and the fifteen lower-J broadening groups. Compare the integrated sums at all selection temperatures.",
+  "settings": {
+    "T": "750,900,1100,1300,1430,1550,1800,2000",
+    "backend": "CPU float64",
+    "block": 48,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "gas": "NH3",
+    "groups": 15,
+    "jax": "0.10.0",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "step": 0.0025
+  },
+  "started_at": "2026-12-21T09:36:12.445532Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "dda3804a66414380850d10793ecdfcef"
+}

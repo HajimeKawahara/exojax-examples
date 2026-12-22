@@ -1,0 +1,39 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u hotparts.py CH4 both 43",
+  "expected_outputs": [
+    "CH4_43_weak.npz",
+    "CH4_43.npz",
+    "CH4_43_cut.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "data/CH4_states.npz": "5050fca14af8352b4f7d22f5c49166f128ce441468d37f528878a910fe39bf79",
+    "data/exomol/12C-1H4__MM.pf": "b399c44980d139b11bfb374a033f8c51bb42c12e5ba9bfd1726156b9d441bb7d",
+    "data/exomol/12C-1H4__MM__04300-04400.trans.bz2": "702a4615b0e18495c373b38d5b3851fd9811830148e928d735eeb02f68b8345a",
+    "hotparts.py": "a143408d7028789f24669f78d39c70729a360b317311a11f3b036e5aaf1cd2d3",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b",
+    "weak.py": "358a10e716a2168115eeec371f9238de4f2ecf9256dd2057959f046172188feb"
+  },
+  "parent": {
+    "finish_sha256": "43f02e1aa05629ff231d8319c3e053208491e35f3b5871e3eb223073fabbaf76",
+    "trial_id": "134afe3388434c1894c3d5a9fe731245"
+  },
+  "scope": "Collect the weak methane lines below the three-temperature cutoff on a 0.0025 cm^-1 grid separately for each lower J width group. Check the integrated strengths at all original selection temperatures.",
+  "settings": {
+    "backend": "CPU float64",
+    "block": 43,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "gas": "CH4",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "min_strength": 1e-27,
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "step": 0.0025,
+    "temperatures_K": "750,900,1100,1300,1430,1550,1800,2000"
+  },
+  "started_at": "2026-12-21T07:59:04.587199Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "74bc1134d85d455cb1f82e40d3aa6ae5"
+}

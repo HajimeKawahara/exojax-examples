@@ -1,0 +1,84 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u slit_mask.py",
+  "expected_outputs": [
+    "slit_quality.csv",
+    "slit_pixels.csv",
+    "rowCut.npz",
+    "nearMask.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "anchors.csv": "f9fa2512256850494db6134ca99d0d7a2dd9fe9f78674c8efc87e39618f79d59",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/rrSlit.npz": "43cf15962d9384c7c586b870cdc4282aef99ad0a8923268c4318104f81e025be",
+    "data/rrSpring.npz": "aadfe26e8968252d8c37424f9352d61bfbfdf4960439e586b8a0f0820019bb90",
+    "data/rrisa/SDCH_20180421_0035.tar.gz": "cbd9db2c9afa068e0b556c4e3ee9442324b183e24de0faedbfbbf81bbf697357",
+    "data/rrisa/SDCH_20180421_0157.tar.gz": "aa84440e95720e20294d8d3bf347d5a3c5d70583903c7cdc418556c60037edcb",
+    "data/rrisa/SDCH_20180422_0051.tar.gz": "d31077568a9385e071741a735cadea0e50897269dddd91a8a262dac81621e703",
+    "data/rrisa/SDCH_20180422_0100.tar.gz": "a0454e56021103a203650e17ac393c37d68f9cdc8638ead79968c0105dfd0501",
+    "data/rrisa/SDCH_20180423_0039.tar.gz": "0e636a0263eb7945e02aa916d50a7c40fcfa17c1c7deff80e3dd5e89a18d4d43",
+    "data/rrisa/SDCH_20180424_0037.tar.gz": "57c3ac5dd577d63099c66be0e91d7097b288ef76c8c4ec275401ee4e43115a7f",
+    "data/rrisa/SDCH_20180424_0099.tar.gz": "d7d89f5887dd2d484cc260e2bfbd78cbe710777a3bfa282292684305e48003a4",
+    "data/rrisa/SDCH_20180426_0035.tar.gz": "15a62f52e0231d2e828083695d8aac999ddb10bf5dc2e30a40763f00b0b612dc",
+    "data/rrisa/SDCH_20180426_0138.tar.gz": "80caa28bf94bd77e62908bf8c2afa186ab58acaf24e6293f2841e67cc06e93c9",
+    "data/rrisa/SDCH_20180427_0035.tar.gz": "1e1d0b615ecea89661ff4cbcb3eb727b6769da8f0bb316fce6371e4217d06415",
+    "data/rrisa/SDCH_20180427_0097.tar.gz": "cad96ffc241a7908c771d82f8ec2088088bb35e3f56fe8e95e93bb3e02b65ee7",
+    "data/rrisa/SDCH_20180428_0041.tar.gz": "07528b720af6f6abf2f2f50df5397279fa51f50c75a2a2fb5a3567c6d22bd561",
+    "data/rrisa/SDCH_20180501_0035.tar.gz": "6260ee36799da0865c116275d38f8a5bd32d5985bcb817e1de1623bab9d02cd1",
+    "data/rrisa/SDCH_20180502_0035.tar.gz": "cc5527af9bd12314cfec46a5c0462b71b7c2da9633d4a86b21d550c8b53be07e",
+    "data/rrisa/SDCH_20180502_0107.tar.gz": "f1ca0affa20faafb18d606c9eedaf4006846234343b6bad14ac4f2885f09a64a",
+    "data/rrisa/SDCH_20180503_0001.tar.gz": "3d7dcb2f544b4b97e1d8969702b9568c167c10537017c952d7fcb409544c750b",
+    "data/rrisa/SDCH_20180503_0079.tar.gz": "855c90d851cafa34b66197b1ab9fd0da5ecaf1bf464b8692c73add2306af2839",
+    "data/rrisa/SDCH_20180504_0047.tar.gz": "9908320c9eb4ae0e7e2273971b2614c2b0b56ac777962664ff21f2d6e4eeb92e",
+    "data/rrisa/SDCH_20180504_0101.tar.gz": "66e6dfeea79b4646f03e2ab861b0dc06949e39c9d61c00550ae00a240622c45e",
+    "data/rrisa/SDCH_20180505_0039.tar.gz": "808a6840683a6755fc79b2bc17c260ba3c1598a85c0ca2e7e682d272c56b9037",
+    "data/rrisa/SDCH_20180505_0151.tar.gz": "ad571dbd36829151aa6f9cc53fe32962281f4363e3adfbc91e7e4ec6e9d79dd2",
+    "data/rrisa/SDCH_20180506_0049.tar.gz": "a090aadbb7db5b94f1635eddf482fcc4912a983544a790967a90d0949e6db12c",
+    "data/rrisa/SDCH_20180507_0050.tar.gz": "4ff107eccb2e2016640414511815eea3ff996a129044282e308b44d7f6525704",
+    "data/rrisa/SDCH_20180507_0086.tar.gz": "cd4abedf6a52370fafeee77b7da714dbed76bd4e5afed3a096c9f7d993d328e8",
+    "eso.py": "a85a13e016fb93e734b16302281ef92b4fd4c8bea46e7a9133d5540cdcfa7761",
+    "eso_split.py": "ac33991956e6384240bacfb9c5d58095727f9466cbbc72f9893aec9c063a4425",
+    "mceg/evidence/rrSpring_archive.csv": "d51b21a44c097e0270008f7e77fd05475faaaa05eb2b06a534a223e5e995aedb",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "rr_register.py": "d337b1b5a8a75351d6e627012e5ccb5bf3749aa2c1698356a1b7d534e3304732",
+    "slit_mask.py": "d2f4cd674bea1c9c95556b978c12f3a63f68b87981acc79e9147cfd22cebcd5c",
+    "spring_slit.py": "9e116f92ff4014563f58c873807f4285cd58de4e9b4d6e767c42a9d9348622d3",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f"
+  },
+  "parents": [
+    {
+      "finish_sha256": "55f706b211081f725a6afdefc2359ca7e5bafca3dd76779c4d1353973490fd66",
+      "trial_id": "043ddc8c41f94d7d9288ed7759e54630"
+    },
+    {
+      "finish_sha256": "5cb1d6f8afed5baadf9e5c88e7f8c237e99adefe34ec54c79c9b98601cd9c328",
+      "trial_id": "190a5ceac201480598768198b638dae4"
+    },
+    {
+      "finish_sha256": "05d770abb4c618449438a38b5e4e640227b646afbb4a6d858b65a22453ef800e",
+      "trial_id": "2b561517315841629f3cdd633574d5c2"
+    },
+    {
+      "finish_sha256": "197d8621405c05912f90ffe31d671c9c132263a7f15e51658c7ddf2dcbe4dba8",
+      "trial_id": "a45b5a1787c74ed69869dbfb41cb5ee9"
+    }
+  ],
+  "scope": "Compare rectified spatial profiles by row. Mask fixed rows chosen on the 6 May and 28 April examples over the entire order and separately exclude all pixels within five spatial rows and three dispersion samples of invalid pixels. Allow a missing PSF core and check unmasked flux against the original fit.",
+  "settings": {
+    "backend": "CPU float64",
+    "discovery": "20180506_0049,20180428_0041",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "numpy": "2.1.0",
+    "orders": "79,81,83,110",
+    "power": 0.08,
+    "python": "3.12.2",
+    "spatial": 5,
+    "spectral": 3
+  },
+  "started_at": "2026-12-21T12:03:20.075613Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "f60febda4d1f4d4380a5e5af7228bef1"
+}

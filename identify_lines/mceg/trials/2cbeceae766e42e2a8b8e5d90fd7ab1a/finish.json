@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:48:41.152464Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "H153353_A": {
+      "unit": "1",
+      "value": 83.99
+    },
+    "H153353_B": {
+      "unit": "1",
+      "value": 88.3
+    },
+    "H289313_A": {
+      "unit": "1",
+      "value": 264.43
+    },
+    "H289313_B": {
+      "unit": "1",
+      "value": 88.74
+    }
+  },
+  "outputs": {
+    "pinH_fixed.csv": "399960865544fc6e73e41726797ce7ebc032b42fdad7276503316ed84a41a2e3",
+    "pinH_samples.csv": "e3806fcfa59efb3089b25d3e4e314da3aa3cc05941c235c333815e2da5680d4f",
+    "pinH_scans.csv": "f00157af6297effb35e7efd5ba953c5d281a9474fe85a376fcca87ad01e2cdf3"
+  },
+  "start_sha256": "eafce19536a9a0002d703e706dfecab39621341536eb36ddc521828d323f7f11",
+  "summary": "Several two-endpoint updates improve both backgrounds, including 1.52085, 1.798287, 1.78675, 1.79740 and the blended 1.48459 um site. In this run an extra 1.783361 guard changes the off-target calibration in order 100. Use handoff for direct comparison to the note. The B direct fit still fails near 1.516945.",
+  "trial_id": "2cbeceae766e42e2a8b8e5d90fd7ab1a"
+}

@@ -1,0 +1,51 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u ladder.py",
+  "expected_outputs": [
+    "ladder.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "ladder.py": "502ab15238dbb588f8fd13e0cc55e531c30b9557c0432e6a5f11b19443c5d978",
+    "mceg/evidence/network.csv": "e8a40f304f0b4152d44a6633a8224bfa3aff95f7a9286bd0ad307e489aef0a49",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "467b91169df2d54effa0621ec5c1b6eee6f20dd0beadb6bd15cdf52d1b800077",
+      "trial_id": "6a1f6189b6aa4969a949493a1a5527ff"
+    },
+    {
+      "finish_sha256": "e94ab7b6b8546c91efc4067fa42014af70347c327fb481f54be2da4dc299efb1",
+      "trial_id": "c2d1b5d0025540c1a65f0ab76c00d1ea"
+    },
+    {
+      "finish_sha256": "ee901d2e423477c838abdca647d516c91d1a725fd5d5ef25b9483a46fdc9ca4a",
+      "trial_id": "d3fade7e700c446da81cd3d057bcf156"
+    },
+    {
+      "finish_sha256": "0f136e5b96cc88453250e58b60c7da84afef84d4b6fae2e291591c01953665c2",
+      "trial_id": "209bfd5a68f042b88c7b0f08b049a4b7"
+    }
+  ],
+  "scope": "Predict energy offsets without using flux or W2024 energies. Fit POK adopted minus calculated residuals against J(J+1) with Theil-Sen slopes in the same (v1,v2,v3,Ka,Ka+Kc-J) series, omitting the target J. This hypothesis was motivated by the target anomalies. Test against W2024 and later on unlisted transitions.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "max_MAD_cm_1": 0.05,
+    "max_correction_cm_1": 1,
+    "max_delta_J": 6,
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "min_correction_cm_1": 0.1,
+    "min_neighbors": 5,
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T01:05:27.142002Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "1d704d1c894545bea398ff10022350ac"
+}

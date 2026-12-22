@@ -1,0 +1,71 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 10 taskset --cpu-list 17-21 python -u bt2_cluster.py clusterH 1.78081 1.75665 1.73535 1.62739 1.51877 1.6264",
+  "expected_outputs": [
+    "clusterH_planes.csv",
+    "clusterH_fits.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "bt2_cluster.py": "b23d8963dff2880eb064da45cad46aa550c5a32bb49ec6b2ba60d6047f5c084e",
+    "bt2_local.py": "fe11d1a14bd95b3a42bdb4a0323d28fd7f362cad664c5d0ace681ad7f6a8c7b1",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__BT2.states.bz2": "15e119705130615c5703a53c51b2dd3f2818afc240a25e01a4cc74fd606f6ac6",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/bt2_grid.npz": "b99701fb0e6f1b1ff2e92df3f8e9d02855ad63d24d070ad23529b2fd18d0bea1",
+    "data/btAll03500.npz": "859a890a18530c48aac33ac8cf8269cce0f19746c6a10aadba37a866309b832f",
+    "data/btAll04500.npz": "5a67eb864be75214566b4c5210ed130536ad46f490a573952d041ad740be7ec0",
+    "data/btAll05500.npz": "a3ed5a1a5cb8bcdfb6e1b6c1aba7ce84305e92b1744371035fa50fd6522cc424",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "2c23b4a2d26756f04345720bbeb067f598cc1159f204ba4c2169d0eb41d8937f",
+      "trial_id": "3109442fa92049e7b2c9e81240d8d75b"
+    },
+    {
+      "finish_sha256": "b7fc1e2b1db3420e13be43a1c87dd9006cab72b3bf1bd9f2bdc2386b7b786faa",
+      "trial_id": "740cda3b235e4d13bc8485b2242965e9"
+    },
+    {
+      "finish_sha256": "e311b9a3dc22ba463b0b993d68e128558633b4e471f8f656a039c73e0aa2c58c",
+      "trial_id": "51ff62c9492e480184f9b32f31f76aaf"
+    },
+    {
+      "finish_sha256": "2ea1c9fd80a612f473db5b2ae8764d97ee0d91bc7d4aa0589ee1310b7b7cc90c",
+      "trial_id": "264f5428170b40cc887beac13fe0f6aa"
+    },
+    {
+      "finish_sha256": "9dab41551fd40c1f535723cbd05fe0525714560b639c80acca7175d539c1ec2f",
+      "trial_id": "10e7dc492d634a1d8e0f184b75e85bc7"
+    }
+  ],
+  "referenced_inputs": {
+    "data/1H2-16O__BT2.states.bz2": 2388473,
+    "data/bt2_grid.npz": 25084115,
+    "data/btAll05500.npz": 1566394,
+    "data/levels.npz": 16650480
+  },
+  "scope": "Test width factors in blended BT2 profiles on the reserved 3 bar plane, including all retained assignments in the low-pressure check.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "holdout": 3,
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "sites": "1.78081 1.75665 1.73535 1.62739 1.51877 1.6264",
+    "training": "0.6 1.5 bar",
+    "weak": "0.001 bar"
+  },
+  "started_at": "2026-12-21T21:40:26.394231Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "90ad99519c33469e8c79ae7987cd072f"
+}

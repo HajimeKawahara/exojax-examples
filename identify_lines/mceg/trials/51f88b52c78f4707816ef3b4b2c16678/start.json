@@ -1,0 +1,40 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 12 taskset --cpu-list 60-63 python sulfur_audit.py && python compare_replay.py repSulfurTransfer sulfurTransfer c3aa611c2ca44c91a5f0402c8196e900",
+  "expected_outputs": [
+    "repSulfurTransfer.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "compare_replay.py": "fa8cc2a7e5aaa25eff62a001fb26331429c8914f74e03542d62b9e1150954603",
+    "mceg/evidence/rrStdSulfur_scores.csv": "f0f985fb661c2d649888ddcb3094f79386cc30e91c7621f693e3fde754b7cc74",
+    "mceg/evidence/rrSulfur_scores.csv": "e9d32123c684e1987fd51d3d842f147b8f6d7497714a62d096b2a201fa417b9c",
+    "mceg/evidence/sulfur_transfer.csv": "cf37943aaa8c498a34e0989bcfb5038758b30ff230c1abdd6d0c5757e2fee2d3",
+    "mceg/trials/c3aa611c2ca44c91a5f0402c8196e900/finish.json": "965ea3ab2eb89beadde810529cb700890feb690276988bfa554dc90b83d4caaf",
+    "sulfur_audit.py": "9bf8e87d5b12b4047d9ac8b616b049ab748bd2bccf978fe24336040f7905839d"
+  },
+  "max_object_bytes": 262144,
+  "parent": {
+    "finish_sha256": "965ea3ab2eb89beadde810529cb700890feb690276988bfa554dc90b83d4caaf",
+    "trial_id": "c3aa611c2ca44c91a5f0402c8196e900"
+  },
+  "referenced_inputs": {
+    "mceg/evidence/rrStdSulfur_scores.csv": 12103069,
+    "mceg/evidence/rrSulfur_scores.csv": 16451226
+  },
+  "scope": "Recompute sulfurTransfer from its original hash-checked source snapshot and shared inputs. Compare each numerical product with its recorded digest. The handoff checks both baselines directly.",
+  "settings": {
+    "atol": 1e-08,
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "rtol": 1e-07,
+    "snapshot": "c3aa611c2ca44c91a5f0402c8196e900"
+  },
+  "started_at": "2026-12-22T00:19:56.994307Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "51f88b52c78f4707816ef3b4b2c16678"
+}

@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:01:38.081747Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "local": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "triple": {
+      "unit": "1",
+      "value": 44.0
+    }
+  },
+  "outputs": {
+    "rowExact83_fits.csv": "1bd61f320d61d0a80e0e73153ed458344cc3d2695cffc34aba5b587ed3a85807",
+    "rowExact83_profiles.csv": "4843b616725c05fdeeb87017d597d40742a11a017d638dfe3dff8900a80c9670",
+    "rowExact83_scores.csv": "0adcdf80fc003ff1b9a3979cb6c3e3968f9f7c3b00cbf15a5932536620f6cb43"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "b2a3c57dc54fd02acb28b984a2b2fc1c802a1f2ae17b9702ffe52b28a695fed3",
+  "summary": "When the affected detector rows are excluded, doubling the blue group of three or all local water helps 44/48 and 42/48 profiles respectively. Both changes improve 12/12 clean daily medians. These are the same frames as the point mask.",
+  "trial_id": "276955ec1a65452b9012245843f44b39"
+}

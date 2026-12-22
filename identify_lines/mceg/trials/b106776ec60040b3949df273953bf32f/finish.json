@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:05:15.415617Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 5.424276601500001
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrLocal100_fits.csv": "85f6da44078b3c5cf16de271bb6219a1803823cd1097ba00d7925508fff7fc96",
+    "rrLocal100_profiles.csv": "d0f662417faedb2ff6bd34983a41c3c4cd88d7dccc8e02f8aca8dba1e1da8a91",
+    "rrLocal100_scores.csv": "cf18240dc24acbb481a6eea71b793f32ea055e69cc1e373f0cf7006e8cb1ac92"
+  },
+  "start_sha256": "56bb304c6fe650131d2c88ef6fba9ada207dbb4d54af737e7d44ca6ea15366df",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 1.78675 spin 56/56 (20/20 nights), 56 and 5.42. 1.78081 no_ch4 2/56 (0/20 nights), 43 and -0.00545. The 289313 shift is stable to local water profile and gas column errors. Gas removal cannot account for the large residual at the edge of the adjacent order.",
+  "trial_id": "b106776ec60040b3949df273953bf32f"
+}

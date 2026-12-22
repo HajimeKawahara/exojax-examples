@@ -1,0 +1,121 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u thermal_review.py",
+  "expected_outputs": [
+    "thermal_fits.csv",
+    "thermal_summary.csv",
+    "thermal_selected.csv",
+    "thermal.pdf"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "mceg/evidence/analog_register.csv": "82f79104baa3f4bee39e619d7917b1d2e7488efb9471d40ef62ceada98bcc9fd",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "mceg/evidence/shared_peaks.csv": "ab89a20df05a8e20522cd44eeaf0a7e0ef328589dc8f1316fbb78780bdd78ad6",
+    "mceg/evidence/temp101.csv": "528810ef8f5e5e69026913d1fc5b2697a447c72fd67ac9bb81ec2d5a249df665",
+    "mceg/evidence/temp102.csv": "bd5c37387f48a257ce2901b11fefebae593f339645b29a9f7c5f26fc8618361e",
+    "mceg/evidence/temp103.csv": "9b51509ac0657ab636c2e02e3951841892a1a8f26bf8cf0493fd125c7af499d4",
+    "mceg/evidence/temp110.csv": "1de2344f2896844941a5b86c541d2fb8c5e6308a2c947d7d09363724e13437bd",
+    "mceg/evidence/temp118.csv": "69b6f6fd1c8a53fa63917fd39e08ed50373564bd396b19c51ad0e603b5b65835",
+    "mceg/evidence/temp119.csv": "7d88f09bf04bdeea0b5dbf8472d7d4ba27fa604ff57de8df9ac1a20c8afbc96f",
+    "mceg/evidence/temp76.csv": "3681d6505a85e3cf48cf01e6a811c1e805bd8660d5abeac69f4b7328241f0364",
+    "mceg/evidence/temp77.csv": "5be5f792af2d97e014d06d0038ae4496b2a1656cef20e9ad7ecc16cbadd4fe4c",
+    "mceg/evidence/temp78.csv": "02a15b995631abc09c4f11ad7198268399c09dba447065d2ad2647ad1f6e2deb",
+    "mceg/evidence/temp79.csv": "07e99e591e50f3c12528b0a5fa6de0c439e836bff526918c6501c9650f1b7583",
+    "mceg/evidence/temp81.csv": "12b1c5729785c8dc5f8f78ec11a1d0649ff55e6278f9ee108182713fc4ac7c4f",
+    "mceg/evidence/temp82.csv": "090650c320c6d106bfd5b560a854b40494b700fd944fad122990235198e82b28",
+    "mceg/evidence/temp83.csv": "1181d57c328f1ec1e706524ea2ba7c0280b7350188827a87c411ff44a092b1ae",
+    "mceg/evidence/temp86.csv": "ab8ac5d9ef4149389fec290e26292d5a2b399744892ae507e996fd405153e98c",
+    "mceg/evidence/temp92.csv": "aef9e86e50f787948b6d9120661f9ae0983c7585c31d7bdc0e74c34881078579",
+    "mceg/evidence/tempH100.csv": "599d714f3a09c892e73cea6ea95db6566559580b1c2b2d1ed5855c0850002553",
+    "thermal_review.py": "9087cce5d425f302079042392bf68533f457250bcf18d34d5867006afbbf253f"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "14f98d7ca98cea068533d4421d9f9ae94363bd63fb869e89935f255697831d45",
+      "trial_id": "8fd9995871e24339b63f9d9b279d4218"
+    },
+    {
+      "finish_sha256": "117a2845306db283c08fa7f0f8c975a8474894cb43f8f1370549d76934b25805",
+      "trial_id": "033ba553ab27448eab89a22d01b23642"
+    },
+    {
+      "finish_sha256": "3ee5161d9f26e8eb61fdfddda48837e6665958346cdbbccb85669eec4fa52b31",
+      "trial_id": "42037cd1dcbc4298bf7a6f32c86fc258"
+    },
+    {
+      "finish_sha256": "59a65ba0c56d6fc6e1e2d9c92bca18138f67ace34a58fe6d034c4fe05bffab77",
+      "trial_id": "605af4ae81f44c148bf4b4e8929d3f86"
+    },
+    {
+      "finish_sha256": "0b1dee488b52867d2c392280f45d45dd30c415400b2337a2ac2f4d234781ac41",
+      "trial_id": "a4a2d6bfeea647149d40db4de587425d"
+    },
+    {
+      "finish_sha256": "3cb1bcc69b63973b79dff2c232907604c9cb7b72157bfb6808b9047358c591a9",
+      "trial_id": "90c6969c82ac471daac91a1bd48a4dde"
+    },
+    {
+      "finish_sha256": "acde658a433f8afa40dcfa7ef7b26dfbb9ad33077f0b7c4751db29cc5c1b0888",
+      "trial_id": "40c1b800c7ff4ec186eb59ee0a91f361"
+    },
+    {
+      "finish_sha256": "c605e7cdfd4ae85e681433f5a0854b45dce3a628f80298dbaecb836c148e3f2b",
+      "trial_id": "c8bfb636c165459f82daa786d69ae101"
+    },
+    {
+      "finish_sha256": "4b6e34764d8ee3673d2d6f4ee7dd8463141c4a70949cc3bdb3926a2dc260aff3",
+      "trial_id": "a4b7a834053c4b7593342f33faf98806"
+    },
+    {
+      "finish_sha256": "51d2e0e670f0f419c7a9c97b97922116c867f70ddf5c1c84d2a7de829ce43fd2",
+      "trial_id": "feb1c21341bf40d0b95d8812ef1c0be8"
+    },
+    {
+      "finish_sha256": "600b3bccdff06d7ad3404c14084287b97417ee0dcb1c0103bbd69d0a739a753c",
+      "trial_id": "4e7a95e0571d45dfaab2451d569cc947"
+    },
+    {
+      "finish_sha256": "a394428f9d0d5b99e395bb3d861f7ab713399049a9786d0ce5f70d8185c6de66",
+      "trial_id": "9c036f46c309489d81eb49c6bf03a619"
+    },
+    {
+      "finish_sha256": "07d59c0184e4a79de4b55805c997c9962d8ff881f7edda0ea06e79f8793be84b",
+      "trial_id": "2d043138f3da4f7e90d05096680f35c1"
+    },
+    {
+      "finish_sha256": "94a287a6a638d3c594ce952ed0c48f444cdccd320d3caab1f27870ed6dcc9d1b",
+      "trial_id": "21d46f8ff3d54a4aad4809dc0be62fb7"
+    },
+    {
+      "finish_sha256": "35c6c41931d782d40c826e71a74bdd3a9ea9ae8f8c6a6c0c9bb80acfd1f95a0b",
+      "trial_id": "f2da6f40d0a6482782ccf03019232525"
+    },
+    {
+      "finish_sha256": "3bca061899faed9f76c8bef11f2d4a32e5adf90514a058c2f7f53bd72b6cff4b",
+      "trial_id": "ab4d8bdf0c424cdfb1ae260ac33c95c1"
+    },
+    {
+      "finish_sha256": "258ae3bd5b02b3510c5e6ea11e540d073a79d7147afa0669930525578814ad19",
+      "trial_id": "18f047c51663462ead016d7eb6da2e38"
+    }
+  ],
+  "referenced_inputs": {},
+  "scope": "Select a common profile per source by the median ratio of control-pixel scatter to its local minimum, using only orders with complete fits. Also compare single-order selection and fixed settings. Evaluate residuals at velocities predicted by the opposite half of the L dwarf sample. Summarize the fixed response tests separately.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "max_difference_kms": 6,
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "min_fraction": 0.7,
+    "min_q": 0.01,
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "split": "alternating by projected rotation"
+  },
+  "started_at": "2026-12-21T15:23:34.684310Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "ad3e7b51f169414881c22415bfed511f"
+}

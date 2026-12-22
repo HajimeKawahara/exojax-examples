@@ -1,0 +1,79 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u eso_science.py esoMeth79 methLocal79 41,42 60000 0 std",
+  "expected_outputs": [
+    "esoMeth79_fits.csv",
+    "esoMeth79_scores.csv",
+    "esoMeth79_profiles.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "ammonia_family.py": "dfb152f1702f970776d9b0b964559d8afad165d1c3a00f40867ad0cc4f22c8c8",
+    "ammonia_transfer.py": "9e7d5950cb7d460fb67872541fa8093c7f9fa99b36b62aac977514a598efd4d8",
+    "anchors.csv": "f9fa2512256850494db6134ca99d0d7a2dd9fe9f78674c8efc87e39618f79d59",
+    "anchors.py": "5aef82040c1d74298a73c86016df8230ca14744c9266bac4ac986c78a368bc94",
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "crowding.py": "ea8661ef42f8cc0b2cfa159193961e41b0fde2497422decb2362cb1de2fb9a3c",
+    "data/eso_split.npz": "1b93c31ab57540b8596fb3ac911c88623e166dd0e62c373c75dde0ff92bac851",
+    "data/hitran/CH4.par": "60fc5c96e7acf336b61dfcffdc20a7b675f9e83a2bc7c6fbe8981661561e8172",
+    "data/hitran/CO.par": "94927450fbfebd6ccb05528fc58a254c875d0464c8225f323249c8c18225f775",
+    "data/hitran/CO2.par": "23d1508f42885d8c9c68d1a2fb5965763cd85cfcbe3ab2f850c8b1d24a71d1a5",
+    "data/hitran/H2O.par": "bb4b0ada6a3df37ffdb88febb7cdbcb1ee2ff8cdb328f3773cbf32b6fd1ac03a",
+    "data/hitran/N2O.par": "e49afc18be051131ecf17201a08476f8ff08b1b2472e7c3c3c95d60b7afa8308",
+    "data/hitran/O2.par": "5f55e014fffd9e38edb70cb54b4bd6b1b07ff84d6ade35602d6d48636573be66",
+    "data/hitran/O3.par": "4594b6f1326f5f81b59dda4c5950f40e269c394ddb29e69176e7259934cb4980",
+    "data/hitran/standard_atmosphere.npz": "ba1291629264bf6841dd646f2ed146b434f87944adaa211b879969afce43dc02",
+    "data/methLocal79_A.npz": "034d747e4cca620c9b06e3f67788299f7fd5027522da695dcd32a7e3761f4bea",
+    "data/methLocal79_B.npz": "f551ee7012c487423f087aef69bc07cd34b7db556ea6adb9a9eff64fb83d1491",
+    "eso_edge.py": "cb66a9faaf6ba559542f00bb42ac966c9f43fb914bdb77dedb02750c03e6ceee",
+    "eso_register.py": "f1be44190cd1b302717d1ab4d71c6c3c5975c75eacfc7e3206314135bae6134a",
+    "eso_science.py": "1836716357e0c9d94a69e9d45af887fda49467b25331996340be854e0d01d881",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hotparts.py": "65469680f47438c83f1ad967e88a25cfacc04f639ddb287f7d2b96325b6f71ab",
+    "joint.py": "8a82a5b389bb32e3cc00dfa966bbe3333cfd06cae328039f1b6e7c8169817c02",
+    "mceg/evidence/eso_id.csv": "6d515b3d9065ca9471a13e4c86987ac3b12661e6614025bd28207c08e8ee1373",
+    "mceg/evidence/eso_lsf.csv": "b2e337285f356626c4219cae9eb97017ad83e253e1a4687282d80b8dd27931b2",
+    "mceg/evidence/eso_split.csv": "c1df69aa75b38ef4cdb6daee1a3cad04661eccac2c4f80bbaa7fa3725e5b014e",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "rr_branch.py": "e6f454c2ab5e832585eab35fcbe2f981318c92aba8bea47bc5dc221410496906",
+    "rr_lsf.py": "24b0d3de3977ad22a6129b175b4d48017a7147c15c4f2143efe2459efd287208",
+    "rr_register.py": "d337b1b5a8a75351d6e627012e5ccb5bf3749aa2c1698356a1b7d534e3304732",
+    "rr_science.py": "980e079c1c59b2e0f6b96528462808914e8ebfce63dd7c9e635949ed9ae89197",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "trace_fit.py": "7af3efacdab7467b2da78a784228df9c88113c48e652dbf53b0c398678ba55bc",
+    "trace_opacity.py": "615ed768b6e511213030c3c4e0ff78e0fda4321d19f3b8f1265889af6454d984",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "b572f2ce2aa7fc162463e9d0f5b6b2b8b9ab43500df65957a22ae14ee64fc288",
+      "trial_id": "e562c755c8b44217b6a96b145b01feca"
+    },
+    {
+      "finish_sha256": "ac3e35ff5eb124e085d90def4de684e8575eca460427a55f790aefec3e4574f9",
+      "trial_id": "e71b9773d60f439ca8046f6b7db51ce0"
+    }
+  ],
+  "scope": "Predict the protected residuals on separately extracted CRIRES+ flux. Fit throughput, velocities, contrast and atmospheric columns on controls. Test two extractions after division by the standard throughput, with R=0 selecting the valid standard measurements.",
+  "settings": {
+    "R": "60000,0",
+    "backend": "CPU float64",
+    "chip": "41,42",
+    "cuts": "0.65,0.85,0.95",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "holdout_kms": 110,
+    "jax": "0.10.0",
+    "library": "methLocal79",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T09:45:13.844384Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "48998fb0673e4537b88d99c7f3f79d9d"
+}

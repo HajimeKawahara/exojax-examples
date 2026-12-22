@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:37:38.081219Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "group": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "layers": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "matched": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "maximum_mesh": {
+      "unit": "1",
+      "value": 0.000284
+    }
+  },
+  "outputs": {
+    "gradWidths_A.npz": "0c032c5bc6f8ea8022635a162e5e07ca0ee140bc9aa79216f093f6c7e13c54cf",
+    "gradWidths_B.npz": "ee4b1a498a0c9f933b30ed4e0758a8b6576c9e11437e57b5bf3d193a125e0d5e",
+    "gradWidths_column.csv": "c8b27304a9a56312a1ee6a5e130f89d6b484234597aab6c17bc7eb0bf33bbf36"
+  },
+  "start_sha256": "8df045fbe9e79d11be19cd54dd370563917412a4d3586d0bea74a4bd2e0ae3ea",
+  "summary": "The 48-layer flux, grid and full H2S response exactly reproduce groups90 for both stars. Omitting the seven transitions by replacing the remaining opacity changes the previous removal response by less than 0.000283. Peak removal responses are 0.03692 in A and 0.04663 in B. The new and old widths share the same direct sum.",
+  "trial_id": "b26e0a7717614be4aa8d98e1d255361d"
+}

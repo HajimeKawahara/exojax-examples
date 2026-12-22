@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:40:58.860184Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "cross_A": {
+      "unit": "1",
+      "value": 0.43017318
+    },
+    "cross_B": {
+      "unit": "1",
+      "value": 0.40503771
+    },
+    "min_jackknife": {
+      "unit": "1",
+      "value": 0.3252167
+    }
+  },
+  "outputs": {
+    "co2_track.csv": "45afe64eacff3be95117857e7d5b633057741f21dd44cf7ffca1d8fe8a9c63f3",
+    "co2_track.pdf": "67c9429c05bef6c64d8f1b85f305dceda9e8b6a6dda90c672375e9f136de350a",
+    "co2_track.png": "af10799752659e556ad5e60e18a2910dddd840f08987d7d1296a026dcee08811"
+  },
+  "start_sha256": "49befe5bd71fa5b027de7b2698fa671ce70ea68c4b3a6108775294f6ad160335",
+  "summary": "Each of four predictions peaks at the unshifted P(38)e position on a 1 km/s grid. With coefficients trained on the companion, a fixed barycentric velocity gives R2 of -0.150 and -0.249. Every leave-one-night-out advantage over omitting the line exceeds 0.325. Bootstrap intervals describe selected-window variability only.",
+  "trial_id": "c686d0a1162840f68e2e25b764a8597e"
+}

@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:01:38.891736Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "local": {
+      "unit": "1",
+      "value": 39.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "triple": {
+      "unit": "1",
+      "value": 39.0
+    }
+  },
+  "outputs": {
+    "dualExact83_fits.csv": "b4df181c10ddcef9a18435c8f3f8c7d3cdd1322564041a6182c0439393c5963e",
+    "dualExact83_profiles.csv": "98ff4475784092f3b051c3ec487547b38d1ea1f9d779a077d78627b6cb9bdc55",
+    "dualExact83_scores.csv": "3a0e3460b5ed931254173fd11643a23e1dfd003e6cb20fd03799e360480c2113"
+  },
+  "referenced_outputs": {
+    "dualExact83_profiles.csv": 1456534
+  },
+  "start_sha256": "727c1028d3e51e99a74525101c1aa839a3b7166f6d11ebbfe01aa0f302f841fc",
+  "summary": "In the usual two-source extraction, 39/48 profiles improve for each water increase. With the other PSF this drops to 32/48 in both cases. The central artifact remains in this extraction.",
+  "trial_id": "12f866576de44e34a27d65e2b58ab0d6"
+}

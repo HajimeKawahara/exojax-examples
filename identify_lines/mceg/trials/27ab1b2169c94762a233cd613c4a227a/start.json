@@ -1,0 +1,112 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 12 taskset --cpu-list 9-17 python -u ammonia_profile.py nhFitSpring rrSpring",
+  "expected_outputs": [
+    "nhFitSpring.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "absorbers.py": "b05e2241c3e918d84b4b86686e973eafccba9e10ff573b2639d221a1cab6185d",
+    "alternatives.py": "0efa8fff51319353166d0ae3decee3890c229b1d3313812558c731b123cf087e",
+    "ammonia_blaze.py": "44285f728a9946d750b16ee1f736be35ff07ced5fd14c0baacf454ad8b5e498a",
+    "ammonia_family.py": "dfb152f1702f970776d9b0b964559d8afad165d1c3a00f40867ad0cc4f22c8c8",
+    "ammonia_overlap.py": "faad388b337f1b49f909ea413c088a881871d1eb83b44caa73bb47a09c098990",
+    "ammonia_profile.py": "8ad20a0b12091e7d5bc8a26704decff623632899a38d21303dd58ca69a71e47a",
+    "ammonia_transfer.py": "9e7d5950cb7d460fb67872541fa8093c7f9fa99b36b62aac977514a598efd4d8",
+    "anchors.csv": "f9fa2512256850494db6134ca99d0d7a2dd9fe9f78674c8efc87e39618f79d59",
+    "anchors.py": "5aef82040c1d74298a73c86016df8230ca14744c9266bac4ac986c78a368bc94",
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "crowding.py": "ea8661ef42f8cc0b2cfa159193961e41b0fde2497422decb2362cb1de2fb9a3c",
+    "data/Luhman16A_m81_dataandbestfitmodel.dat": "8be322cf72422dab18a70004c314e5e498ed31046c1df5fd93de8db67888acbd",
+    "data/Luhman16A_m82_dataandbestfitmodel.dat": "4af4ebce4559431910ab6a10071989c6e1d9051ab3fb0ece4b0b3a6e25da12bb",
+    "data/Luhman16B_m81_dataandbestfitmodel.dat": "e4562642cc10c4c74477a85abacac5e1df8f16e7169bcc241bf447cb5278bea7",
+    "data/Luhman16B_m82_dataandbestfitmodel.dat": "159dc6b83b9ed20f03c4813a791c3d70914001fb160e0993c039db714cbe76cd",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/hitran/CH4.par": "60fc5c96e7acf336b61dfcffdc20a7b675f9e83a2bc7c6fbe8981661561e8172",
+    "data/hitran/CO.par": "94927450fbfebd6ccb05528fc58a254c875d0464c8225f323249c8c18225f775",
+    "data/hitran/CO2.par": "23d1508f42885d8c9c68d1a2fb5965763cd85cfcbe3ab2f850c8b1d24a71d1a5",
+    "data/hitran/H2O.par": "bb4b0ada6a3df37ffdb88febb7cdbcb1ee2ff8cdb328f3773cbf32b6fd1ac03a",
+    "data/hitran/N2O.par": "e49afc18be051131ecf17201a08476f8ff08b1b2472e7c3c3c95d60b7afa8308",
+    "data/hitran/O2.par": "5f55e014fffd9e38edb70cb54b4bd6b1b07ff84d6ade35602d6d48636573be66",
+    "data/hitran/O3.par": "4594b6f1326f5f81b59dda4c5950f40e269c394ddb29e69176e7259934cb4980",
+    "data/hitran/standard_atmosphere.npz": "ba1291629264bf6841dd646f2ed146b434f87944adaa211b879969afce43dc02",
+    "data/nhGridA_A.npz": "0f8836b2a1d60d860dc379be97b60991157eeac97304cc1bd504ea3386a6ce6d",
+    "data/nhGridB_B.npz": "ca37f0b0b97c6c62822e5b4f117efcedc23ee4ae0e8e7985ae11db8733bdf1a6",
+    "data/rrSpring.npz": "aadfe26e8968252d8c37424f9352d61bfbfdf4960439e586b8a0f0820019bb90",
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626",
+    "explore.py": "deec7b2a94e847710701f20a972e429d5963fe2c725982b9c50f7364de65d4fd",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hotparts.py": "65469680f47438c83f1ad967e88a25cfacc04f639ddb287f7d2b96325b6f71ab",
+    "joint.py": "8a82a5b389bb32e3cc00dfa966bbe3333cfd06cae328039f1b6e7c8169817c02",
+    "k_heads.py": "8ba89671ca020dafa2a5a4792db94f37a70b72775efde8a61411d244a26078c3",
+    "mceg/evidence/instNH.csv": "0afcaf2167f0d3d138d946c1ea0e29ec8843e2ff322f5ef300ff41b991fe1a98",
+    "mceg/evidence/lamp_2018.csv": "9e37a1f6bf0fd51bf385decd88a9acb6796790595b14e413fab63689fc19d158",
+    "mceg/evidence/rrShared_fits.csv": "bbccba6acd043dbaa767fe4a0741fc0f8ee9a468253d2c8239954af90dd67027",
+    "mceg/evidence/rrSpring_archive.csv": "d51b21a44c097e0270008f7e77fd05475faaaa05eb2b06a534a223e5e995aedb",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "pilot.py": "f74218bd8ec2f0eb4be854ecc17a36de2d88ad21c04f6eaac5b32a793fef5a91",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "rr_flat.py": "a25183ef83ccc54965697769a2a9982403afca2ab28e282fa69ad8eedd1f80ad",
+    "rr_heads.py": "a4ae2e2f26d16d7b2edc4791bca97b5bca0ac5b31c9a95f45e0576e8f8578c96",
+    "rr_register.py": "d337b1b5a8a75351d6e627012e5ccb5bf3749aa2c1698356a1b7d534e3304732",
+    "rr_science.py": "980e079c1c59b2e0f6b96528462808914e8ebfce63dd7c9e635949ed9ae89197",
+    "sulfur.py": "5d6486e8bda4e95189e43d287c4f62ec60be3e6ad378686f5f752b4fd0024f97",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "trace_fit.py": "7af3efacdab7467b2da78a784228df9c88113c48e652dbf53b0c398678ba55bc",
+    "trace_opacity.py": "615ed768b6e511213030c3c4e0ff78e0fda4321d19f3b8f1265889af6454d984",
+    "volatiles.py": "a50baf2656725806ca21c9864b69a30ce5a987efbb999a8b9a689669cdd5445b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 262144,
+  "parents": [
+    {
+      "finish_sha256": "96b75d389c54ce2888edbfe436974281a9bcaff311d977fca1fdfb775c88a499",
+      "trial_id": "f3d931d879954020a59a0b738234363c"
+    },
+    {
+      "finish_sha256": "2a774c679a3cc2caf992e40480f97157960dbd1ddc2766439dccb71142d4dead",
+      "trial_id": "ef9f71c4c02b48189f4763cb954be465"
+    },
+    {
+      "finish_sha256": "c9f3e8bc1e23c1c19fbe6fd8d0298cf0b7be12de51af58d75f08215fd91e1dae",
+      "trial_id": "0761367423524c4ca3eb321b20068b67"
+    },
+    {
+      "finish_sha256": "457d9a7b82837e3b7b06fa7f48bb25295f8e9bf0e68461bed486f9505b79f75b",
+      "trial_id": "21c676fbe4a941edbd5d56783ad0354f"
+    }
+  ],
+  "referenced_inputs": {
+    "data/hitran/CH4.par": 21483357,
+    "data/hitran/CO2.par": 20135948,
+    "data/hitran/H2O.par": 10693781,
+    "data/hitran/N2O.par": 16878435,
+    "data/hitran/O3.par": 5681529,
+    "data/nhGridA_A.npz": 7328745,
+    "data/nhGridB_B.npz": 7318542,
+    "data/rrSpring.npz": 113872026,
+    "mceg/evidence/lamp_2018.csv": 1508221
+  },
+  "scope": "Evaluate the correction grid with unchanged, finite and free local NH3 strength and width alternatives. Retain continuum, shift and gas errors, plus IGRINS order calibration uncertainty with covariance on the revised water model. Use transmission at least 0.85.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "position_current": 1,
+    "position_old": 0,
+    "python": "3.12.2",
+    "sample": "Spring",
+    "steps": 15,
+    "transmission": 0.85
+  },
+  "started_at": "2026-12-21T23:53:11.264995Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "27ab1b2169c94762a233cd613c4a227a"
+}

@@ -1,0 +1,35 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u co_rates.py",
+  "expected_outputs": [
+    "co_extrapolation.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "co_rates.py": "c153d6b860f3055726998c6adb5c5f213fc1ebfb959969ba5576503330210089",
+    "data/CO_Yang2010.dat": "04911ae0eda8b1a3cb6c98ef29f70869694aed68b7983fae68cf8e3184f71c37"
+  },
+  "max_object_bytes": 1048576,
+  "parent": {
+    "finish_sha256": "12013221ffb121739b96e6702172075b47d1ee164c0035f370ff572d1fd0d858",
+    "trial_id": "ed6e1849be6b4dd8a709736b5c277940"
+  },
+  "referenced_inputs": {},
+  "scope": "Hold out CO-H2 rates ending at J=40. Fit a constant last-J distribution or extrapolate the log trend over the previous eight J at fixed downward step. Measure integrated rate and normalized shape errors separately. The input is spectralradex/radex/data/co.dat from SpectralRadex 1.1.5 on PyPI, checked against the wheel SHA-256.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "max_delta_J": 16,
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "op_ratio": 3,
+    "package": "spectralradex-1.1.5-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "python": "3.12.2",
+    "source": "https://doi.org/10.1088/0004-637X/718/2/1062",
+    "wheel_sha256": "0592f962eefc003de61ab93a8a71cce0a4536e21bc747e9c49c8ee0ec8ef58e7"
+  },
+  "started_at": "2026-12-21T13:11:59.481476Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "2bdff06657f04d1f99bd9b03f4b11609"
+}

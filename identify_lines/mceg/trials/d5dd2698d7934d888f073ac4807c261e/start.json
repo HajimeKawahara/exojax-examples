@@ -1,0 +1,84 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u hotlines.py",
+  "expected_outputs": [
+    "hotLines.npz",
+    "hotLines_counts.csv",
+    "hotLines_limits.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "absorbers.py": "b05e2241c3e918d84b4b86686e973eafccba9e10ff573b2639d221a1cab6185d",
+    "alternatives.py": "0efa8fff51319353166d0ae3decee3890c229b1d3313812558c731b123cf087e",
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/12C-16O__Li2015.def": "5b851c0a8b7defa6b957327b310ef2e9aaad629f230083a8442f0784c80e68be",
+    "data/12C-16O__Li2015.pf": "0a6c56318875a4cf6bfc7f8aa9b5609865025c922bf0ccf42f6b017c1ed29b43",
+    "data/12C-16O__Li2015.states.bz2": "13af2d92a1e462232a5d8eda96c24a5099f57ed7685b03ce3628d277656f2fdc",
+    "data/12C-16O__Li2015.trans.bz2": "20a9aa869fdede362300a26f818bad21130f1f2b73f477d38b2d39d8bb361410",
+    "data/12C-17O__Li2015.pf": "b33a3df77a0fc54be9280670def22cc3cf3e615978cc8e4fd3d63d0b70bb9be2",
+    "data/12C-17O__Li2015.states.bz2": "9abf43e63afd984342b25402512e8135962d4354d6512edd5bf5a295be22cec9",
+    "data/12C-17O__Li2015.trans.bz2": "c19d8679e21123627b65c6f503930e2a0fe0387dc35a65c45b33f016f46c7e56",
+    "data/12C-18O__Li2015.pf": "94a73ee2089b0f7664fba910d5f18ae9f276a947abbd5a3459062ecdd3602ef6",
+    "data/12C-18O__Li2015.states.bz2": "809e2083c5839435ab60ec512da18532e6bf92598a3fb4e11bbf814a1412bd31",
+    "data/12C-18O__Li2015.trans.bz2": "09c0ad5533f1ec2d30706aceec4dbeb5cabdc652c5076525c9e9ac9759463d96",
+    "data/13C-16O__Li2015.pf": "2e9946bce78d76d5098ff07f25d9780fa096f28d4a19ab23c656e82162c87c2a",
+    "data/13C-16O__Li2015.states.bz2": "74a4575b95dbb24fa4bd14371be7be7753a811228c07b0c3c4e698f2393c0d4c",
+    "data/13C-16O__Li2015.trans.bz2": "626f958600fecccbdaf651da62f8129fe8f8d35ebecd13b3e0bdaf602692309d",
+    "data/56Fe-1H__MoLLIST.pf": "46169ea08b0bf07af19a0167df107349ed7a632cabd4d989ec4973e7691118be",
+    "data/FeH_Hargreaves2010.csv": "0aac0ea0861638b41f76b6d4a19361ed8142ba25ac71fea52e974901b7a3d37f",
+    "data/candidates.par": "d27efbe1c1a63803b22b4e0c990b81f6a42a327169ff1416525dfae1774fbf57",
+    "data/hitran/CH4.par": "60fc5c96e7acf336b61dfcffdc20a7b675f9e83a2bc7c6fbe8981661561e8172",
+    "data/hitran/CO.par": "94927450fbfebd6ccb05528fc58a254c875d0464c8225f323249c8c18225f775",
+    "data/hitran/CO2.par": "23d1508f42885d8c9c68d1a2fb5965763cd85cfcbe3ab2f850c8b1d24a71d1a5",
+    "data/hitran/N2O.par": "e49afc18be051131ecf17201a08476f8ff08b1b2472e7c3c3c95d60b7afa8308",
+    "data/hitran/O2.par": "5f55e014fffd9e38edb70cb54b4bd6b1b07ff84d6ade35602d6d48636573be66",
+    "data/hitran/O3.par": "4594b6f1326f5f81b59dda4c5950f40e269c394ddb29e69176e7259934cb4980",
+    "data/methane.npz": "582f3d72b45886e9ee847a095cd69ce1a921c52a0a503e035c4a0583fb634f4e",
+    "explore.py": "deec7b2a94e847710701f20a972e429d5963fe2c725982b9c50f7364de65d4fd",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hotlines.py": "45092795020b24b899f9b5f1afbec287bace5baff6f7acce80f3d07dad65cafa",
+    "inventory.py": "c70bda2965beaaecdf0c1e866e3c727d69418963fd5685b2137ba002606d70c1",
+    "mceg/evidence/gas_abundances.csv": "65efed4cad3854a5acdf4b511fcaca58dd801bd72da9e8facc917433be7c8a5e",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "pilot.py": "f74218bd8ec2f0eb4be854ecc17a36de2d88ad21c04f6eaac5b32a793fef5a91",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "6817ca00f5e604178c8dbfcb6bd9b71871464a39afe694208612e4194dd89e02",
+      "trial_id": "f551ed3469794e98a438a0fb63f8c1b0"
+    },
+    {
+      "finish_sha256": "96cf3f49c817d0436115e4375191452bb0f50fc21206d207f94138dd7b9bd74a",
+      "trial_id": "907d3500dde5487f999d2b0bbd74ae3b"
+    },
+    {
+      "finish_sha256": "38b84283efd2f0d0c9966013b760d6d39ec83086efc55e561387b2a8f99e03e3",
+      "trial_id": "fa7d88c76c5d419c8d4add54509108e6"
+    },
+    {
+      "finish_sha256": "ea14f0b62d6c09d8f7171cba4d03a6d974a6d8ccc86ed793d6bc41d35aa7e5bf",
+      "trial_id": "9da663d4349b416081cbc584b4675697"
+    }
+  ],
+  "scope": "Include Li2015 CO isotope lists, HITRAN, HITEMP2020 methane and Hargreaves FeH in the same thermal and elemental screen. Use supplied isotopic averaging for HITRAN and HITEMP.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "strength_reference": 296,
+    "stress_bar": 10
+  },
+  "started_at": "2026-12-21T04:14:35.934631Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "d5dd2698d7934d888f073ac4807c261e"
+}

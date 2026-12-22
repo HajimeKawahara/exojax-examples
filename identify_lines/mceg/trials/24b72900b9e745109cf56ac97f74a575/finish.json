@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:46:26.002033Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 2204.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "ctNHAll.csv": "20f1da57a1c80a1f02136540436314f4e76fe37f71fa871ee2ce2a74cf0ff562"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "340088861d08f02dfb9bab9e1c78b0a4751ec2b488f9fc87d8c26d3877a1ca15",
+  "summary": "All-transmission stress test on simultaneous flux ratios using common original samples. The lab NH3 pair improves 16/29 and 18/29 dates in orders 81 and 82. Median q is below one in both. These include terrestrial features and the same exposures as the restricted tests.",
+  "trial_id": "24b72900b9e745109cf56ac97f74a575"
+}

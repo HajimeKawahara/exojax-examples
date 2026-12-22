@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T03:48:28.180124Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "active": {
+      "unit": "1",
+      "value": 19.0
+    },
+    "atoms": {
+      "unit": "1",
+      "value": 31.0
+    },
+    "coincidences": {
+      "unit": "1",
+      "value": 40.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 1674.0
+    }
+  },
+  "outputs": {
+    "atomNIST.npz": "465aff1c4f117f7b2d31b604661350c0cb6d528283a78ad7a8f5e9526be39d29",
+    "atomNIST_coverage.csv": "b3b8d517e8a4479c21c9f2e64bafa968e2d30fc01c5e79cc64b02042b9bdfdfb",
+    "atomNIST_near.csv": "00f06de835a1e78e832d232bcff279287676729871b7dbf3d62a06b8f072570d"
+  },
+  "start_sha256": "ed3976451c675a95ea41bdbc16757d30c42e90fc4386f466d8a7475677717722",
+  "summary": "ExoJAX read all 31 neutral NIST datasets after separating the fixed-width S I fields. Nineteen species give 1674 transitions over 4040 to 6900 inverse cm, with 40 coincidences within 65 km/s. The strongest thermal stress cases are Ti I 17.35 km/s red of 2.34465 and Sc I 29.36 km/s red of 2.18466. Check the sign and unlisted stronger members. Large supplied-frequency discrepancies occur in Li I elsewhere.",
+  "trial_id": "3ccfc3c2abb3475bb65537669c703c00"
+}

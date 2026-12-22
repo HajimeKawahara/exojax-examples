@@ -1,0 +1,132 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:30:49.428158Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 173.0
+    },
+    "matched": {
+      "unit": "1",
+      "value": 173.0
+    },
+    "n229338A": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "n229338B": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "n232248A": {
+      "unit": "1",
+      "value": 11.0
+    },
+    "n232248B": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "n234201A": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "n234201B": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "n234465A": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "n234465B": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "residual229338A": {
+      "unit": "1",
+      "value": 0.0438755209
+    },
+    "residual229338B": {
+      "unit": "1",
+      "value": 0.02661778997
+    },
+    "residual232248A": {
+      "unit": "1",
+      "value": 0.008256648835
+    },
+    "residual232248B": {
+      "unit": "1",
+      "value": 0.003797020075
+    },
+    "residual234201A": {
+      "unit": "1",
+      "value": -0.0009141286090000001
+    },
+    "residual234201B": {
+      "unit": "1",
+      "value": -0.0005861497750000002
+    },
+    "residual234465A": {
+      "unit": "1",
+      "value": -0.00480871477
+    },
+    "residual234465B": {
+      "unit": "1",
+      "value": -0.011368215395
+    },
+    "wins229338A": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "wins229338B": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "wins232248A": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "wins232248B": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "wins234201A": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "wins234201B": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "wins234465A": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "wins234465B": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "slopedNative_fits.csv": "345a6b1096c4eeff2288d15e3d06306cc4dd2cabf88f95faca45808c4f8ee49e",
+    "slopedNative_profiles.csv": "53ad190a1a50da0631cebbfe51343d47862e0d9eafbe9c34d9e862d86ed19b46",
+    "slopedNative_scores.csv": "d769e40311135689f6bb20a600cb2ceda066332c56d307fcbf7368382f3517d8"
+  },
+  "referenced_outputs": {
+    "slopedNative_profiles.csv": 3034092,
+    "slopedNative_scores.csv": 1885267
+  },
+  "start_sha256": "b4496f243d654c4267f41fe593a54953c96158447145596e183001e3111914a7",
+  "summary": "Pilot after allowing a fitted spatial slope across masked ends. The linked proposal is the five-level water change, lab is the laboratory-based CO mixing proxy and far is the cross-interval width transfer. Visit gains at transmission 0.85 and at least two central samples. 2.32248 linked A 9/11, B 3/10, ratio 8/10. 2.29338 lab A 7/8, B 4/8, ratio 4/8. 2.34201 far A 8/10, B 6/8, ratio 8/10. 2.34465 far A 5/10, B 2/10, ratio 7/10.",
+  "trial_id": "edc508af00e04a64b0ee9ded8bf8fd63"
+}

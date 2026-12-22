@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:11:10.942692Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "A_rms": {
+      "unit": "1",
+      "value": 0.0224
+    },
+    "B_rms": {
+      "unit": "1",
+      "value": 0.02151
+    },
+    "min_controls": {
+      "unit": "1",
+      "value": 975.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 117.0
+    }
+  },
+  "outputs": {
+    "ctrl117_A.npz": "87609499b8647356a2068a9bd5318cb4107eb99dc7811921448da7d00b690ffb",
+    "ctrl117_B.npz": "c7e72e930748a53d1162740eae8774751d58ca629c44a3be99d1def44c188557",
+    "ctrl117_controls.csv": "dd81806d9f283997dcb3163c493b7abb7e641e4e6abb611ddf7efdd9cdaaed53"
+  },
+  "start_sha256": "606e63d2f612a9635e24fb7bee8c51b42c6b1b2379f05ec930eaabd9f5201019",
+  "summary": "Order 117 uses 975 or more control pixels, with RMS 0.0224, 0.02151 for A and B. 30 and 30 local uncertainty modes. Ammonia omitted.",
+  "trial_id": "50c4b8b08d784011967d1923f8e13496"
+}

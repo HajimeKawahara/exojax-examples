@@ -1,0 +1,45 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:16:24.417031Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "both": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "free": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "linked": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "methane": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "retained": {
+      "unit": "1",
+      "value": 0.107
+    }
+  },
+  "outputs": {
+    "esoRZ_fits.csv": "8c5c079edb2ee0593f896b4f8b3c3e5291c3cfa045ad2599cf975592fdb79c87",
+    "esoRZ_profiles.csv": "c8f8618de60120ecef46e1a2dd4227801df60e60859d778f2f2422fce4397cea",
+    "esoRZ_scores.csv": "eed9ccb46416b096bffe00ac8b2da14bc8b72f4c4fd60a1cb4b50517b72b85dd"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "bf364c182d84824bf819bd91766d99af3788ba65b20182efbd90ccc082b2b347",
+  "summary": "At 2.32248 microns with two core pixels above 0.85 transmission, the linked shift helps 8/8 two-component CRIRES+ traces at R = 60000 on one night. A 25 percent methane reduction helps 7/8, and combining the two helps 8/8. Freeing CO including mixing, methane and shape leaves a median 10.7 percent of the squared linked response and 5/8 gains. The companion at 4340.86 cm-1 lies in a spectral gap.",
+  "trial_id": "64ca841afbe54d46929e4543c02138dc"
+}

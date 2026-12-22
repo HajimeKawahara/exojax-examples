@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T12:01:43.278305Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "kept": {
+      "unit": "1",
+      "value": 1784565.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 756211425.0
+    },
+    "lost1300": {
+      "unit": "1",
+      "value": 0.1169384587
+    },
+    "lost1800": {
+      "unit": "1",
+      "value": 0.316350097
+    }
+  },
+  "outputs": {
+    "CH4_61.npz": "0dfded3fd31377635b69dc4f952fe4216b31372962b7c1cc005d35947d0dae81",
+    "CH4_61_cut.csv": "30e7dca2b2c4b2e425ec2e0740d5d51c3d104389225a96a91991b5a655197d6a",
+    "CH4_61_weak.npz": "bc3dcbd1b6854bfc84e9c93a3d6ecc63baed669002bc2ab9b6190ac52d9f4219"
+  },
+  "start_sha256": "73ac2a2df8fe6cef5f80fb051beca2b3da891029efed7adeb7192d81c8ddbbdf",
+  "summary": "CH4 6100 to 6200 cm^-1. The multi-temperature cut retains 1784565 of 756211425 transitions and 88.31 percent of the integrated strength at 1300 K, 68.36 percent at 1800 K. The complementary bins reproduce the omitted strength. Always restore the weak opacity before using these H-band lines for a full opacity test.",
+  "trial_id": "2c8a32b6e49f4ca2805d65367e848b04"
+}

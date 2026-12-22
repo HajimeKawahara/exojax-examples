@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:35:09.220697Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "kept": {
+      "unit": "1",
+      "value": 12687980.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 429135020.0
+    },
+    "lost1300": {
+      "unit": "1",
+      "value": 0.06253198136
+    },
+    "lost1800": {
+      "unit": "1",
+      "value": 0.1901014973
+    }
+  },
+  "outputs": {
+    "CH4_44.npz": "722f93fea9efc068398ecabb975114d2c114a6379eb9d35099a9f76b104d6b51",
+    "CH4_44_cut.csv": "71c6797ff1a3e882abcbe6cfd45688ce851c48261cdb3e5d80cbe82b79a24912",
+    "CH4_44_weak.npz": "9618470f6384e703240dd8a5c10d8853d4d5d23c69aa2b90a0381919dc7eae4f"
+  },
+  "start_sha256": "061ceed53e88bc464c23d24821f8e7c1372449dfa03da8bf49b798d882ca6d21",
+  "summary": "CH4 4400 to 4500 cm^-1. The multi-temperature cut retains 12687980 of 429135020 transitions and 93.75 percent of the integrated strength at 1300 K, 80.99 percent at 1800 K.",
+  "trial_id": "65f93d607b4b4e3bafcc7598d042702e"
+}

@@ -1,0 +1,47 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:37:26.376973Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "distinct_wavelengths": {
+      "unit": "1",
+      "value": 44.0
+    },
+    "hypotheses": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "provisional": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "regions": {
+      "unit": "1",
+      "value": 40.0
+    },
+    "supported": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "table_rows": {
+      "unit": "1",
+      "value": 45.0
+    },
+    "unresolved": {
+      "unit": "1",
+      "value": 18.0
+    }
+  },
+  "outputs": {
+    "identifications.csv": "6a6300ee87d78a0b78bdc6da6ac51be614dd97f0394872f4aaaf72b3db499dd4",
+    "predictions.csv": "e474479755c931887ae24277ea2bf2a82073552af16411633f19b38482816941"
+  },
+  "start_sha256": "796eac716f4d3a426e0a73fedea4277faec0573bcb54daa2aeab3a0b887cf831",
+  "summary": "All 45 rows in publication order map to 44 wavelengths and 40 regions. Eight supported water contributions, nine provisional assignments including one potential H2S blend, five rotational hypotheses and 18 unresolved regions. Verified all 84 selected water gains against the Gaussian solver. No unique species discovery or calibrated confidence levels are implied.",
+  "trial_id": "9b4c9f1238544e719c2602c20e0848df"
+}

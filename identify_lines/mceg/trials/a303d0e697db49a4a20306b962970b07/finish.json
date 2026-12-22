@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:14:21.666738Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.14185389165
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 47.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrHot78_fits.csv": "f42d1115406a99a3252d25b36012a8b391401acf87a454fb25c95416c055d8a2",
+    "rrHot78_profiles.csv": "2d520300dc6cadac18940ded34595807e55c1586d4036cccfb547500b9456fdd",
+    "rrHot78_scores.csv": "745301846552c455d48cca30bbc1f849fb63176897f0fb4c46f514ad17cd68a8"
+  },
+  "start_sha256": "efe59d2648fa60b0fb6b7c55221f0d04d12b63fbc1b1c1c975c135bae19af492",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.29338 mix 47/56 (15/20 nights), 53 and 0.142. 2.29338 no_missed 11/56 (2/20 nights), 47 and -0.119. 2.29338 no_small 43/56 (15/20 nights), 26 and 0.0925. 2.29338 no_other 32/56 (12/20 nights), 18 and 0.0642. 2.29393 mix 35/56 (9/20 nights), 33 and 0.0670. With MM the trial CO mixing shape improves both score definitions more often than the collective uncertain methane omission. The predicted mixing core is only about 0.010 versus 0.024.",
+  "trial_id": "a303d0e697db49a4a20306b962970b07"
+}

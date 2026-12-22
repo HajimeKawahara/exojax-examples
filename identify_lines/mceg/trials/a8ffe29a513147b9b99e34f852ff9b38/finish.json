@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:55:19.075469Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": -0.0009270872600000001
+    },
+    "psf": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dual101_fits.csv": "7a8101ec5969e4d0239f804327cfdcf7ca7f4c6cba95c26252ef37b8b6b034a9",
+    "dual101_profiles.csv": "8d1d8da7946d278164c2f0c1a94e311b0b738d64a2b0ce40a4020133be475ad5",
+    "dual101_scores.csv": "22339b34cb077474747b6e75197ad8f6ea59bb1b2bc6c4ee4847725327eed153"
+  },
+  "start_sha256": "78d0cfd0cd8ec454822eabe83f435be2e011306dab6ccda0c7eac74823696a50",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 1.78081 no_nh3 7/48 (3 A, 0/14 nights, 33 fixed), 5/48, -0.000927. 1.78081 no_h2s 10/48 (6 A, 3/14 nights, 31 fixed), 10/48, -0.000236. The gas response is tiny. The large central excess is restricted to order 101 and differs from the same stellar model in order 100.",
+  "trial_id": "a8ffe29a513147b9b99e34f852ff9b38"
+}

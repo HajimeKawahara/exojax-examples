@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:53:18.666017Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "orders": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "lBlue_90.npz": "1d081985ea8c471aada1d0e43aa26a86bc0de644db22ae23b5fbcc3908a0762e",
+    "lBlue_92.npz": "292659fceec75452f8cdb1015361b22deff8528d40cf85134f44db7c26936680"
+  },
+  "referenced_outputs": {
+    "lBlue_90.npz": 1369518,
+    "lBlue_92.npz": 1095041
+  },
+  "start_sha256": "d70c77fc77ab89ffe42b6be6894c700330fcd632d4ca8905c4dd45e18a95e7be",
+  "summary": "The seven H2S transitions have a peak unbroadened omission signal of 0.0586 at 20 ppm. The order 92 transmission still needs an observational test.",
+  "trial_id": "b7fc188f52cc4307970ea973b313505e"
+}

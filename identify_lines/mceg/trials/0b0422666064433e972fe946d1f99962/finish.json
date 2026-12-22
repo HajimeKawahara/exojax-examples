@@ -1,0 +1,34 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T03:31:41.571466Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "max_mismatch": {
+      "unit": "1",
+      "value": 8.018e-06
+    },
+    "responses": {
+      "unit": "1",
+      "value": 333.0
+    },
+    "stars_203837": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "stars_289313": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "centersH.csv": "23d0c1f8d7295890b1a9a365b21b703608ffed34b444e8ee20b9a4467fb22075"
+  },
+  "start_sha256": "0bf1d69d42c49d9c4e6219d3c9e5ccec03e70f936bf08b1c95e5120949ff6edf",
+  "summary": "All 333 reconstructed changes agree within 8.1e-6 normalized flux. At 1.78675 all four stars favor the proposed line over omission and the old position. Three give offsets between -0.03 and -0.01 cm^-1 and one runs to a grid edge. The 1.56890 pair gains over both in all nine stars with median proposed norm at least one. The trend for 245991 and linked prediction at 1.742305 are not robust.",
+  "trial_id": "0b0422666064433e972fe946d1f99962"
+}

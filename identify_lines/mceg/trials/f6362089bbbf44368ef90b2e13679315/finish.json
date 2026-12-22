@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:50:24.019948Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "curves": {
+      "unit": "1",
+      "value": 160.0
+    },
+    "empty_core": {
+      "unit": "1",
+      "value": 22.0
+    },
+    "expected": {
+      "unit": "1",
+      "value": 34.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 31.0
+    }
+  },
+  "outputs": {
+    "uKblue.csv": "122022b009052f9e3dfccf45d93dc0b0cefb2c721043bcbd4b6c0dd6069741c7"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "48c4be39b93199591c478141273dfdf5500e70a652b99000fcf6ba88082368aa",
+  "summary": "Measured 31 of 34 line/order pairs with sufficient support across orders 90 to 99. The three missing pairs and 22 curves without a central pixel cannot establish a nondetection.",
+  "trial_id": "f6362089bbbf44368ef90b2e13679315"
+}

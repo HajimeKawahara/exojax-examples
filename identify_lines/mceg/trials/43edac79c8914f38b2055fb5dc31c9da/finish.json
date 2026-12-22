@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:56:05.224080Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "days": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "prefer_pair": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "scenarios": {
+      "unit": "1",
+      "value": 12.0
+    }
+  },
+  "outputs": {
+    "nh_hot_pair.csv": "7d6c65a6371d6d5edcfd0e45d416f93071d1db656c7b726608d6af6e7a445f34"
+  },
+  "start_sha256": "ca21d8211313363ab770a2a7d18bdfa638a7a95ad0f43adb941bc05823031577",
+  "summary": "Returning just the two main transitions to their old positions increases 1300 K FTIR RMS from 0.0063 to 0.0266 and 0.0083 to 0.0285 for boxcar. Triangular RMS grows from 0.0041 to 0.0206 and 0.0052 to 0.0215. The preference holds with an additional +/-0.015 cm^-1 shift. The 12 comparisons represent two measured days. These are laboratory positions tested as a blend.",
+  "trial_id": "43edac79c8914f38b2055fb5dc31c9da"
+}

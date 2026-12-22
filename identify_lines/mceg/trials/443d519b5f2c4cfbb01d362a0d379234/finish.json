@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:22:11.066713Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 879.0
+    },
+    "max_rms": {
+      "unit": "1",
+      "value": 0.024270833151
+    },
+    "order": {
+      "unit": "1",
+      "value": 118.0
+    },
+    "variants": {
+      "unit": "1",
+      "value": 5.0
+    }
+  },
+  "outputs": {
+    "dry118_A.npz": "bb464248012763162065502277edd5ea357337d3a8f38100b50ff0f33f07db83",
+    "dry118_B.npz": "e6e9fb5fa72690970919ae8f5db7531a4b585c7c980e249a083fc76ffa137e24",
+    "dry118_controls.csv": "4bd8a5b724f3596517d5c81a61919fb4094affda8317ff5a0ddb5fa8c53cd8e8"
+  },
+  "start_sha256": "4e8bdc6ea51dd300905f58685f178a34ca900380ab0853fafba220f50027fcbc",
+  "summary": "Order 118 has positive spectra and increasing log wavelength for both components. The largest control RMS is 0.0243. 1 cloud and 1 H2S estimates are at the upper bound. Use these nuisance fits as sensitivity checks only. NH3 omitted.",
+  "trial_id": "443d519b5f2c4cfbb01d362a0d379234"
+}

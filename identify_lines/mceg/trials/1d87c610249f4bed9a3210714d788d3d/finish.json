@@ -1,0 +1,45 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:14:47.565247Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "control_pairs": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "count1": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "gain1": {
+      "unit": "1",
+      "value": 0.6858991159
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 416.0
+    },
+    "wins1": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "esoOrigin77_fits.csv": "13d3aeca37fb6413714f8c6ca92d6ac62a63c82fcfb5d8b8c16a7ab4c952e585",
+    "esoOrigin77_profiles.csv": "0c49930ee5e8fee3af301bbe723ec0c980285f670f2b8daa7bda784c4423e658",
+    "esoOrigin77_scores.csv": "00a41cc177886a25578cb9a6357aa7fe34348384c8d9e0dbc5c733a7b21d9235"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "71fe5949ee732275887811c66c88fd96b56dd5dca5cd2570eacb9f1545484f35",
+  "summary": "Native column log ratios. Count exposures for CRIRES+ and dates within each IGRINS sample. Restrict to radius 50 km/s and transmission 0.85 except at 1.94519 (0.65). Zero denotes the original model. crires 2.32248 torch vs drop gives 3/4 positive, median +0.686.",
+  "trial_id": "1d87c610249f4bed9a3210714d788d3d"
+}

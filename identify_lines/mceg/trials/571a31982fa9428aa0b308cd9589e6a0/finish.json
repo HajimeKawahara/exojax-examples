@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:32:01.665852Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "A_strict": {
+      "unit": "1",
+      "value": 22.0
+    },
+    "centers": {
+      "unit": "1",
+      "value": 90.0
+    },
+    "edge": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "positive_absorption": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 45.0
+    }
+  },
+  "outputs": {
+    "table_audit.csv": "789a1eccd559d6bc25fbd1bbdcac4c78e3b3f528b52b793c51d522a5631ca98a"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "4962860bd22f617339f517f7179e59328b895499291c2815ffb4bd8432915d02",
+  "summary": "All 90 centers, including masks, reproduce the initial assessment. Four absorption labels at 2.34465, 2.34201, 1.78081 and 1.51877 microns have positive centers in both stars. The 2.07405 core has zero A and one B samples. Eight A sites are within 1 nm of an order edge. On this released sampling 22 of 45 A rows have a same-sign run of at least six pixels above three times the residual standard deviation within 30 km/s. Different masks or sampling change run counts. This check omits the filtered and cross-object selection and does not relabel detections.",
+  "trial_id": "571a31982fa9428aa0b308cd9589e6a0"
+}

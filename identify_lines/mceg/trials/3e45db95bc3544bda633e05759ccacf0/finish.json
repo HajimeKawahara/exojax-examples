@@ -1,0 +1,45 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:51:48.137720Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "favor_transfer": {
+      "unit": "1",
+      "value": 17.0
+    },
+    "interior": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "interior_favor": {
+      "unit": "1",
+      "value": 11.0
+    },
+    "interior_over_drop": {
+      "unit": "1",
+      "value": 11.0
+    },
+    "over_omission": {
+      "unit": "1",
+      "value": 18.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 21.0
+    }
+  },
+  "outputs": {
+    "r22Warm_fits.csv": "34948b39f86857b715d031d34ae3d4c1d18dcbdbb27ae197e8b31a3fcbeb39a7",
+    "r22Warm_samples.csv": "7a38bd59b79f8f4755e889ee60f4a3fc8a86a1e319a9062127626401986d497f",
+    "r22Warm_scores.csv": "28325b5102d37fa772b7d177ccf2bde3e95085259c952093ae87e1b9dbee76de"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "89a8b319b882092c80313c004d7ce4b1992b66b4e56de78e685db8a6dedeeee4",
+  "summary": "For 2600 K and 0.5 bar, 17/21 narrow spectra favor moving the high-J line to the nearby unassigned torch peak over POKAZATEL and 18/21 over omission. Requiring sampled original and proposed cores and interior kinematic fits gives 11/12 and 11/12. These spectra share lines and model errors. The data do not identify the peak.",
+  "trial_id": "3e45db95bc3544bda633e05759ccacf0"
+}

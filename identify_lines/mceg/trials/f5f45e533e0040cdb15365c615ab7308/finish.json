@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:51:56.245860Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "blue": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "dates": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "red": {
+      "unit": "1",
+      "value": 9.0
+    }
+  },
+  "outputs": {
+    "rrRevK78_fits.csv": "765acf07d28e732b746d873f3d1b0f5563acb56a4c1292037a8a5af95458f712",
+    "rrRevK78_profiles.csv": "bea4626eb616492b52e4f33f10a76f0e9260cddb5a5e75e5f6543f9767a9970b",
+    "rrRevK78_scores.csv": "54b44dfbc746852fda7d4185a23388de25234e520e1047ce89ffa5ee81d7ac13"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "713b75fb638020df1000ddaa09543789cffa5744f638fbde2077550932e64005",
+  "summary": "At 2.29338 the CO 2-0 mixing change still helps 15/20 nights after updating the strengths and frequencies. It helps 9/20 nights at 2.29393. The revised positions alone give a negative central change on the blue side.",
+  "trial_id": "f5f45e533e0040cdb15365c615ab7308"
+}

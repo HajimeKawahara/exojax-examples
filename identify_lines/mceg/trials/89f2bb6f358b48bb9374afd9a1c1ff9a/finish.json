@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:12:15.059016Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "min_r2": {
+      "unit": "1",
+      "value": 0.85748
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 26.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 364.0
+    },
+    "shared_gain": {
+      "unit": "1",
+      "value": 2.198
+    }
+  },
+  "outputs": {
+    "constituent.csv": "b59dffba06f233ce82a70503cb20917be66d1563ac86c39b38114c2f5c153211",
+    "constituent_profiles.csv": "7593b5662ce87b968a2b4fae99af40b8899f4576cc5f9ec19b3ebe64f0636329"
+  },
+  "start_sha256": "77442d6568cbfb48de14ce3f3466ef206c43cbc25e691dd3f48a2c1347f1a77e",
+  "summary": "The seven published component spectra track 86\u201399% of the high-pass model variance on fitted controls. No bounded non-water adjustment with shared sign exceeds a gain of 2.20 in both objects. The largest is reduced NH3 near 2.24378. These are empirical shapes, with incomplete central coverage in some orders.",
+  "trial_id": "89f2bb6f358b48bb9374afd9a1c1ff9a"
+}

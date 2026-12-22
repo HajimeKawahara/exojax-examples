@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:22:33.585443Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "all": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "over_omission": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "pair": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "stars": {
+      "unit": "1",
+      "value": 18.0
+    }
+  },
+  "outputs": {
+    "seqLab82.csv": "525bff1c51fb68694217be2b209286fda1c876f6d126cae448fe1066a0c3c315"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "123abdbc51fb2cefae22331ef801b89ff063d07dd9336ce6a7d617d15546cdad",
+  "summary": "For both methane lists, the measured pair change improves 8/18 comparison spectra and the six-line change improves 7/18. Removing the pair worsens the reference in 13/18. No fitted parameter reaches a bound. The order edge limits coverage.",
+  "trial_id": "f67a55db6281421cb3ed781ea9db9c98"
+}

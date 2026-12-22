@@ -1,0 +1,37 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T12:04:28.459753Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "empty": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "orders": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "remaining": {
+      "unit": "1",
+      "value": 22.0
+    },
+    "training_visits": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "nearMask.npz": "6c9d415d71fd8efc0698c564ebaa20a2b9694fa9d22d3c399f82d961b7ef8e55",
+    "rowCut.npz": "6e150ae356b2bd357d44cabe6e6f91ccb9cfed989e233cc9dfd1adfc92a0f1c5",
+    "slit_pixels.csv": "3e1848f432292556c59a9f7dc9ece029a1c0709267fc37fab6aecd8247d0ffe3",
+    "slit_quality.csv": "789d267d8db59ae3476450d06c6dba1882a9997644f1da67bb68cca934e3b0b0"
+  },
+  "start_sha256": "30e460145081d786caa91e9b0f2415efa5607fdf8a7336df10ffb9d0ba28c57a",
+  "summary": "Matched unmasked flux and error on common finite samples in all 24 visits and four orders. Row 56 or 57 at column 1136 has missing samples in all 22 test visits in order 83. The fixed mask retains a median 27 percent of the squared A profile in this order. One A trace in order 110 has no support with the fixed cut. The other masks retain over 1900 samples per spectrum.",
+  "trial_id": "f60febda4d1f4d4380a5e5af7228bef1"
+}

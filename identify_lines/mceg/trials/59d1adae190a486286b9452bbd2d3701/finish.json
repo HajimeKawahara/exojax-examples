@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:46:28.893404Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "matched": {
+      "unit": "1",
+      "value": 1548.0
+    },
+    "maxRelative": {
+      "unit": "1",
+      "value": 6.72e-06
+    },
+    "reference": {
+      "unit": "1",
+      "value": 159325.0
+    }
+  },
+  "outputs": {
+    "co_update.csv": "82bbeba9bce4b262ce6d89ac4e054a6a656d7e0d72345d56552d8e28e84c39b6"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "a880d250530cd6b571aaf0d4d03c108c865bc3d854a24fa0c49a329cd64e31f7",
+  "summary": "Match all 1,548 retained CO lines. The new A values change by -0.61 to +0.18 percent for delta v = 2 and +1.66 to +4.84 percent for delta v = 3. The 6144.9 triplet increases by 3.24 to 3.68 percent. Check the 296 K strengths to 6.8 ppm at fixed partition sum.",
+  "trial_id": "59d1adae190a486286b9452bbd2d3701"
+}

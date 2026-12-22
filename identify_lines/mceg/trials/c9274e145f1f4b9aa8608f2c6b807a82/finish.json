@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:54:13.507557Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "covered": {
+      "unit": "1",
+      "value": 19.0
+    },
+    "local_better": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "triple_better": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "weak_j18": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "weak_j19": {
+      "unit": "1",
+      "value": 10.0
+    }
+  },
+  "outputs": {
+    "branchL83.csv": "75a910b570a2ad3656eba3c46ea8ce0e1b570564362a86566d7026cccda68775"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "bf4cf9e4b06c6195efe9d8bb009f9e778fa5f407a6ccc743830b4765f2a271aa",
+  "summary": "Weakening at J=18 and J=19 improves 13/19 and 10/19 for both methane lists. The 2.14736 blue coefficient is negative in 19/19 L stars. Doubling the three strongest nearby hot water lines helps 16/19 for both methane lists, with median response coefficient 0.87 or 0.88. Doubling every local line helps only 8/19. The coadded A core has a known detector defect and is excluded from these L counts.",
+  "trial_id": "c9274e145f1f4b9aa8608f2c6b807a82"
+}

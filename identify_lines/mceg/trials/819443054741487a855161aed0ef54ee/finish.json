@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T08:24:54.138127Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "fixed_positive": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "projected_positive": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "esoGrad92_fits.csv": "0e81b553f5e3063371c8ff678c964bb8346a52a9c3836943010398adf89d4a77",
+    "esoGrad92_profiles.csv": "84a4ed77a79383b9e9428e94965c38b9c993faacebec7c15c859eec9b91b46a2",
+    "esoGrad92_scores.csv": "2c4dee626b63d2cebdcc84264b15445739f4e2fa750a9a76422f91580e0a285f"
+  },
+  "start_sha256": "0c02a41496c77272915e549f30e2fd06e6c3751c702181822d15ac003c140834",
+  "summary": "One CRIRES+ night, four paired spectra per component. With the dual extraction at R=60000 and T >= 0.65, no_nh3 gives the following median projected gains and counts of positive projected and fixed comparisons out of four. 1.94519 A -0.00885 (1, 4). 1.94519 B 0.04581 (4, 4). Flux offsets are sensitive to the local continuum. The other resolutions and aperture reuse these spectra.",
+  "trial_id": "819443054741487a855161aed0ef54ee"
+}

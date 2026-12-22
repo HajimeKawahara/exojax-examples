@@ -1,0 +1,52 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T12:28:48.564940Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 37.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": 0.9391976714000001
+    },
+    "psf": {
+      "unit": "1",
+      "value": 37.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 23.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dualMeth102_fits.csv": "6054a8b8c2f1d9ae092c5f447964fe53e66289b3f7857096345af2b1f4a9ee27",
+    "dualMeth102_profiles.csv": "0fc6bd26bfead4ead9ae2244b4790caeb11d9b74d6d0344b165c429bc8401656",
+    "dualMeth102_scores.csv": "761dae1f8d932d2aadf9cc6df24a31c53a05a36fc74bf176f0aa1545f80c6c31"
+  },
+  "referenced_outputs": {
+    "dualMeth102_profiles.csv": 4013323,
+    "dualMeth102_scores.csv": 3612894
+  },
+  "start_sha256": "3f58fd683c701679a1b6e76d5ec4c2f1b2b99915c55d471d76cad314a1726226",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 1.75665 virtual 37/48 (23 A, 11/14 nights, 40 fixed), 37/48, 0.939. 1.75665 reverse 11/48 (11 A, 3/14 nights, 5 fixed), 13/48, -0.918. 1.75665 no_ch4 7/48 (6 A, 2/14 nights, 21 fixed), 2/48, -0.00103. 1.75064 alternative 47/48 (24 A, 14/14 nights, 44 fixed), 47/48, 2.35. Only 5/48 spectra in each 2018 extraction have any transmitted central pixels at 1.75665. The gains mostly constrain the wings.",
+  "trial_id": "e45fed83feab4b8e8642e7927445f1b4"
+}

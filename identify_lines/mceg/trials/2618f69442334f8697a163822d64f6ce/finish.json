@@ -1,0 +1,19 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "cold_offset.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/coldOffset/cold_offset.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-22T00:12:40.618238Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "referenced_outputs": {},
+  "start_sha256": "2a62015c165b72c4ea34f9bfdbb129765a1a838187e4cb3672d503a32bc3954e",
+  "summary": "coldOffset command failed. See recorded output capture.",
+  "trial_id": "2618f69442334f8697a163822d64f6ce"
+}

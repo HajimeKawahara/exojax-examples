@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:50:38.815242Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "fits": {
+      "unit": "1",
+      "value": 51.0
+    },
+    "nights": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "overlapping_table_predictions": {
+      "unit": "1",
+      "value": 5.0
+    }
+  },
+  "outputs": {
+    "crplus_fits.csv": "fde7423301707fc46b8b21bb108969080a0de7426ee1b0bdcfb682d6e5c3e740",
+    "crplus_samples.csv": "a559f117df1ecb4bfc8a719f185eb3f69eb9dad24bb953bb9a26b242c9d556da",
+    "crplus_scores.csv": "48a567dc4c77250d8f08e32810c04d14536aacea1ea79686cc25958941580d73"
+  },
+  "start_sha256": "f347f426cfc05f4e7fd9098d3b99f25d6f7f10cfa34d903218f9d09bd6a9e4e4",
+  "summary": "All three tables match esoAffine byte for byte, including the off-target contrast refit. Two distinct nights, one extraction per night. The second standard on the later night is a sensitivity check. At both cuts all five overlapping water predictions improve RMS, as does link642 at 1.995506.",
+  "trial_id": "0adb7ea9ff70498484ba2135e0ebcb14"
+}

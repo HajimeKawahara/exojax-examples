@@ -1,0 +1,41 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:30:39.441730Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "balanced": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "over_omit": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "quartet": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "shift": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "traces": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "esoW276_fits.csv": "beb44d6892892ff7225421c91853e9293560fc0acb9fd387da529e84d5558408",
+    "esoW276_profiles.csv": "4af59191a3ff6409ba43d8186cfe640ff5edcc1223bf8c264a324352ddcc79d2",
+    "esoW276_scores.csv": "778a4b0a4a34cbad3089bf7ccb0decf8a2b48f6fb648b65d875d122fb28718fb"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "8ac7a894e26b86233224710d488a5da5eb4d844e1709219da66de4507a2053f4",
+  "summary": "At R=60000 and 0.85 transmission the shifted water model improves on 5/8 dual traces, with median gain 0.229. It beats omission on 7/8. All eight favor retaining the sulfur quartet after moving water, but only 4/8 against its six-line balanced alternative. Extraction repeats and the same observation contribute to both columns.",
+  "trial_id": "7c104bad448e4290ab1583f57a4da4d5"
+}

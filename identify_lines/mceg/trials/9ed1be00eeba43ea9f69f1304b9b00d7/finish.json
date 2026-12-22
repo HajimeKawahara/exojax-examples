@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:03:20.131523Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "files": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 117.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "upRR117_fits.csv": "b3ad3692946688818f4e7f44b83bb2ac181d51b740bd158a65497784b11c5052",
+    "upRR117_profiles.csv": "78a97e0d7d69fb0ec6816aa9cce95ad05f258d25c50bcfe1cedec50a0651e048",
+    "upRR117_scores.csv": "4ed2cb61be3172513b66652b52dae32420b786b1a4852c97765b8f0a106f59e4"
+  },
+  "referenced_outputs": {
+    "upRR117_profiles.csv": 1217846,
+    "upRR117_scores.csv": 1199074
+  },
+  "start_sha256": "6cb48e15954155332d1f74f27c19e08dd0b08a2244729dd3d0a825d1a2bdccfa",
+  "summary": "The 1.532814 um companion has low norm. 30/32 improve in 2020 and 2021 but only 7/24 in the blended 2018 data. Counts refer to the midpoint relative to the corrected lower level at transmission 0.85 and unit nuisance scale. The extractions are correlated.",
+  "trial_id": "9ed1be00eeba43ea9f69f1304b9b00d7"
+}

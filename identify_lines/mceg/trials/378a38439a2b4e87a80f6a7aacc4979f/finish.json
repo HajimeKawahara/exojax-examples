@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T03:51:43.623421Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "element_failures": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "failures": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "layers_checked": {
+      "unit": "1",
+      "value": 144.0
+    }
+  },
+  "outputs": {
+    "chemistry.csv": "f3a4ed2d8abb772fef8542850a4bdbe02e50811de955c0e708699fbbef685de3"
+  },
+  "start_sha256": "3c4f7e912b76a88f57041466173f1201411bbf6fac6d4c601adfaf59f24a94a7",
+  "summary": "All 144 combinations converge and conserve elements. Between 0.2 and 5 bar both condensation cases give H2S up to about 23 ppm in A and B, while gaseous Ti stays below 3e-16. Condensation strongly depletes FeH. This bracket omits transport and patchy clouds. Sc is absent from the adopted elemental table.",
+  "trial_id": "378a38439a2b4e87a80f6a7aacc4979f"
+}

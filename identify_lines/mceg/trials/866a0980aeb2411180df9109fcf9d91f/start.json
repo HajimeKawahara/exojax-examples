@@ -1,0 +1,81 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 12 taskset --cpu-list 0-7 python -u sulfide_pressure.py tan92 92 btDepth92 grad92",
+  "expected_outputs": [
+    "tan92_A.npz",
+    "tan92_B.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.def": "c2cfadbe2b9fac47fcf8314687ed2552c022a49ff3d47994f291918349243ce9",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.pf": "786beaca5627d4f318324983de8bc8104a2f11d33890657260adc610374910a3",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.states.bz2": "52cf071aee6af131bcf2dc950434e7e7b4756cdaf893a4a0e5fcb91d9b4cda13",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.states.h5": "f56ef6533992bbb463815371f9c56dce4c24c17b06ed8e5c0861c4a11c5785ce",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__04000-05000.trans.bz2": "9ad9eb58125494de60ebbabd72f93b89d2b09319e474e0ef30247d6f17d6ecec",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__05000-06000.trans.bz2": "5e4ef5a4ddbef3011d7f68c8edafe6ae7c7485d9c405ea07652349930df74987",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__05000-06000.trans.h5": "416509c880582434d4955a62ccc4ab4c27ad22ebb71ebe682518281cfb97263a",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__06000-07000.trans.bz2": "08e14df85339e19995644e5057adb279e518b35c401d43e34b4098c8d14e3937",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__06000-07000.trans.h5": "28a067662b92b793a6677de252e12e90cdc8ec8d640be7fded2a2aec850af50d",
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__07000-08000.trans.bz2": "01e411211e41c89dd856d1ddcef886430f9f630309b017fa866ef406e1147271",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-32S__AYT2.pf": "786beaca5627d4f318324983de8bc8104a2f11d33890657260adc610374910a3",
+    "data/1H2-32S__AYT2.states.bz2": "52cf071aee6af131bcf2dc950434e7e7b4756cdaf893a4a0e5fcb91d9b4cda13",
+    "data/ayt.npz": "f073fe4644f478425e30bc82e2c44901f98457659688caf6fb46ae094c2f908b",
+    "data/btDepth92_A_layers.npz": "c6878c5da5dd31e95404f03c799830cd0d55ec4957492a193ccef7d91947924a",
+    "data/btDepth92_B_layers.npz": "3919f86449525881cc353289a2595cca407c7fc77997dabb35659632767b8cf0",
+    "data/grad92_A.npz": "7c46b551859622929c5bf1c488828e6b9f311ac57534fb9261d313b64c2f8820",
+    "data/grad92_B.npz": "568dc5de386def3e1320dd34025d3c64807b48af7da7146f4286f435b01bf70e",
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626",
+    "mceg/evidence/sulfide_links.csv": "e3fa2c64d6434b112a15d33ac5c81dbb65c6fb8d6eb4b941178028e61a810e36",
+    "sulfide_law.py": "f148647249164d23822edfe276ee09ec755de26c91292a0282d12d9cefe5d32e",
+    "sulfide_pressure.py": "a28523ea78156a81d939a4a6664da259f83d7c671b62fd08d868851b74f8d2ef",
+    "sulfide_profiles.py": "3eb0e6c80ebe4e9778a060f14c28f8a87ca69796d81981dbee5a43a0a2b98b95",
+    "sulfur.py": "5d6486e8bda4e95189e43d287c4f62ec60be3e6ad378686f5f752b4fd0024f97",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "368cbb7a21ec8f4b679780849280706f844bfcfba3654aeeabf08a5c76300235",
+      "trial_id": "08f802774ed14fa1bb661dccbe0291ac"
+    },
+    {
+      "finish_sha256": "8b0ed6ec6c168346a0daf164b83e8d5981cfb85456b49c2f0e199c29760f2a09",
+      "trial_id": "a49f445ca8444c01b3c50e8b67d66178"
+    },
+    {
+      "finish_sha256": "4116349b710deaa593cd4cd8f24a0ae158e740a09d90eba08bb2bbce741234b5",
+      "trial_id": "9570f71b21fb432a91251d777df5bacc"
+    }
+  ],
+  "referenced_inputs": {
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.states.bz2": 3290381,
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2.states.h5": 1626323,
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__05000-06000.trans.bz2": 2447728,
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__05000-06000.trans.h5": 16188638,
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__06000-07000.trans.bz2": 1663798,
+    "H2S/1H2-32S/AYT2/1H2-32S__AYT2__06000-07000.trans.h5": 11184888,
+    "data/1H2-32S__AYT2.states.bz2": 3290381,
+    "data/ayt.npz": 22103074,
+    "data/btDepth92_A_layers.npz": 3265303,
+    "data/btDepth92_B_layers.npz": 3266992
+  },
+  "scope": "Change H2S pressure broadening throughout the 48-layer calculation. Check the low-J prescription, the MODIT width grid, abundance and omissions for slab 92.",
+  "settings": {
+    "backend": "CPU float64",
+    "bins": 48,
+    "check": 80,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "h2": 0.85,
+    "he": 0.15,
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "slab": 92
+  },
+  "started_at": "2026-12-21T21:30:34.564821Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "866a0980aeb2411180df9109fcf9d91f"
+}

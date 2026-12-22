@@ -1,0 +1,51 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python crires_selection.py",
+  "expected_outputs": [
+    "classic_science.csv",
+    "classic_flats.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "crires_selection.py": "221fb5876f44a94d9cd3deae53170894a74b6320549402e0f9cf99b24e23b033",
+    "data/crires_public.csv": "8f219faecf64ab52f8b7f6ae0fbaa75dcdded3fd175be82b44953b924a51898e",
+    "data/old_crires/2013-04-21_Master.xml": "0b4c215ccd651d41e52376e223d3189c2d7512d00c5245812d0e81d101510be3",
+    "data/old_crires/2013-05-04_Master.xml": "9f5028e363df6ebd9197999d36dd4042fe8026b497d19e1bba0aa401abc94eab",
+    "data/old_crires/2014-03-08_Master.xml": "ca0bbfdc73c916f4d2bb37dd4526e6e5b5bb9a2866521e336e42fe3da399d991",
+    "data/old_crires/2014-03-09_Master.xml": "c52c75197590f736b090092b12fb5c26c84b1e950c144b0278bef7ce1811ba50",
+    "data/old_crires/2014-03-10_Master.xml": "a846ac77632423f40e707c48e40c74c287d5a0687cda6e1b65852fc2404c8a4c",
+    "data/old_crires/2014-03-11_Master.xml": "71d98a3ab1a42813e5de6c612ded7be1ddaee81e5ad6b373a11f1f4d58341ce1",
+    "data/old_crires/2014-03-12_Master.xml": "b8d8ce8b5733f6e2566762a1de41d32b7b130fe7c705aa8827a1a92671c29433",
+    "data/old_crires/2014-03-14_Master.xml": "c11a9bea787ff7a7a4f3c6d708f7a593561a10febe16e6ab435485d9d68eee2f",
+    "data/old_crires/2014-04-01_Master.xml": "adcb28ea8a072fd1fc0c4df93fc51699a567a8cf5b9f8453e88f503c855c4c42",
+    "data/old_crires/2014-05-02_Master.xml": "fa21a0c95428460bbefe4b38acc5c743ba81fd1659184cfaf4df4986a878fff1",
+    "data/old_crires/2014-05-19_Master.xml": "5198428082a2f287dedc6bbf0bf4055218ebf3cf28af35091c43a53eb161a7db"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "a8cbad9588352b93f17fd511fc0e3cd073b49ffee4d1511bcdc3a31881f09026",
+      "trial_id": "3c537f42f61d45b7904e055145a848f3"
+    },
+    {
+      "finish_sha256": "47eebb1e5dfcdb120b12131210f2d4c524702602b848480d59585d263d2d28fa",
+      "trial_id": "2e5fba65a4fc49a6b789cf884d9ca0bb"
+    }
+  ],
+  "referenced_inputs": {},
+  "scope": "Select the first pair in each original programme and the first pair from the best median seeing template per visit. Select the first three flats returned by CalSelector for each visit. Do not use the candidate spectra for selection.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "filter": "Ks",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "source": "ESO raw archive and CalSelector Raw2Master",
+    "years": "2013,2014"
+  },
+  "started_at": "2026-12-21T22:15:47.269945Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "f5223205f01547099f212c2c5f9236c1"
+}

@@ -1,0 +1,93 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:09:27.108299Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "control_pairs": {
+      "unit": "1",
+      "value": 80.0
+    },
+    "count1": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "count3": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "count4": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "count5": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "count6": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "gain1": {
+      "unit": "1",
+      "value": 0.08066902298
+    },
+    "gain3": {
+      "unit": "1",
+      "value": -0.0745589013625
+    },
+    "gain4": {
+      "unit": "1",
+      "value": 0.01817614154
+    },
+    "gain5": {
+      "unit": "1",
+      "value": 0.025100964927500004
+    },
+    "gain6": {
+      "unit": "1",
+      "value": -0.04468222227375
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 80.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 2424.0
+    },
+    "wins1": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "wins3": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "wins4": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "wins5": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "wins6": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "rrContrast76_fits.csv": "8b4033f5ccb7e1756937d55410ba2ef71b36571dcef2bc8bd9d3e547b7612fd9",
+    "rrContrast76_profiles.csv": "4d00352f4b49274815b258478a58974186a5456d536a69442a6ac62f4f7be164",
+    "rrContrast76_scores.csv": "321de1a5ed979f478afa7c977637bcf1ab8a656432456bc4ef431be236a2077d"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "5ad7cd126ee699ba2f80b52b2777333dab5d5fbd616aeb7cf52977d27876999b",
+  "summary": "Native column log ratios. Count exposures for CRIRES+ and dates within each IGRINS sample. Restrict to radius 50 km/s and transmission 0.85 except at 1.94519 (0.65). Zero denotes the original model. rrMarch 2.34201 far vs 0 gives 1/1 positive, median +0.0807. rrSlit 2.34201 far vs 0 gives 1/14 positive, median -0.0746. rrMarch 2.34465 far vs 0 gives 2/3 positive, median +0.0182. rrOuter 2.34465 far vs 0 gives 2/2 positive, median +0.0251. rrSlit 2.34465 far vs 0 gives 2/14 positive, median -0.0447.",
+  "trial_id": "8229298961704a6c991ddd5ccd33e542"
+}

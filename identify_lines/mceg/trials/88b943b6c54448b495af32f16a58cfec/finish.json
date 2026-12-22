@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:35:02.965328Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "core_A": {
+      "unit": "1",
+      "value": 0.01397
+    },
+    "core_B": {
+      "unit": "1",
+      "value": 0.00113
+    },
+    "different": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "headers": {
+      "unit": "1",
+      "value": 93.0
+    },
+    "retained": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "a1_cores.csv": "d91017e319696cc72c6271d27cd5ce7818052fe2c5c0ddee2aebc9359de4996e",
+    "a1_groups.csv": "49bf8551ed83b4bfcf09e2efdce32e1852d705cd84da3a47a0543f2b14ed3123",
+    "a1_profiles.csv": "0d5c37dae3b7487aa4fd003fc995f53db2eb437d03ce8fa5325dfe4045c05b93"
+  },
+  "start_sha256": "de1c58f882a40df24495e8211dcb39801497e0e1725b0fad1105bdff798ba879",
+  "summary": "All 93 header times match Table A1 within 0.5 microday, and every airmass within 0.00501. The previous standard proxy differs at three exposures including HIP 41373 for the first pair. Eight exposures meet the paper exclusion at Br gamma. The predicted core excess is 0.0140 vs measured 0.0374 for A, and 0.0011 vs 0.0013 for B. The correction over the wings is sensitive to the exposure weights.",
+  "trial_id": "88b943b6c54448b495af32f16a58cfec"
+}

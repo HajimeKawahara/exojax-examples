@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:26:31.222124Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "blue": {
+      "unit": "1",
+      "value": 26.0
+    },
+    "ch_blue": {
+      "unit": "1",
+      "value": 25.0
+    },
+    "eight": {
+      "unit": "1",
+      "value": 17.0
+    },
+    "profiles": {
+      "unit": "1",
+      "value": 32.0
+    },
+    "third": {
+      "unit": "1",
+      "value": 23.0
+    }
+  },
+  "outputs": {
+    "rrRival83_fits.csv": "772faa64bd604209695b8ce20ec918312ca77dbdbe0b37f6d8005aaa5d4e04f2",
+    "rrRival83_profiles.csv": "ed0a19deeaa5217c51f00a6a999d686c7b2138db07cba0657232527d0865c94c",
+    "rrRival83_scores.csv": "89eaf288038e05ee1e4c853b95683ddcf82a22f283b361607c731faef27260e5"
+  },
+  "referenced_outputs": {
+    "rrRival83_profiles.csv": 2034769,
+    "rrRival83_scores.csv": 2337373
+  },
+  "start_sha256": "a69f82f03d2e37384e5aa5920561bd24718870fd9a5f683599339b71fe987f31",
+  "summary": "On the 32 resolved later IGRINS spectra, 26 favor doubling 395461, 25 favor increasing its blue methane neighbors, 23 favor doubling 320534 and 17 favor increasing all eight methane lines. Removing the three hot water lines improves 3/32. The gain direction alone cannot choose the carrier.",
+  "trial_id": "a1501fc8b737486a88a2de8d991ea9d3"
+}

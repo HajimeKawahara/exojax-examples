@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T00:22:21.041369Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "byte_identical": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "max_abs": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "products": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "repHandoff.csv": "d2bcf1ef041c44f051e6f4374395112f239c3811c17776f6eb8f04515cc128d2"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "fcc6c345df2214bef71b97e810b1586f35a5262ad7600fb837b86341f4c0a153",
+  "summary": "Verified 16 H and 6 K rows at absolute tolerances of 1e-4 on both gains and 1e-8 on frequency. The input CSV is excluded as an output.",
+  "trial_id": "397281f6d9b24f91b07a9fd85ab81eff"
+}

@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:18:46.158425Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "groups": {
+      "unit": "1",
+      "value": 2076.0
+    },
+    "sites": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "sources": {
+      "unit": "1",
+      "value": 23.0
+    }
+  },
+  "outputs": {
+    "paired_science.csv": "d7f3aba5ea2ce98396e2a809fd0c0b72ad553c8ccf0949f7211fcac142777553"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "d0d4ec9b0b4d2a7588562e06886253e73dae500ffdc5e0cacb69e0495e2b9672",
+  "summary": "Fifteen wavelengths in paired ratios. At cut 0.85 and 50 km/s, moving the 2.32248 water transition on top of the width update helps 9/10 dates and 4/4 CRIRES+ exposures. With other blend strengths free the linked-level change retains only 2.1 to 5.9 percent of its squared norm. Inclusion with compensation helps at 1.98139 and fails at 2.07405.",
+  "trial_id": "0f6244fea29346cfb745eb32b2fe71c8"
+}

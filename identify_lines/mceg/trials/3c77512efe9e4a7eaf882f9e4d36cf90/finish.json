@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:41:41.428531Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "eligible": {
+      "unit": "1",
+      "value": 18.0
+    },
+    "profiles": {
+      "unit": "1",
+      "value": 19.0
+    },
+    "wins": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "levels72.csv": "dfb0befd9c3a36e023f248671243ce4ed5e062b1e3e5a74b392a69bcc5dda167"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "374ee3a4314b877ca13c1599ebd7177114ee4edac63a70f8d33074357d6d30ed",
+  "summary": "351571 to 320275 has 18/19 adequate profiles. 12 improve and 8 also beat reversal, removal and strength changes. These are cut-dependent L-dwarf tests with fitted columns.",
+  "trial_id": "3c77512efe9e4a7eaf882f9e4d36cf90"
+}

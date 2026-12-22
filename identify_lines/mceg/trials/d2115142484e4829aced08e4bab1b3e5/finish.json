@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:31:43.770143Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "co_lines": {
+      "unit": "1",
+      "value": 310.0
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "opacity76b.txt": "1c3a37b548991517e9391c856fa4e270526e86438c029c66a3bc3624fb26ae8f",
+    "opacity76b_A76.npz": "b51a40e055094fb427733685f21af196c6a16ff2f8cdad59ae711ca317097d5a",
+    "opacity76b_B76.npz": "298cb9bbfed6e47c76d2c483a4005fa2c83ffa89bb3e7517920864f635f0b8ce"
+  },
+  "start_sha256": "dac13254e864b9aef0727e0b20b29a57a70f767478edaac17852e40c6b9c9bba",
+  "summary": "Computed finite nonnegative CIA, H2O and CO optical depths for 2 component/order pairs. ExoMol definition defaults cover high J beyond the broadening tables. No core flux used. Retry after 9e78ffbb failed for CO J = 86. Extended the broadening lookup through J = 151, the highest value in the CO states file.",
+  "trial_id": "d2115142484e4829aced08e4bab1b3e5"
+}

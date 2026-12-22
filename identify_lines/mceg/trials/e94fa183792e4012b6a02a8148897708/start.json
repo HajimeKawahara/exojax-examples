@@ -1,0 +1,40 @@
+{
+  "command": "JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMBA_CACHE_DIR=/tmp/identify_lines_numba python check_opacity.py",
+  "expected_outputs": [
+    "opacity_check.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "check_opacity.py": "3dcc365e6fb9421749845838ad03869876139beef9b4b9e3ec0d11510f696743",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.def": "50d2248b1fba7ac095b7306864c7a2556d24f989c58494c87ce16f83e7c50c87",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/1H2-16O__POKAZATEL.states.bz2": "72e9067baa46884ec7811be329d5e7710adc17f37ad60f8235df3b5ccfdac092",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/water65.npz": "9f72f4840ad3f2c3019954be41d355ce5af566c10aed46e48beea8028fbb565f",
+    "opacity.py": "b53d0e9b96a1643badf3442328ee790dae9955c58d787c256ed17e3ad9d204b0",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parent": {
+    "finish_sha256": "3722bf554d081197a4a71579e9e2d96f45b6134fca830cb0c9cb2ae8141b7a49",
+    "trial_id": "42fa4a379e3a48708bd331dbde4bbf91"
+  },
+  "scope": "Check local sparse Voigt accumulation and ExoMol state lookup against MdbExomol and OpaDirect on the same 6574-6577 cm^-1 transitions at three pressures.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "partner": "H2",
+    "python": "3.12.2",
+    "tolerance": 0.0001
+  },
+  "started_at": "2026-12-20T23:28:38.302344Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "e94fa183792e4012b6a02a8148897708"
+}

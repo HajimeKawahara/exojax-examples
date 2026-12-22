@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:45:27.112178Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "objects": {
+      "unit": "1",
+      "value": 19.0
+    },
+    "orders": {
+      "unit": "1",
+      "value": 874.0
+    },
+    "retained_bytes": {
+      "unit": "1",
+      "value": 114979649.0
+    }
+  },
+  "outputs": {
+    "analog_archive.csv": "09123160276871273b08963504984f981071ec7f914d33dcef98a8ae6b7a39a6"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "2b384fcfb877e1bc4bce6392bb4e07c0d215b2910403eb1203849d7bb7c3299b",
+  "summary": "All 19 selected records match the RRISA superlog object name, date, programme, first exposure number and plausible sequence interval. All 874 orders pass the A0V algebra check. The recipe for SDCH_20220301_0022 corrects an extra leading 2 in the superlog and both FITS headers. The 1,539,886,777 downloaded bytes were processed in memory. Only 114,979,649 compressed bytes of original H and K FITS members were retained with hashes. The targets include unresolved systems.",
+  "trial_id": "6f95e8dad94e4b8abd0b2a9a1922497b"
+}

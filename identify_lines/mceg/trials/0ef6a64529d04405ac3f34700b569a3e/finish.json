@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:43:48.420188Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 4048.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "ctNH.csv": "d639a06f10723f30313494ba2a4f6a844579ecd8dcdc62b2a21087d4b01653fe"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "33aa216470562db01042407bacc44cfb6fc4b1c109c152c4b2e2dbbe1f81d07c",
+  "summary": "Log ratio of A to B on simultaneous samples with only the published models interpolated. The lab NH3 pair improves 10/19 and 14/21 nights at transmission 0.85 in orders 81 and 82. Both improve 15/29 at 0.65. The edge field measures distance to the raw extraction boundary. Nonfinite inputs are rejected before fitting.",
+  "trial_id": "0ef6a64529d04405ac3f34700b569a3e"
+}

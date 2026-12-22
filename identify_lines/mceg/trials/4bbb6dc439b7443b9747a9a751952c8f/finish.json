@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T07:08:42.555879Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bands": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "inband": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 2066535.0
+    }
+  },
+  "outputs": {
+    "lanthanum.npz": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+    "lanthanum_counts.csv": "16cdfc8e91e3a96261e743265e6ec548659bf04164ef1aea32407c86bf59834f",
+    "lanthanum_limits.csv": "21e56e1d0e2ca2c7bad9e51381f166b67a12b4548b3ac2d4afe5f774b95e8659",
+    "lanthanum_range.txt": "f69f3281f44846e82aa22aab81402c49449702cc1498d61c966be4b173baf3cb"
+  },
+  "start_sha256": "7ed9aa91629cc2457fb06d5c9aea4e8b5ff305a39e6cb437b6a800973b88afc6",
+  "summary": "Both LaO BDL bands lie above 11231 cm^-1, by supplied frequencies and by state differences. The two files contain the expected 2,066,535 transitions but the states file contains 63,664 rows versus 63,644 in the definition. This test establishes lack of coverage only.",
+  "trial_id": "4bbb6dc439b7443b9747a9a751952c8f"
+}

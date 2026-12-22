@@ -1,0 +1,52 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:19:24.145670Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "A_before": {
+      "unit": "1",
+      "value": 0.1527
+    },
+    "A_predict": {
+      "unit": "1",
+      "value": 0.0948
+    },
+    "A_remaining": {
+      "unit": "1",
+      "value": 0.0585
+    },
+    "A_wins": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "B_wins": {
+      "unit": "1",
+      "value": 21.0
+    },
+    "days": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "strict_n": {
+      "unit": "1",
+      "value": 26.0
+    },
+    "strict_wins": {
+      "unit": "1",
+      "value": 25.0
+    }
+  },
+  "outputs": {
+    "edge_repeat.csv": "44a7fd508bc18d49828dc5bb1172b4ac6abd4030b78c2a146eccf82a1b390cd7",
+    "edge_repeat_orders.csv": "74f7f5d5643ddc5c320977b6bac4c39f959be023906bb8e35a182b0981b85562"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "82e22a21a5dd3d0f8ea35065b03984d7367e9c6433aef960196f02cbf0d8f15f",
+  "summary": "An independent-order template predicts the m101/m100 contrast from other H orders at the same detector samples, masking Table 4 sites and excluding the two target orders. For S/N >5, all 93 epochs contribute. In the 6 km/s core, date medians of the RMS improve on 29/29 dates for A and 21/29 for B. The typical A log difference is +0.1527, the prediction +0.0948 and the remaining discrepancy +0.0585. At S/N >10 the A count is 25/26. This supports a substantial instrumental contribution, without explaining the full excess or ruling out a weaker line.",
+  "trial_id": "28ba75806f4047c29fb4fc6d0b8a18ad"
+}

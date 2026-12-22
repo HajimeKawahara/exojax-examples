@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:50:52.074932Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 64.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.31094905365000003
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "esoMeth82_fits.csv": "7342feb776f37cf06ae020712ecae1f84ff7b1b53e7bd4037310a62e73666692",
+    "esoMeth82_profiles.csv": "b56ba83a5cd05cbba6d0f71fded09e82b5cb8d123696de5c6114a70e22891237",
+    "esoMeth82_scores.csv": "43c1218392ea1b1490abd68681806249a05ce961b95d84bf10a235db65bbd455"
+  },
+  "start_sha256": "df81bffc29c2c74b8423417ab52a3dd0d1fb5342b8135df331d3b20623d8cb9a",
+  "summary": "One CRIRES+ night, dual extraction at R=60000. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.16681 no_other 7/8, 0 and 0.311. 2.16681 HITEMP 5/8, 3 and 0.164. 2.18466 HITEMP 5/8, 8 and 0.0433. The central residual at 2.16681 is near zero even though the projected changes can be positive. The second chip uses the same data as the ammonia tests.",
+  "trial_id": "5a971c6b59da4abab3f882bd41c07c2b"
+}

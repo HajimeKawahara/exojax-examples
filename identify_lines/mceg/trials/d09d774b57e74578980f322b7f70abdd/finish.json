@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T12:56:58.605521Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 707.0
+    },
+    "max_rms": {
+      "unit": "1",
+      "value": 0.011479940743
+    },
+    "order": {
+      "unit": "1",
+      "value": 110.0
+    },
+    "variants": {
+      "unit": "1",
+      "value": 37.0
+    }
+  },
+  "outputs": {
+    "doublet110_A.npz": "a43316bf4522468ee2c6adfd33b5f17027d4695676c1514f41545e64df2d0613",
+    "doublet110_B.npz": "dd919c725e0f57d54b18b24188f65166cd76dbc052317636c6c1dffcd13ba4f5",
+    "doublet110_controls.csv": "1411a6ca33acca823d8a3831d45b1653dd685e14e8c3871872a78d8bcb8c7abb"
+  },
+  "referenced_outputs": {
+    "doublet110_A.npz": 3529748,
+    "doublet110_B.npz": 3494452
+  },
+  "start_sha256": "94ddbe571fc8b82d0496831636c1130e4a69dfb4f31fa8b501501dc000cf4b23",
+  "summary": "Order 110 has positive spectra and increasing log wavelength for both components. The largest control RMS is 0.0115. 1 cloud and 1 H2S estimates are at the upper bound. The Gaussian blend modes include 50 percent trace abundance changes and nearby water-line uncertainties. The fitted trace abundances are sensitivity parameters.",
+  "trial_id": "d09d774b57e74578980f322b7f70abdd"
+}

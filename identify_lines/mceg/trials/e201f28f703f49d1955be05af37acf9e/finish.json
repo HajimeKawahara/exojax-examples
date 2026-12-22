@@ -1,0 +1,41 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T07:53:57.155415Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 32.0
+    },
+    "fixed_positive": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "projected_positive": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "esoNHold_branch.csv": "76715506aca1e2e91abe4ba8b4bca3054c76f5d95d5461c918e97ace242f7a5e",
+    "esoNHold_fits.csv": "bc3b98c46bf5b65a941ae7f5b77385237a11bbb383305bcaf073d4a6efb3244d",
+    "esoNHold_profiles.csv": "e730c739d10d381ade7557b25a9c87e01e5406a73b7273060a57b916e6fedb1f",
+    "esoNHold_scores.csv": "7c89f570c88a881fda5b6eb307467a94b75dc2358ef066f334ec5b16475cb33a"
+  },
+  "start_sha256": "1080bb3ccb605a4f76313686edf99d6017815707a0f8253da9b68305d2d1ab29",
+  "summary": "One CRIRES+ night, four paired spectra per component. With the dual extraction at R=60000 and T >= 0.85, six gives the following median projected gains and counts of positive projected and fixed comparisons out of four. 2.18466 A 3.85648 (4, 4). 2.18466 B 2.61595 (4, 4). The six-line position update improves both traces. Component extractions share the atmosphere and noise from paired nod frames.",
+  "trial_id": "e201f28f703f49d1955be05af37acf9e"
+}

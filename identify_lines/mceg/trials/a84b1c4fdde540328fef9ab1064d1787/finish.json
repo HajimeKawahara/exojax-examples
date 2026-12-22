@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:49:57.091393Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "H_disjoint": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "K_disjoint": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "verified": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "pinOther_null.csv": "0ef062b9594512dba580670450e301a40c0e287617d475af70641c56a542d18d",
+    "pinOther_orth.csv": "80ddca7e8b884d39b518c31388c6475ab27fccf04bd210ff2d4ccf3ab31b3d13"
+  },
+  "start_sha256": "2d4f212e4c33e5f2ebe20dba2277915fa2cd763999ea64af6414f7e1fd78cb36",
+  "summary": "All 56 two-endpoint and alternative scores match the Gaussian OrthRAMP evaluation. Both 289313 sites remain positive after projecting out local continua, slopes and velocity errors. None of the 372 H and 609 K translated placements exceed them, with only 14 and 15 disjoint control positions.",
+  "trial_id": "a84b1c4fdde540328fef9ab1064d1787"
+}

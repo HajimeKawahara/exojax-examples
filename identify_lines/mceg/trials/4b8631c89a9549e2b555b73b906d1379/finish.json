@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:06:10.785752Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "co_lines": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "op81.txt": "552235542b8dc1d77bcad15be110fccb9847ea6e0e6fef449a2a7393a2f0f68a",
+    "op81_A81.npz": "8f66deed24db1734db0209a0dc5c4f3687092b661e966870fcce5763abc95394",
+    "op81_A82.npz": "017bf6fd5f7283013e2df5222147f99c127d7ed7c61ff41e804751d2aa6f8635",
+    "op81_B81.npz": "ba48a47da63df969f4d8577fe244f9fbf30f28f134006ec416827ac3735851f0",
+    "op81_B82.npz": "179b8d9c479800632d5f5f5c0e86ce653793a65e840aa8781908c01775a9f83d"
+  },
+  "start_sha256": "994e876657e206bbb9e4ae7ff800a38ed9a1c0852b8f7c3716212159e7b1cdba",
+  "summary": "Computed finite nonnegative CIA, H2O and CO optical depths for 4 component/order pairs. ExoMol definition defaults cover high J beyond the broadening tables. No core flux used.",
+  "trial_id": "4b8631c89a9549e2b555b73b906d1379"
+}

@@ -1,0 +1,37 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:56:11.046075Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "shift": {
+      "unit": "1",
+      "value": -0.14
+    },
+    "stars": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "target": {
+      "unit": "1",
+      "value": 1.769570767
+    }
+  },
+  "outputs": {
+    "wHT101_A.npz": "eacc03227595989b3e9ef42f7ae946bedba1c8bcf770cbaa43b2e8b9c4faa586",
+    "wHT101_B.npz": "3c0c134c884b2de1e523e9b63ed93728a3918addd0721ccd91fecfee3d06e001",
+    "wHT101_controls.csv": "171ca1ac843c8879954473ef66bb9286d0e4e138a807052da264493e05d03aaf",
+    "wHT101_sites.csv": "caeeabb1f9ea3c773047f7f58aa3b73e7c01349c043dd43d6cb4525aaf73176c"
+  },
+  "referenced_outputs": {
+    "wHT101_A.npz": 1703588,
+    "wHT101_B.npz": 1703588
+  },
+  "start_sha256": "2a8f151527f93508162ca59182802e2010b59fb5c3e5ee6f296bdbc0f94db164",
+  "summary": "Generated separate A and B disk spectra with HITEMP methane. The umbral displacement predicts a transition near 1.769570767 microns. Both sets of predictions are finite. The alternative shifts and line amplitude are tests of sensitivity.",
+  "trial_id": "74eaa9f17f21406398aeab9902b6d77d"
+}

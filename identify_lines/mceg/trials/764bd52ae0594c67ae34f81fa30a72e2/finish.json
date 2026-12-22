@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:30:38.947136Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "orders": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "profiles_per_component": {
+      "unit": "1",
+      "value": 12.0
+    }
+  },
+  "outputs": {
+    "steepH.csv": "37833b3699aed9fd94bec77a8d1addc09358361c9c743b387caf0f65c9b592b7",
+    "steepH.txt": "122b757b02fa9d804c1f6638cf82aaba968624b9cf365dc916c738a1b1293441"
+  },
+  "start_sha256": "c825024b455c96385ba857e76d9caf8cf37e88c3c3925193c9b51ae840b3d67b",
+  "summary": "Twelve profiles per component including heatH now reach 0.28. At 1.52085, 1.56890, 1.742305 and 1.78675 um the minimum reference gains over both objects and all profiles are 70.4, 52.7, 67.7, 59.5. All direct gains remain positive at these four sites. The fully projected direct 1.742305 fit gets as low as 0.04. Several control optima are still on the grid edge. No temperature inference.",
+  "trial_id": "764bd52ae0594c67ae34f81fa30a72e2"
+}

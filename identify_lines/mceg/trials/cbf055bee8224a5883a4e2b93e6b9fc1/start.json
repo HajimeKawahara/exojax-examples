@@ -1,0 +1,69 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 15 taskset --cpu-list 32-39 python -u methane_pressure.py press79 79 AB power flat nu3",
+  "expected_outputs": [
+    "press79_A.npz",
+    "press79_B.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/CH4_44.npz": "722f93fea9efc068398ecabb975114d2c114a6379eb9d35099a9f76b104d6b51",
+    "data/CH4_44_weak.npz": "9618470f6384e703240dd8a5c10d8853d4d5d23c69aa2b90a0381919dc7eae4f",
+    "data/depth79_A_layers.npz": "7e2d63301f3ae106d8223f2a11bdd3416ab25251fd1af3675ec5a2b0a31a4203",
+    "data/depth79_B_layers.npz": "76ee60f3069e8a296087c5864003feb01975134fcf40d52718e6e7ba53b3a565",
+    "data/exomol/12C-1H4__H2.broad": "ce9d06e39ee3340ef9fd6fe1bfcd0a4c1d58b94a6fdffef558eef1a9ff4e8f26",
+    "data/exomol/12C-1H4__He.broad": "82a39a1c7721a155646f8f901c16338f5996d578e370dc184d2bf004e7660939",
+    "data/exomol/12C-1H4__MM.pf": "b399c44980d139b11bfb374a033f8c51bb42c12e5ba9bfd1726156b9d441bb7d",
+    "data/grad79MM_A.npz": "815c2fc9291c8b88e72c3e9782f7118887d0c9315035bdca603ec18cade03321",
+    "data/grad79MM_B.npz": "4cd829fc7b0206150a734e8f4959caec818eb93fe08e0d11a535ba8b8fc14950",
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hotparts.py": "65469680f47438c83f1ad967e88a25cfacc04f639ddb287f7d2b96325b6f71ab",
+    "mceg/evidence/h2_methane.csv": "556eb777aeea9af1cfae491ac51dd66e6d5e2d6cd231026228a59b413aea5ad9",
+    "methane_pressure.py": "70f5e14d455a0a4e4c784cb536bd1a8002ca28472f387216e74ef308b5e18cb8",
+    "mm_lines.py": "ed1a508ca116f338a9e3d53d521722ad6c049ca77f7088809b0e6d29b5c7c5b6",
+    "mm_opacity.py": "130dd1526250ed8fda089923531256eab7825baca398abad1a6b958161ffb1a9",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "trace_opacity.py": "615ed768b6e511213030c3c4e0ff78e0fda4321d19f3b8f1265889af6454d984",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "3a9a0a0e9f0d7345f31ac3ebab63dc763e619dc1578582c1a225fa6d2ed026fb",
+      "trial_id": "1ac0d8cfb8764680ad4332793bb1c017"
+    },
+    {
+      "finish_sha256": "1f39de7736d14ae908ba7158b695f47634afcabc40946808a8f8e67516ce2d96",
+      "trial_id": "5370f4a7c85548c99e5b974fdabefab7"
+    }
+  ],
+  "referenced_inputs": {
+    "data/CH4_44.npz": 424683643,
+    "data/CH4_44_weak.npz": 41767133,
+    "data/depth79_A_layers.npz": 3841005,
+    "data/depth79_B_layers.npz": 3846106
+  },
+  "scope": "Propagate empirical CH4-H2 widths and both signs of a typical pressure shift through the MM methane opacity and the 48-layer disks. Compare two high-temperature extensions with a separate polynomial and a reduced abundance, retaining helium widths and weak opacity. This cross-band transfer is a sensitivity test.",
+  "settings": {
+    "H2": 0.85,
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "laws": "power flat nu3",
+    "limit": 1098,
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "power_exponent": 0.5,
+    "python": "3.12.2",
+    "region": 79
+  },
+  "started_at": "2026-12-21T20:52:09.138110Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "cbf055bee8224a5883a4e2b93e6b9fc1"
+}

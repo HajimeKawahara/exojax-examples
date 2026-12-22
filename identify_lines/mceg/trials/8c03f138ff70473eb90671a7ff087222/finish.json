@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:23:01.664774Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "records": {
+      "unit": "1",
+      "value": 90.0
+    },
+    "targets": {
+      "unit": "1",
+      "value": 20.0
+    }
+  },
+  "outputs": {
+    "nod_review.csv": "aa20b5ce8f00ae20f35de2f6fc67990cb2ae2598400f467b6f0e30916b4d5f5d",
+    "nod_review.pdf": "6fa0c5c404435ba1e2e746f5e3878d66abda29dd051b799883b6cdd3f0ead5ae"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "faaf235b8250ae42557e85c404792d49db66780be57d8a545e6eb8e628634d87",
+  "summary": "The 90 response summaries cover all 18 original sites and two controls. Baseline and full nod results use the same core pair membership. The trial figure clips negative values in the bottom panel and is superseded by the corrected rendering.",
+  "trial_id": "8c03f138ff70473eb90671a7ff087222"
+}

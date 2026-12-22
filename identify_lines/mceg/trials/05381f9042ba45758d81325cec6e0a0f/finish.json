@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:51:48.513342Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "over_omit": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "peak": {
+      "unit": "1",
+      "value": 0.3
+    },
+    "stars": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "wins": {
+      "unit": "1",
+      "value": 7.0
+    }
+  },
+  "outputs": {
+    "freqA_lines.csv": "f880cc436a70b3116185fa105d5567a776451d97ce3e278aa8686530492b6273",
+    "freqA_scores.csv": "9e997f57ec7e73237ad9a5a3174a7053c96424cfe37bc57b5b1252010fa7d217"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "79d7507657055c990633ebaad4be302cd5039e5a7c363968cde6fc695044ac57",
+  "summary": "At both-position coverage all seven narrow sources favor the virtual correction over the unchanged upper level and five over omission. The summed scan peaks at +0.30 cm-1. None of the six comparison lines measured in at least four stars favors this imposed shift in the median.",
+  "trial_id": "05381f9042ba45758d81325cec6e0a0f"
+}

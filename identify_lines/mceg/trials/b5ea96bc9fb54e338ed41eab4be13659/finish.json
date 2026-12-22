@@ -1,0 +1,26 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:05:58.895972Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "positive": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 10.0
+    }
+  },
+  "outputs": {
+    "branchK.csv": "fe9e1a5073928b8b1be221da6b9e5569fd6b1b7e3e6ab52044093bcaf8ec381e"
+  },
+  "start_sha256": "1dec12c11a73a3324062653f8859d2dc7b55cb770cd5a026edc58c0c3fe8534f",
+  "summary": "Off-core nonnegative narrowing response for the (0,0,+1,+1,+2,-1) water family improves the published model after local continuum removal in all ten component/site pairs. This includes the weak 4-2 CO control. However the direct model strongly disfavors it at 2.34465 and in A at 2.34201. Treat as a model dependence rather than a corrected width measurement.",
+  "trial_id": "b5ea96bc9fb54e338ed41eab4be13659"
+}

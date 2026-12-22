@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:20:22.537233Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": -0.005354837132999999
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrEdge100_fits.csv": "9f6505f55f47d31ec05019a3afbcbfbd1372be82154350c4831152e6d3f3068c",
+    "rrEdge100_profiles.csv": "a86839b8899419aebee2d0698ba8ef83f7fd34eceb11f860b8b35667d7aaf31b",
+    "rrEdge100_scores.csv": "8c3d47b54c2c69f71ceeb7bf9e7aefb974cf9758894fc31f88529ef4cbd5c238"
+  },
+  "start_sha256": "e9ee7f06b528099db3ef8e9e5e46332897587dcd672f048013bcb5e881e534b7",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 1.78081 no_ch4 2/56 (0/20 nights), 12 and -0.00535. 1.78081 no_feh 48/56 (18/20 nights), 25 and 0.00507. 1.78081 no_nh3 2/56 (1/20 nights), 12 and -0.00153. 1.78081 no_h2s 5/56 (1/20 nights), 10 and -0.000724. The changes in central flux are below 0.0006 at the fitted abundances. The residual in this order is small compared to the excess at the end of order 101. Some traces have no usable center.",
+  "trial_id": "61ebabe71d574a09b52a320743f30940"
+}

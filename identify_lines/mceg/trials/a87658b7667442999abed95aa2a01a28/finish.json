@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T12:33:12.774228Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "gain1000": {
+      "unit": "1",
+      "value": 9.425
+    },
+    "gain1100": {
+      "unit": "1",
+      "value": 9.443
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "t6MM110_fits.csv": "29bc5887128e9931892d070b6f73d20f5b7ba764ca765fc1c8af7aaad7ca6dde",
+    "t6MM110_profiles.csv": "6df9c702db95ac58517598892e53cc15950f068d4db4c65e62980f6bb6dbf0dd",
+    "t6MM110_scores.csv": "16741b1f4eabd634d13b76444cb7302ad6ef18a8fec12d57f309ee210e0ccf4f"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "42d20fd51da9c31db905900ff95ffc7c3770f1e868e2861c0c46d2a38a7edc7e",
+  "summary": "Replacing HITEMP methane with MM around 1.62739 improves projected scores in the T6 spectrum by 9.43 and 9.44 and fixed scores by 14.90 and 14.67. The predicted core change is 0.035 and 0.024 for 1000 and 1100 K. Removing the hot HITEMP lines entirely is a large perturbation to saturated cores and is strongly disfavored. The two Bobcat surrogates reach three and two bounds and share one T6 spectrum.",
+  "trial_id": "a87658b7667442999abed95aa2a01a28"
+}

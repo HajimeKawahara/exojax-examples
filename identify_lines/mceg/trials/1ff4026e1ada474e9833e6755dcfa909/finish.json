@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:24:47.632537Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "days_A76": {
+      "unit": "1",
+      "value": 18.0
+    },
+    "days_B76": {
+      "unit": "1",
+      "value": 17.0
+    },
+    "negative_A76": {
+      "unit": "1",
+      "value": 17.0
+    },
+    "negative_B76": {
+      "unit": "1",
+      "value": 5.0
+    }
+  },
+  "outputs": {
+    "offset_k.csv": "69bc1eb048c5d2b928392bd9eda3b3e9024e851030bf3941602540b7a52bc101"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "5c626a8ba75dea0c2c567a3bba2d9f5283379c31f175dca55f992238ff4428a2",
+  "summary": "After projecting out a free rest feature the -25.5 km/s deficit at 2.34465 recurs in A on 17/18 dates and 4/4 CRIRES+ extractions, in B on 5/17 dates and 3/4 extractions. The mirror lacks support. Omitting methane changes the area much more in B. At 2.25475 the -30 km/s deficit occurs on 5/18 A and 6/18 B dates. At 2.24378 the blue excess recurs on 2/18 A and 16/18 B dates. Offsets selected from the L comparison are conditional on its forward model.",
+  "trial_id": "1ff4026e1ada474e9833e6755dcfa909"
+}

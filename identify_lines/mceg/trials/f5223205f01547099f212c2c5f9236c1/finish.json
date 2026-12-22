@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:15:54.153166Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "columns": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "exposures": {
+      "unit": "1",
+      "value": 26.0
+    },
+    "flats": {
+      "unit": "1",
+      "value": 33.0
+    },
+    "nights": {
+      "unit": "1",
+      "value": 11.0
+    }
+  },
+  "outputs": {
+    "classic_flats.csv": "1ac9a04193452e4a8dfe68ae35ce4dddfe1a78ea9c5dcdc2a0255d06ba0ff4ba",
+    "classic_science.csv": "87d4112279371d552b2c3b3caf80a800b228b6bd424e027b22804e110736acdf"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "82e1371a24c18ae282ec78aabc6abe848c7d0df87200e57a33b9431cb41f617d",
+  "summary": "Eleven nights from four programmes have 353 raw Ks science frames. The pilot has 13 full pairs and 33 distinct associated raw flats. Pairing will be checked against the FITS headers.",
+  "trial_id": "f5223205f01547099f212c2c5f9236c1"
+}

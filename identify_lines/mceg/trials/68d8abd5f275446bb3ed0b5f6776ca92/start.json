@@ -1,0 +1,91 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u shared_profiles.py",
+  "expected_outputs": [
+    "shared_peaks.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "analog_archive.py": "c4ec9b22daaa33b4c966824c3479cd437b7d9355f83671a59bf80ab90585025a",
+    "analog_velocity.py": "2c5fe59b351a5f028b9fcac3fba88c080d5b27a95d8359c714146eafb7434dce",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "mceg/evidence/analog_register.csv": "82f79104baa3f4bee39e619d7917b1d2e7488efb9471d40ef62ceada98bcc9fd",
+    "mceg/evidence/seqBlue_fits.csv": "13b32ff057102481550d8d19bd8c71f6aff62764475e67d348a1227396204c24",
+    "mceg/evidence/seqBlue_profiles.csv": "07ba7dce5286220d70edafed627a04f2d02e5e648786ee87eae388b201f4f5cf",
+    "mceg/evidence/seqCO_fits.csv": "91aa5dd2a64fc4d970db1a7e9436f3dff3ae793a85a3bb4726a558c4d1453938",
+    "mceg/evidence/seqCO_profiles.csv": "909551167ef7f7d1886ceb14092b1e9e47016d875bb23514fcaa93c1532e15e5",
+    "mceg/evidence/seqFe_fits.csv": "28c11363108a8312ca76627f26daa106fb77c64df48f70cecba3f3ef365da329",
+    "mceg/evidence/seqFe_profiles.csv": "dc7d8f4d8b47d5cd7506ad8a1fe6d38d0215b9e605739d584dc4ecf50dd6b07d",
+    "mceg/evidence/seqH_fits.csv": "a29de31499d431d6a4f2de4b1aa627c800887b1b18fce3ff0d3cd22570131ee3",
+    "mceg/evidence/seqH_profiles.csv": "67b9b174859cdeb59edd74077a17595b0982c298aa36a86a73cbc2ef2c2e940a",
+    "mceg/evidence/seqK_fits.csv": "6dece10a1e76c91586945bd13d9fd99a84a91364947034c32c0fbd60b804e10c",
+    "mceg/evidence/seqK_profiles.csv": "1a519a678fe182a9f2df0fe4b3526b5cd2691ba5b28e4a6895c9a17d04a4d006",
+    "mceg/evidence/seqRest_fits.csv": "0cdca6ee06f0fbaf6e234c1f39f80b4ad96f6190d70037bbdb0cbc69f7064c21",
+    "mceg/evidence/seqRest_profiles.csv": "bae2c3f10d1555be236429e3b6f18af20cd97b54bab390b7acbcf74eb3244bd1",
+    "mceg/evidence/seqWater_fits.csv": "53b4dd0c028d9ec0ec8a387d812a4af24cee26f9f4ad7c94df0768099a9a7ac9",
+    "mceg/evidence/seqWater_profiles.csv": "8c619e2f2b46bea3a2bad1eaee0477d881ab168ae9912b03d8d4f58a2de9c1da",
+    "rrisa.py": "218419089ffaa26f6ba4ae6f233621d65c7c814167c90d1d69c07a3e40f36cfe",
+    "shared_profiles.py": "3c3b11f4c74ccab9f67cc9feb58e3b8fd671567986ce977811aa625ce02317c0"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "28916ab2e3a2d1c192a01f96fee1f66caa01b5e0b7b4442c31a1fbe97423644a",
+      "trial_id": "ededaa6cbd014d3da9158c807b9afbab"
+    },
+    {
+      "finish_sha256": "a99941523c467df214651b4d9af6dd909032aa6b9db4f47feffa87bd75516b01",
+      "trial_id": "c46673370a234c6a84bede103fc1cb37"
+    },
+    {
+      "finish_sha256": "1a1111785d85ecb43fca06a4e81f6a5cfde5fc7c1d84a6c00cf068154644c277",
+      "trial_id": "904b64252b1b47c4a0e03bf69a4e1c8e"
+    },
+    {
+      "finish_sha256": "d7bfccad6e54a0cf1e576e2e72fddda67fd0cf0902c97fc444dc8a53d39384de",
+      "trial_id": "035d0b6e9bc347d6b90445f31aa10702"
+    },
+    {
+      "finish_sha256": "5cd18c65e5fe2019260c6c8cecac872d570a0f1c3b03bafb500e89e8503fe23d",
+      "trial_id": "81f2ec936d57411a85cc16a0e26076ba"
+    },
+    {
+      "finish_sha256": "49c70955c61aa34d4773aca8e0daaf3b6ab7dda444190abfd0365f551ab4e871",
+      "trial_id": "123dc1ad12754dae82f95d10601b5d25"
+    },
+    {
+      "finish_sha256": "910d050113fd765ff463441cb62336be8113774e8994831765968a6605d47c41",
+      "trial_id": "4747461b621b4a809076ab11e6bb9945"
+    },
+    {
+      "finish_sha256": "54125d1ae7e270c086275c2cd1ccb102f18851f194c93bc6c9ec1d1df7312dc2",
+      "trial_id": "27dfba8bbc9a48d3a74b920610916b3f"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/seqBlue_profiles.csv": 1049387,
+    "mceg/evidence/seqCO_profiles.csv": 3607679,
+    "mceg/evidence/seqFe_profiles.csv": 5916418,
+    "mceg/evidence/seqH_profiles.csv": 7553976,
+    "mceg/evidence/seqK_profiles.csv": 2744567,
+    "mceg/evidence/seqRest_profiles.csv": 1782066,
+    "mceg/evidence/seqWater_profiles.csv": 7377322
+  },
+  "scope": "Measure an empirical signed line profile on an offset grid in 19 separate L dwarfs. Use projected ExoJAX rotation profiles, hold out alternating stars sorted by rotation, and enumerate whole-star sign flips on the predefined continuum and 0.85 mask. Treat repeated response as evidence of template mismatch only.",
+  "settings": {
+    "backend": "CPU float64",
+    "cut": 0.85,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "response": "signed unit area",
+    "sign_states": 262144,
+    "standardized_cap": 5,
+    "velocity_grid_kms": "-36:1.5:36"
+  },
+  "started_at": "2026-12-21T14:54:57.872507Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "68d8abd5f275446bb3ed0b5f6776ca92"
+}

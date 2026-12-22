@@ -1,0 +1,34 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:29:49.908094Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "accepted": {
+      "unit": "1",
+      "value": 617.0
+    },
+    "drift": {
+      "unit": "1",
+      "value": 10.062
+    },
+    "median_ratio": {
+      "unit": "1",
+      "value": 1.029
+    }
+  },
+  "outputs": {
+    "reserveSlope.csv": "b8ac07de4aea4c0f00d2274465fe09fe9eaf1f936f8474018fd80e8e0903e124",
+    "reserveSlope.npz": "b76ee75bd15fca6dbdc967c399fdd97fc147de507b31bfc612427732301cbc7c"
+  },
+  "referenced_outputs": {
+    "reserveSlope.npz": 19263311
+  },
+  "start_sha256": "6ab3489a87eed7f35b91692550fc4856f670b8f87eb5c65e2a3f2916c1e69203",
+  "summary": "All 82 new frames and 33 flat checks passed. There are 656 extracted trace spectra. The off-target spatial filter accepts 617. Median chip 4 drift 10.06 pixels, median end to center ratio 1.029.",
+  "trial_id": "323ec2707e314c17b2d4dde041439348"
+}

@@ -1,0 +1,63 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 12 taskset --cpu-list 8-15 python -u bt2_disk.py waterBand79 79 depth79 2.25475 2.24378",
+  "expected_outputs": [
+    "waterBand79_A.npz",
+    "waterBand79_B.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "bt2_cluster.py": "b23d8963dff2880eb064da45cad46aa550c5a32bb49ec6b2ba60d6047f5c084e",
+    "bt2_disk.py": "55eb6dab68905da97a68f7ebd4abcba05a72b775d480f2509d092c300ebc69c1",
+    "bt2_local.py": "fe11d1a14bd95b3a42bdb4a0323d28fd7f362cad664c5d0ace681ad7f6a8c7b1",
+    "bt2_rotation.py": "80c30ed55bed5726029561e90d79535f6e3ae9cecc7fadaf16957feb56c18031",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/depth79_A_layers.npz": "7e2d63301f3ae106d8223f2a11bdd3416ab25251fd1af3675ec5a2b0a31a4203",
+    "data/depth79_B_layers.npz": "76ee60f3069e8a296087c5864003feb01975134fcf40d52718e6e7ba53b3a565",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/tan79_A.npz": "ed14e07cf9dc448856f927921436c2554895adf8a3df043db44fc7bde464b042",
+    "data/tan79_B.npz": "1d717793c07b59a5b7217fc8ee876da6ff0fcb236667f53d7b44c0a7bb6c198a",
+    "data/water44.npz": "5c26528fa52e2894e91b50fd25e01505b2ebb182c8d4d0bec694ce725b8646db",
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626",
+    "mceg/evidence/bt2_rotation.csv": "e86a5d58a5c465e8b1a92bbaa151c49cf41b0f2a604eb812274b6bb6963e764a",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "d20cc8f1819f4fed94b78a445ee09ca584cad82cbd709f67ac653f50ea016604",
+      "trial_id": "7f1b4e4ded2f4b768bf4d61569719f11"
+    },
+    {
+      "finish_sha256": "a2825503780435d7d52a80d119ad394fff6001bd84df8e9484e81e97f0ac8ca7",
+      "trial_id": "0cb4fa244da245da88475833183a207d"
+    }
+  ],
+  "referenced_inputs": {
+    "data/depth79_A_layers.npz": 3841005,
+    "data/depth79_B_layers.npz": 3846106,
+    "data/levels.npz": 16650480,
+    "data/water44.npz": 5236420
+  },
+  "scope": "Propagate water widths from separated BT2 bands through exact 48-layer disk emission and compare the neighboring carrier variants.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "sites": "2.25475 2.24378",
+    "slab": 79,
+    "temperature_planes": 2,
+    "window_invcm": 2.5
+  },
+  "started_at": "2026-12-21T21:45:26.346993Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "fc1201e0b42d4eb0940a25ece31c4357"
+}

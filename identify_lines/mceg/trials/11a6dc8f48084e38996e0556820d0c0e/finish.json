@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T03:14:46.910346Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "epochs": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "panels": {
+      "unit": "1",
+      "value": 12.0
+    }
+  },
+  "outputs": {
+    "crplus.pdf": "d173c75079f12c4573ac89a8bbf62d815f55b926cc869e4dee709d43416325b6",
+    "crplus.png": "cd06f44d62a7c90fc98560dcae643d122cddb6385bb18fd69236a78c8592448a"
+  },
+  "start_sha256": "2d0e75ce0d54ad355d1802dc7c2043e885936a57ee0495d123e494dbaf4d9d34",
+  "summary": "Verified all six favorable positions on both nights. Absolute amplitudes and secondary lobes can remain mismatched, especially near 2.08698 and 2.08420. The last panel shows an unlisted control with disputed absolute term assignments.",
+  "trial_id": "11a6dc8f48084e38996e0556820d0c0e"
+}

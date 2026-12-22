@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:21:29.870576Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "files": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 981095.0
+    }
+  },
+  "outputs": {
+    "hrLast.npz": "4bc5b750776cfdd6dbd33e2c3c711fee6406c6b29d9ca2bce205a3f83adafecd",
+    "hrLast_counts.csv": "1d8d3910f2712bbe2bf8dd67777ed083f034993c6e7c0cec969ab5c8c1d07277",
+    "hrLast_limits.csv": "e7fb5c1566357c2ba3b6a0d606d1cb4339f8bf0ab48c8cf9c6d1963f46dfb9d1"
+  },
+  "start_sha256": "9e280794c5674d7ca0b0b7a4e42570086303df66044ea8613d93f35e8cf38eaf",
+  "summary": "The remaining 15 primary tables yield 981095 in-band lines, with maximum S296 relative error below 7.45e-5. N2O is covered by the separate HITRAN inventory.",
+  "trial_id": "4634f1f88b87476196b8c29c425564ab"
+}

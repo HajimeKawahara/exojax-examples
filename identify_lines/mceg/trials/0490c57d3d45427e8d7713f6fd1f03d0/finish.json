@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:39:56.506311Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "f1300": {
+      "unit": "1",
+      "value": 0.004422
+    },
+    "kept": {
+      "unit": "1",
+      "value": 5253672.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 51351004.0
+    }
+  },
+  "outputs": {
+    "NH3_45.npz": "820d3f22d330961d74fe947d38843767f0e724cfbbe6dd02a7108fbd9f7a3d6f",
+    "NH3_45_cut.csv": "1a5416774c4382810d7861342a2a5c531f8b4ce937c99db3f8064fc32b46cec4"
+  },
+  "start_sha256": "ad3866633af65867fa1d98e73aadb9847da1195acb4bb5e27ec154dcd8a36b4f",
+  "summary": "CoYuTe 4500 to 4600 cm^-1 contains 51,351,004 lines. The saved 5,253,672 transitions retain 99.56 percent of the integrated 1300 K strength and 97.42 percent at 1800 K. The missing weak background is a temperature-dependent limitation.",
+  "trial_id": "0490c57d3d45427e8d7713f6fd1f03d0"
+}

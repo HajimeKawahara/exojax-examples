@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:29:08.017688Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "nights": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "orders": {
+      "unit": "1",
+      "value": 46.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "rrMarch.npz": "52721b0d3a1317b393af55b4e67feb33f8b0080e87d4a031043b49a6cf107205",
+    "rrMarch_archive.csv": "d17e00b34ba11c854608ceba3793956420690d0f011812ce344e13bb69b0940b"
+  },
+  "start_sha256": "62682b019cacd0e117013d57e710ae1ee979cbbd4ae42c977a4fb8504ae329d4",
+  "summary": "Supersedes rr21. The 46 atlas orders, including order 94, now match exactly. The metadata and other 45 orders reproduce the earlier subset. The first archive trial wrongly described its 47-order subset as 46.",
+  "trial_id": "b2a595dfaa35427f8765c3f08e8cc16c"
+}

@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:30:23.631216Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "ch4_A": {
+      "unit": "1",
+      "value": 13.61
+    },
+    "ch4_B": {
+      "unit": "1",
+      "value": 13.85
+    },
+    "nh3_A": {
+      "unit": "1",
+      "value": 1.093
+    },
+    "nh3_B": {
+      "unit": "1",
+      "value": 0.195
+    }
+  },
+  "outputs": {
+    "trHITEMP76_fits.csv": "b25cdbbcb89f56326fc66b5b84fdcb09c9205d8b5a2568b38a3bfcba09c47748",
+    "trHITEMP76_samples.csv": "e830820d6e84e59756908997c4ce86f7aa848b4ff3f7f34c82e5bd90fc919f89",
+    "trHITEMP76_tests.csv": "199a4e3b3533fd273a2e82a9ccaf5520ada278ce6f1d146236b5e6fb51b63ab4"
+  },
+  "start_sha256": "c51710369725ea6a78ffd0cd3c6827c9f4bb91b54069b3cc719a224fcf459473",
+  "summary": "The CO solution reaches its ceiling in both stars. Removing all NH3 has a small response at 2.34465 and 2.34201. Removing CH4 changes the predicted flux substantially but lacks shared positive projected support. The independent atmosphere has large control residuals.",
+  "trial_id": "5864208dcc83409897e4082ba48d7a17"
+}

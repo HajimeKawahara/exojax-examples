@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:22:52.067712Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "lines": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 7002.0
+    },
+    "temperatures": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "osK_fits.csv": "52bb2fe749e14a5a203248dd5cb9b409e0e9ad3955e81246d07f49915445d3e8",
+    "osK_profiles.csv": "7073d96ab32229e291243e91e82c42e6bf2fa71d4d262b058042258b59725b76",
+    "osK_scores.csv": "61bde7c74db3e361a5f83d3f0ee82278ef12ef13ddaa12b2205528cfff397b19"
+  },
+  "referenced_outputs": {
+    "osK_scores.csv": 1418759
+  },
+  "start_sha256": "1c0b8855f92e7b0e9d0c4b8aece632ea5eed21d27d0f83ea2ca802713705756e",
+  "summary": "In the older atlas, the main 4306.07 prediction peaks at +0.14 in all three temperature scans. The fixed 4340.86 change helps relative to the old position and to omission, but an unrestricted scan favors an alternative. The 4472 line of 351571 does not support -0.24. Reprocessed umbral spectra can share data. Temperatures use the same pixels.",
+  "trial_id": "f8f8f8baa3a04835a94e0fd637cc5070"
+}

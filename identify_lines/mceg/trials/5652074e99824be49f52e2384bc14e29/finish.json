@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:00:27.996455Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "lines": {
+      "unit": "1",
+      "value": 251523.0
+    },
+    "near": {
+      "unit": "1",
+      "value": 3277.0
+    }
+  },
+  "outputs": {
+    "atomFe.npz": "dcee2ae7f197544c0dedbed8c47db33040c41d2b7e0d47f83fc9e73dc169c869",
+    "atomFe_coverage.csv": "ca5a31139042852db67a30a18b4da7bea1e3262a7c0567cbfeb0011e469b6411",
+    "atomFe_near.csv": "e007a9da28d7a81e51cdd575c72d33aec65e9c601322dc5ba8e5ba43c4d4f77e"
+  },
+  "start_sha256": "240ef3370ad053b9aac973395adf281f0c95f90d0e26cddc324d5380961522fe",
+  "summary": "The Fe I inventory has 251523 in-band transitions, 3277 near targets. The strongest nearby S1500 is 9.46e-30 at +31 km/s from 2.16681. Positional coincidences alone are common.",
+  "trial_id": "5652074e99824be49f52e2384bc14e29"
+}

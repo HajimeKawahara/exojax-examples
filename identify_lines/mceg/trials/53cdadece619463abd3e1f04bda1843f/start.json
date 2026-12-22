@@ -1,0 +1,36 @@
+{
+  "command": "JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python profiles.py 118 120 > profiles.csv",
+  "expected_outputs": [
+    "profiles.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/Luhman16A_m118_dataandbestfitmodel.dat": "6eff87feb6c9ff970f5ce9fe225d50f54f28f82db96a400c252993ca67e86883",
+    "data/Luhman16A_m120_dataandbestfitmodel.dat": "f143809377d88bcca5e04c0bb7f7a0873316b926585a3ed15600575cded1ebd5",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f"
+  },
+  "parent": {
+    "finish_sha256": "a1e593a8caf13cf52fa7ae85cd8890cd6609d64dd36e9d2ef663ff3d08ee7011",
+    "trial_id": "a0ddcc50e2ca404b9987f59e6f885001"
+  },
+  "scope": "Measure signs, extrema and kernel projections for A in orders 118 and 120. Check the local calibration before proposing molecular changes.",
+  "settings": {
+    "backend": "CPU float64",
+    "blind": "All B target pixels reserved until proposals are frozen.",
+    "controls": "Fit continuum, velocity, contrast and variance outside 100 km/s of every listed center and 1 nm from order edges. Reserve other orders for companion tests.",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "noise": "0.016 added in quadrature",
+    "numpy": "2.1.0",
+    "preselection": "Cores at 1.52085, 1.52595 and 1.50227 um, plus the truncated 1.51700 um order 118 entry shown for context only.",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-20T23:15:26.231877Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "53cdadece619463abd3e1f04bda1843f"
+}

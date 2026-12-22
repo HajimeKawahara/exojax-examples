@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:54:37.085014Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "H": {
+      "unit": "1",
+      "value": 11.0
+    },
+    "blue": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "red": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "summaries": {
+      "unit": "1",
+      "value": 1611.0
+    }
+  },
+  "outputs": {
+    "co_revision.csv": "f867f94bdeb0d6bdbb79fb359bb973d6cfd66e0671acbcd3508d1382ace97b87"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "d19fdc0e1f66e9d7a1ad8e6889c910b42a00e513dbd1c4107b5a611eb5817687",
+  "summary": "After updating frequencies and rates, the CO 2-0 mixing proxy improves 15/20 blue-side visits and 9/20 red-side visits. The 1.62739 update improves 11/20 with MM and 8/20 with HITEMP. Six neighboring controls range from one to twenty wins.",
+  "trial_id": "826814ec895548a4817d1db3ce02a416"
+}

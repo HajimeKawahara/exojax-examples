@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:50:35.237213Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.6758873772
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 55.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrMeth78_fits.csv": "fadd3a6d356595c313083548de34a2ad976f302ea9bbd0411ffa34185bb3b4be",
+    "rrMeth78_profiles.csv": "1b46457e1b1641599ba7ad2897ab581b00aad534784aa312fab09ff28f77b6c5",
+    "rrMeth78_scores.csv": "c7cd4eab0c2f6f50bcfae94e6318937c6a259a6773e243caf4cb940c44a1dd01"
+  },
+  "start_sha256": "0a330e51fdb11fef3143cdb0ecb5f0d87ff63549a80782eee4e45f4d8321de59",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.29338 no_other 55/56 (20/20 nights), 1 and 0.676. 2.29338 no_precise 17/56 (5/20 nights), 4 and -0.112. 2.29393 no_other 35/56 (13/20 nights), 2 and 0.119. 2.29338 HITEMP 17/56 (3/20 nights), 28 and -0.0402. The projection favors suppressing the less accurate methane population. This overpredicts the core change by a factor of three and worsens the fixed comparison. A degenerate CO head is present.",
+  "trial_id": "6405dfec9f7c4da0ab9c488d54bad4c6"
+}

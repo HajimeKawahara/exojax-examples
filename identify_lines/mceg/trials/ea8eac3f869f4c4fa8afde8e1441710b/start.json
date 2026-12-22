@@ -1,0 +1,41 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u hotparts.py CH4 45",
+  "expected_outputs": [
+    "CH4_45.npz",
+    "CH4_45_cut.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "data/CH4_states.npz": "5050fca14af8352b4f7d22f5c49166f128ce441468d37f528878a910fe39bf79",
+    "data/exomol/12C-1H4__MM.pf": "b399c44980d139b11bfb374a033f8c51bb42c12e5ba9bfd1726156b9d441bb7d",
+    "data/exomol/12C-1H4__MM__04500-04600.trans.bz2": "f101aece0b31359139f1c2ab483f6d7968f7cfcab620c233c74a9501e825a4fd",
+    "hotparts.py": "5f9314df25759370d912d19a83372f67ea12415c483dc75860b2dd5378061b51",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "c1fde4e87d3183b9533b4be5949aea7113816c758accefa762cc6eb19a25c1af",
+      "trial_id": "723b19f7cea74934b93faf478171ab59"
+    },
+    {
+      "finish_sha256": "22ee9165cf084c7e1eac564fdb14c4e6e2c5947f5a28f34cdf574f0c355c4bc3",
+      "trial_id": "a23e32427dd34299a61be3da396fe7ac"
+    }
+  ],
+  "scope": "Extract CH4 transitions by upper and lower IDs using actual state differences. Track both boundary-crossing and discarded integrated strengths at three temperatures for each 100 cm^-1 block.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "gas": "CH4",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "min_strength": 1e-27,
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "temperatures_K": "900,1300,1800"
+  },
+  "started_at": "2026-12-21T06:47:18.007779Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "ea8eac3f869f4c4fa8afde8e1441710b"
+}

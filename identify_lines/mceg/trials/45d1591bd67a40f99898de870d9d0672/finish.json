@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:02:47.174596Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "free": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "prior": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "qualified_prior": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "rrHold92_fits.csv": "4794cb9533991430ec50ccf3827cdd41fc81687ca788f36e099b473bd8ef8c8c",
+    "rrHold92_profiles.csv": "eeeb8f902646475e7d5d5714bb1aa5245388fd3b4d3604c69af9636419619b84",
+    "rrHold92_scores.csv": "30fcbbbf7da49fa66c028f7458a2b979ae9a9cc0dfe3084e26032754fad23044"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "225d93cd5551d07b995a6fc5d6f9a9f10a53ded99bac8e172588298c1a036da2",
+  "summary": "No date has two central pixels at 0.85. With a cut of 0.65 the ten-line H2S group improves 2/3 date medians with 10 percent water priors. Only one date qualifies for a free-water test and the group does not improve it.",
+  "trial_id": "45d1591bd67a40f99898de870d9d0672"
+}

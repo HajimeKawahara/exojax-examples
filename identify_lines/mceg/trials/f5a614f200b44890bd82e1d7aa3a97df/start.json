@@ -1,0 +1,69 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u inventory.py fullRest full",
+  "expected_outputs": [
+    "fullRest_counts.csv",
+    "fullRest_limits.csv",
+    "fullRest.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/exomol.all.json": "ab70291e4c8f8e81ed7b117a43ae47771af60a6549747a853b3e4caa2b1ef140",
+    "data/exomol/12C-14N__KTPSYT.def": "5a695cfef0dd7384e9b52f3cce500244c7476e40cccfd0c42c7070ce27ea93b5",
+    "data/exomol/12C-14N__KTPSYT.pf": "bf7a102e8836a98de999c39b323fdf54b19ca3d2699266430100978abff4ce9b",
+    "data/exomol/12C-14N__KTPSYT.states.bz2": "a5692adbf0cd8fab81a4a549a747d4b9f09e7e3ff554316a7cdbf04f9e1f5d35",
+    "data/exomol/12C-14N__KTPSYT.trans.bz2": "a848a3eafdce9ca388679a0249eade2a6f8822feb66a2efe77eb52d54caec6a6",
+    "data/exomol/16O-1H__MYTHOS.def": "7836617f83f4250f10ea3e09c75b3c2e502e252bdcd811758526f4f9e214a7cf",
+    "data/exomol/16O-1H__MYTHOS.pf": "5d18ac10fea550ab0a2a23d9a3c076a8a7fe5cedbdfec7d49d6bf188299c6dc2",
+    "data/exomol/16O-1H__MYTHOS.states.bz2": "f9dbb11a906c4fdf23ac0b44bfbaebca4959243f503a9f03200b687ea0085a39",
+    "data/exomol/16O-1H__MYTHOS.trans.bz2": "7fb22a961bad9ce265c1150a6e75fe88c89245d24cb3bef59e9ed11438b1aedd",
+    "data/exomol/1H-12C-14N__Harris.def": "d9ffced767368cfb92609141e0cd1cd65ea6598ce47d36128dd54c72199e31a6",
+    "data/exomol/1H-12C-14N__Harris.pf": "028f4b42b3ef9bf9527b172b9b89a7dd47259d8b1bf556de0fd201684968b4f4",
+    "data/exomol/1H-12C-14N__Harris.states.bz2": "631f775e2d8096461333837c5bb4881a11533d851c774df3da1d1698c556516a",
+    "data/exomol/1H-12C-14N__Harris.trans.bz2": "df87d95d9bf81af24a4a6b3626a8227ff4bbb31602760a7e7b0d80da3bf10ca1",
+    "data/exomol/1H-37Cl__HITRAN-HCl.def": "9821de1bd10216b533ca50b18931ac446a71725742c7513ba8d8dfbb545d9f53",
+    "data/exomol/1H-37Cl__HITRAN-HCl.pf": "9cce85870995990190ffdb260d9b33b3af44fed34ca94ab728ac8be58e32570b",
+    "data/exomol/1H-37Cl__HITRAN-HCl.states.bz2": "f954c5abe4a8c07809cbdebbac97eb497004d0db550276b6ecd637c758242ad2",
+    "data/exomol/1H-37Cl__HITRAN-HCl.trans.bz2": "fe42148b0889df3f91dbed7d0e099d5ceaa7fbb03acd4602db1cb554c7243cc0",
+    "data/exomol/1H2__ARLR.def": "151b99ce9ba3a81551568170d8335994137c4e949c3c31177913845cdb5b9d7d",
+    "data/exomol/1H2__ARLR.pf": "b1120c7833c39112fb65d3b381f9bd5b1e72e3bb2476a9950cec93fed061864f",
+    "data/exomol/1H2__ARLR.states.bz2": "024df2f305e61133c257d2d85873843f38e86b3a2463fca72c68ffc98902a172",
+    "data/exomol/1H2__ARLR.trans.bz2": "89e56103b8c885af902dae69f6d8e849a03e72d6322b799ad6c8f256efdcb199",
+    "inventory.py": "c70bda2965beaaecdf0c1e866e3c727d69418963fd5685b2137ba002606d70c1",
+    "mceg/evidence/gas_abundances.csv": "65efed4cad3854a5acdf4b511fcaca58dd801bd72da9e8facc917433be7c8a5e",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "38b84283efd2f0d0c9966013b760d6d39ec83086efc55e561387b2a8f99e03e3",
+      "trial_id": "fa7d88c76c5d419c8d4add54509108e6"
+    },
+    {
+      "finish_sha256": "80ba82feb2af2a5fbff2fc3ee0e97aaf19f1b369775f5baab3f932a1148c9bf3",
+      "trial_id": "7d9d0209057d4ed1afea43d123a7a5a8"
+    },
+    {
+      "finish_sha256": "4f9d856ee9295aca5cc0e577b7e527297606a9efd361c7153c704852814066e6",
+      "trial_id": "033baf1f9354425a939b3fdd4d5d1f15"
+    }
+  ],
+  "scope": "Complete the full-list branch with HCN/HNC Harris, CN, OH, HCl-37 and molecular hydrogen ARLR. Treat the full parent abundance as an upper scenario. Recompute thermal line strengths at three temperatures. Sum nearby thin equivalent widths for a generous elemental budget and a separate FastChem rainout envelope. Record strongest nearby transitions separately from the 25 km/s core sums.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "mode": "full",
+    "numpy": "2.1.0",
+    "outer_kms": 65,
+    "python": "3.12.2",
+    "solar": 2,
+    "stress_bar": 10,
+    "window_kms": 25
+  },
+  "started_at": "2026-12-21T04:20:16.381429Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "f5a614f200b44890bd82e1d7aa3a97df"
+}

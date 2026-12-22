@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T12:29:30.547254Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "components": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 110.0
+    }
+  },
+  "outputs": {
+    "traceCH4_110_A.npz": "909e149585b79d0ac0341e75b92842ad431b37b41994dc23f1ae00b81d93c8e4",
+    "traceCH4_110_B.npz": "207a364af595b6fff6b181eb431beda234f212036af2ff15ec7bc69778a2d96f",
+    "traceCH4_110_lines.csv": "d939c0216015b0f73cab1e53e427ef4866bc151be2b88df800d6b785240e71e0"
+  },
+  "referenced_outputs": {
+    "traceCH4_110_A.npz": 2403846,
+    "traceCH4_110_B.npz": 2405309
+  },
+  "start_sha256": "4919501d465283c8bcc2eba20c234318b958354d4a114208fda7fab19aad3d70",
+  "summary": "CH4 in order 110 has finite, nonnegative layer optical depths for A and B. The components sum to the full retained opacity. The split uses the reported quadrature uncertainty, with a 0.01 cm^-1 threshold.",
+  "trial_id": "1238f90c1ab84f708ecfb531cab12972"
+}

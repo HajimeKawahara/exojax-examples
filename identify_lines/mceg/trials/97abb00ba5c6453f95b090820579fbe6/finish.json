@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:56:25.927290Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "cross_model_hits": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "eligible_atlas": {
+      "unit": "1",
+      "value": 11.0
+    },
+    "rejected": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "untabulated": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "upper_terms": {
+      "unit": "1",
+      "value": 52.0
+    }
+  },
+  "outputs": {
+    "unlinked_predictions.csv": "f1a56556bdecaffac904e356a12911708050d89afc80d75100fce9d6abde71e7",
+    "unlinked_records.csv": "7c3d99f5512a4d03c8aaa96d97e24b9aad38e827904fe9fe0e725e28f7a75625"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "1dea6d921cb45e3d62da18134e030a8a20a9fbe76809045733927253f41aba21",
+  "summary": "Only upper 351571 in the open sample beats zero, omission and reversal in both components, both masks and both baselines. Companions give -0.16 or -0.32 cm^-1 with small q in B for the atlas. The withheld profile favors -0.24. Three of fifteen control terms also improve both atlas components under the strict cut. The ten rejected W2024 records are excluded from the predictions.",
+  "trial_id": "97abb00ba5c6453f95b090820579fbe6"
+}

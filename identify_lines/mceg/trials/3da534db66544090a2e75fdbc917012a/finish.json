@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:08:55.556209Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "shift_over_best_282830": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "shift_over_best_289313": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "shift_over_best_307804": {
+      "unit": "1",
+      "value": 14.0
+    }
+  },
+  "outputs": {
+    "virtDrop_fits.csv": "17aca0e833be473f7964371830c8b09cc6122a10d197915868055f2494105b0e",
+    "virtDrop_samples.csv": "8a44e6dfc17d4e30ae56307cfc8c099fa122d2bdfc815b426641abf3e4e6a354",
+    "virtDrop_scores.csv": "3e44695dd61d4ac76c865ebcfa4c3f256c95fdfb023c20ba2c85455466812bb7"
+  },
+  "referenced_outputs": {
+    "virtDrop_samples.csv": 1596022
+  },
+  "start_sha256": "bcaa7345920f1b5b3ca2e5cc8306fd1c8cf241defce1263e61092909365deb37",
+  "summary": "2600 K. At 1.75661 and 1.78670 um, all 15 and all 8 narrow comparison stars respectively prefer the shifted line over its original strength at the old position. The shift at full strength also beats the best of 0, 0.5, 1 and 1.5 at the old position in 13/15 and 6/8. For 307804 to 339360 this count is 14/22. Independent omissions retain the other transitions of the same upper level.",
+  "trial_id": "3da534db66544090a2e75fdbc917012a"
+}

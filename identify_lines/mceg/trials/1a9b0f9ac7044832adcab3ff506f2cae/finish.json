@@ -1,0 +1,23 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:26:24.581081Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "verified": {
+      "unit": "1",
+      "value": 38.0
+    }
+  },
+  "outputs": {
+    "pinNearby_null.csv": "4daf37d70ff220e01a5b2521bc0704a3d4a60aae688d9a5fb260e8eaf2686238",
+    "pinNearby_orth.csv": "c3cb843b5003eb593655a3a6c2171ce2ce5f0b088224aaf04219185278c8fe6a"
+  },
+  "start_sha256": "20de0c66a25ee94453d8cafaa70d3085f41819786dfab00aa778ac69b109e9cd",
+  "summary": "Verified all 38 fixed gains with Gaussian OrthRAMP. No common offset exceeds the observed response for the strongest 289313 and 282816 blends. The number of disjoint placements is only 13 to 17 for these. Free local calibration reverses A at 1.711432. Offsets use a common-support statistic, not the quoted marginal gains.",
+  "trial_id": "1a9b0f9ac7044832adcab3ff506f2cae"
+}

@@ -1,0 +1,25 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:53:07.036760Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "steps": {
+      "unit": "1",
+      "value": 15.0
+    }
+  },
+  "outputs": {
+    "nhStepSpring.csv": "e0d6590cd421c230ac9ccef9c7ca3d0ea5e7c2e7cdaf27670e1587ca43aee605"
+  },
+  "referenced_outputs": {
+    "nhStepSpring.csv": 463150
+  },
+  "start_sha256": "3d7f3c0c3f1b416a1a11ed64eb1db9e5f1b6c0bf1053333967046d6b354c8814",
+  "summary": "Profile on Spring with whitening from the original water widths. Compare with the revised-water whitening before interpreting the position profile.",
+  "trial_id": "0761367423524c4ca3eb321b20068b67"
+}

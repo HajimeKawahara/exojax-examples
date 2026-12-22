@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:30:21.724926Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "co_limit_ppm": {
+      "unit": "1",
+      "value": 4235.0
+    },
+    "more_R_A": {
+      "unit": "1",
+      "value": 0.000578
+    },
+    "more_R_B": {
+      "unit": "1",
+      "value": 0.000207
+    },
+    "n_A": {
+      "unit": "1",
+      "value": 1231.0
+    },
+    "n_B": {
+      "unit": "1",
+      "value": 1230.0
+    }
+  },
+  "outputs": {
+    "blueSource_A.npz": "1a75a4bd4b0e71bf044c51bfd9377fab948e94bcf8fcbeb26b2cdad98a7c52b0",
+    "blueSource_B.npz": "f54af00a550632cdfcc01f80d0c3157dc152a2fb83abebf0aa139bc1f52ce70a",
+    "blueSource_controls.csv": "d5e45e8f7dcdf597b21dd0772e52cab93a2d89aa33193349fa28f9b6e4c1c55a"
+  },
+  "referenced_outputs": {
+    "blueSource_A.npz": 3005450,
+    "blueSource_B.npz": 2962514
+  },
+  "start_sha256": "08fd93d3ae4b2a480b2dd6d4a4e9d1ba108e06e4e80148e3b196d57988a557eb",
+  "summary": "1231 A and 1230 B controls outside the five doublets. CO reaches its 4235 ppm bound on this column. Even at that bound the CO 3-1 group omission peaks below 0.00007 and a tenfold change below 0.0006. The water pair omissions across the five sites peak at 0.0717 and 0.0454. This single-column fit is a sensitivity test.",
+  "trial_id": "8ba7390eac4245d3b3dc73d205239e6f"
+}

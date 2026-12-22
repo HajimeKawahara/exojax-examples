@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:18:35.836452Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "site": {
+      "unit": "1",
+      "value": 1.78081
+    },
+    "variants": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "seam100_A.npz": "ec80d60b14ce268dd0b3377655e40959ce7abcb07b724c6626658846c0a9ffe4",
+    "seam100_B.npz": "406cff6edb09c03e027688b9d0308e6cee888111a38a09922e7315d87a0f766a"
+  },
+  "start_sha256": "f3593042af2e40377cf2c7668e141f4250408d83e6d88cfc26f6f4d54a0d45aa",
+  "summary": "Both combined libraries have increasing velocity coordinates and positive fluxes. The prediction is identical to that of the redder order across the protected interval. The joining scale uses model spectra only.",
+  "trial_id": "c9564017dda84cd08d4ec7449d47a11c"
+}

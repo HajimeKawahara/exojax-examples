@@ -1,0 +1,52 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:23:29.126923Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 16.0
+    },
+    "measured": {
+      "unit": "1",
+      "value": 11.0
+    },
+    "pair": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "present": {
+      "unit": "1",
+      "value": 13.0
+    },
+    "selected": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "slit": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "sources": {
+      "unit": "1",
+      "value": 18.0
+    },
+    "validation": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "ammonia_overlap.csv": "368f689ea7e0f974380875b64cc9486b6040a6cc1aec9d56388d16dc43b28d11",
+    "ammonia_sequence.csv": "d2792ca7f8d79ec8519150391871d2960ac2840dd8932a5df958ba3f3e76828f"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "c5275b88651cf3852632ef03b15ea53178769b7ec81b00ea32ac03beae72821c",
+  "summary": "At 0.85 with linear continua the pair gains on both orders on 11/16 dates using the measured standard and 5/16 after calibration selection. That selection minimizes the validation discrepancy on 8/20 dates. The slit subset yields 3/10. The pair improves both orders in 5/18 L comparisons. The current profile beats omission on both in 13/18 with MM.",
+  "trial_id": "67ab70f73595487e9917b8c946cf621d"
+}

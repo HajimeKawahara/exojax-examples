@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:22:45.931501Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "components": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 105.0
+    }
+  },
+  "outputs": {
+    "traceHITEMP_105_A.npz": "bf339344d62e724ff60393672791a54251fe191650bba6314f6b15792491533f",
+    "traceHITEMP_105_B.npz": "7d9a0dbf0b223f5832c83f8768fc93744c2d82b214b615b81ab5521e0c77eb2c"
+  },
+  "start_sha256": "d95881cb9622391edfa719e28da02e935620fb4bdc6f7c1ea6f91aa00bc4001e",
+  "summary": "HITEMP in order 105 has finite, nonnegative layer optical depths for A and B. The methane broadening is an air-width proxy.",
+  "trial_id": "01fd54c00dc349848c666cd12f0b4764"
+}

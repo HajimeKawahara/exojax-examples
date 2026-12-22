@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T22:32:25.573489Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "assignments": {
+      "unit": "1",
+      "value": 51.0
+    },
+    "global_repeated_indices": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "global_unique_label_matches": {
+      "unit": "1",
+      "value": 15572.0
+    },
+    "lab_positions": {
+      "unit": "1",
+      "value": 33.0
+    },
+    "matching_assignments": {
+      "unit": "1",
+      "value": 49.0
+    }
+  },
+  "outputs": {
+    "states.txt": "faea1e3dabe2543d637fca8fa89cf309d60e18cb1ac74281b726fd3624fc3499",
+    "water.csv": "d0474a1ed84443198005f4322291eab8298b9e93b7d06686f40d391a4e164532"
+  },
+  "start_sha256": "1c8922605d7a2b699d6fd7eb61c9d60cda50777763305ff95610fa65f3416e23",
+  "summary": "The three windows contain 12, 9 and 12 distinct 1950 K positions in the W2024 segment. Both labels agree for 49 of 51 assignments. Inspect 18RuFoScJo.1965 near 1.52595 um manually before using POKAZATEL states 49225 and 43052. Counts do not establish a carrier.",
+  "trial_id": "a0ddcc50e2ca404b9987f59e6f885001"
+}

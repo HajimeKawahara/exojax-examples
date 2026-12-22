@@ -1,0 +1,34 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:28:05.512640Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "accepted": {
+      "unit": "1",
+      "value": 185.0
+    },
+    "drift": {
+      "unit": "1",
+      "value": 10.068
+    },
+    "median_ratio": {
+      "unit": "1",
+      "value": 1.044
+    }
+  },
+  "outputs": {
+    "classicSlope.csv": "f723a5204c63ea341841ef88cb567038579606b20ad50013bdd39bd71f40285f",
+    "classicSlope.npz": "e342e970d4a75646221baa0ed1b8b19396e1104d50bba15ef37b2df9b8858cd2"
+  },
+  "referenced_outputs": {
+    "classicSlope.npz": 6111560
+  },
+  "start_sha256": "5d03b54af07a482775469fc34e547da7b1de78552dc6f58b05057be584da9de0",
+  "summary": "Robust off-target centroid extrapolation restores the chip 4 median flux ratio of the last 110 columns to the central 100 from 0.307 to 1.044, with 10.07 rows of drift. All raw checks pass and the same number of traces passes the profile filter.",
+  "trial_id": "1844c304014b4d68a3a8207abc862544"
+}

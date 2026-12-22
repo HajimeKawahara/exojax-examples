@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:44:56.108217Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 720.0
+    },
+    "targets": {
+      "unit": "1",
+      "value": 66.0
+    },
+    "targets_4": {
+      "unit": "1",
+      "value": 30.0
+    }
+  },
+  "outputs": {
+    "umbra48_fits.csv": "dcef1fcef65a7aea5fe9e05d0a321ed8f463a2c131700e2f01c7d175c208885c",
+    "umbra48_targets.csv": "574f5bdec13e7adbc67dd5dc01731087cca3d93d4fc3ea4c9668b8a0e6e28364",
+    "umbra48_tests.csv": "3873550d4bdae989684854add0c961373083b57b4086faaa074dc6ec64cf24bf"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "315ce3a66c6ba5f18bdd15fae7163819f1567d906d6ab409e6c49c0bcb21b6fb",
+  "summary": "66 target and 720 control comparisons over the two FTS spectra, three temperatures and two absorption models, with 30 target comparisons in spectrum 4. Keeping 345485 to 376864 is favored in spectrum 4. The median apparent strength ratio is 0.79 before comparison with controls.",
+  "trial_id": "3294aeb98ed24019bab29231655e129b"
+}

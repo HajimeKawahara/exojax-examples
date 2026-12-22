@@ -1,0 +1,49 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:07:04.391899Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "both": {
+      "unit": "1",
+      "value": 0.0006310471016364722
+    },
+    "displace": {
+      "unit": "1",
+      "value": 5.234209907057807e-05
+    },
+    "flat": {
+      "unit": "1",
+      "value": 0.0005323901251190579
+    },
+    "nu3": {
+      "unit": "1",
+      "value": 0.0002537041347381099
+    },
+    "oppose": {
+      "unit": "1",
+      "value": 5.2213915890164555e-05
+    },
+    "power": {
+      "unit": "1",
+      "value": 0.0006113845814488693
+    },
+    "reduced": {
+      "unit": "1",
+      "value": 0.029246963742235024
+    }
+  },
+  "outputs": {
+    "press77b_B.npz": "c758cadecf2521f1cc7e5e3ca4ae48f9467fb29b7184dc22470f541fd316a644"
+  },
+  "referenced_outputs": {
+    "press77b_B.npz": 1721662
+  },
+  "start_sha256": "fa4c10a729e11ac039eb0f08cf156642168f6c3edc23d5c8b696cbfbbfa991bb",
+  "summary": "The disk response within 40 km/s of Table 4 stays below 6.31678e-4 in normalized flux for these width and shift prescriptions. The peak for a 25 percent methane reduction is 2.9247e-2. Width sensitivities use a different measured band.",
+  "trial_id": "814b6773a3014074a776e4d9294aef50"
+}

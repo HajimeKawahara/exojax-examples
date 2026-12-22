@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:47:59.642666Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "narrow": {
+      "unit": "1",
+      "value": 37.0
+    },
+    "usable": {
+      "unit": "1",
+      "value": 45.0
+    },
+    "weak": {
+      "unit": "1",
+      "value": 30.0
+    }
+  },
+  "outputs": {
+    "dualJ119_fits.csv": "99578eb785c3032b5160e4e3e06500dae1f635dfb18286cebc451b65783ca7aa",
+    "dualJ119_profiles.csv": "a564ec89183ec952737a6074b7d71ec950a53c8a72ce363093c598054e2e7ddd",
+    "dualJ119_scores.csv": "64c65c626544a7c20b9d78c0cfd5ecf3d561e8eadc60e887a4a4a7190be419cc"
+  },
+  "referenced_outputs": {
+    "dualJ119_profiles.csv": 2454258,
+    "dualJ119_scores.csv": 2053906
+  },
+  "start_sha256": "8a1d118794e099f8c951c4bebda68f5c2c4ee82812bbd402e05c46d0a8bf444a",
+  "summary": "At 1.51877 in the second order, weakening the shared pair helps 30/45 and narrowing helps 37/45 of the rrSlit profiles with two or more clear central points. Omission improves none. The adjacent order gives a conflicting result.",
+  "trial_id": "1a13fd869691417b9df4bcc611b8ee8b"
+}

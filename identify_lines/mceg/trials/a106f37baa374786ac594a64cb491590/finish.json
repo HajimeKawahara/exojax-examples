@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:21:52.840168Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "atoms": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "nonempty": {
+      "unit": "1",
+      "value": 46.0
+    },
+    "peak_rain": {
+      "unit": "1",
+      "value": 1.81e-08
+    },
+    "transitions": {
+      "unit": "1",
+      "value": 1585626.0
+    }
+  },
+  "outputs": {
+    "atomic.npz": "140f60a56aa67d1601e280df04b6488f9ae0aa8670d1d5b5493228f51d3a992d",
+    "atomic_counts.csv": "4c8ff1bf2d6f6b894c8d62320c0900193fb7b9203189ebd3da71efa1800845e9",
+    "atomic_limits.csv": "f68c306fd06437e8de7c58f2d619b148255b6cde4dd44abe8a132a62ab900ffd"
+  },
+  "start_sha256": "523b9a2c8c6ce75e3f90a8920eea6b3f2bcce373b8c32931e8f5fe68b506b867",
+  "summary": "46 nonempty atomic source tables for 29 neutral elements contain 1585626 lines. Only Ti I at +17 km/s from 2.34465 reaches a core strength scale above 0.002 even with two solar inventories. The largest 10-bar thin rainout estimate among modelled atoms is 1.81e-8. Sc I at 2.18466 lies outside the 25 km/s core and needs a broader profile check.",
+  "trial_id": "a106f37baa374786ac594a64cb491590"
+}

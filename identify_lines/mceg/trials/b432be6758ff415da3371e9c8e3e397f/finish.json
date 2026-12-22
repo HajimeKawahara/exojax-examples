@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:47:10.516483Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "block": {
+      "unit": "1",
+      "value": 43.0
+    },
+    "groups": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "temperatures": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "NH3_43_weak.npz": "8b3be8b66540ed30d715f3ea5f7cd6247c5a22863fe7d3537c6b1a6891753829"
+  },
+  "start_sha256": "addf5bffd8267fbf08a57547ec1968be918f0c65e62c70236dd3e3558a36d28f",
+  "summary": "The binned discarded ammonia strengths in block 43 reproduce the full cut audit at 900, 1300 and 1800 K. The bins retain all 15 lower-J width groups and the adopted wavenumber grid at 0.0025 cm^-1.",
+  "trial_id": "b432be6758ff415da3371e9c8e3e397f"
+}

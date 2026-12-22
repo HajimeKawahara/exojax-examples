@@ -1,0 +1,21 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "sharp26_fits.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/sharp26/sharp26_fits.csv'",
+    "sharp26_samples.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/sharp26/sharp26_samples.csv'",
+    "sharp26_scores.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/sharp26/sharp26_scores.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T17:00:46.440565Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "referenced_outputs": {},
+  "start_sha256": "161483480fdc6493e1ee6c5b0ea354adef65eacd967a7d699a4128d0e9a3935d",
+  "summary": "sharp26 command failed. See recorded output capture.",
+  "trial_id": "ebc816f6ef3249bead6d894d4f4ed2a1"
+}

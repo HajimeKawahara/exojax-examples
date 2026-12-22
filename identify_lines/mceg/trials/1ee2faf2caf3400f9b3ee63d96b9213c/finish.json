@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:26:31.356641Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 14.0
+    },
+    "dates_positive": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "omit_A": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "omit_B": {
+      "unit": "1",
+      "value": 0.0
+    }
+  },
+  "outputs": {
+    "dualCoh110_fits.csv": "6e7ad744b14eaefd4fa93d0f8d84a66d8cd6486c9593f28ab3e874373e3967ce",
+    "dualCoh110_profiles.csv": "b8850236bdee61770041ebe2ade22a68479f7dea8e62a5badae7d7efe3dafc40",
+    "dualCoh110_scores.csv": "a6d1f484769c6bf1563c2cd8b1eaf3fc6ba4614d93061ea9b07d60fea6b19e69"
+  },
+  "referenced_outputs": {
+    "dualCoh110_profiles.csv": 16373170,
+    "dualCoh110_scores.csv": 16356181
+  },
+  "start_sha256": "d05a7ed92d608fe038f6525647c2ff6bfcd73690c7f1c1de2f9c2aed6b8315a2",
+  "summary": "The separate 2018 PSF reduction at transmission >=0.85 and unit blend scale gives only 8/24 A and 0/24 B gains on triplet omission. The daily gain is negative on 14/14 dates. A 50 percent enhancement helps 2/24 for each component. The median core change from 25 percent broader lines is only +0.0008, of opposite sign to the observed deficit. The response is conditional on the profile model.",
+  "trial_id": "1ee2faf2caf3400f9b3ee63d96b9213c"
+}

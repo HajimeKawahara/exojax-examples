@@ -1,0 +1,19 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "shared_peaks.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/sharedPeaks/shared_peaks.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T14:55:02.248100Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "referenced_outputs": {},
+  "start_sha256": "4e4aeefe25c50723d888e09a6f5caa746290089090d76935472237f70e3f091a",
+  "summary": "sharedPeaks command failed. See recorded output capture.",
+  "trial_id": "68d8abd5f275446bb3ed0b5f6776ca92"
+}

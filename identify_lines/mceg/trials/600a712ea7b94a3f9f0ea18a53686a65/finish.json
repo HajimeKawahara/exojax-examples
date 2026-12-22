@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:07:50.677080Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "better_nights": {
+      "unit": "1",
+      "value": 15.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "positive": {
+      "unit": "1",
+      "value": 47.0
+    }
+  },
+  "outputs": {
+    "rrExtent78_fits.csv": "f42d1115406a99a3252d25b36012a8b391401acf87a454fb25c95416c055d8a2",
+    "rrExtent78_profiles.csv": "4200abdaaa0e296b33d883c3fbcfbf74d770549d27f28be19461db12d7ab3781",
+    "rrExtent78_scores.csv": "48261ca936f0cdd65b95506a618e651f45e83d1ac4ea1558200de0fc4106a42c"
+  },
+  "referenced_outputs": {
+    "rrExtent78_profiles.csv": 5354288,
+    "rrExtent78_scores.csv": 4579677
+  },
+  "start_sha256": "585032eadaf04fe3bfcec4902a15613fb7846e542c5c40d13db24eb4f9ff45ce",
+  "summary": "At T >= 0.85 and unit blend scale, mixing on the MM baseline improves 47/56 projected profiles at 2.29338 with positive daily medians on 15/20 nights, including 15/16 A and 16/16 B spectra from 2020-2021. Median change +0.01147 versus observed +0.02430. Narrowing gives 15/56 gains. At 2.29393 the intermediate proxy improves only 9/20 daily medians.",
+  "trial_id": "600a712ea7b94a3f9f0ea18a53686a65"
+}

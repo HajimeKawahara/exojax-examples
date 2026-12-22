@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:12:35.590651Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "conflict_rows": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "pairs": {
+      "unit": "1",
+      "value": 57.0
+    },
+    "records": {
+      "unit": "1",
+      "value": 84.0
+    },
+    "rows": {
+      "unit": "1",
+      "value": 60.0
+    },
+    "unlabelled_rows": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "measurements.csv": "bf07a529e666b09a87035eed0f778fc66552d2b50395652f3224dc173a41d1b6",
+    "transitions.csv": "4cae80531839fdb1ac8f9079a74ff3f94d473af00464e3fedd2325171e96636b"
+  },
+  "start_sha256": "3203a9b15a0ddddb79ce22454c448c379b2e8b60d74951b9b9f19608ac041a2a",
+  "summary": "The 41 tested regions by order include 57 unique transitions, 3 also listed in adjacent extractions. Of 60 rows, 53 have exact six-label matches, 4 label conflicts and 3 missing labels. Compiled 64 accepted and 20 rejected signed records for the pairs, plus 25 virtual and two 642.64077 links. Both 289313 pairs lack an outside path. The nearby UCL reference differs from adopted H by 0.026101 cm^-1.",
+  "trial_id": "cbd53b5c43ce40aba06ce75bef1ece28"
+}

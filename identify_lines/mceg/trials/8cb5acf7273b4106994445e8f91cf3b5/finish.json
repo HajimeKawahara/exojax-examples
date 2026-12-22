@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:30:13.432791Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "control_best_ppm": {
+      "unit": "1",
+      "value": 0.2
+    },
+    "controls_at_two": {
+      "unit": "1",
+      "value": -539.46
+    },
+    "other_lines": {
+      "unit": "1",
+      "value": 14.0
+    }
+  },
+  "outputs": {
+    "hcl.csv": "b208444b9d1f389a3ca682a0da56c860237d4b89a8484b0b6122a9541f23f6ab"
+  },
+  "start_sha256": "9fd3621fcbf27622048aa685e7310281e286257f21ab04d0374de487bc793a8b",
+  "summary": "The 5739.262524 cm^-1 HCl line fits the trough locally. Reducing the water doublet strength to 10 percent and adding 2 ppm HCl nearly matches a -0.4 cm^-1 water shift. But 14 other strong lines jointly disfavor 2 ppm by 539 and 587 in the two backgrounds. The best control grid point is 0.2 ppm. Weak HCl is possible. The whole feature cannot safely be assigned to HCl.",
+  "trial_id": "8cb5acf7273b4106994445e8f91cf3b5"
+}

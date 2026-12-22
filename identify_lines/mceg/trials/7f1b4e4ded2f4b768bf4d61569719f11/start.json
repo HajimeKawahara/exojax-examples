@@ -1,0 +1,82 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 11 taskset --cpu-list 0-5 python -u bt2_rotation.py",
+  "expected_outputs": [
+    "bt2_validation.csv",
+    "bt2_rotation.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "bt2_cluster.py": "b23d8963dff2880eb064da45cad46aa550c5a32bb49ec6b2ba60d6047f5c084e",
+    "bt2_local.py": "fe11d1a14bd95b3a42bdb4a0323d28fd7f362cad664c5d0ace681ad7f6a8c7b1",
+    "bt2_rotation.py": "80c30ed55bed5726029561e90d79535f6e3ae9cecc7fadaf16957feb56c18031",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/bt2_grid.npz": "b99701fb0e6f1b1ff2e92df3f8e9d02855ad63d24d070ad23529b2fd18d0bea1",
+    "mceg/evidence/clusterH_fits.csv": "4077ca5006904fb132a6ff89b7dfe75e9c62ab07735401ab6e71165b60ef851a",
+    "mceg/evidence/clusterHigh_fits.csv": "76062d729666ea2edb175acb8fea347b2623a2c67d99c15925f8887bf2023ca3",
+    "mceg/evidence/clusterHot_fits.csv": "47fec4d6ea554ac37f5a5977410752377cd089196294381bdf08b8baca3d9421",
+    "mceg/evidence/clusterK_fits.csv": "0ccf0b7dc4e815429f450e054b2b620cc5c1d72690b3b8f4fdd7f5dec865d177",
+    "mceg/evidence/clusterLevels_fits.csv": "3964ceb843eaec15b5a8b32f7c4c20a24bc126c8ccf9f544c58d8f3f9c6b71a1",
+    "mceg/evidence/clusterMid_fits.csv": "68bd623fe7fec45aa70f5d8248ced7313272a55fc779487c86f4cf1cf880fd1c",
+    "mceg/evidence/clusterS_fits.csv": "7467d0a816111aa1e281f50d13c322f3560bad3b94d28b260df6e7a836d66dbe",
+    "mceg/evidence/clusterWing_fits.csv": "bdaf8cc75dcf10447f5ced00001cf4ee58852e7893b95e93031957b5c3bcd5a5",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "3cd6ab0b600e0eeaf0297e5b18b78dade2f75612461ef55d3571099b4f9b4b9a",
+      "trial_id": "a76450f2bc6b4a909e8445e1613d51a8"
+    },
+    {
+      "finish_sha256": "7b5433e5d0a369a9aa21e9a92160a5ace862e6f80f8b5e38ba23479a1e5299d4",
+      "trial_id": "14c52fdca9a74adb8fcd75de972478ce"
+    },
+    {
+      "finish_sha256": "cde2b3527629e40102830539c22c4eb1e05f2dceec1b101d560d6aa2c0369c6b",
+      "trial_id": "31ade97033ce431291a0c6380914c7ba"
+    },
+    {
+      "finish_sha256": "de2f551e18c36f4e729177a97fc9a6cd0af6b28e12b00a007e4a3e59fa3ed919",
+      "trial_id": "90ad99519c33469e8c79ae7987cd072f"
+    },
+    {
+      "finish_sha256": "27c632fecc0dabca5442bc6410a519e8058384cdb1d6fafefeccf2d8312b1067",
+      "trial_id": "0f846e7ab12f47b6ba8d0caf6a7c8526"
+    },
+    {
+      "finish_sha256": "36af3349854be299b4d114f05c8363ed4e14ecab1806054f5340778467437f40",
+      "trial_id": "1d8cd95b28c941f5ae2f5a948adefec8"
+    },
+    {
+      "finish_sha256": "2e52d2e7b3d8c7163b0c6834f4755ad8870c836811b4c637b46fe52248545083",
+      "trial_id": "be9d9bc39d484e698836a334bf099af3"
+    },
+    {
+      "finish_sha256": "48fa6d65ad24ca11685085982cd92a9a7789df52a275eed585d75b49aafacb18",
+      "trial_id": "51a207bf2d2a48d38b6e1d9bd2e94042"
+    }
+  ],
+  "referenced_inputs": {
+    "data/bt2_grid.npz": 25084115
+  },
+  "scope": "Predict the held-out pressure plane using lower-J water widths independently estimated outside 100 inverse cm or in the other band. Check three choices of weak-line smearing.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "holdout_bar": 3,
+    "jax": "0.10.0",
+    "lower_j": true,
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "min_bins": 3,
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T21:43:28.111271Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "7f1b4e4ded2f4b768bf4d61569719f11"
+}

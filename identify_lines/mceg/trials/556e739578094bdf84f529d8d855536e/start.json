@@ -1,0 +1,111 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u nights.py nightStars 85 87 88 94 99 100 101 103 104 113 114 115 116 117 118 119 120 121",
+  "expected_outputs": [
+    "nightStars.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/Luhman16A_m100_dataandbestfitmodel.dat": "4111676bca9c92c8b328bba5ddfb302757c1d1359cbc9c33b55f06537e5894d5",
+    "data/Luhman16A_m101_dataandbestfitmodel.dat": "b4d24d026ef5c7ce964055e2ebcc79193173d6b97f5057924c354007f7129118",
+    "data/Luhman16A_m103_dataandbestfitmodel.dat": "9acc04f0f8df32459d4d215dfe31e7aa0ed09e08bd039870a6f7f6776be08189",
+    "data/Luhman16A_m104_dataandbestfitmodel.dat": "83ac487a0b9ab6bcda94fd24ed6ff47dfbcd7700aaf2f47ecf8e03830eab8eaf",
+    "data/Luhman16A_m113_dataandbestfitmodel.dat": "ba653518f23a7d4ac6acf9918215f26165f63084501d5f74e26a181e65d3fb42",
+    "data/Luhman16A_m114_dataandbestfitmodel.dat": "da1db326d5f2f45e7bd6670074b744c3e453b36f012eebd62ddf8abe2f4c212a",
+    "data/Luhman16A_m115_dataandbestfitmodel.dat": "48df67312f53f85302fd459dca6e3377f20c18bac8988e968f926ea316440ceb",
+    "data/Luhman16A_m116_dataandbestfitmodel.dat": "6f43fe64aa51359c7545dd64f943c5f8deb88de9d0932e354168720c58eddabf",
+    "data/Luhman16A_m117_dataandbestfitmodel.dat": "0fd5bd5aa8c74c922d3fb409a1eed349902e1e87704495f2f8879c0499045482",
+    "data/Luhman16A_m118_dataandbestfitmodel.dat": "6eff87feb6c9ff970f5ce9fe225d50f54f28f82db96a400c252993ca67e86883",
+    "data/Luhman16A_m119_dataandbestfitmodel.dat": "9a32adafc98c1d75d6a63131740b67e0ff2dce9ba4ffdf51a65843aa8e86c415",
+    "data/Luhman16A_m120_dataandbestfitmodel.dat": "f143809377d88bcca5e04c0bb7f7a0873316b926585a3ed15600575cded1ebd5",
+    "data/Luhman16A_m121_dataandbestfitmodel.dat": "41ad1bd250b36786eac51090e27c16017ee3abe853270db102eea2a1c27a9619",
+    "data/Luhman16A_m85_dataandbestfitmodel.dat": "ae6065fcd5f9b89031d15ab162639699de7b8b688eaf89a07328fd6527972c30",
+    "data/Luhman16A_m87_dataandbestfitmodel.dat": "3c995959e374cff6e4f0197e434a90ad26c9789b8dc6bb0e3c2ac5d918c0b689",
+    "data/Luhman16A_m88_dataandbestfitmodel.dat": "8203859cac0b7954fc5f759a20f874aaaff42efeb457ee8bdbbb6c17de8c8d87",
+    "data/Luhman16A_m94_dataandbestfitmodel.dat": "569385ecc31a398ffa3dee83f5e335b17c7a7c2f59044f59f0c84a84386daafe",
+    "data/Luhman16A_m99_dataandbestfitmodel.dat": "b82cda4b43ddb1f313811b74d1f7bebd10ce1b23da0f8920ddeef9eb94837c30",
+    "data/Luhman16B_m100_dataandbestfitmodel.dat": "bd4a0cddd0367806ecaafe312eae790b27441c4bbbd7408140acc0799e40d659",
+    "data/Luhman16B_m101_dataandbestfitmodel.dat": "524856fa56d09c4e60d9351c95c96f51fc4b09e027488991c1aeb72f89e84fd5",
+    "data/Luhman16B_m103_dataandbestfitmodel.dat": "5c59552151635e36927effc862b8e55354495f47fefb11b5021e1f490929c140",
+    "data/Luhman16B_m104_dataandbestfitmodel.dat": "213b6993f09e1168ccb48a44abf731aad326149c1010a18dd1e48902d6e258b3",
+    "data/Luhman16B_m113_dataandbestfitmodel.dat": "a7b0fd87ae22f4b2f58524d4df6c5fb5cb25873626c49bc1294072ceddebb092",
+    "data/Luhman16B_m114_dataandbestfitmodel.dat": "c2fc84fa2d21ede4f7fdc288776f2eab1ed7072d5321071bede7a7a8eb2a09fb",
+    "data/Luhman16B_m115_dataandbestfitmodel.dat": "01ed009b51aba77401bec09be6c8791bef1cb832800c096783f64efb66cda1be",
+    "data/Luhman16B_m116_dataandbestfitmodel.dat": "68bb538d7e6d8a03589f0e1aa341ef43fed370621adfa219fb9f393c8088979b",
+    "data/Luhman16B_m117_dataandbestfitmodel.dat": "5e36651a3a71ad3ac8a390157a1d6faed21a1dfaed178c64dafc630aaccdd510",
+    "data/Luhman16B_m118_dataandbestfitmodel.dat": "a7ddb8a25f6c7189c89b8e9d99d365a5b4098986a7fe1ab60dbd73e6826d6a22",
+    "data/Luhman16B_m119_dataandbestfitmodel.dat": "7f2646ed69fb673dabfe3e5e46130bd6f429aeed2da039246bc59e192bc4f083",
+    "data/Luhman16B_m120_dataandbestfitmodel.dat": "9ea3abe12327a33de68ede9a2d1d1a5190b33c4faac437daa396fc75ea8c7e3e",
+    "data/Luhman16B_m121_dataandbestfitmodel.dat": "b25a2662b5f6e5bc10dc2cd2e847494be3fa41600896ba005a5edcb0b302e98a",
+    "data/Luhman16B_m85_dataandbestfitmodel.dat": "0217cc609c299723ef4471d801a9e396bd7265b643ad859987c943a6db098cdb",
+    "data/Luhman16B_m87_dataandbestfitmodel.dat": "8e2eedc881874f407ffc6fbb2e2ee4dc8e3a29e24ee33cd2041d41433ec66ede",
+    "data/Luhman16B_m88_dataandbestfitmodel.dat": "39a211d80deb4a678488df9c11eb773f0892d8486432daf0c8fbf72dfc26d6a2",
+    "data/Luhman16B_m94_dataandbestfitmodel.dat": "4ea09a51621108349ca9eb824751d8404d0b73a1812c371e40fbe1f4427115e4",
+    "data/Luhman16B_m99_dataandbestfitmodel.dat": "88cac3841a09ca034e243ea14137a13d58509fd4e2d10d8d6a118ea611443bf1",
+    "data/each_epoch_spectra.zip": "16977a56576039a1ac69c4991ca68f40455fcf426ea8c6322589100ef77ea03f",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "epochs.py": "67ec35361fa87aeb96b1340ddf306ea02146908be8d8c63b37d1b612f2b59443",
+    "mceg/evidence/crossH_samples.csv": "57518b8a4d51b8f6a7af5f4aad042abd5aa3c22f1fc408d91b9f15928f4720ef",
+    "mceg/evidence/crossK_samples.csv": "912a16e4ec07ddaef777d775b33574c4c4100897a191a092e70d9f379b7cc0a6",
+    "mceg/evidence/falsify_samples.csv": "66794d33084ef4f020d90b58f9b042169528a75ee5c527e429925bd7fb70f56c",
+    "mceg/evidence/testH_samples.csv": "6ee327d6972ceab04674d9b637c434c04fa0c5bf418d2cbfd3c8933fa15075cd",
+    "mceg/evidence/testK_samples.csv": "c92561e73cf3abb50d9b351f2f7c5d546e30fcaa9dd24b47ef1cff0236965fc2",
+    "mceg/evidence/testLinks_samples.csv": "a96271aea9daecb574ce935d4332f4b7015c1301e1bfcd7c62a4c4566385198f",
+    "mceg/evidence/testTwin_samples.csv": "8144b93af35e9e9b41df148e9a3b13c96a1e35c52197e4302f8469fbaa405812",
+    "nights.py": "2078656738d28d0fa8ffaee84962fb4cb87381d6ed31ed7a5b575685f7bb1639",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f"
+  },
+  "parents": [
+    {
+      "finish_sha256": "4cc5fedbbde143913edc91904132d55c062ca41d65268c423a5aece81662e4f2",
+      "trial_id": "68e533ccda4d41aeb904b50974749f9f"
+    },
+    {
+      "finish_sha256": "47be3f2234972d181bce4f8d99cacb61067e46f6e3c5f16fb0fca4cca39c83c8",
+      "trial_id": "8d27c1e38eff4e0cb5f9a8d0709d8b74"
+    },
+    {
+      "finish_sha256": "834ea7416889501ce8f8f7f1da6bc9abfa5ca873338b911d089d2df3bd1f3337",
+      "trial_id": "8204c91f33a746f4b3c6476606c151d2"
+    },
+    {
+      "finish_sha256": "35db28725b7a61ad4f3a6cbc411e8675c2913d96b4a97eec2cbaddeed60021f2",
+      "trial_id": "992be130d3b34e7abba886650dc2f582"
+    },
+    {
+      "finish_sha256": "0b7fcab5ee1d851452b526e65c71826bcf6d6a0a6d92988702e85a6e570a868c",
+      "trial_id": "0e4c9fca0b9349e7a7cc6c48929d4459"
+    },
+    {
+      "finish_sha256": "ee901d2e423477c838abdca647d516c91d1a725fd5d5ef25b9483a46fdc9ca4a",
+      "trial_id": "d3fade7e700c446da81cd3d057bcf156"
+    },
+    {
+      "finish_sha256": "fa8e3d2836dc14597d4a5582ea2f826a214cecbd31977ee6e377066c509a4805",
+      "trial_id": "0ca06fcdc2a74040818b8818fadccbdd"
+    },
+    {
+      "finish_sha256": "10d700329151bea0ae6b26996d5ca2ee7b1afcb1731ae8897a38c00179d9aff8",
+      "trial_id": "d308055656784a15b3d82f5230402c37"
+    }
+  ],
+  "scope": "Project nightly residuals on the fixed stellar response. Estimate the amplitude of the same response moving with the Earth from its variation over nights after removing constant defects. Keep pixels covered every night and bootstrap nights. Test the estimator on a synthetic 40 percent moving term. This checks variability in the original coadd exposures.",
+  "settings": {
+    "backend": "CPU float64",
+    "bootstrap": 500,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "min_pixels": 12,
+    "min_response": 0.005,
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "seed": 312
+  },
+  "started_at": "2026-12-21T01:19:59.855624Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "556e739578094bdf84f529d8d855536e"
+}

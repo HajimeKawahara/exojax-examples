@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:08:47.829787Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "alternate": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "native": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "qualified": {
+      "unit": "1",
+      "value": 17.0
+    }
+  },
+  "outputs": {
+    "dualBound86_fits.csv": "25b8ca93dfca083bf005c2869923c128a9c130754e74e1f5ac54facdf6c00b7b",
+    "dualBound86_profiles.csv": "bb651368075517716fcae2c0a4f3d9f5a65e1449a570e3d7d59686ff6808c55c",
+    "dualBound86_scores.csv": "472988131e32195a4f38bcc98772a3235c6a0fd2347de719e6bd2263893919fa"
+  },
+  "referenced_outputs": {
+    "dualBound86_profiles.csv": 1519781,
+    "dualBound86_scores.csv": 1164658
+  },
+  "start_sha256": "2081377d77b3cca2a6862cf5c68effaf4deb65d3f3146b888f76073586f746a7",
+  "summary": "No PSF profiles meet the core threshold at 0.85. At 0.65 keeping the four lines improves 15/17 at fixed strength or 5/17 against the compensated omission with either pressure model.",
+  "trial_id": "2bba330e97b54de490e3847abd262f5e"
+}

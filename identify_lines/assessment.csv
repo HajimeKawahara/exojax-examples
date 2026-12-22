@@ -1,0 +1,41 @@
+target,assessment,candidate,qualification
+2.44152,supported,H2O position,Measured 4095.61021 cm^-1 and outside-band paths agree. Direct B depends on temperature. The weaker order 72 line gives mixed signs.
+2.34465,unresolved,H2O profile near 203761-175222,Positive central residual in both spectra despite the absorption flag. Narrowing the branch helps the atlas but worsens the direct fits.
+2.34201,unresolved,H2O profile near 137511-112185,Central residual positive in all 93 epochs in both objects. Halving the width helps the atlas and fails in the best control fits.
+2.32392,unresolved,H2O profile near 153283-137495,The common branch width response changes sign across baselines. The proposed strength reduction lacks spectroscopic support.
+2.32248,unresolved,CO 3-1 bandhead region,A blue excess recurs near -21 km/s at the 2-0 head. The 4-2 check is weak and no common physical correction is established.
+2.29393,unresolved,CO 2-0 bandhead region,Negative lobe within 1 nm of the order edge. No comparable red lobe at the 3-1 head.
+2.29338,unresolved,CO 2-0 bandhead region,Positive blue excess also at the 3-1 head. CO broadening and isotope tests do not establish a carrier.
+2.25475,unresolved,Possible moving contamination,A shifts with the barycentric velocity and B has only two usable central pixels. No reliable common line change.
+2.24378,unresolved,H2O profile near 209783-192615,Width and strength changes are model dependent. B shows substantial apparent motion.
+2.18466,unresolved,Unassigned,No convincing common change in orders 81 and 82. Terrestrial H2O overlaps the region.
+2.16681,unresolved,Possible Br gamma standard residual,The published caution remains. The water strength proposal fails in B.
+2.14736,unresolved,Unassigned,A has a negative central residual. B is near zero and there is no transferable position correction.
+2.09493,provisional,H2O position,203869 has a relatively uncertain correction. Weaker response in B and no outside path for this pair.
+2.08698,supported,H2O position,198288 also contributes at 1.48459. The outside-band prediction agrees and B is weak.
+2.08420,provisional,H2O position,Order 85 is truncated. Order 86 repeats the A preference but B is weak. UCL and W2024 disagree for 116964.
+2.07405,unresolved,Unassigned,No good central pixels in A and only one in B. The empirical wing shift for 158572 disagrees with the measured position.
+2.02351,provisional,H2O blend with possible CO2 contamination,153353 repeats the H prediction. Only 14 of 29 B nights project positively and terrestrial absorption is a concern.
+1.98139,provisional,H2S with H2O blend,AYT2 absorption near 5047.14 cm^-1 is consistent with section 4.2.7. The thermal structure and a water intensity alternative affect attribution.
+1.94519,unresolved,Possible standard-star hydrogen residual,Low modeled sky transmission. The large empirical shift of water 116807 contradicts direct frequencies.
+1.79740,supported,H2O blend,Outside-band paths support all three positions. The data do not resolve the individual contributions.
+1.78675,provisional,H2O position,289313 has only one virtual link. The K prediction at 2.05458 survives neighbor tests but has only six high-transmission pixels per object.
+1.78081,unresolved,Order edge,Truncated order 101 with a positive central residual. The large empirical displacement does not transfer between the components.
+1.75665,unresolved,H2O candidate,282830 has a single link. Little gain in A and both T6 models worsen.
+1.75064,hypothesis,H2O linked terms,The 203836 trend sets an absolute energy for the 642.64077 cm^-1 link. Direct B worsens and W2024 disagrees.
+1.742305,hypothesis,H2O linked terms,The linked pair fits both lobes. Multiple absolute W2024 assignments disagree. The 2.003437 partner fails and HCl alone is disfavored.
+1.73535,unresolved,H2O profile near 227941-198184,Doubling one width helps both components but lacks an independent prediction. A terrestrial contribution remains possible.
+1.72719,provisional,H2O blend,Measured lines support 395436 with incomplete POKAZATEL labels. The blend also uses one virtual level and shows little T6 response.
+1.69776,hypothesis,H2O rotational trend,The 450098 and 407770 proposal is weak and disagrees with W2024. The 450098 partner at 2.093473 worsens.
+1.62739,unresolved,H2O or H2S,227978 was deleted in the 2025 revision. Its trend is weak here. H2S at 25 ppm projects positively on only 10 A and 8 B nights.
+1.56890,supported,H2O revised pair,Furtenbacher et al. 2025 offsets agree with the rotational trend and improve both T6 backgrounds. Residual amplitude remains.
+1.56390,supported,H2O spin pair,Outside-band paths support the pair despite rejected in-band assignments. The spectra cannot separate the two spin components.
+1.55114,supported,H2O position,A direct hot-water assignment and outside paths support the frequency. Approximate vibrational labels conflict for 198257 and 198258.
+1.54166,hypothesis,H2O rotational trend,295408 fits locally but disagrees with W2024 and weakens or fails at 1.759995 and 2.081572.
+1.53842,provisional,H2O position,The W2024 index mapping outperforms the exchanged labels for 351569 and 351570. Other transitions are weak or mixed.
+1.52595,hypothesis,H2O rotational trend,245991 also improves 2.057805. W2024 and outside paths disagree and the 1.771051 gain vanishes with free local calibration.
+1.52085,supported,H2O position,153353 has a direct hot-water assignment and an outside-band path. It also improves 1.798287 and the less secure 2.02351 blend.
+1.51877,unresolved,Order edge and H2O blend,Positive central residual despite the absorption flag. Orders 118 and 119 prefer different empirical changes.
+1.516945,provisional,H2O position,401393 has no complete POKAZATEL labels. The two orders overlap and the direct B sign depends on temperature.
+1.50227,provisional,H2O blend,332907 has one positive and several rejected in-band records. The weaker member and sky contamination limit the assignment.
+1.48459,supported,H2O blend,198288 and 209836 have nearly collinear responses. The companion 2.08698 helps identify 198288 but the H contributions remain degenerate.

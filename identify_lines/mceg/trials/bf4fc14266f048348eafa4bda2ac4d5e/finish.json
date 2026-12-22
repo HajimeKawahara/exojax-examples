@@ -1,0 +1,29 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:53:19.462209Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "orders": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "lRest_104.npz": "a1f512de65f0b9247620ec9f017470cc665d35f5c54bbcd2cd736461dddf20ec",
+    "lRest_105.npz": "d5e9c45f0dd780ebfe3e8bdce7e4f516456f4ecd0a7a4fd7fd8e4692bce7bd06",
+    "lRest_106.npz": "d54f791e7277faa7157528c77d64f0d8a2949549a207e807d077c23ec738473d"
+  },
+  "referenced_outputs": {
+    "lRest_104.npz": 1568802,
+    "lRest_105.npz": 1263853,
+    "lRest_106.npz": 1378255
+  },
+  "start_sha256": "3bfea3289c71757e864b0b72c0a5a0c3b6a07a45b4e7b7a35dd183b66fa61492",
+  "summary": "All three intermediate orders have large FeH contributions, with peak changes above 0.13. Use these as controls away from the 1.62739 um feature.",
+  "trial_id": "bf4fc14266f048348eafa4bda2ac4d5e"
+}

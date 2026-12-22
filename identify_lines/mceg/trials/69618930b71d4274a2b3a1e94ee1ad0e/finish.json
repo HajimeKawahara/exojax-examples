@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T03:49:23.510786Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "atoms": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "coincidences": {
+      "unit": "1",
+      "value": 2685.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 176331.0
+    }
+  },
+  "outputs": {
+    "atomKurucz.npz": "2bc569758db95d4ccf163e99723f5c92e167ead776adacb92dc87bc5e44f050c",
+    "atomKurucz_coverage.csv": "82baccce2fbd3e30d3ab196d8d2cabd588fe9e92ff6a0328ea52be40eff4e3fb",
+    "atomKurucz_near.csv": "38ad323c2d3e33ca831dc10078108cbd44c5eba377521e6c4668af2c11566552"
+  },
+  "start_sha256": "b2c12d8f36e7e9f1e9956028bd0521a4ceab012afcc69a7caeb13e1c107b7e9d",
+  "summary": "Twelve neutral Kurucz datasets provide 176331 lines in the two bands and 2685 coincidences. The strongest single 2000 K stress-test line is Sc I about 30 km/s red of 2.18466, consistent with the NIST position. The predicted strength differs, and the large degeneracy requires a test of its other lines.",
+  "trial_id": "69618930b71d4274a2b3a1e94ee1ad0e"
+}

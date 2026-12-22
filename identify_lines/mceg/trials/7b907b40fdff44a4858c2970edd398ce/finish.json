@@ -1,0 +1,43 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:39:17.607515Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "correction": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "covered": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "negative": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "omit": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "reverse": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "strong": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "blue_stars.csv": "6a2f4a6c42cbce6f0071c6e513167f29237647a7c95d8e968366014774236ead"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "0f89a813c4c6bc5f5072017ddf7a564f17e154a79bd1478970d10045095f90e6",
+  "summary": "The -25.5 km/s peak remains negative in all 10 L dwarfs with >=0.7 rotational support for either methane list. Removing the pair improves 0/10. Moving it to W2024 improves 6/10 and reversing the displacement improves 9/10. Increasing the revised strengths by 25 percent helps 8/10. Tenfold CO helps 9/10 but q is only 0.0115 and the implied coefficient near 28 is implausible. The preferred strength changes differ at the four control sites.",
+  "trial_id": "7b907b40fdff44a4858c2970edd398ce"
+}

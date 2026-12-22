@@ -1,0 +1,24 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:06:23.619373Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "group": {
+      "unit": "1",
+      "value": 7.0
+    }
+  },
+  "outputs": {
+    "sBound90_A.npz": "27cabae1c01dca522479041355141abe91f774e6573c57a8432ee36f3b2efadb",
+    "sBound90_B.npz": "4f6a95b660df08dfc68b5fcffc7e34eb4d88a9eacd2ca242230184546ae405c4"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "b38583c8fd263f427073a25b81f6c9978f1496c7a0e9e93960059fab7b57cbe8",
+  "summary": "At the alternative widths the largest absolute signal of the 7-line omission changes from 0.048118 to 0.039235 after applying a common water correction bounded by ten percent before emission. Compare projected predictions on the transmitted samples.",
+  "trial_id": "978ecd932a0149beb2584f08b94ba033"
+}

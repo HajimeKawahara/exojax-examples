@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T21:22:18.392766Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "all": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "over_omission": {
+      "unit": "1",
+      "value": 17.0
+    },
+    "pair": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "stars": {
+      "unit": "1",
+      "value": 19.0
+    }
+  },
+  "outputs": {
+    "seqLab81.csv": "a8952a375b456ab1ec98610770db4fc90bd0d231441746eee777987ce1102f35"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "bf5af40274c08099ca51b903aa61793830ac3d1d5be8f5c18f1461f6bf90694f",
+  "summary": "For both methane lists, the pair change improves 10/19 comparison spectra over the old six-line model. All six changes improve 7/19. Removing the pair worsens the current fit in 17/19. All column fits are inside their bounds. The reference spectra A and B are separate from this count.",
+  "trial_id": "af8cc2c230904c9abdfb0bd003ee0ce9"
+}

@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:04:05.388943Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "pairs": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "water_gain_202351_A": {
+      "unit": "1",
+      "value": 21.337
+    },
+    "water_gain_202351_B": {
+      "unit": "1",
+      "value": 14.363
+    }
+  },
+  "outputs": {
+    "blendcheck_fit.csv": "142b26e9026908e4d29f93a7d69b6b3dd2ea3206525fa1a5804a532ead9b2edd",
+    "blendcheck_scores.csv": "4a844b2d1334b1d65d39fa19edb7d032247265cbc9fd0e31238715291751963c"
+  },
+  "start_sha256": "ad9dce6554618d06e6f7142ff02854051e65fb0770d8b18db2030cb962ece1e3",
+  "summary": "The fixed water gains persist at 2.02351, 2.08698 and 2.09493 with methane and minor CO in the background. At both m76 centers an extra 12C17O trough has the wrong sign for the observed residual. The modeled absorption at the adopted upper limit is under 0.010. The direct background remains poor on B76.",
+  "trial_id": "2892e91e064b42c88f82655a207d0b0f"
+}

@@ -1,0 +1,48 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:14:24.546139Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "aperture": {
+      "unit": "1",
+      "value": 43.0
+    },
+    "bounds": {
+      "unit": "1",
+      "value": 36.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 96.0
+    },
+    "gain": {
+      "unit": "1",
+      "value": 0.1101206452
+    },
+    "psf": {
+      "unit": "1",
+      "value": 45.0
+    },
+    "psf_A": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "total": {
+      "unit": "1",
+      "value": 48.0
+    }
+  },
+  "outputs": {
+    "dualHot76_fits.csv": "6a2799e728b9cb39aeea4ecbdff8c92433d4207c3a1b82737b02663163451884",
+    "dualHot76_profiles.csv": "5ad692396167ac219a514ecabe808e1399b63387c43d6bd429103071c67f672e",
+    "dualHot76_scores.csv": "2cd0beb5a0882eaf37a196e374f3f550d12a208492b65639514357f0dcc6f14e"
+  },
+  "start_sha256": "9482a4fe5089784adb740b511b662df56afd3d2ae39b359b4f10a18cf5acc436",
+  "summary": "The two 2018 extractions use the same pixels. With transmission >= 0.85 the projected positive counts for PSF and narrow apertures and median PSF gains are 2.34201 no_missed 45/48 (24 A, 14/14 nights, 46 fixed), 43/48, 0.110. 2.34465 no_missed 8/48 (4 A, 0/14 nights, 9 fixed), 12/48, -0.0961. 2.34201 no_small 16/48 (11 A, 4/14 nights, 1 fixed), 17/48, -0.0524. The strong unmatched lines produce 0.0026 versus 0.013 observed at 2.34201. The weaker aggregate is too large.",
+  "trial_id": "b58c47d5bb5b424eba872948635cec41"
+}

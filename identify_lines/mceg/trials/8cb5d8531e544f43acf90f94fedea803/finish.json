@@ -1,0 +1,55 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:36:32.731962Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "continuum82": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "cross81": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "cross82": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "cross_both": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "dates": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "lamp82": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 24.0
+    },
+    "standard82": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "usable": {
+      "unit": "1",
+      "value": 24.0
+    }
+  },
+  "outputs": {
+    "blazeOuter.csv": "42467d487b28f80b94dcf503a0ea0a5003bc08b64b6c0911440b907910ef9f67"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "bd6ab8320f10dc89efa3f9412ce06329c77f5ed3663b622332890c10309cb329",
+  "summary": "For a linear baseline at 85 percent transmission the cross-night and observed standards favor the NH3 pair in order 82 on 2 and 2 of 2 dates. The lamp and PLP continuum give 0 and 0. With a different standard, order 81 favors the pair on 2 dates. These reductions and orders share photons.",
+  "trial_id": "8cb5d8531e544f43acf90f94fedea803"
+}

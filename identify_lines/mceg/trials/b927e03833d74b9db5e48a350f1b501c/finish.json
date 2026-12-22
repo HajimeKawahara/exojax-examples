@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T07:03:23.417653Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "A_ratio": {
+      "unit": "1",
+      "value": 1.259
+    },
+    "B_ratio": {
+      "unit": "1",
+      "value": 1.244
+    },
+    "order": {
+      "unit": "1",
+      "value": 76.0
+    }
+  },
+  "outputs": {
+    "width76_A.npz": "981d88b0e21a9f9d8df3559fd72daa88ee69520e8a9d3397a60a0406fffc4cdc",
+    "width76_B.npz": "61fd3b17ec70b4620a2083781efbde53376c7fb4bdd678b6586e0d8465287dd1",
+    "width76_fits.csv": "c08688efc6fabf1739908b75412b377606e23d2dbbcab19d5f7a4edf51c0c402",
+    "width76_samples.csv": "88c5b94ccba5de5aaaac3f29027b0c82817c3b1bcaf57bef303df4106a87a487",
+    "width76_scores.csv": "f567f945cd40e08a5936cf308b093cf023f274412d3ad69f61dbee555c88c57c",
+    "width76_widths.csv": "3b86d2ebe36553c1d9db0bef7fd71e99972ae23e07aab92560c891e38fa7e12a"
+  },
+  "start_sha256": "456a92829116d41fa6ecd807a0b169c5c9044bb294dfdaec8a65e8994141252b",
+  "summary": "The reference CO optical depth and both emergent spectra match the previous arrays. Near one bar the Pad\u00e9 extrapolation increases the median J=48 to 52 R half-width by 26/24 percent for A/B. The alternate widths change the two 2.34 um cores by no more than 0.0014 and the shift responses by less than 0.005. Quadratic rotation improves the projected score at both in both components.",
+  "trial_id": "b927e03833d74b9db5e48a350f1b501c"
+}

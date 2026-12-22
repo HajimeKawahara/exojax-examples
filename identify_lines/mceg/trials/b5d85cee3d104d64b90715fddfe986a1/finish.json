@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:51:53.344491Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "rrPin": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "rrSlit": {
+      "unit": "1",
+      "value": 4.0
+    },
+    "visits": {
+      "unit": "1",
+      "value": 14.0
+    }
+  },
+  "outputs": {
+    "dualRevH_fits.csv": "6e7ad744b14eaefd4fa93d0f8d84a66d8cd6486c9593f28ab3e874373e3967ce",
+    "dualRevH_profiles.csv": "5fb92f5ea7de14208cd8763df0d55f2fcdd761bedef1c02db9d458ab1088d073",
+    "dualRevH_scores.csv": "cd8b33e773bf47bef4bf5f3b6f6426dbfd3460242a63bd07f294d8d7f7f0486a"
+  },
+  "referenced_outputs": {
+    "dualRevH_profiles.csv": 13877146,
+    "dualRevH_scores.csv": 11684089
+  },
+  "start_sha256": "8105c38582dbe07c0c252e7e18561cdb1eee90eb171ab040813658300dcbcf6d",
+  "summary": "The revised CO line list improves on 4/14 dates using rrSlit and 9/14 using rrPin at 1.62739. These reductions share exposures. Use 0.85 transmission and at least two core samples.",
+  "trial_id": "b5d85cee3d104d64b90715fddfe986a1"
+}

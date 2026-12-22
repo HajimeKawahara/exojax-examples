@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:24:08.968998Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "parts": {
+      "unit": "1",
+      "value": 169.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 41.0
+    },
+    "stable_other": {
+      "unit": "1",
+      "value": 22.0
+    }
+  },
+  "outputs": {
+    "k_register.csv": "dca9d54c6a60ffd37d1bf15330754242f7477a8dbaf555f12994da2723ba108b"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "1537ca07e77a4a9762c1df5f6afcde3af201b0faf9fa19181d556539be0549b1",
+  "summary": "Usable control correlations in 41/42 K spectra. For SIMP 0136 the 2022 mean peaks are at -5.20 and -5.17 km/s with 48 km/s rotation. In 2025 order 75 gives +28.41 and +25.66 km/s with 52 and 50 km/s rotation, consistent to a few km/s with a barycentric 11.5 km/s. Order 80 alone gives spurious peaks above 110 km/s and biases the mean. Use the literature velocity as an independent prior. Twenty-two other spectra have at least three pieces, mean peak >0.4 and line and profile shifts agreeing within 2 km/s.",
+  "trial_id": "dab3c329dee04ea68514ce9dd8a1ab6c"
+}

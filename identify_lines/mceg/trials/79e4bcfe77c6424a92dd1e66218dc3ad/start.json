@@ -1,0 +1,37 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u detector.py",
+  "expected_outputs": [
+    "samples79.csv",
+    "sharp_pixels.csv",
+    "samples79.png",
+    "samples79.pdf"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/each_epoch_spectra.zip": "16977a56576039a1ac69c4991ca68f40455fcf426ea8c6322589100ef77ea03f",
+    "data/native.npz": "b3e8f7e403110aa4346ca6ea21a8bc6aa772af99199dd1f74383634d1ac7562b",
+    "detector.py": "db10b542fada8deb88cf449406e0f117d1beeb453079afdda150a63b79b8022f",
+    "epochs.py": "67ec35361fa87aeb96b1340ddf306ea02146908be8d8c63b37d1b612f2b59443",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542"
+  },
+  "parent": {
+    "finish_sha256": "ff7cc787ff1e4052ebeff0b14dc0b3f0fc092b2dc04c85241dfb36cb10092490",
+    "trial_id": "3efed8b6e9c441659e30ab3d350eb0eb"
+  },
+  "scope": "Rank the persistent single-sample curvature in all 46 orders and both extractions. Remeasure the two central windows in individual exposures with and without suspect samples. The masks are post-selection diagnostics.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "minimum_epochs": 47,
+    "n_exposures": 93,
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T04:01:24.202954Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "79e4bcfe77c6424a92dd1e66218dc3ad"
+}

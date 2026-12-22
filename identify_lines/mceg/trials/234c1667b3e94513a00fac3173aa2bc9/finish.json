@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T00:08:22.148192Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 2776.0
+    },
+    "corr": {
+      "unit": "1",
+      "value": 0.559
+    },
+    "rotation": {
+      "unit": "1",
+      "value": 20.0
+    }
+  },
+  "outputs": {
+    "cold_register.csv": "51f4dacc15b94938fa2c7bbbce8c5a376d8f839f85640cd518f49684d3d75554"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "0911f2abb97d56881d68c0a965750b9fb9ec00601defd562752a43810ff7a412",
+  "summary": "The control-only methane and water correlation peaks at -18.11 and -17.76 km/s in the two detector segments. Both favor 20 km/s rotation. The combined -17.96 km/s velocity excludes NH3 lines from the model. This supersedes t4Velocity.",
+  "trial_id": "234c1667b3e94513a00fac3173aa2bc9"
+}

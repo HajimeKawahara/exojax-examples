@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:05:47.960642Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "minimum_remainder": {
+      "unit": "1",
+      "value": -1.115174e-06
+    },
+    "negative_fraction": {
+      "unit": "1",
+      "value": 5.47e-08
+    }
+  },
+  "outputs": {
+    "iron_floor.csv": "266a1f5fe3cc259b56c29e7575c67da237a130245ea071d7873261417415e446"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "fdc27db8b9ca7411adf69d1570989e368a0ee0e4eac76fa9db915d1d1b170874",
+  "summary": "The isolated reference-line opacity exceeds the clipped full FeH opacity by up to 1.1152e-6 per layer at 0.02365 bar and 0.001 ppm, where the full MODIT opacity is zero. Integrated negative remainder is below 5.5e-8 of the total. Apply the same nonnegative opacity floor to the remaining FeH before scaling in deletion tests.",
+  "trial_id": "b23ba485439a40699876130708161b0a"
+}

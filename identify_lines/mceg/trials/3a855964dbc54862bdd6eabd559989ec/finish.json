@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:44:02.435429Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "exposures": {
+      "unit": "1",
+      "value": 93.0
+    },
+    "guards": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "methods": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "sites": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "br_contrast.csv": "a32c7cf9ccaa97240a093e673bd666f86257bc195873cb41b599cc3e12477d7f",
+    "br_profiles.csv": "de1524ba221512a4efce04138fe954e6e7ccf2f78fdc0e786d13357f5cc8010c",
+    "br_weights.csv": "fe300c00e969c96b64ddca3f4fa453584a819288b8c641a1ab20563080a7a409"
+  },
+  "start_sha256": "d5acc8359573f02ebbf4f98852c3ecc8d4e774d20a776cc0e4d3033d3390e905",
+  "summary": "With a 35 km/s holdout, weights learned from the blue side predict +0.0245 of the +0.0337 atlas excess in A and +0.0129 vs +0.0078 in B. Differential log flux A/B cancels a shared multiplicative standard. For degrees zero to two the median differential residual ranges from +0.0009 to +0.0110 in 93 individual spectra versus +0.0189 to +0.0299 in the coadd. The coaddition and baseline matter.",
+  "trial_id": "3a855964dbc54862bdd6eabd559989ec"
+}

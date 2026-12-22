@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:23:51.238569Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "increment289313_A": {
+      "unit": "1",
+      "value": 4.28
+    },
+    "increment289313_B": {
+      "unit": "1",
+      "value": 1.14
+    },
+    "sites": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "pinWeak_fixed.csv": "bc86ef5701d004e5d03c4533cad82e88a7027dacc6af1c5d91eace7f933e9b6f",
+    "pinWeak_samples.csv": "b499e106feec8c6ed47f4acd5d93961bbffb18f058d75a1b79e2886a82c69651",
+    "pinWeak_scans.csv": "56866109bbfdc651393d59af4896a067bd7072490a090a626c5038a94d9e1807"
+  },
+  "start_sha256": "55c0d74e90a2645d44b97a6dda03f9e43d7282064b1ee647df9396ceb4bc7404",
+  "summary": "Holding 209836 and 295334 and all named lower energies at W2024, 289313 adds +4.28/+1.14 at 1.543597 um on the atlas and +14.05/+6.06 directly. Weak supportive blend, not an isolated detection. 282816 improves the blend at 1.536905 in both components. 289327 does not at 1.531644. The 1.488422 pair gains +43.53/+29.49, chiefly from 221785 on the atlas.",
+  "trial_id": "4a3a000b6fd64e8686af72a94b39c92d"
+}

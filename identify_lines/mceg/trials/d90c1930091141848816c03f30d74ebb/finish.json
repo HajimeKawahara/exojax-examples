@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T12:25:00.635576Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "controls": {
+      "unit": "1",
+      "value": 1103.0
+    },
+    "max_rms": {
+      "unit": "1",
+      "value": 0.045791491497
+    },
+    "order": {
+      "unit": "1",
+      "value": 102.0
+    },
+    "variants": {
+      "unit": "1",
+      "value": 18.0
+    }
+  },
+  "outputs": {
+    "methLocal102_A.npz": "c2ea1ec50eda17bf83157f11e87ca4f7d4c73c0adb8bd898a1283f2fe5279b30",
+    "methLocal102_B.npz": "da50f4a3b9a5d76b127174f64f7489aa4001264a73b03e64ce84f79038fe5401",
+    "methLocal102_controls.csv": "c6d24c09b22d54c8c95005d3985c8c4371d3c1d4981588041b2f906a662be197"
+  },
+  "referenced_outputs": {
+    "methLocal102_A.npz": 3783296,
+    "methLocal102_B.npz": 3783296
+  },
+  "start_sha256": "5c988df67ab5439c0dbae9d8de7dd56e903959dd9c3c933287b4f10479e2413a",
+  "summary": "Order 102 has positive spectra and increasing log wavelength for both components. The largest control RMS is 0.0458. 1 cloud and 0 H2S estimates are at the upper bound. The Gaussian blend modes include 50 percent trace abundance changes and nearby water-line uncertainties. The fitted trace abundances are sensitivity parameters.",
+  "trial_id": "d90c1930091141848816c03f30d74ebb"
+}

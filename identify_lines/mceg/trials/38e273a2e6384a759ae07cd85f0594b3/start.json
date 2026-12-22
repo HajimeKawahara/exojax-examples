@@ -1,0 +1,72 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python check_forecast.py",
+  "expected_outputs": [
+    "outside.csv",
+    "outside_counts.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "check_forecast.py": "1790bc0b53373281e0fa10a03e6abb3ad4bc77565c33586e1897620ffa52d0ea",
+    "mceg/evidence/network.csv": "e8a40f304f0b4152d44a6633a8224bfa3aff95f7a9286bd0ad307e489aef0a49",
+    "mceg/evidence/newBlue_plan.csv": "70b11f3b07717521b9d60493b9cd43da5c9cd18da107f9a31aaafd727d1c6969",
+    "mceg/evidence/newBlue_predictions.csv": "96afec42ac1c51a8e81d671174ca49db9910a3cbf3542c7dc764a2e4feb04bf2",
+    "mceg/evidence/newGap_plan.csv": "6c5665f9251cead6b3cb2ba9c06e18da063ace6feeb590cb60069de9015dec99",
+    "mceg/evidence/newGap_predictions.csv": "75541a5d112fe427782d0bdd51f6f15e33c24a3c65466a55f01e21fe374fd32b",
+    "mceg/evidence/newH_plan.csv": "df61ea82c4f37d8d6b2936d6289d680c560abcf7824245147ace3fd8e5c76b10",
+    "mceg/evidence/newH_predictions.csv": "8647ff2d29ad721d933e1e2dd699623f01ca477b9ed6e23907cdb8e0fd210d5b",
+    "mceg/evidence/newK_plan.csv": "ca96af6fcb23c5ce30454e95b36d538b460209ad0b2aebfcf57126a623b85041",
+    "mceg/evidence/newK_predictions.csv": "ae30ff5c729636a29119ba18663e3a0802dd0314095aefa74a1bb3ba903b217e",
+    "mceg/evidence/newMid_plan.csv": "c05ff752b09b5b87c900c20fe2b27b7cc5b8cc0407592f15e595811aca6762a7",
+    "mceg/evidence/newMid_predictions.csv": "d8fc12c12dc921f226088aefd37cbe21750f149f7ef3b1004665dcc50322b425",
+    "mceg/evidence/newRed_plan.csv": "e760612f9a3421ce0216ba5b0d50565dfd40a87a39c92a4786b6a2c97115b67e",
+    "mceg/evidence/newRed_predictions.csv": "52a1f31544a21e909f54415ccfd36bb6fe42cce13116d8fa06a5697d982fd555",
+    "mceg/evidence/newShort_plan.csv": "4a41852d61ab30cd5fc0f3f27c50259c7248760b4594d328e9bd5df847707760",
+    "mceg/evidence/newShort_predictions.csv": "150e2e48d7dbae41d70f3490d1fdd34676f5656d0c5fbcaa0eb71159819436b9"
+  },
+  "parents": [
+    {
+      "finish_sha256": "586d085c11f7b035524a3fc8edaa5ecd99806a4bb7f51dbfd7381e669d833ce1",
+      "trial_id": "2021f89cc941447e8549921d2dff7bd2"
+    },
+    {
+      "finish_sha256": "c2455b9bb8be39d2a92323e3d36d68bea9e8eb1c11bcb10f92fa4542d76a310b",
+      "trial_id": "a9d3e3e0e1804a6db000734607b6565c"
+    },
+    {
+      "finish_sha256": "e11910959b73caf5e8db8c7a8bd22f47c87a59bcb9a8589a625c0eb6b1b2127b",
+      "trial_id": "832323f5ba1e4eab8d8c016b9567b99c"
+    },
+    {
+      "finish_sha256": "f7ebd767ed6fa20a9336f926b94d7ec9cd3474e60663dc12ac2a1d0d2a76e7e0",
+      "trial_id": "5178e6e732e940a8ac6f38da1f5d7482"
+    },
+    {
+      "finish_sha256": "2f9efd0642b100e08e582819fbad0f7d533edec0ed2a290d710773bd2fc80e85",
+      "trial_id": "596e8478685c444cb7910a1d9ee51414"
+    },
+    {
+      "finish_sha256": "cb23684de1e21c8ed138d9b9f705b36e79e3b24d43936e8dd4c2b371a1178523",
+      "trial_id": "98cedf4a209145778bc1e0bc50537466"
+    },
+    {
+      "finish_sha256": "04a775c70cce35acbeb5c59b1bf4f1bdeb9df7405a0f845ab2497114fc99cc05",
+      "trial_id": "dc39714e9aeb4210a182f13e24263dde"
+    }
+  ],
+  "scope": "Aggregate paired A and B predications outside the forecast exclusion list and without levels from the earlier family comparisons. Check nonoverlap by wavelength and summarize calibrated and direct signs as well as reversed shifts. These are descriptive diagnostics. Methods may visit the same site.",
+  "settings": {
+    "backend": "CPU float64",
+    "clear_fraction": 0.5,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "expanded_error": 0.05,
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "min_white_norm": 1,
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T02:23:08.644027Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "38e273a2e6384a759ae07cd85f0594b3"
+}

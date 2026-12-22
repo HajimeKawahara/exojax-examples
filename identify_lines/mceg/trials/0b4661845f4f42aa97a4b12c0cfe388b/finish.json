@@ -1,0 +1,41 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:53:03.645576Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "maskA": {
+      "unit": "1",
+      "value": 11.0
+    },
+    "maskB": {
+      "unit": "1",
+      "value": 9.0
+    },
+    "reproduced": {
+      "unit": "1",
+      "value": 5080.0
+    },
+    "shapeA": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "shapeB": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "edge_sweep.csv": "4c41b47076317532b37d07316943f1790f81b2298184c8ad25944daf914d771b"
+  },
+  "referenced_outputs": {
+    "edge_sweep.csv": 2241461
+  },
+  "start_sha256": "821686aa7a0c65e035880ae851f963cacec15565559bf2342c50eea5700297ca",
+  "summary": "All 5080 original paired tests reproduce. With a linear continuum and an OH profile plus derivative, both orders improve under narrowing the water pair on only 3/13 rrSlit dates for A and 1/10 for B, and 0/6 later dates per component. A 20 km/s mask instead gives 11/13 and 9/10 in rrSlit. The 2018 order medians have opposite gain signs under the fitted sky model. Later OH positions approach the water lines.",
+  "trial_id": "0b4661845f4f42aa97a4b12c0cfe388b"
+}

@@ -1,0 +1,77 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=data/pyexocross-1.1.16-py3-none-any.whl:$PYTHONPATH python -u atoms.py atomKuruczMore Kurucz",
+  "expected_outputs": [
+    "atomKuruczMore_coverage.csv",
+    "atomKuruczMore_near.csv",
+    "atomKuruczMore.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "atoms.py": "d7d6e19067157e7708fcea713b746e0324cf2a0f15b66a3c6f8a9221a18f1028",
+    "data/atom/C/Kurucz/C__Kurucz.adef.json": "c833470ddefe47192e9ddd77833db433a982921aa3795abfe05453f3d6979a04",
+    "data/atom/C/Kurucz/C__Kurucz.pf": "9450494b5f93714a844ca620999e6d40c83e82ba3b5d291a4477d9e224c36f94",
+    "data/atom/C/Kurucz/C__Kurucz.states": "e1c51822d87024c7214128be98f7dab6415dc4c5f1352f615cbb29f244007079",
+    "data/atom/C/Kurucz/C__Kurucz.trans": "1c4832152bfcad23af95da094c3091078867f007fd5374bb90da28aed4b82c88",
+    "data/atom/Cl/Kurucz/Cl__Kurucz.adef.json": "b17ac9fb2a08117009eb63a50815d090b02395067774066b0be158dc61074cf5",
+    "data/atom/Cl/Kurucz/Cl__Kurucz.pf": "151a5b80acb3165405c7b98dbb4d8a2f8104439d64b67c99713bd31b88ce5add",
+    "data/atom/Cl/Kurucz/Cl__Kurucz.states": "b307eee3b1f0d472e46ec24886532df1192ef9858c8ae6d5d7f052e15ede8d1a",
+    "data/atom/Cl/Kurucz/Cl__Kurucz.trans": "5fd27ca2ddc9ce98d38aa3f90ec4240c885b5d8fb6f41d8a4f95fbc4e5a07c63",
+    "data/atom/F/Kurucz/F__Kurucz.adef.json": "5bce27a3065d3156538171941cee46bd16474ae190938c09b55e94a31a2a2da0",
+    "data/atom/F/Kurucz/F__Kurucz.pf": "98b59befae3537dfe129cdf72ffe1b76dc3e895c492074a300b100fb5977a409",
+    "data/atom/F/Kurucz/F__Kurucz.states": "e1058fde46d3a3c64b0f9d167000ba228a7bded8d8af3e43c3ce6a21b51705ed",
+    "data/atom/F/Kurucz/F__Kurucz.trans": "e6140afe02a6f3e378c9ccfc504a6f8fd4829c138638769dc707d63ec192c0f6",
+    "data/atom/N/Kurucz/N__Kurucz.adef.json": "dc3f06ecf48c9f73f5f4cd0978a1ad62bc62ad8f0f8dcfcac033a36b8477c9e7",
+    "data/atom/N/Kurucz/N__Kurucz.pf": "970ceeb307368b0a307a73445d1b58b1f305c46513105e8e192cb8c15fbc5c1a",
+    "data/atom/N/Kurucz/N__Kurucz.states": "7ac4236f8002112400e547f815f3827df811b9fd36263bd111be3e4920987d5f",
+    "data/atom/N/Kurucz/N__Kurucz.trans": "3c8fa0530a2b78473a4e297dd36a88713567050f0633ca8436cc7fde706d07ba",
+    "data/atom/O/Kurucz/O__Kurucz.adef.json": "2f0b019a30ffad7db8c2b9ea804f4d3f152b4189fff3ae399c18ad7a0add1ded",
+    "data/atom/O/Kurucz/O__Kurucz.pf": "e9595cd09e411121136580418b540469e745df605ff01b9927c1ac192c093ac0",
+    "data/atom/O/Kurucz/O__Kurucz.states": "8c78a240113016a04701eb7e1dfe9d697aa7fe8c66bfc1b93fb184eae0dd0644",
+    "data/atom/O/Kurucz/O__Kurucz.trans": "09d08a190d374f374b32fe4cede4f3a5b9b32647badb8c8877931c73c73792d8",
+    "data/atom/P/Kurucz/P__Kurucz.adef.json": "ea0f7aac8c8e1e0c5d9f121cf5cfeed55c9a03418903275b40a2ec74bfea5757",
+    "data/atom/P/Kurucz/P__Kurucz.pf": "72a6fb910c2f234f5e64d40c660f354169408e1ac58a18f8986b36c9e34fe614",
+    "data/atom/P/Kurucz/P__Kurucz.states": "135eefdbfd2e3e733d626b6d8acafb9f45b8c41e49c0625174860e2b62a9c5fc",
+    "data/atom/P/Kurucz/P__Kurucz.trans": "0574927a051ee2b52d2098148f6a10d3cb1005fc9e7101a56c9fefe91f05c71a",
+    "data/atom/S/Kurucz/S__Kurucz.adef.json": "3d8d2dcd64c379f46313cfccabe0cfb726ca996e074276377bf11d046925a75a",
+    "data/atom/S/Kurucz/S__Kurucz.pf": "445acad92f5d0222eced13256d5a4c70a81d960f1aed32711b51bb56d68c60eb",
+    "data/atom/S/Kurucz/S__Kurucz.states": "6b08afc57fc06ff6388c4a581b100cb123c7f4963dda961084ebf114dd3a05bd",
+    "data/atom/S/Kurucz/S__Kurucz.trans": "dec16a3377fa292cc9aad2c9eba55f2a54027bfac0c9bd9bb27a0e74aa0f532a",
+    "data/atom/Y/Kurucz/Y__Kurucz.adef.json": "d5ca623c78556d679429ddab1f296d190ef08256bf70096601979e37da815ddf",
+    "data/atom/Y/Kurucz/Y__Kurucz.pf": "709cebc4f3e1e249b0849d734e7b1aa8b1bbd395109f8a96b339ef8bbaf1d8b4",
+    "data/atom/Y/Kurucz/Y__Kurucz.states": "7997d851c0df909f7a1e44eae2cad1c587d0e5acfe351f9bd63da8be3bda8cab",
+    "data/atom/Y/Kurucz/Y__Kurucz.trans": "a8c81b0efdb84ccec4374f9f65be75c9bf6a5d2fa087ba0adda6cc8bfeb2e49d",
+    "data/atom/Zn/Kurucz/Zn__Kurucz.adef.json": "f4e0544986b369bdd31c574f664780cbe249c7d78029e9020dceb684c0a93b4d",
+    "data/atom/Zn/Kurucz/Zn__Kurucz.pf": "d637abe045fb2003ab51fbe9ecf6fcd1e6a73365695f27bdcdcee8a1972ea8a7",
+    "data/atom/Zn/Kurucz/Zn__Kurucz.states": "3fc71f93f16336b8bfca474a3778256627ad41e4df3fe8e245a2f1176bc7c59e",
+    "data/atom/Zn/Kurucz/Zn__Kurucz.trans": "633b81ece682b87260f6abc7a784cd079dbfd2399f0d542b4548922fae1e1170",
+    "data/pyexocross-1.1.16-py3-none-any.whl": "42ec50154ba8b6f3c44c9f962d39fec6b5acc0e71151cbc1555ee727fa6e2371",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "80ba82feb2af2a5fbff2fc3ee0e97aaf19f1b369775f5baab3f932a1148c9bf3",
+      "trial_id": "7d9d0209057d4ed1afea43d123a7a5a8"
+    },
+    {
+      "finish_sha256": "eba0eaf02a428414e8d466f78a5c5d45596002ea40e7835a8fb884831b929782",
+      "trial_id": "69618930b71d4274a2b3a1e94ee1ad0e"
+    }
+  ],
+  "scope": "Inspect neutral atomic absorption at 1000, 1500 and 2000 K in both IGRINS bands using ExoJAX AdbExoAtom. Record the lines within 65 km/s of each frozen target, their upper and lower IDs and differences between supplied positions and level differences. Twice the solar inventory entirely in one neutral species is a stress test.",
+  "settings": {
+    "backend": "CPU float64",
+    "count": 9,
+    "dataset": "Kurucz",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "half_width_kms": 65,
+    "jax": "0.10.0",
+    "mceg": "d67531e2eafd2d31d2ad43de54123c56845c7938",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "reference_T": 1500
+  },
+  "started_at": "2026-12-21T03:50:18.798694Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "fcc0933857794f12b054c1c51fc40e2c"
+}

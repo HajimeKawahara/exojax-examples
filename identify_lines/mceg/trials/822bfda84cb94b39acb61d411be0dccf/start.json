@@ -1,0 +1,70 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 11 taskset --cpu-list 2-8 python -u r22_joint.py condRZ",
+  "expected_outputs": [
+    "condRZ_A.npz",
+    "condRZ_B.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/S0022285206000646-mmc1.txt": "bb86342e594d50c99b48f15c0f79017759facedff3a3607d2d85d47006586c9c",
+    "data/condBranch_A.npz": "3e61350a06a3ca634e49bd945cd92b83388d31665a51e00f112350e240d76896",
+    "data/condBranch_B.npz": "35fb6522591505db600f17c5921a01ac76f383f865f36d26d2911568a78dc57c",
+    "data/condFree_A.npz": "114e4327236d21e766e0ce23d97edea0764a5ed26097dfe3f9272814957150da",
+    "data/condFree_B.npz": "1bf3a7b61e58fc4217bdd924226f73f8e11ba26edd68d062b5e63ea883acad8c",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/slabMM_A_layers.npz": "4dab23d8cab0e7d655143989bb88c1a2cae4ff9643f6d95285631296b54ecd10",
+    "data/slabMM_B_layers.npz": "761f33816e0fb6c7a7ad4760553a07984f6a95b21d94233729c10773f56fc77d",
+    "data/water43.npz": "925a4691b4f2f1940994c0ab5193f94d424901510bee435654d5c8857a45fd0e",
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "r22_joint.py": "1896ede952a5737baec5313ab43822a0bc5403d1219e330a627cc66e0c107a64",
+    "r22_links.py": "fd5518bf6d2df01f26a68f463c2c2e87e5b3fc185c6cf9824bfbec423364cc93",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "2013967d3051a576afcc63b2256f5d1ffc7234bcb4e89d7fb1ce322678af00a6",
+      "trial_id": "f4e91404aab54cf8884fa240bd402a6e"
+    },
+    {
+      "finish_sha256": "156a07a7b492d41ff9e1487fd5c457323902f723ab2dc2d5c694dd06f07907ca",
+      "trial_id": "c4a57115c96b4a558a0635d0a98f512e"
+    },
+    {
+      "finish_sha256": "760eeb9443ca1088c9c1e27ead729fa69258428411ccea61ab3a5dbd988a180f",
+      "trial_id": "1f5c87e10ac542a2a3eb6a75461611f9"
+    }
+  ],
+  "referenced_inputs": {
+    "data/S0022285206000646-mmc1.txt": 1137543,
+    "data/condBranch_A.npz": 1593903,
+    "data/condBranch_B.npz": 1601307,
+    "data/condFree_A.npz": 1623433,
+    "data/condFree_B.npz": 1626309,
+    "data/levels.npz": 16650480,
+    "data/slabMM_A_layers.npz": 15472678,
+    "data/slabMM_B_layers.npz": 15480359,
+    "data/water43.npz": 4808788
+  },
+  "scope": "Apply the linked changes to every retained 4300 cm-1 transition with either endpoint in the chain or the two lower levels. Recompute 48-layer spectra with nominal and 25 percent lower CH4.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "layers": 48,
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "ratio": 0.75
+  },
+  "started_at": "2026-12-21T20:14:07.558922Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "822bfda84cb94b39acb61d411be0dccf"
+}

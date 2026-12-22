@@ -1,0 +1,148 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python pair_summary.py paired_science.csv rrContrast76 rrContrast77 rrContrast81 rrContrast82 rrContrast86 rrContrast90 esoContrast77 esoContrast81 esoContrast86 rrContrast79 esoContrast79 rrContrast83 esoContrast83 rrContrast92 esoContrast92 rrLinks77 esoLinks77 rrOrigin77 esoOrigin77 rrLimit86 esoLimit86 rrLimit90 rrShape78",
+  "expected_outputs": [
+    "paired_science.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "mceg/evidence/esoContrast77_scores.csv": "f3c48e63bfc11d6ad17cf510f21d4abcf4ce7ce99c6c7d24a4c3f7cc77ca00fc",
+    "mceg/evidence/esoContrast79_scores.csv": "39528b17a1f5cda1842dc99c36f8eff3c41631399a10ee74eb82867c7e2ce17d",
+    "mceg/evidence/esoContrast81_scores.csv": "566e268bedae85ecda231b14cd59c65e16cb2318fca2029073722a7bfdfa6f2f",
+    "mceg/evidence/esoContrast83_scores.csv": "c04a18839b32f40b3b49bbfd0b70d5afd94bd28e250d504ed29276f5120eb7f1",
+    "mceg/evidence/esoContrast86_scores.csv": "d73517258def99461cfea04b0e4c9c631c5719bbe142dae13b606378ebdb7ca4",
+    "mceg/evidence/esoContrast92_scores.csv": "82d2517af211e3639d71575ce1c2114de0bdb18b1e889d5f8df6629e933e3009",
+    "mceg/evidence/esoLimit86_scores.csv": "11ef9469d31d19e0c86327bf2111ede20868c1aae45fd2bb66a77f378680ac58",
+    "mceg/evidence/esoLinks77_scores.csv": "c4de8cdc04456645ae28fb30201994a36f4014e1c95e1c143411aa4e780067c7",
+    "mceg/evidence/esoOrigin77_scores.csv": "00a41cc177886a25578cb9a6357aa7fe34348384c8d9e0dbc5c733a7b21d9235",
+    "mceg/evidence/rrContrast76_scores.csv": "321de1a5ed979f478afa7c977637bcf1ab8a656432456bc4ef431be236a2077d",
+    "mceg/evidence/rrContrast77_scores.csv": "088a5a7b807d20e1f5d2bf6787a2dea3b1fdb44925701e1ce9cca8fc14f26d82",
+    "mceg/evidence/rrContrast79_scores.csv": "ca88f3dccbe888b32227a6dd435b22b54c8b6590239b0827b8bb5268131fdb74",
+    "mceg/evidence/rrContrast81_scores.csv": "c0b1f451df668986077b3f4dab6794bacc730d694f78a0a388fb5f3b42008ca9",
+    "mceg/evidence/rrContrast82_scores.csv": "a233190e475deb6bb4a76848acd2178e3bad194c44e998906d40a7b57de54269",
+    "mceg/evidence/rrContrast83_scores.csv": "8bbe03180266a9b713c7ed706860ae1b6de38976f90cc84c8ce6d44a7a4debc5",
+    "mceg/evidence/rrContrast86_scores.csv": "a187ee8c34ac3d56a87fd8d40e85cde0629bcbbfa7531f392c0e40f52e1408ff",
+    "mceg/evidence/rrContrast90_scores.csv": "cbf0cc76fd59f1ce5f9be7085b4b1ce5ff6a352b97c9f57eb2900ef5bde45f42",
+    "mceg/evidence/rrContrast92_scores.csv": "030bc5cc7acad331f837a9f993d06cf7ccf39ea9fcdc23557ba1152a9c14d242",
+    "mceg/evidence/rrLimit86_scores.csv": "67a0052becb8f26e61166e7709dceab18e54d003f9ebda62063a0a39ef7e5b99",
+    "mceg/evidence/rrLimit90_scores.csv": "b41e627319e97418bb1b26f5ac61d9f2bc35e10fcc3985d85112a349aa9c7981",
+    "mceg/evidence/rrLinks77_scores.csv": "c1a74d9a3a8d19916411718752d0c4b02a9bd2222876c67c767d7d6b4f6aba31",
+    "mceg/evidence/rrOrigin77_scores.csv": "a3916648da864ee85c2f034ca76dbf8b1d3779b1edfcd418a19e9948fc8d47a8",
+    "mceg/evidence/rrShape78_scores.csv": "7ccf65529d14398a4db30fd90a976116035e5e7da1ef46b9d57acd283facf071",
+    "pair_summary.py": "6bedc741eba524c09f991ca1541a65430a54d40a924e0a013e20c55ca19e3078"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "e5910d698d6a0adaeaf0a323ebe39cf4dfc6715e862ba1b49ecf9a3f9c021efe",
+      "trial_id": "8229298961704a6c991ddd5ccd33e542"
+    },
+    {
+      "finish_sha256": "54c1a07aaa633d58a08a351b327680f8ec370e01af7315d8f1ac2521ee5a2ee8",
+      "trial_id": "92a3d6e913c04c159dc6e2993a20a28f"
+    },
+    {
+      "finish_sha256": "fe540c406afa9cef817c98daa6c227723cad85e2a9a2beec42d622bc6e952060",
+      "trial_id": "c672f666b0f3418c9abbfa22766ae581"
+    },
+    {
+      "finish_sha256": "c452594250c7a1ac77c39676c03470dcc921a6a58bb0a0a503246f14b8d9804a",
+      "trial_id": "e3ca79e48f644ed4b1b6c5421405cc4e"
+    },
+    {
+      "finish_sha256": "6f41a01180c0a3d6628f935b4a6da9cc3f9251d4cd17c81b766ae3bf291e0f6f",
+      "trial_id": "b792c79ab0694a84a90ef9e4ebf9fb15"
+    },
+    {
+      "finish_sha256": "4fa41204c533aec1937506343eea7f8be67d8d0fb04f7a132639b31fb4cba0d6",
+      "trial_id": "152287a33e04463db509c5f4b5b04849"
+    },
+    {
+      "finish_sha256": "2e9d380bd71350c85e644f80fe9d3ad7c026edfc62a37cb4bfc51c524c9b6221",
+      "trial_id": "c38d4e827c854126867efbd632de27dd"
+    },
+    {
+      "finish_sha256": "2d3973f8880e2d3b26bdf17ef94a3bbdfbe10dcd9359cf777457cf1045ab4a10",
+      "trial_id": "34cebef612e541719040e953f2c96b90"
+    },
+    {
+      "finish_sha256": "7efda1243e3f41003914f383d1f1847b2f4f1a2bda01b4b4712af5ff332e5b84",
+      "trial_id": "b42147c16b074ec4bf1009534e688b6a"
+    },
+    {
+      "finish_sha256": "f4314786c860b432ef0e9e8cd4232353c998a17c8660ac8fab30802f29efe47d",
+      "trial_id": "b73984d4bf9b48bdaf58904d61533d30"
+    },
+    {
+      "finish_sha256": "c3c13ab5fe8e748b2c5dffe0c8bfe24357365a59f564825e2603094220e0799b",
+      "trial_id": "e3ef8c330e794fe1b09bdb37a94e8016"
+    },
+    {
+      "finish_sha256": "be7190799a8cf9d0340cef17a4268836868441f8a04bbcbe69bd0c4fce80a2fc",
+      "trial_id": "f54cfd03334b479fa9800bd7c5e54f6e"
+    },
+    {
+      "finish_sha256": "c1da0770706de35b6e66ee0a41c698fa49cbd1797485305a0d3d1bcd31467f32",
+      "trial_id": "b90ee247251b4fdc8f28506613ac43dc"
+    },
+    {
+      "finish_sha256": "99bbeb003ae7c79167078adaeba6ed3d3a72ff959ee43ea688701761fa5b10de",
+      "trial_id": "46990ebc846c412dabdd01f61546fff2"
+    },
+    {
+      "finish_sha256": "751f94d37810ab5dea73f94cb52033c04e9cd4d5c3fd2a12e84b79df60dd7e77",
+      "trial_id": "2a06b7628e7544b8876c6ea89d972cac"
+    },
+    {
+      "finish_sha256": "e1306ef1fe7a755f25ca862dc2de47e766604c863ba65d72325b8ab9a541359a",
+      "trial_id": "2432c8f6106c45c78292ee8efb188842"
+    },
+    {
+      "finish_sha256": "85cfa0602a8413153590f927e98d112239b195ccdbbe776792cbaab993b12f9f",
+      "trial_id": "96eede9e4dc740f59afd6d0824b676ec"
+    },
+    {
+      "finish_sha256": "d7155c4e3bb2c50ba347c12a3dcebc8c8d3bf3f9ec8da3ac6512d29bdfceaf39",
+      "trial_id": "2c10f63ca5c7425983650c028428f3ab"
+    },
+    {
+      "finish_sha256": "a1df7d6a5f99f2685481b440ba1fcf0186c6bc3f477a5dc83b41cd0442fb1997",
+      "trial_id": "1d87c610249f4bed9a3210714d788d3d"
+    },
+    {
+      "finish_sha256": "44b19abc96b2d6a0155020e4edfcaef065f4ea224a8bde81c8f7be338dc7b9d4",
+      "trial_id": "7a50c712fb4f4c98a57d392ed1a8c288"
+    },
+    {
+      "finish_sha256": "09abd01486a5a7ae201efd2af9a3d95c49af3529f6e45a532b5fba4e088ba2ba",
+      "trial_id": "6416d9dfa0ad4373bcd62df658b9b50a"
+    },
+    {
+      "finish_sha256": "aecac2a0c5d464d2109a7dcdfef7d89cf02321c8db026f9a57fdb21f7317d0b4",
+      "trial_id": "63566579f9f34b2cbcbe360c0a41675c"
+    },
+    {
+      "finish_sha256": "8c88046515c542c333c4450de0e48dce504ef9da3fa7475fbb0926d8076fa80f",
+      "trial_id": "06e2280d6af64bcfb86f080dcad8286d"
+    }
+  ],
+  "referenced_inputs": {
+    "mceg/evidence/rrContrast82_scores.csv": 1073976,
+    "mceg/evidence/rrLinks77_scores.csv": 2397293,
+    "mceg/evidence/rrShape78_scores.csv": 1426109
+  },
+  "scope": "Compare the paired flux ratios separately by observing season, velocity radius, transmission, blend hypothesis and detector.",
+  "settings": {
+    "backend": "CPU float64",
+    "core": 2,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "samples": "night medians or CRIRES+ exposures and traces"
+  },
+  "started_at": "2026-12-21T22:18:04.342678Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "0f6244fea29346cfb745eb32b2fe71c8"
+}

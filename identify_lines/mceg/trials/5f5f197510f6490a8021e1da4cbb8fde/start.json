@@ -1,0 +1,51 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 12 taskset --cpu-list 60-63 python -u hot_ammonia.py --pair && python compare_replay.py repPairFTIR pairFTIR 43edac79c8914f38b2055fb5dc31c9da",
+  "expected_outputs": [
+    "repPairFTIR.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "compare_replay.py": "fa8cc2a7e5aaa25eff62a001fb26331429c8914f74e03542d62b9e1150954603",
+    "data/NH3_45.npz": "820d3f22d330961d74fe947d38843767f0e724cfbbe6dd02a7108fbd9f7a3d6f",
+    "data/NH3_45_weak.npz": "6d9662f5197d487421114adfdeadd22c51a0d6c781f2a7bd201f262862400da5",
+    "data/S0022407316306173-mmc1.zip": "2ce8f18d0ea9acfb81ec1163689e0f856a993672481d4ca721e18d9a728ea1f4",
+    "data/coyute.npz": "7f07c765d2cdad3b481de71fad77781de4a1eaa2d7df9afb2ab6434cacc0c09f",
+    "data/exomol/14N-1H3__CoYuTe.pf": "671bcb85a59500feaee1898f49c64e590c5cb0bbe565b12bf00df0e460627b68",
+    "hot_ammonia.py": "48933addc3e30caed31110d3b65ca12bc7664f8abc151ce91d2a9d8d5fa54211",
+    "mceg/evidence/lab_lines.csv": "5cd5045acc7c5a3acb7c2bd35e4c91364f15a82202848a3238a302a0d46962b0",
+    "mceg/evidence/nh_anchor_fit.csv": "6b97f3b3fb409471cf223d7281c6bbce8139db76ce744efd2a78788ab9340a36",
+    "mceg/evidence/nh_hot_pair.csv": "7d6c65a6371d6d5edcfd0e45d416f93071d1db656c7b726608d6af6e7a445f34",
+    "mceg/trials/43edac79c8914f38b2055fb5dc31c9da/finish.json": "8061361055334a1dbce45286a5b90b243269e43f796a9980454f3f1c86822c6c",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 262144,
+  "parent": {
+    "finish_sha256": "8061361055334a1dbce45286a5b90b243269e43f796a9980454f3f1c86822c6c",
+    "trial_id": "43edac79c8914f38b2055fb5dc31c9da"
+  },
+  "referenced_inputs": {
+    "data/NH3_45.npz": 168174521,
+    "data/NH3_45_weak.npz": 34761793,
+    "data/S0022407316306173-mmc1.zip": 12747506,
+    "data/coyute.npz": 91532564
+  },
+  "scope": "Recompute pairFTIR from its original hash-checked source snapshot and shared inputs. Compare each numerical product with its recorded digest. The handoff checks both baselines directly.",
+  "settings": {
+    "atol": 1e-08,
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "rtol": 1e-07,
+    "snapshot": "43edac79c8914f38b2055fb5dc31c9da"
+  },
+  "started_at": "2026-12-22T00:19:59.657227Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "5f5f197510f6490a8021e1da4cbb8fde"
+}

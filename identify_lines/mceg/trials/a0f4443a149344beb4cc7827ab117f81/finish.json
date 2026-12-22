@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T07:04:49.160866Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "active": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "entries": {
+      "unit": "1",
+      "value": 6143.0
+    },
+    "lists": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "ions.npz": "e6cf743abccc29eb30693fb82410a4b30dd531ae83cb3708264f6a334ab9d667",
+    "ions_counts.csv": "84824c4beb8c71814862932be7bb20dcb852f7fbc367cc1e3a87029d12b4888d",
+    "ions_limits.csv": "0df05f24d3e758db84467e3e6fa434f786bd28bbefbd372dbef9cd4cb675239b"
+  },
+  "start_sha256": "d105cb9f4843e1cab97f916c80a658402bf3272e5a0165f8e5b4507d97c42375",
+  "summary": "Eight further ExoMol lists yield 6,143 entries in the interval and three active ionic templates. The H2+ file is HD+ only. For OH+ and the HD+ proxy, even the ion chemistry caps give negligible thermal absorption. No FastChem abundance for HeH+ is assumed. Three lists have no lines in the interval.",
+  "trial_id": "a0f4443a149344beb4cc7827ab117f81"
+}

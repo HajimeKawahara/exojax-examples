@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:21:28.383891Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "common_equal": {
+      "unit": "1",
+      "value": 835.0
+    },
+    "n": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "sharpen": {
+      "unit": "1",
+      "value": 40.0
+    }
+  },
+  "outputs": {
+    "nod76All_fits.csv": "79633f0335cf38350ce63f842563b678a85b0f85dec2c733dde667bd9bc5d0eb",
+    "nod76All_profiles.csv": "5fcc8c4a10ce6698f7a74dea019303ad62cec963111e8e83fd4501dc2d7f7716",
+    "nod76All_scores.csv": "b04f9b1a94ca9aba377a2f0c6bd0f794126df588b2c92bef8fe3d0c8833c24fe"
+  },
+  "referenced_outputs": {
+    "nod76All_profiles.csv": 7603474
+  },
+  "start_sha256": "45759276c22fad75cc88d1fa485893142ed73dd79934528ec9e1d95efbe2e680",
+  "summary": "Holding both additional sites out restores all 835 parent scores. One control per calibration has fewer than 12 pixels. The 2.34201 sharpening helps 40/42 for all three calibrations. At 2.34465 the counts are 21, 21 and 18 of 41. Parameter bounds are active in 48/126 fits. These are sensitivity checks on shared data.",
+  "trial_id": "797637ad8ba8499792800a4967613d99"
+}

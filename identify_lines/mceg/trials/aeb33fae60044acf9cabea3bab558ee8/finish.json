@@ -1,0 +1,25 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:00:46.690397Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "lines": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "exact79_A.npz": "882a8621438ee5ccef8482496a591c8a23f0ebcfb635e34ad72ea38ed83ffcf5",
+    "exact79_B.npz": "fb890e29311c5ba5f231fa2c94b5603ec7202112156187178b18ff207b78dc33",
+    "exact79_lines.csv": "e3dd4b3821695b64147b63b7c02d5930d5b47f15d40758f5b2b8db5e149e8bc0"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "6c94ef92ce7cd0b874a7890497015dfca018407e87127119416f969bb7b7a8d0",
+  "summary": "The 2.242769 micron branch member produces peak flux increases +0.00645 and +0.00490 for a 7.64 percent intensity reduction and +0.00396 and +0.00432 for 18.45 percent less pressure width.",
+  "trial_id": "aeb33fae60044acf9cabea3bab558ee8"
+}

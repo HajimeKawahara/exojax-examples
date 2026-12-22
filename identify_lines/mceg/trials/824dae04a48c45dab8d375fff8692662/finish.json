@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T07:06:56.852832Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "entries": {
+      "unit": "1",
+      "value": 1972456.0
+    },
+    "lists": {
+      "unit": "1",
+      "value": 3.0
+    }
+  },
+  "outputs": {
+    "oxide.npz": "22dd182577c9d1dac848dde295eee8fa63f69ac51f977dbd2baf6ef5b577c7d8",
+    "oxide_counts.csv": "a090e478aeeb6589725ddabd0b0f4f596c9473f7c27d79850f17997611d44b60",
+    "oxide_limits.csv": "b7fab5631d95fd43764a14e46da5578ca85938a062f354f570140b295bbb4309"
+  },
+  "start_sha256": "47063eafe716ecb923e4532fa37f6738654d25ec89ca5f6baa4cbd3589db2c97",
+  "summary": "NS, NaO and PO have 1,972,456 in-band records. With the FastChem rainout caps each core estimate is below 4e-9. Unrestricted atomic inventories give maxima 0.00894, 0.00487 and 0.00073. Large required abundances make these implausible thermal carriers.",
+  "trial_id": "824dae04a48c45dab8d375fff8692662"
+}

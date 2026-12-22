@@ -1,0 +1,31 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T00:22:23.171034Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "byte_identical": {
+      "unit": "1",
+      "value": 1.0
+    },
+    "max_abs": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "products": {
+      "unit": "1",
+      "value": 1.0
+    }
+  },
+  "outputs": {
+    "repPairFTIR.csv": "5e04d6c771b4d6facb511d19e5461069898c8dfb41abfab6df5f5d48ba597bac"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "e0bc6d07a751054e8d3b666238b54b3dbdd76df1cd4c5444936455546ee7a3b7",
+  "summary": "Recalculated pairFTIR with the original source tree. 1 of 1 products have identical SHA-256 digests. Maximum absolute numerical difference 0.0.",
+  "trial_id": "5f5f197510f6490a8021e1da4cbb8fde"
+}

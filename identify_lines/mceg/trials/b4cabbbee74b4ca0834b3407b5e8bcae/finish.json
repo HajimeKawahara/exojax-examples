@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:18:51.882928Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "kept": {
+      "unit": "1",
+      "value": 32.0
+    },
+    "profiles": {
+      "unit": "1",
+      "value": 32.0
+    }
+  },
+  "outputs": {
+    "rrRed86_fits.csv": "a16fbd2a75fc18494563722785dece09be3646ef9effaa9a1fd1b7d719d079f3",
+    "rrRed86_profiles.csv": "65f8f532635276c4bc0a7390c898102365064f5356da00ebc03becc84fd8ef6d",
+    "rrRed86_scores.csv": "90252e36c561ab3ebcae162642feb79b5e91380c9af8ccf47841b06400475088"
+  },
+  "referenced_outputs": {
+    "rrRed86_profiles.csv": 1986030,
+    "rrRed86_scores.csv": 2090695
+  },
+  "start_sha256": "6c4ae2711cd3a9c397c0c7b0e7fa66c2b1c1066c1b4c0a13bece0d47dfe27adf",
+  "summary": "At transmission of at least 0.85 and two or more core samples, keeping the four central H2S lines beats omission in 32/32 later profiles at every tested abundance, spanning six dates. A 10 percent increase in all local water lines beats doubling the four in all 32 cases. No 2018 spectrum meets this core cut.",
+  "trial_id": "b4cabbbee74b4ca0834b3407b5e8bcae"
+}

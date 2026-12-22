@@ -1,0 +1,51 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u lamp_subset.py",
+  "expected_outputs": [
+    "lamp_2018.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "data/lamp20180421.json": "ef2c114424c1d77d45bdbd10a4ee44256099d3a42dfff7658d49b613f5a47f12",
+    "data/lamp20180421.tar.gz": "af33095c7e4eb88db8ace407c08796714961b662f4c3bc8a904e56a34072c3b0",
+    "data/lamp20180501.json": "ff5bfa9e8b6d0619a74cc2e5cfdeeb828c953b944c1d19e13134725cd5a66341",
+    "data/lamp20180501.tar.gz": "e043500c74b790d51e1988e01f2dad6abf601dacac8b75430a8114d5f5e3e566",
+    "data/lamp20180507.json": "2e1107ed525664f79444d31acc18f6e8ec4174e84b687a3315fcdfa822cd8ef9",
+    "data/lamp20180507.tar.gz": "c0316d1ec7ddc79b03ad6b6c0436f36d5012b258ce98363e9b688b986ffee296",
+    "data/reduced_log.csv": "24675ce77e23139bf43309e4fcf9a9dc9487dae561697cee9d039516636a736a",
+    "lamp_subset.py": "53830a6c9319e167e72e3ccd3809280c883ce1f44750294546492a1ae455dcec",
+    "rr_flat.py": "a25183ef83ccc54965697769a2a9982403afca2ab28e282fa69ad8eedd1f80ad"
+  },
+  "max_object_bytes": 262144,
+  "parents": [
+    {
+      "finish_sha256": "a5b6d826e0221acd15071bb4270167c5196e7c099a1606f51f4ab0d74da75ec5",
+      "trial_id": "c167c097b4c6429a914ad80fa3bf9774"
+    },
+    {
+      "finish_sha256": "a34c0bcb3eb8ba0904deb4d4b5acb26853cf889d12d73412c697dda258893b66",
+      "trial_id": "e90a52156f1643edbbb47f2c0fc3b87e"
+    }
+  ],
+  "referenced_inputs": {
+    "data/lamp20180421.tar.gz": 36803784,
+    "data/lamp20180501.tar.gz": 36836147,
+    "data/lamp20180507.tar.gz": 36948498,
+    "data/reduced_log.csv": 7985413
+  },
+  "scope": "Check the hashes of the two retained K-band calibration members for three dates spanning the 2018 campaign. Extract an independent lamp profile in the overlapping orders.",
+  "settings": {
+    "backend": "CPU float64",
+    "dates": "20180421 20180501 20180507",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "orders": "81 82",
+    "program": "GS-2018A-Q-114",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T23:33:29.778538Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "76b7f9d1f7764d94a325eba7d2fc2687"
+}

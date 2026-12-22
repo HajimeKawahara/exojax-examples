@@ -1,0 +1,44 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:02:12.058159Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "dates": {
+      "unit": "1",
+      "value": 12.0
+    },
+    "epochs": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "median_shifted": {
+      "unit": "1",
+      "value": -0.1136
+    },
+    "orientations": {
+      "unit": "1",
+      "value": 252.0
+    },
+    "registered_negative": {
+      "unit": "1",
+      "value": 21.0
+    },
+    "visits": {
+      "unit": "1",
+      "value": 21.0
+    }
+  },
+  "outputs": {
+    "edge_offsets.csv": "0c56ce1569245190628bd142931f1afcb5e8a4d331e8fb312a1e0754f330b136",
+    "edge_register.csv": "996aef329c2df54378732c56f15fae05aad4a810d8f695c61396500d8fba849b"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "43048b47edc39f12db50bcfcc4f96843b6b2b1e43de916d3a17bb01e08e680d3",
+  "summary": "Both exposures in each of 21 RRISA groups have positive 1.78081 contrast across 12 dates, vs 21/21 negative PSF contrasts after alignment (median -0.1136). All 252 off-target A/B high-pass correlations in the six orders are positive and prefer this orientation over swapping over +/-5 km/s. At m100,m101 median zero-lag correlations are 0.782,0.823 and median lags -1.5,-1 km/s. All nine +/-2 km/s independent trace settings retain a negative median from -0.198 to -0.048. The two exposures in a group share the RRISA reduction.",
+  "trial_id": "db2f515731414338b9b91391bfa2bb0a"
+}

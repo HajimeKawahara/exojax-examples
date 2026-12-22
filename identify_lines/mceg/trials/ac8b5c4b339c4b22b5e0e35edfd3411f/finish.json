@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:45:26.162160Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "A_NH3_ppm": {
+      "unit": "1",
+      "value": 1.89446
+    },
+    "A_gain": {
+      "unit": "1",
+      "value": 0.483
+    },
+    "B_NH3_ppm": {
+      "unit": "1",
+      "value": 3.81138
+    },
+    "B_gain": {
+      "unit": "1",
+      "value": 0.044
+    }
+  },
+  "outputs": {
+    "trHITEMP81_fits.csv": "2d0c4c4a6597577f0ccdcb4a276a39a2df458a35a364ababc60a017801bb561a",
+    "trHITEMP81_samples.csv": "5383871577dd890601dba804d4f192b9ff78488dadca02d2fc5582a9abe9e96a",
+    "trHITEMP81_tests.csv": "912aed8b7259ed08d3f3c64d9f004685a0128da2f594a05e4170dc658a0ccfe3"
+  },
+  "start_sha256": "44b9f686854c5893c6f64eb1df6b921587428504114035672c8ec6704168a71a",
+  "summary": "The off-target fit selects NH3 at 1.89 and 3.81 ppm. Removing the precise NH3 subset worsens both independent line shapes. Omitting the less precise subset raises the center by 0.015 and 0.028 but the projected gains are below one. B reaches the cloud bound, and the missing core flux remains unassigned.",
+  "trial_id": "ac8b5c4b339c4b22b5e0e35edfd3411f"
+}

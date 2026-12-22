@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T10:15:38.953139Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "modes_A": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "modes_B": {
+      "unit": "1",
+      "value": 29.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 101.0
+    },
+    "peak": {
+      "unit": "1",
+      "value": 8.891802737553967e-06
+    }
+  },
+  "outputs": {
+    "local101_A.npz": "49cef8107ec256dad06ed70c490fd56c4ca6c19373651d226db80ebd520c014c",
+    "local101_B.npz": "ca33facd4a2f1b73ae05e6f7cfbb21979c76ababf237e11f42bf701edb451e23",
+    "local101_controls.csv": "2ee79ed47aa8e203c21f53045c8483b6d5c07d34d9ad7285a997134761c3ba0c"
+  },
+  "start_sha256": "272153c8cf3a9e397a1734a55d793ff1ffcc79cf01c4effa0fa9aa5dc022d15e",
+  "summary": "Order 101 preserves 29 and 29 local response modes for A and B. Maximum normalized flux changes relative to source101 are 0.00000889 and 0.00000254. The contributing abundances and pressure widths are nuisance fits, and different components can have different calibration errors.",
+  "trial_id": "3a110d0aabf74de0ac35707ec01b251c"
+}

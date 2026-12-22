@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:45:00.048417Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "joint_positive": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "main_A": {
+      "unit": "1",
+      "value": 182.02
+    },
+    "main_B": {
+      "unit": "1",
+      "value": 84.29
+    },
+    "windows": {
+      "unit": "1",
+      "value": 6.0
+    }
+  },
+  "outputs": {
+    "pinLink_fixed.csv": "bd6658e745dfd1d234753f0188aafbb0633f2889ee2fe76c5a58ed5c0a20c203",
+    "pinLink_samples.csv": "2457f211b02c8ced04c51c92bca7bc78997a3965072c15d92cf900656ba402b8",
+    "pinLink_scans.csv": "0cb9724c18e3633591b8ed73f2f5a0530a08dd0e450b165085691e4cc35194de"
+  },
+  "start_sha256": "90a26aec2c4a6db59f4313a0d9777d1dc721049b2b1f03c1b09a6f1ee1aeb3c4",
+  "summary": "A 203836 rotational estimate propagated through 642.64077 cm^-1 and two virtual spin splittings gives gains 182.02 and 84.29 at 1.742305 um. Four further windows at 1.592589, 1.607280, 1.750640 and 1.995506 improve the reference in A and B. The 2.003437 window fails. The B direct fit is worse at 1.750640. This is a linked hypothesis in conflict with the absolute W2024 terms.",
+  "trial_id": "40c14f09de9f486abfab48ea158e2925"
+}

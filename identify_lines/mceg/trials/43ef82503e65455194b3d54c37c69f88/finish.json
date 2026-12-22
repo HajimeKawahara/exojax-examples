@@ -1,0 +1,41 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:39:51.838184Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "gamma_wing_A": {
+      "unit": "1",
+      "value": 0.0194
+    },
+    "gamma_wing_B": {
+      "unit": "1",
+      "value": 0.0082
+    },
+    "linked": {
+      "unit": "1",
+      "value": 42.0
+    },
+    "other": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "proxies": {
+      "unit": "1",
+      "value": 51.0
+    }
+  },
+  "outputs": {
+    "standard_cores.csv": "246f4af7ba9b533307e76f5b9759b030f3ca6c1b3eb6eec1cec0cc6c2d77be4d",
+    "standard_links.csv": "0844d61176c6c0aec64a882bfd0325c73ff657d2ecbc70668396e1e4664f850e",
+    "standard_profiles.csv": "7fa1e8b61393bf933acca21f9f950db73d5ed0aaa82aff030fb758896a0162c9",
+    "standard_subsets.csv": "88959951f2fd1df48db6e85e14e8c28f255df7551ef60983a582843332f94d90"
+  },
+  "start_sha256": "08cc57ec1561b0ab5c32821d50d28949631d7e868b8e1c83b7134be62bd8b535",
+  "summary": "All 93 names, dates and barycentric velocities match. For 42 spectra standard identities follow RRISA groups directly and agree with the nearest of the six candidate stars. Using the flagged stars as an exclusion proxy reduces wing RMS at Br gamma, but predicts only 0.009 of 0.037 in the A core. It fails at Br delta. The other 51 identities and exact original coadd weights remain unverified.",
+  "trial_id": "43ef82503e65455194b3d54c37c69f88"
+}

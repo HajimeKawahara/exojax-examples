@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T17:45:10.614435Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "degree": {
+      "unit": "1",
+      "value": 55.0
+    },
+    "lines": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "jThirteen79_A.npz": "ba6270296f51fdbab0cf3054f29703a825dd715aaf4b851e272107f4df159132",
+    "jThirteen79_B.npz": "ec2057c056d71144cf4e0e722e1b52b382a31817414a3acd221d8a74e285880b",
+    "jThirteen79_controls.csv": "3936ac4d3f8a4e5a37c51f9fb3bb42b3936e71796a57f298e67458a82c8744a3",
+    "jThirteen79_lines.csv": "4578fe17fd8d7bf53f6db44e918fbd51e140c4e4ff9d23bd50ba4ab4a178d400"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "4eaf6f56153ef7edc76169ea2d3f3940e17a166a8add7ae2f5d5c28a981edde1",
+  "summary": "There are 2 selected lines across both spin components of the J=13 doublet. All endpoints have at least 55 links and the largest network displacement is below 0.001251 inverse centimeters. The 203755 and 186532 components cover the blue side of 2.24378. The A sulfur abundance reaches its upper bound.",
+  "trial_id": "be4c99f0cbe7457eb0b0dd06f42346a6"
+}

@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:07:43.516455Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "accepted": {
+      "unit": "1",
+      "value": 676.0
+    },
+    "median_R": {
+      "unit": "1",
+      "value": 41833.0
+    },
+    "sections": {
+      "unit": "1",
+      "value": 992.0
+    }
+  },
+  "outputs": {
+    "instBlue.csv": "710171ad09e2be1c412f9f08bebf70bb6cea2c73f26d556ba005b00d398c7b39"
+  },
+  "start_sha256": "93801bf09adcea3d686c53ba72d79f3926b843510b3d2fd22096205ef50ebfa3",
+  "summary": "The local R measurements on A0 stars pass the width, calibration and scatter checks for 676 of 992 sections. Accepted counts and median R per order. 112 93/124 at 41943. 113 66/124 at 38125. 114 124/124 at 41244. 115 12/124 at 50953. 116 15/124 at 40412. 117 118/124 at 42603. 120 124/124 at 42522. 121 124/124 at 41732. Sections overlap and adjacent science spectra may use a common standard.",
+  "trial_id": "d2717181a75943d78c03fb86c8440cfb"
+}

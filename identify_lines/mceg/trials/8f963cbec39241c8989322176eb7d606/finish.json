@@ -1,0 +1,33 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T05:20:51.993764Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "nights": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "positive": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "trials": {
+      "unit": "1",
+      "value": 10.0
+    }
+  },
+  "outputs": {
+    "br_gamma_fits.csv": "83fea27eae61cf0d531102c880e104af4dd6f4a82a1e27447ae57e8680004445",
+    "br_gamma_profiles.csv": "e8d6e527dbce568a62c800e51ce1effdb9a5a3eb1b72ea8e44a7bac4d380ff33",
+    "br_gamma_standards.csv": "a40ec438aad9e640873751df90b53b715d049f3383f7d176ea5b28460493a7af",
+    "br_gamma_tests.csv": "6e22233987203d5cfd6c4c5d3f0277003a97a22baebb21b585084d1fced27200"
+  },
+  "start_sha256": "f69ca3390316e1a8d9273e319df245fd2ee8b95f4ff96826f224314df97f3834",
+  "summary": "At 0.85 transmission the two CRIRES+ nights both have negative core residuals for either sky method and reference. IGRINS predicts +0.022 to +0.033. Raising the cut to 0.95 removes almost all core samples. The split hits a bound on Jan 2. The IGRINS feature is not reproduced and its specific foreground origin remains unresolved.",
+  "trial_id": "8f963cbec39241c8989322176eb7d606"
+}

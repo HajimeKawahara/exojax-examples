@@ -1,0 +1,35 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:58:26.714170Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "narrow": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "spectra": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "weaken": {
+      "unit": "1",
+      "value": 7.0
+    }
+  },
+  "outputs": {
+    "esoExact76_fits.csv": "0814c7266e9680ffc15bcfc8b659bce81d677baa9a65a6f4e084e8b3d6cdf928",
+    "esoExact76_profiles.csv": "c324e41e74ac982e8fd405b36ee431f36312ec50425671cae5c5d8d17f0dc8fa",
+    "esoExact76_scores.csv": "03f82edc57ee696d6b264c276e6d9d300bf828dda6eefe4f9fb0933a4dd67479"
+  },
+  "referenced_outputs": {
+    "esoExact76_profiles.csv": 2068931
+  },
+  "start_sha256": "db7c8ed5a6079cb92d4e16e7029fe271b677785523e281b00b66997f913c30ca",
+  "summary": "For 137511 the exact width and intensity reductions each help 7/8 dual extractions, with median changes +0.0110 and +0.0067 against +0.0077. Narrow apertures give 6/8 for the width and 7/8 for intensity. One visit.",
+  "trial_id": "706f85042c5546ed9476d3d61d7bb668"
+}

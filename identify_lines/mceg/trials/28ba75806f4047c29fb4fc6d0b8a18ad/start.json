@@ -1,0 +1,46 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u edge_repeat.py",
+  "expected_outputs": [
+    "edge_repeat.csv",
+    "edge_repeat_orders.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/each_epoch_spectra.zip": "16977a56576039a1ac69c4991ca68f40455fcf426ea8c6322589100ef77ea03f",
+    "edge_repeat.py": "f7ee9ec4fd9db249e70576bf933049d7927222fadaa81e3f98a562494232e05c",
+    "epochs.py": "67ec35361fa87aeb96b1340ddf306ea02146908be8d8c63b37d1b612f2b59443",
+    "mceg/evidence/standard_links.csv": "0844d61176c6c0aec64a882bfd0325c73ff657d2ecbc70668396e1e4664f850e",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "204c002bc0f0fbec134bccb5dccb93b8ee40c3323c3b47bbb1aea9251d898b13",
+      "trial_id": "db9e5e1d845d47798d5f2ac8a79bf3f9"
+    },
+    {
+      "finish_sha256": "95ef556c9cf9f3e25ef2be17875eeafae31c0cb9e46209a2eb5297a5c550bf6b",
+      "trial_id": "23e09c9289bd47678ca2591fbdfd9ac8"
+    }
+  ],
+  "referenced_inputs": {
+    "data/each_epoch_spectra.zip": 448999931
+  },
+  "scope": "Predict the 1.78081 micron difference between 101 and 100 without an atmosphere or fit, using other simultaneous H orders at the same array columns. Exclude both target orders and nearby Table 4 sites.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "min_control_orders": 5,
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "velocity_guard": 110
+  },
+  "started_at": "2026-12-21T18:18:32.865634Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "28ba75806f4047c29fb4fc6d0b8a18ad"
+}

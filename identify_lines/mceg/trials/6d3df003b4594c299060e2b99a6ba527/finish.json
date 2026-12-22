@@ -1,0 +1,41 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T14:29:03.136160Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "max_dA": {
+      "unit": "1",
+      "value": 0.01688
+    },
+    "transitions": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 5.0
+    },
+    "wing_improvement_173": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "wing_improvement_234": {
+      "unit": "1",
+      "value": 0.0
+    }
+  },
+  "outputs": {
+    "wing_lines.csv": "b56b6b64f19dc83dc4b92b688ca8b62324884c297f11adf8e37d7e1cacb4d799",
+    "wing_scores.csv": "81ab4f443b8e0a8bd409183f793e88325905565624bc353e5477c7737a361be6",
+    "wing_transfer.csv": "dee6da5cf90b185eb769bc32cb317a70213493a9e1f0ffa7799d262944b5e821"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "2980046819684e42d93b6328a5385ed6756954a623d904a70616f3080f3386e7",
+  "summary": "All six label-matched HITRAN centers agree with the W2024 differences to <1e-6 cm^-1. Einstein A deviations from POKAZATEL are below 1.7% for HITRAN and 1.9% for UCL. At transmission 0.85 after fitting a constant per wing, width changes trained on the opposite wing in other seasons improve both wings on 0/20 dates at 1.73535 and 0/17 at 2.34465. The maximum is 4/20 at 2.24378. These tests do not supply a common width correction.",
+  "trial_id": "6d3df003b4594c299060e2b99a6ba527"
+}

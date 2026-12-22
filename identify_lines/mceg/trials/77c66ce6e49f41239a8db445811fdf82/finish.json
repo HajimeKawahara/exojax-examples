@@ -1,0 +1,49 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T22:17:20.735802Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "core1": {
+      "unit": "1",
+      "value": 0.000263934238775
+    },
+    "core2": {
+      "unit": "1",
+      "value": 0.0012853830545
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "positive1": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "positive2": {
+      "unit": "1",
+      "value": 7.0
+    },
+    "sites1": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "sites2": {
+      "unit": "1",
+      "value": 20.0
+    }
+  },
+  "outputs": {
+    "rrHybrid78_fits.csv": "69838a4e6f56eb99279919b9c8a0ab82f11a46a253ab2642837571ce75a63472",
+    "rrHybrid78_profiles.csv": "80d2686280cdcbfc8b6efaaf36f84fae940b257ff747dcbca132d5ff837c6fda",
+    "rrHybrid78_scores.csv": "0389d687d5c389faf8759d975a3bff61b70e0aacba9daf9488087b91be8906d2"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "19da8b8b5ae6649f44ed2ad89422ef4f416c769a9a95faf3fe07cfa3301b7101",
+  "summary": "The joint prediction uses the fixed terrestrial minor fraction, strict main-line exchange and the native water widths. Require at least two central pixels. Compare to native MM on the same controls. At 2.29338 and cut 0.85, median change 0.00026, positive gain in 2/20 dates. At 2.29393 and cut 0.85, median change 0.0013, positive gain in 7/20 dates.",
+  "trial_id": "77c66ce6e49f41239a8db445811fdf82"
+}

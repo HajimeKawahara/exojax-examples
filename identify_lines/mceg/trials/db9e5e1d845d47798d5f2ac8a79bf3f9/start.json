@@ -1,0 +1,40 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u edge_motion.py",
+  "expected_outputs": [
+    "edge_motion.csv",
+    "edge_columns.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/each_epoch_spectra.zip": "16977a56576039a1ac69c4991ca68f40455fcf426ea8c6322589100ef77ea03f",
+    "edge_contrast.py": "67e6a2ad5c15e7bdc56c94b9885e5688d47f039730c6f35674fc0b6d0365f18e",
+    "edge_motion.py": "18e2a068e042644b2c286ac9ed20ca6b9ab4e4de1cedaf7eb1255645989e2402",
+    "epochs.py": "67ec35361fa87aeb96b1340ddf306ea02146908be8d8c63b37d1b612f2b59443",
+    "mceg/evidence/standard_links.csv": "0844d61176c6c0aec64a882bfd0325c73ff657d2ecbc70668396e1e4664f850e",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542"
+  },
+  "max_object_bytes": 1048576,
+  "parent": {
+    "finish_sha256": "1e333db68f5618f6d76690ff96d35aec33594df41c8b6268f64075c56db38241",
+    "trial_id": "049178bec77e4dcdbb19ac354a3dd50d"
+  },
+  "referenced_inputs": {
+    "data/each_epoch_spectra.zip": 448999931
+  },
+  "scope": "Compare transfer of the measured m101 minus m100 log A/B contrast from 12 spring dates to 17 later dates at fixed column, observer velocity and stellar velocity. This follow-up uses retrospectively chosen bands.",
+  "settings": {
+    "backend": "CPU float64",
+    "column_start": 1973,
+    "column_stop": 1999,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2"
+  },
+  "started_at": "2026-12-21T18:05:12.487746Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "db9e5e1d845d47798d5f2ac8a79bf3f9"
+}

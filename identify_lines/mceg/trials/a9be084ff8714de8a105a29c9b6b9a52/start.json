@@ -1,0 +1,43 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python order_overlap.py seam118 local118 local119 1.51877",
+  "expected_outputs": [
+    "seam118_A.npz",
+    "seam118_B.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "data/local118_A.npz": "60b8bb367b875bedadd295841451d7005592c97683f2b8844506989cc24d1eef",
+    "data/local118_B.npz": "b1632d8afd0ec33643b571548924ba94edd2cd2f7e13d14891786ea194d6db91",
+    "data/local119_A.npz": "a071d7845b9bd38a9dfdc6d5b65f267ae90d98fca8d7d4df7527896ab8dc46c5",
+    "data/local119_B.npz": "97d4cb247dfaf0ac7eeab198b491f631ed1e289bdbd214508a64398265ea5379",
+    "order_overlap.py": "4c2ba724d55da1d34b3c94b0c2d8eb88da2a83afab801fb2f882fdcd11fa4b9e"
+  },
+  "parents": [
+    {
+      "finish_sha256": "244357de88d11bc7ed813d93330e234c76f5d7064b21111c94737586a864c4fa",
+      "trial_id": "fec84c81522a43bbadacdcc2642aca7d"
+    },
+    {
+      "finish_sha256": "77ac5721a620b6fd594f85a377927b20ecd5761587c3fad694ae8325e90a694b",
+      "trial_id": "6b618078a7874d6e9b7942b8e5a397b8"
+    }
+  ],
+  "scope": "Keep the redder model throughout the protected edge window in both orders. Join continua only on the model overlap and carry independent blend uncertainties from both sides.",
+  "settings": {
+    "backend": "CPU float64",
+    "blue": "local119",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "join_end": -140,
+    "join_start": -300,
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "red": "local118",
+    "target": 1.51877
+  },
+  "started_at": "2026-12-21T10:36:24.563400Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "a9be084ff8714de8a105a29c9b6b9a52"
+}

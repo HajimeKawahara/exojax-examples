@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:10:40.357262Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "A_rms": {
+      "unit": "1",
+      "value": 0.07758
+    },
+    "B_rms": {
+      "unit": "1",
+      "value": 0.06247
+    },
+    "min_controls": {
+      "unit": "1",
+      "value": 1209.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 72.0
+    }
+  },
+  "outputs": {
+    "ctrl72_A.npz": "d0b5b7b8247eb5aeeb88b2b2387330fa7d55443a9f744fb7cc9a244aa1dc3bba",
+    "ctrl72_B.npz": "13c8301994da004ebae58ba1cc46bf22b4cfe2422a216292de833d2adc9ad8eb",
+    "ctrl72_controls.csv": "cf4453b989941dfed8a6618f9487e97e0d52edef493a379228540feccf93a996"
+  },
+  "start_sha256": "b199020638921126c86b831493281956abb97bb19502d42ebe3a47deaba547cf",
+  "summary": "Order 72 uses 1209 or more control pixels, with RMS 0.07758, 0.06247 for A and B. 28 and 28 local uncertainty modes. Ammonia omitted. The HITEMP selection is incomplete below 4050 cm^-1.",
+  "trial_id": "a85fed99aed84587b56424ad2d19fef6"
+}

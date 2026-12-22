@@ -1,0 +1,91 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u unlinked_review.py uKmid uKblue uHred uHmid uHshort uKlong uKco uK82",
+  "expected_outputs": [
+    "unlinked_predictions.csv",
+    "unlinked_records.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/W2024.zip": "8739a8d2bb057f3089148e95ba5f0deb9bc1ad8fae415e8c84f2b60ebd4be5bf",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "mceg/evidence/network.csv": "e8a40f304f0b4152d44a6633a8224bfa3aff95f7a9286bd0ad307e489aef0a49",
+    "mceg/evidence/uHmid.csv": "86076861c247ec47eb35dde64a0a6f5cdc38892ab0aa5a59c65dbffccff96676",
+    "mceg/evidence/uHred.csv": "888e0f60040e876a7324fbf6977549e6249151f33f897e20ea22ec7e168196e1",
+    "mceg/evidence/uHshort.csv": "0fe3ed750cca077d1fff6f79ad9c8ac9b4156fd66e2113b0465068633a9c118b",
+    "mceg/evidence/uK82.csv": "f624521cd8694524e4051f33d089628179bb27ec3f4ea7991093e2cc3434744a",
+    "mceg/evidence/uKblue.csv": "122022b009052f9e3dfccf45d93dc0b0cefb2c721043bcbd4b6c0dd6069741c7",
+    "mceg/evidence/uKco.csv": "e6aa3baa8bc1f6bc43bf22cd80bc81c0f10e4080bd6c9b915695acd9179a65ec",
+    "mceg/evidence/uKlong.csv": "58e02f9b7262953bc70cc0c0e3e9ac3eee08d9e38e9e22167a9e6b26fb91e60b",
+    "mceg/evidence/uKmid.csv": "51d050df50d59feefbf612df0e2c53abde72c788747ac11b6277c47bcf811d16",
+    "mceg/evidence/unlinked_lines.csv": "66bc170eacef6dc532fb88ed96f80d191985a1b7d26499d3150022c78696b1de",
+    "ritz.py": "f0142da3594c59674e5a5c656caedbc6c28285c0742362d21b9072cae03c23a1",
+    "unlinked_review.py": "460ad7410308866c9df119c755dfa1b4b7827678b00c7ee00389bf4c43a58825",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "a9d322ea6ec6b72075791ba71c54db2d6d357c34f4ef457a9edd5da99c5d8c1e",
+      "trial_id": "bcc55c6170724985bd002747f829314f"
+    },
+    {
+      "finish_sha256": "3c4ab26d3a0e76981a16a1746229bd85a4fefb86c05dab6c7d2aea8dd889c616",
+      "trial_id": "7fda67725e9b42a492576f39289ca59b"
+    },
+    {
+      "finish_sha256": "0a97aae97ad08b477e1148df80fff16d0829fd24625fcd69c54747d87c976b96",
+      "trial_id": "f6362089bbbf44368ef90b2e13679315"
+    },
+    {
+      "finish_sha256": "6137681db18a1c04c0676841eeb62dee97d1b588ecc518ebbf3ae7b273e1bca0",
+      "trial_id": "f79a5fd933954996843cbfc5de37b771"
+    },
+    {
+      "finish_sha256": "7d4b1b5f129b216f8749e6361c06ca77b9ed4a7d8d62e1c36caeebd80d798ab1",
+      "trial_id": "a3e8cec5c4f64ac68aaf5a1ab76b9ef9"
+    },
+    {
+      "finish_sha256": "bcef6104e96cabb1908957fbd33aaaeec0988d2ff04cb1c46fdfcfd39a4992e0",
+      "trial_id": "bcb9ebeab0e74faeb6ebb455dfc402c3"
+    },
+    {
+      "finish_sha256": "83279a7424d36d183de5bdb2aa8129bd8a4e1928cfe77cb439bf66b28368134c",
+      "trial_id": "3dae0d6a0fab408f9a956809b63ce6a3"
+    },
+    {
+      "finish_sha256": "38c010a3605d65d5c638d6ecdd88eee3418d75caf77afd6ea7e1806e97b62e45",
+      "trial_id": "7d364ade92764fa582a76bbc59598a0a"
+    },
+    {
+      "finish_sha256": "c49e2d8dfef6c5223003d5d6cbc448507731ab6a403114e8551e4a787b663c4e",
+      "trial_id": "41829b5a1eed411d9815b70666de49bf"
+    }
+  ],
+  "referenced_inputs": {
+    "data/W2024.zip": 139494180,
+    "data/levels.npz": 16650480,
+    "mceg/evidence/network.csv": 1104749,
+    "mceg/evidence/uHred.csv": 1389339,
+    "mceg/evidence/uHshort.csv": 1279197,
+    "mceg/evidence/uKmid.csv": 1665017
+  },
+  "scope": "Select shifts by other transitions outside Table 4, withholding a primary site in both components. Compare with fixed references and small-correction controls. Recover invalidated records in W2024 independently by their labels and keep them out of all fits.",
+  "settings": {
+    "backend": "CPU float64",
+    "core_pixels": 3,
+    "edge_kms": 65,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "response_norm2": 1,
+    "training_guard_kms": 150
+  },
+  "started_at": "2026-12-21T14:55:12.525487Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "4a1d10512eb5426eb47f0e52e98ad5e2"
+}

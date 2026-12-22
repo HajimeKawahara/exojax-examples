@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T13:14:17.988360Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "mismatch": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "pair_over_J19": {
+      "unit": "1",
+      "value": 22.0
+    },
+    "scores": {
+      "unit": "1",
+      "value": 629.0
+    },
+    "star_blend": {
+      "unit": "1",
+      "value": 21.0
+    }
+  },
+  "outputs": {
+    "narrowBase_fits.csv": "32133a7e7bac4c54dfd35e801280d0d543f3a3fe506935ad7c26b2cbec399156",
+    "narrowBase_samples.csv": "ad65c46c11e7654cf2baed9d956d28185381047de62e5061d95be8a77b448cac",
+    "narrowBase_scores.csv": "58ec7302926a417f9c6162c9f87ed58814f92d0ae172db899af979dd9a9dc87d"
+  },
+  "referenced_outputs": {
+    "narrowBase_samples.csv": 1678394
+  },
+  "start_sha256": "34d8bb39a69d13f9d671cc28adf655ef7b0662f572552d59e7eace382c129462",
+  "summary": "Cropping the sunspot atlas to 650 km/s before evaluating the continuum removes overflow outside the fit. Fits, scores and profiles agree byte for byte with narrowPair. At 1.500935 the pair plus the J19 correction improves 21/22 comparison stars and beats J19 alone in 22/22. Removing local FeH helps only 1/8 at 1.62739. The 1.78675 and 1.75665 predictions improve 8/8 and 16/16 stars.",
+  "trial_id": "74dc0477a07d44cdaec153d16f9c4807"
+}

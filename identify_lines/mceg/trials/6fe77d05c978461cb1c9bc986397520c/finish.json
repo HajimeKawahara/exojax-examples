@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:07:52.380768Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "n": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "positive": {
+      "unit": "1",
+      "value": 8.0
+    }
+  },
+  "outputs": {
+    "esoExtent_fits.csv": "4ce5156cfac3c1e6c0d91ec845721316fbd4696d14507f84cffcf29aed6e2050",
+    "esoExtent_profiles.csv": "f39dd0fd970b984f04057dc5d8e71ae64263d2a9a4ad66258efc875aa79c014b",
+    "esoExtent_scores.csv": "d334abd4bcf0020f4e0935b0142e9c7b09061359b3fcf9e0a3ed519e03507ed5"
+  },
+  "referenced_outputs": {
+    "esoExtent_profiles.csv": 10612733,
+    "esoExtent_scores.csv": 4323978
+  },
+  "start_sha256": "3a94a250a895471f0d962400e656032ab76246da90ad5745759bd91cf03d3dfa",
+  "summary": "One CRIRES+ night at R=60000 and T >= 0.85 with both sources extracted. The intermediate scale improves 8/8 at 2.32248 but the median core response is only +0.0020 of +0.0285. At 2.352295 only 4/8 projected profiles improve. The 2-0 lobe is outside this coverage.",
+  "trial_id": "6fe77d05c978461cb1c9bc986397520c"
+}

@@ -1,0 +1,30 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T01:10:29.215274Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "other": {
+      "unit": "1",
+      "value": 41.0
+    },
+    "other_levels": {
+      "unit": "1",
+      "value": 41.0
+    },
+    "sites": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "newShort_plan.csv": "4a41852d61ab30cd5fc0f3f27c50259c7248760b4594d328e9bd5df847707760"
+  },
+  "start_sha256": "a08d4e845c1bfa68a3a14558bcb0e1811fae36370591e62ed41480727b3c7ea5",
+  "summary": "Fixed 56 distinct order windows, 41 outside the reserved wavelength list and 41 of those containing none of the earlier family levels. Positions and energy changes are frozen before the flux comparison.",
+  "trial_id": "7a15b901323d40e3a3284797d22793c8"
+}

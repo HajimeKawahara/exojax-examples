@@ -1,0 +1,29 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-20T23:52:35.820817Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "repeat_orders": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "sample_rows": {
+      "unit": "1",
+      "value": 9.0
+    }
+  },
+  "outputs": {
+    "hnear_fit.csv": "cf8ea68140eef53cef13eb3142585afe7a4b39415b1d3d06e5d2c7b06a699305",
+    "hnear_profiles.csv": "75b991117c7dc1e162c8ea0b47955ae8ead182059e712008ca7545c2abb5160a",
+    "hnear_scores.csv": "1ea598c99c51227e18c08ae773ae887da69d24682c3523dceb94d3fb7d51c706",
+    "hnear_tests.csv": "0df6db702d4daea8cab4fc235b498706d0d16e87d61dc6caaa1e99f5849d6d8e"
+  },
+  "start_sha256": "a9bac1d07e91733114aa041b6dd77b779e3f4ca76353acea5c833a5b13accca8",
+  "summary": "The W2024 update for 153353 remains the only clear success in orders 116-119. Applying all large changes worsens 1.51700 in both overlapping orders. Nearby alternatives at 1.51877 are weak. Investigate other line lists and unreliable labels for the remaining clusters.",
+  "trial_id": "8ebcc5542b5249dc92cdd16c5c3690d7"
+}

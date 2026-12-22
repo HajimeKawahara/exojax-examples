@@ -1,0 +1,76 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u mm_opacity.py NHfull 100 55 56",
+  "expected_outputs": [
+    "traceNHfull_100_check.csv",
+    "traceNHfull_100_A.npz",
+    "traceNHfull_100_B.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__H2.broad": "a13eb7976c38b98d08bebcba5b18541a2019e0d6a100b7da33e6ddf17c8ad8dc",
+    "data/1H2-16O__He.broad": "b59df217c7639c2d7c5cd21dbdffdcb3c83d736476053fe6952eaf0af2cf2788",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/Luhman16A_m100_dataandbestfitmodel.dat": "4111676bca9c92c8b328bba5ddfb302757c1d1359cbc9c33b55f06537e5894d5",
+    "data/Luhman16B_m100_dataandbestfitmodel.dat": "bd4a0cddd0367806ecaafe312eae790b27441c4bbbd7408140acc0799e40d659",
+    "data/NH3_55_weak.npz": "b48a34c65dd5ed302db2cb25632369bc6859e0e6abbc5f2a9b841476da789638",
+    "data/NH3_56_weak.npz": "58c1bc31a2c59105c3c3d7305ae63b7a10dff7646200f4b39ad25f93400ba226",
+    "data/exomol/14N-1H3__CoYuTe.pf": "671bcb85a59500feaee1898f49c64e590c5cb0bbe565b12bf00df0e460627b68",
+    "data/exomol/14N-1H3__H2.broad": "7124fd73993c736542ded26a1b0eeb7ae07792c453947686e6125c073675e8bb",
+    "data/exomol/14N-1H3__He.broad": "f2d86928b26821bf341da02b18fb6cf6ab704d370678a4e31eeb9e5037d59150",
+    "data/fig6_panel_c_to_i_best_fit_parameters_in_each_order.txt": "b5b8721fae1b9a9c68330587fd5e742d4e73cf682e99e8f5b365b1a36bcb6b0a",
+    "data/fig7_panel_c_to_i_best_fit_parameters_in_each_order.txt": "c17bc64dd0ea6d49125b48bf4d6f36300ff8972908b1a53f8e59cb36809abe6b",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/op_A100.npz": "d2d5b526188b84de1afe69e1d8acd307f046edd7f041e1a16e0200a74f1343aa",
+    "data/op_B100.npz": "c3a8f0997a92d1a4236ceca9758e6eeac453f0da019c881ceff2aa0ab5b64b10",
+    "data/traceNH3_100_A.npz": "3b21373239f8c52ace91bf7e1bf6a809774c2ee5a1f0c051894f343f1868960f",
+    "data/traceNH3_100_B.npz": "8ce814e0d8a1bf98ef13a0e57ade54f2c8dcf37468dae1936c9591ec2ed304f8",
+    "data/water55.npz": "fb16dfca4255c9d6f4ca194363cef7a87ba15ffd7eb469f0677d362bfb9942b0",
+    "data/water56.npz": "824ae42dc4108c2ecd50a543775a0fdede1e3f1107be2f1cc7c150dbfa9d2525",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hotparts.py": "65469680f47438c83f1ad967e88a25cfacc04f639ddb287f7d2b96325b6f71ab",
+    "mceg/evidence/open.csv": "c65cfe9a4cb855f11e361ccc721d817b4f0386c9bf4fd0fd0f2512e36a79033b",
+    "mm_lines.py": "ed1a508ca116f338a9e3d53d521722ad6c049ca77f7088809b0e6d29b5c7c5b6",
+    "mm_opacity.py": "130dd1526250ed8fda089923531256eab7825baca398abad1a6b958161ffb1a9",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "trace_opacity.py": "4fd79154b82427d8867424058fcb84ad384039ff3c5753d427ffcbcdc121e195",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "parents": [
+    {
+      "finish_sha256": "89fb74facdac4d3ff046d3ecd596f1c2c14f07ecaa7b7ff3533d9fd2f56201cc",
+      "trial_id": "06e172e1caa14cd582db4702c45e112d"
+    },
+    {
+      "finish_sha256": "63078b75ef4696b2434fe5ba28c008ac30cacad90de66285225300ebad4e53ab",
+      "trial_id": "0af08885a3d14d30bfa99732da4f5d82"
+    },
+    {
+      "finish_sha256": "99dbfc2a7f6afbf446754ae8db4e1e1a547086422eb84acb38fc33863644a66d",
+      "trial_id": "ca0d636ad7944879b7855db73b891613"
+    }
+  ],
+  "scope": "Verify interpolation of faint NH3 lines at 1430 K and the effect of restoring the full CoYuTe opacity at 2 ppm.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "gas": "NH3",
+    "groups": 15,
+    "holdout": 1430,
+    "jax": "0.10.0",
+    "mceg": "1130cab13a08bc1da16129b7227509795b1eac9e",
+    "numpy": "2.1.0",
+    "order": 100,
+    "python": "3.12.2",
+    "step": 0.0025
+  },
+  "started_at": "2026-12-21T08:56:23.492795Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "077677dd958649008673a1b13cc4228c"
+}

@@ -1,0 +1,37 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:02:20.397945Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "nights_A_masked": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "nights_A_positive": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "persistent_spikes": {
+      "unit": "1",
+      "value": 3.0
+    },
+    "sample_count": {
+      "unit": "1",
+      "value": 171854.0
+    }
+  },
+  "outputs": {
+    "samples79.csv": "4cd7acb9e28a3bb19a3b0eb6e2a7c15b9bbc06d02905faa5c2210426a35cd453",
+    "samples79.pdf": "28d2ad641c1e130df6cbf89fff626f8d94a42d7ae54d1bfb92d43630defab14c",
+    "samples79.png": "165f4a20eb0cb6b132dca50e63f57930b10680bfb6ab65cf6bcd4ce592c042bd",
+    "sharp_pixels.csv": "63144e5b880fe13a5b27e28169a01e404d0b1e8a808f38a2e801cb0deeedcb88"
+  },
+  "start_sha256": "1dc8c12ff87f977e772f7817fa89343317eed5c866b547104585ddaf7bd5f4ca",
+  "summary": "Among 171854 extracted samples with usable triplets in at least 47 exposures, the six largest absolute median curvatures belong to B at order 79 indices 1170\u20131177. Two peaks are 3 samples apart, below the 5.88-sample instrumental FWHM. Removing 1169\u20131178 leaves 8/29 A nights in the narrow core. The surviving 3 positive nights cannot establish an A line.",
+  "trial_id": "79e4bcfe77c6424a92dd1e66218dc3ad"
+}

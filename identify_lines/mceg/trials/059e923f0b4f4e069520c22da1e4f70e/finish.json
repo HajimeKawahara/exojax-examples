@@ -1,0 +1,28 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T04:06:43.976034Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "lines": {
+      "unit": "1",
+      "value": 7338.0
+    },
+    "near": {
+      "unit": "1",
+      "value": 110.0
+    }
+  },
+  "outputs": {
+    "atomMn.npz": "299c387cf6e8aa8762fbe349c0c500b32b2b8ae0f140fe58ab05ca74b1f408e7",
+    "atomMn_coverage.csv": "f22cc863253c94ffe39ec68db713133742a55fed3cd5832fc67754a15fa07e54",
+    "atomMn_near.csv": "5b01b02a4e355a2281d91f7d5cbadeaac57aaad2f4b68920be254c4b423a754a"
+  },
+  "start_sha256": "af50286b86e39a15f58b3c716746c565a6234f086a3edfd870c3439ae963b1e6",
+  "summary": "All 1469883 source lines were available. Of 7338 in-band Mn I transitions, 110 fall near targets. Even the strongest S1500 anywhere in the band is 3.12e-29.",
+  "trial_id": "059e923f0b4f4e069520c22da1e4f70e"
+}

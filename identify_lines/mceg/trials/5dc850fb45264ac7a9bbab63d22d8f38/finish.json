@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T02:17:11.565037Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "orders": {
+      "unit": "1",
+      "value": 2.0
+    },
+    "trend_A": {
+      "unit": "1",
+      "value": 1.88
+    },
+    "trend_B": {
+      "unit": "1",
+      "value": 0.39
+    }
+  },
+  "outputs": {
+    "pinEnd_fixed.csv": "827bf43964e1a90c9eda9643394c8025f78c14f371aaa3f8cff002b7a8477cfa",
+    "pinEnd_samples.csv": "f74d430678ebfdfaf80b595c36531848fd4253f97a774667c4cc630488152741",
+    "pinEnd_scans.csv": "b1f3b8077b675b00a9970cc62b2f6e1211aef4468c97ed450cd5fc9afc0c05b4"
+  },
+  "start_sha256": "850a7efa88966786faa39bfdd728b42c67379640df16488ff5e6c705acb0dc77",
+  "summary": "The trend for 227978 gives only +1.88/+0.39 at 1.62739 um. W2024 gives negative gains and the level was deleted in 2025. The unlisted 198257 pair at 1.7097823 gives +1.58/+6.13 against the atlas and mixed direct signs. Neither region gives a secure assignment.",
+  "trial_id": "5dc850fb45264ac7a9bbab63d22d8f38"
+}

@@ -1,0 +1,32 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T18:51:08.757314Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "blue": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "red": {
+      "unit": "1",
+      "value": 20.0
+    }
+  },
+  "outputs": {
+    "rrBt77_fits.csv": "6d16cb33c8699f959ef332e498c6bb171fe0dcaf20a570ecd0556975543d69d1",
+    "rrBt77_profiles.csv": "bfa52603aa57a6731d6cb3157c87a4135d4aaeefb02dc1719408e29ac55dfd3a",
+    "rrBt77_scores.csv": "f9f7f4148a1be0a24757a23e4b15466a1b644d8f79785153a5c9466d03ac0e4e"
+  },
+  "referenced_outputs": {
+    "rrBt77_profiles.csv": 9957669,
+    "rrBt77_scores.csv": 8084598
+  },
+  "start_sha256": "7403ee82df8d0f2361f98bb4c99229c16095939f4258f23389b929261048d7ea",
+  "summary": "At transmission 0.85 with two central pixels the coupled correction improves 20/20 dates at 2.32392 and 10/11 at 2.32248. The median center at 2.32392 has opposite sign to the prediction. An 8 percent strength reduction gives larger projected gains on all these dates. CO remains covariant with the water lines.",
+  "trial_id": "9451ef02e19f4efe9c2f74b79ea43772"
+}

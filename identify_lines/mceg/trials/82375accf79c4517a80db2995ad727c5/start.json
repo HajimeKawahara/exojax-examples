@@ -1,0 +1,93 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 12 taskset --cpu-list 48-51 python -u window_scores.py esoHybrid77 fullHybrid77 31,32 2.34465,2.34201,2.32392,2.32248,2.29393,2.29338 std",
+  "expected_outputs": [
+    "esoHybrid77_fits.csv",
+    "esoHybrid77_profiles.csv",
+    "esoHybrid77_scores.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "ammonia_family.py": "dfb152f1702f970776d9b0b964559d8afad165d1c3a00f40867ad0cc4f22c8c8",
+    "ammonia_transfer.py": "9e7d5950cb7d460fb67872541fa8093c7f9fa99b36b62aac977514a598efd4d8",
+    "anchors.csv": "f9fa2512256850494db6134ca99d0d7a2dd9fe9f78674c8efc87e39618f79d59",
+    "anchors.py": "5aef82040c1d74298a73c86016df8230ca14744c9266bac4ac986c78a368bc94",
+    "blends.py": "b49dbcb2062030935db29f7e1c7760aa0f21bd1875f287b4533475fcbf9b058c",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "crowding.py": "ea8661ef42f8cc0b2cfa159193961e41b0fde2497422decb2362cb1de2fb9a3c",
+    "data/eso_split.npz": "1b93c31ab57540b8596fb3ac911c88623e166dd0e62c373c75dde0ff92bac851",
+    "data/fullHybrid77_A.npz": "4a7681431a079744bfcacf09d3a6824771cb8eeaec2f4a385e6bcc8555ed86e2",
+    "data/fullHybrid77_B.npz": "a8350248305a6488a56dbede25d623d242e09d581c22f1122bd9c2399215a362",
+    "data/hitran/CH4.par": "60fc5c96e7acf336b61dfcffdc20a7b675f9e83a2bc7c6fbe8981661561e8172",
+    "data/hitran/CO.par": "94927450fbfebd6ccb05528fc58a254c875d0464c8225f323249c8c18225f775",
+    "data/hitran/CO2.par": "23d1508f42885d8c9c68d1a2fb5965763cd85cfcbe3ab2f850c8b1d24a71d1a5",
+    "data/hitran/H2O.par": "bb4b0ada6a3df37ffdb88febb7cdbcb1ee2ff8cdb328f3773cbf32b6fd1ac03a",
+    "data/hitran/N2O.par": "e49afc18be051131ecf17201a08476f8ff08b1b2472e7c3c3c95d60b7afa8308",
+    "data/hitran/O2.par": "5f55e014fffd9e38edb70cb54b4bd6b1b07ff84d6ade35602d6d48636573be66",
+    "data/hitran/O3.par": "4594b6f1326f5f81b59dda4c5950f40e269c394ddb29e69176e7259934cb4980",
+    "data/hitran/standard_atmosphere.npz": "ba1291629264bf6841dd646f2ed146b434f87944adaa211b879969afce43dc02",
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626",
+    "eso_edge.py": "cb66a9faaf6ba559542f00bb42ac966c9f43fb914bdb77dedb02750c03e6ceee",
+    "eso_register.py": "f1be44190cd1b302717d1ab4d71c6c3c5975c75eacfc7e3206314135bae6134a",
+    "eso_science.py": "715fa48a0843f9c8cf90d8b732b3be79e7c870f4cceb50e704c2e675bdecde04",
+    "hitran_lines.py": "45ad49dce564c90b8f4ab436d67ff351a284b5a8222596d79eefb9e143103c43",
+    "hotparts.py": "65469680f47438c83f1ad967e88a25cfacc04f639ddb287f7d2b96325b6f71ab",
+    "joint.py": "8a82a5b389bb32e3cc00dfa966bbe3333cfd06cae328039f1b6e7c8169817c02",
+    "k_heads.py": "8ba89671ca020dafa2a5a4792db94f37a70b72775efde8a61411d244a26078c3",
+    "mceg/evidence/eso_id.csv": "6d515b3d9065ca9471a13e4c86987ac3b12661e6614025bd28207c08e8ee1373",
+    "mceg/evidence/eso_lsf.csv": "b2e337285f356626c4219cae9eb97017ad83e253e1a4687282d80b8dd27931b2",
+    "mceg/evidence/eso_split.csv": "c1df69aa75b38ef4cdb6daee1a3cad04661eccac2c4f80bbaa7fa3725e5b014e",
+    "model.py": "3fb81290674c4aa69e316f7320768c005184b7cf1990fb7baa8762c923f9196e",
+    "opacity.py": "039515e0c96fd348c00378c11e16a788b73795b36a8a620284647eab4e03506b",
+    "profiles.py": "69ed0bfa34a5ba8f1cbd02957d869f7713c8797b42ad729ff556ac1440bed542",
+    "rr_branch.py": "e6f454c2ab5e832585eab35fcbe2f981318c92aba8bea47bc5dc221410496906",
+    "rr_lsf.py": "24b0d3de3977ad22a6129b175b4d48017a7147c15c4f2143efe2459efd287208",
+    "rr_register.py": "d337b1b5a8a75351d6e627012e5ccb5bf3749aa2c1698356a1b7d534e3304732",
+    "rr_science.py": "980e079c1c59b2e0f6b96528462808914e8ebfce63dd7c9e635949ed9ae89197",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "telluric.py": "48622b460de042e4ccb0eae37e350979737772ca733865143732ed8a689078d1",
+    "trace_fit.py": "7af3efacdab7467b2da78a784228df9c88113c48e652dbf53b0c398678ba55bc",
+    "trace_opacity.py": "615ed768b6e511213030c3c4e0ff78e0fda4321d19f3b8f1265889af6454d984",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b",
+    "window_scores.py": "8b481ad5c8da421b93a8b8f87ecc1d130f30148afa1f510ad4411c80e5eecefb"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "bdba9ca3e1c4c2c32ee2535fc8b400474e4f6cd3f163d0cef6e52747f46c20fd",
+      "trial_id": "8949a52003794d81824109f1fc911a1b"
+    },
+    {
+      "finish_sha256": "daea52c2ef2f1f31a8481f189d1fa10ec7065424ab4d80fd0a08785d432cbf61",
+      "trial_id": "2d2e5526934c41cabe46c7890f73ac7e"
+    }
+  ],
+  "referenced_inputs": {
+    "data/eso_split.npz": 10966619,
+    "data/fullHybrid77_A.npz": 2243630,
+    "data/fullHybrid77_B.npz": 2239939,
+    "data/hitran/CH4.par": 21483357,
+    "data/hitran/CO2.par": 20135948,
+    "data/hitran/H2O.par": 10693781,
+    "data/hitran/N2O.par": 16878435,
+    "data/hitran/O3.par": 5681529
+  },
+  "scope": "Test the fixed fullHybrid77 variants on CRIRES+ exposures and retain compact core diagnostics for 2.34465,2.34201,2.32392,2.32248,2.29393,2.29338.",
+  "settings": {
+    "backend": "CPU float64",
+    "combination": "fixed",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "panel": "31,32",
+    "python": "3.12.2",
+    "sites": "2.34465,2.34201,2.32392,2.32248,2.29393,2.29338",
+    "source": "fullHybrid77",
+    "transmission": "0.65 and 0.85"
+  },
+  "started_at": "2026-12-21T22:15:25.476188Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "82375accf79c4517a80db2995ad727c5"
+}

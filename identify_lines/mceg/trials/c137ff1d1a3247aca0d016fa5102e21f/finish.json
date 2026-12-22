@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T16:34:41.736505Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "co10_A": {
+      "unit": "1",
+      "value": 0.000271
+    },
+    "co10_B": {
+      "unit": "1",
+      "value": 9.3e-05
+    },
+    "pairs_A": {
+      "unit": "1",
+      "value": 0.00491
+    },
+    "pairs_B": {
+      "unit": "1",
+      "value": 0.00193
+    }
+  },
+  "outputs": {
+    "diskBlue_A.npz": "7f25f7167241014e218bc4557feba8ee2dff63e87d022c4bc8118fdb8b872f9e",
+    "diskBlue_B.npz": "13c9dad9fab3ba36ae78601c6f75f9ebcea165e6a72bed51101a5997fa48de24"
+  },
+  "referenced_outputs": {
+    "diskBlue_A.npz": 1947158,
+    "diskBlue_B.npz": 1946808
+  },
+  "start_sha256": "18b5f5815cffd17ffa71aae0c68f0371dd48fdb52d77ecb21b224a9b7d9262c7",
+  "summary": "The 48-layer columns reproduce both parent reference spectra with a methane-only depth swap. All five pair shifts together peak at 0.00491 and 0.00193 in A and B. The tenfold CO group has maxima of 0.000271 and 0.000093. Perturbing the two isolated low-energy water centers by 10 percent gives maxima of 0.0108 and 0.0090.",
+  "trial_id": "c137ff1d1a3247aca0d016fa5102e21f"
+}

@@ -1,0 +1,71 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 13 taskset --cpu-list 24-26 python -u spot_fit.py umbra44 44",
+  "expected_outputs": [
+    "umbra44_fits.csv",
+    "umbra44_tests.csv",
+    "umbra44_targets.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "anchors.csv": "f9fa2512256850494db6134ca99d0d7a2dd9fe9f78674c8efc87e39618f79d59",
+    "anchors.py": "5aef82040c1d74298a73c86016df8230ca14744c9266bac4ac986c78a368bc94",
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/12C-16O__Li2015.pf": "0a6c56318875a4cf6bfc7f8aa9b5609865025c922bf0ccf42f6b017c1ed29b43",
+    "data/12C-16O__Li2015.states.bz2": "13af2d92a1e462232a5d8eda96c24a5099f57ed7685b03ce3628d277656f2fdc",
+    "data/12C-16O__Li2015.trans.bz2": "20a9aa869fdede362300a26f818bad21130f1f2b73f477d38b2d39d8bb361410",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/NSO5.README": "f9097a7146db7a3f1b06bb672031d659806e279a1623d352994039114e5d14bc",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "data/spot44.npz": "4bf20750a64631fcff235e30cb39993ae2658a27182eb6ab7a8c2dbedbe6fea8",
+    "data/sptr1ascii": "756ef3a9d7213ca90773bff9e0d6268086c204f109d9a5080708caae18df4744",
+    "data/sptr4ascii": "07ac5c16cca344b83f5af24bb561530d2b53693e9f12ce8f917d3198b6b4cd9e",
+    "mceg/evidence/identifications.csv": "6a6300ee87d78a0b78bdc6da6ac51be614dd97f0394872f4aaaf72b3db499dd4",
+    "spot_fit.py": "11b8928694588ec74b3512551035853b7ab921a405b4150f6000164f74b9784a",
+    "spot_water.py": "140769c43011982961ee6a3289d18783353bba5980c2ea678c6846968b4387eb",
+    "sunspot.py": "ee099e1022d052e3173cf5a9a2ddb4778ff9ed9732f1a6ea9b1d7b7f44cb5777",
+    "table4.csv": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+    "torch_water.py": "b5099e1c8501c3550f21dc67163b651ce0ec474438ca0da96ad302c36bba7f71",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "1779489a48cf19a3e598cabd75288832cbb580d8a603a8e9a5c099dac53fd567",
+      "trial_id": "620d80dbbbba43e0a912f219e66e1648"
+    },
+    {
+      "finish_sha256": "aa4e8eb41c7bf84d539d0a8fcad7958633fa9b60c37f69975873152112ef8ad2",
+      "trial_id": "85b136be2e6a46028453cabfe0a2721c"
+    },
+    {
+      "finish_sha256": "4b738e8862b73492c92460b53f099ecac7091eef62e42e3b7bbb27763debdb6a",
+      "trial_id": "9b4c9f1238544e719c2602c20e0848df"
+    }
+  ],
+  "referenced_inputs": {
+    "data/12C-16O__Li2015.trans.bz2": 1403037,
+    "data/levels.npz": 16650480,
+    "data/spot44.npz": 1100254,
+    "data/sptr1ascii": 25686535,
+    "data/sptr4ascii": 18871740
+  },
+  "scope": "Measure local water responses in two high resolution FTS comparisons at three temperatures and two curve of growth shapes. Withhold the Table 4 and anchor regions from the wavelength and scale fit.",
+  "settings": {
+    "backend": "CPU float64",
+    "block": 44,
+    "cut": 0.8,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "guard_kms": 90,
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "spectra": "4 1",
+    "temperatures": "2700 3000 3300"
+  },
+  "started_at": "2026-12-21T19:41:45.431988Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "adc89406bb454ad1861e46791117d5c9"
+}

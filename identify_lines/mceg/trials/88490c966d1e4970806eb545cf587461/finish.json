@@ -1,0 +1,25 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T23:53:07.851582Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "steps": {
+      "unit": "1",
+      "value": 15.0
+    }
+  },
+  "outputs": {
+    "nhStepOuter.csv": "72f846e3b43be5a0f2278ed2af9bf246cc5005879f4bba121540c388e761c090"
+  },
+  "referenced_outputs": {
+    "nhStepOuter.csv": 645134
+  },
+  "start_sha256": "59c82a2c14cdb4a715028d9811858e76b763b41c5f9f904f75b37da317d999f3",
+  "summary": "Profile on Outer with whitening from the original water widths. Compare with the revised-water whitening before interpreting the position profile.",
+  "trial_id": "88490c966d1e4970806eb545cf587461"
+}

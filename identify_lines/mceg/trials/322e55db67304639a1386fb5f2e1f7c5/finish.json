@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T09:29:05.024654Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": -0.1965571539
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrGrad86_fits.csv": "bba32c4789c01f4e5298fcbc1bc4ed6f3b7ec978e43d60fc751a6d0499420a3b",
+    "rrGrad86_profiles.csv": "7aab751b572b9054e46018856837ed7f1696adc918736ab380ff1c6930c2dddb",
+    "rrGrad86_scores.csv": "5c6031a808257324959c9641bae4f39f5e0fa607229d641cf0ff418b2c737672"
+  },
+  "start_sha256": "64061ae2c43fde673ffccb122ffc0495768a2e30e212c48dccfd97882242d90f",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 2.07405 no_h2s 6/56 (0/20 nights), 27 and -0.197. 2.07405 no_co2 50/56 (20/20 nights), 41 and 0.119. 2.07405 no_nh3 53/56 (20/20 nights), 32 and 0.196. 2.07405 no_ch4 56/56 (20/20 nights), 39 and 0.0546. Several small position-dependent effects can improve the projected wings. Their positive core responses oppose the remaining median depression at 2.07405. Terrestrial and stellar CO2 have different velocities.",
+  "trial_id": "322e55db67304639a1386fb5f2e1f7c5"
+}

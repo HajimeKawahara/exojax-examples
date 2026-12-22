@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T19:55:14.457219Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "omit": {
+      "unit": "1",
+      "value": 6.0
+    },
+    "profiles": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "shift": {
+      "unit": "1",
+      "value": 8.0
+    },
+    "shift_over_omit": {
+      "unit": "1",
+      "value": 7.0
+    }
+  },
+  "outputs": {
+    "dualR22_fits.csv": "b85c7c78e4a35e372a84ca794c3c1a4a4cb0b5510f7ddf5a9e0d7122cec8f2bc",
+    "dualR22_profiles.csv": "11819141e92b6865a1c25f09d78fcb51ee2421a230400e1943bff7f68fe8dc24",
+    "dualR22_scores.csv": "6966c790765c6f8f994b5ce3290aa314ec8b4740f183108751998913d334fa3e"
+  },
+  "referenced_outputs": {
+    "dualR22_profiles.csv": 2669040,
+    "dualR22_scores.csv": 2039829
+  },
+  "start_sha256": "b303f571b7ae0c3142cf4db797baee8d868828dfa4b6aa14907a7e9ccad84df5",
+  "summary": "Shifting the line to the first torch peak improves 8/20 2018 separate traces (19 B and one A). Omitting it improves 6/20 and the shift beats omission on 7/20. Nominal nuisance scale and two transmitted Table 4 core samples at 0.85. These pixels can miss one or both high-J line centers.",
+  "trial_id": "6b39618bfe3842dd9c805331fffc8853"
+}

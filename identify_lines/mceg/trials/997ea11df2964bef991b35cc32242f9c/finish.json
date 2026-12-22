@@ -1,0 +1,21 @@
+{
+  "capture": "partial",
+  "capture_errors": {
+    "nodFit92_fits.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/nodFit92/nodFit92_fits.csv'",
+    "nodFit92_profiles.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/nodFit92/nodFit92_profiles.csv'",
+    "nodFit92_scores.csv": "[Errno 2] No such file or directory: '/home/kawahara/exojax-examples/identify_lines/work/nodFit92/nodFit92_scores.csv'"
+  },
+  "execution": "failed",
+  "exit_code": 1,
+  "failure": "Nonzero exit code 1",
+  "finished_at": "2026-12-21T18:17:03.378328Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {},
+  "outputs": {},
+  "referenced_outputs": {},
+  "start_sha256": "9c0ba80281c9d05e5f24b71895483a4d71256de8a353caf69b16e866ccaecd70",
+  "summary": "nodFit92 command failed. See recorded output capture.",
+  "trial_id": "997ea11df2964bef991b35cc32242f9c"
+}

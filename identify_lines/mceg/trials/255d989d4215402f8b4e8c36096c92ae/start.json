@@ -1,0 +1,36 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u disk.py",
+  "expected_outputs": [
+    "disk_check.csv"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v2",
+  "inputs": {
+    "disk.py": "ead8d0cc6870fd65f67145ab042fad463b27b5b6d0ef1c9f34f4202041524626"
+  },
+  "parents": [
+    {
+      "finish_sha256": "2b5ff5a43502b2cb6d548c8bdc713b4c2823bea1c17daa36a75d60428a9fcf39",
+      "trial_id": "ba04e59aa9c34b97a9646a252062cac7"
+    },
+    {
+      "finish_sha256": "f2a21a689db3679c7508639015c8c5a295960107346d0a699be2242f3b793917",
+      "trial_id": "97f6783e3b3445c88187b52ecda7866a"
+    }
+  ],
+  "scope": "Check an angle-resolved rotation integral against the uniform and quadratic ExoJAX kernels at the A and B velocities and against their analytic second moments.",
+  "settings": {
+    "azimuths": 256,
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "streams": "16,24,48",
+    "velocities": "Yama et al. Tables 2 and 3"
+  },
+  "started_at": "2026-12-21T06:25:23.523364Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "255d989d4215402f8b4e8c36096c92ae"
+}

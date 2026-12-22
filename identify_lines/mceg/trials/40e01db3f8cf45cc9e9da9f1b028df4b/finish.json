@@ -1,0 +1,40 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T11:31:25.091668Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "bounds": {
+      "unit": "1",
+      "value": 0.0
+    },
+    "fits": {
+      "unit": "1",
+      "value": 56.0
+    },
+    "primary_median": {
+      "unit": "1",
+      "value": 0.012004606755
+    },
+    "primary_positive": {
+      "unit": "1",
+      "value": 50.0
+    },
+    "primary_scored": {
+      "unit": "1",
+      "value": 56.0
+    }
+  },
+  "outputs": {
+    "rrMatch118_fits.csv": "977412347fb6d178292afd3508d7fab3e11b757f72c69257ced9e66f4f7590b3",
+    "rrMatch118_profiles.csv": "45480e9ac1f5e3b71aabf79ca3721f3448e0e27d11d13894eac4c6302d5806a2",
+    "rrMatch118_scores.csv": "a0fc3e838bec83bd6d91dbadb86c4570c0f2e8849de7e34f826a331e51319238"
+  },
+  "start_sha256": "0b7b0233cf13d7bc07a08b9368a052006721e6fbd1b283db65f7276ce8030c96",
+  "summary": "Three RRISA seasons. At T >= 0.85 the positive projected comparisons, fixed positives and median projected gains are 1.51877 no_matched 50/56 (18/20 nights), 56 and 0.0120. 1.51877 width_matched 11/56 (3/20 nights), 0 and -0.00161. Dropping the group changes the median central flux by only 0.000006. This cannot account for the feature.",
+  "trial_id": "40e01db3f8cf45cc9e9da9f1b028df4b"
+}

@@ -1,0 +1,27 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T00:49:27.729031Z",
+  "format": "mceg-trial-finish-v1",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "max_abs": {
+      "unit": "1",
+      "value": 0.449
+    },
+    "sites": {
+      "unit": "1",
+      "value": 4.0
+    }
+  },
+  "outputs": {
+    "t6HiJ_profiles.csv": "35b15fc3f15303ab75943fb5812e8dbc0db79fe56c4604f136967acf0df00d24",
+    "t6HiJ_scores.csv": "d0ccf4da2a141a646233d5b19a3020a7814b761e82a2e0f9f2e8905d83dc8e37"
+  },
+  "start_sha256": "ae75a71f43f29734c5c87cc3d1b42a1b84bfbcf3e5212ff86fe0e8c0c30ec037",
+  "summary": "Low sensitivity to all four companion sites in the T6. Absolute fixed gains below 0.45. At 1.592589 the weaker twin contributes in the T6 patch, where the line cutoff is lower.",
+  "trial_id": "cada72170c6748fd82168be693a83dc0"
+}

@@ -1,0 +1,41 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u rrisa.py rr21 'SDCH_2021*.tar.gz'",
+  "expected_outputs": [
+    "rr21_archive.csv",
+    "rr21.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v1",
+  "inputs": {
+    "data/native.npz": "b3e8f7e403110aa4346ca6ea21a8bc6aa772af99199dd1f74383634d1ac7562b",
+    "data/rrisa.csv": "cddc13026e32a1cbded420306ee39a87ded95a42f4da6d35478482efe88362e3",
+    "data/rrisa/SDCH_20210311_0021.tar.gz": "f6c6da7bc9d9f783c4356cd93633f4603645ccc46c99c016b67d10b2eb61ccaa",
+    "data/rrisa/SDCH_20210311_0025.tar.gz": "2252e77a2b119bcfab3dff5aeda67c910b83fa9121212bc825a8b004e8f290aa",
+    "data/rrisa/SDCH_20210312_0090.tar.gz": "c4503742b280ddff2f16685bc4400e080712f01004b64ffa4f73d9f6b886300c",
+    "data/rrisa/SDCH_20210312_0094.tar.gz": "a7c15cce198e18db33a8c173ff089a0f32a66d303354d591cd2bde498faee973",
+    "data/rrisa/SDCH_20210313_0021.tar.gz": "534f46bbcd7dbe635ca641206e28fa9786f3d29c0fc664a74773db09488405a4",
+    "data/rrisa/SDCH_20210313_0025.tar.gz": "1378d70843e74f19dbb215e494903caa51bfa0290c4153138094782afe4df9cd",
+    "data/rrisa/SDCH_20210317_0051.tar.gz": "42b026c6e92b5eb385ce50882872a6b0f6f0849173192ce4213268cb8ff5d4cb",
+    "data/rrisa/SDCH_20210317_0053.tar.gz": "cd89d23cedecd3d90283af6c427cc88645930bfdd0a0192cd5bc7dc55c5c3af3",
+    "rrisa.py": "3bf70fb9dba25e27e19d1f04058b9a5258acbb28f7a0c0dbc319e2810454c2ea"
+  },
+  "parent": {
+    "finish_sha256": "ff7cc787ff1e4052ebeff0b14dc0b3f0fc092b2dc04c85241dfb36cb10092490",
+    "trial_id": "3efed8b6e9c441659e30ab3d350eb0eb"
+  },
+  "scope": "Check the public RRISA FITS wavelengths, dates, component labels, standard and Vega correction identity in both bands. Record overlap with the 2018 study by date and barycentric velocity.",
+  "settings": {
+    "backend": "CPU float64",
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "deb45ab41f3d3267118be24ce1f831ad63cfbbbb",
+    "numpy": "2.1.0",
+    "period": "2021",
+    "python": "3.12.2",
+    "survey": "IGRINS RRISA v3",
+    "xmatch": "5734fc359a55be16e8d9a94328c6f4ff4cfba021"
+  },
+  "started_at": "2026-12-21T05:26:23.216311Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "275bba8393854bd29f568569fd1399bd"
+}

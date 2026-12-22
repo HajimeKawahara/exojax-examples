@@ -1,0 +1,39 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T20:16:24.937444Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "compared": {
+      "unit": "1",
+      "value": 20.0
+    },
+    "controls": {
+      "unit": "1",
+      "value": 295.0
+    },
+    "covered": {
+      "unit": "1",
+      "value": 61.0
+    },
+    "other": {
+      "unit": "1",
+      "value": 10.0
+    },
+    "regions": {
+      "unit": "1",
+      "value": 18.0
+    }
+  },
+  "outputs": {
+    "spot_review.csv": "921a54091a769123747b58e304b4e38c63da55ee185d6e5b4283f2b618e3daee"
+  },
+  "referenced_outputs": {},
+  "start_sha256": "2be4f7793f03f9238ef4b3bd08694b3edd82c55ad4aebd46bc201c726e0162bb",
+  "summary": "All 18 original open regions have line-list predictions. For umbra 4, 61 selected lines have some coverage and 20 meet the comparison threshold. The lowest fitted strength scales among these are for 351571 and 426250, at the 1.7th and 3.4th percentiles of 295 controls. Local absorption can shift, saturate or blend. The scale is a diagnostic rather than a transition strength measurement.",
+  "trial_id": "0376b79c432d4d65ac68080ebf745dbd"
+}

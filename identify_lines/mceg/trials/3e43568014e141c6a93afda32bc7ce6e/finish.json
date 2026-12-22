@@ -1,0 +1,36 @@
+{
+  "capture": "complete",
+  "capture_errors": {},
+  "execution": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-21T15:03:26.596245Z",
+  "format": "mceg-trial-finish-v2",
+  "input_check": "matched",
+  "input_issues": {},
+  "metrics": {
+    "files": {
+      "unit": "1",
+      "value": 48.0
+    },
+    "order": {
+      "unit": "1",
+      "value": 72.0
+    },
+    "windows": {
+      "unit": "1",
+      "value": 2.0
+    }
+  },
+  "outputs": {
+    "upDual72_fits.csv": "dde2604df9bbfc6cbdacff6d372a2e23d62c1b164e227ef517629d378af5fe08",
+    "upDual72_profiles.csv": "065ceb77ad9d0f829913f1762cbc3a2dfcfc1420937c70a8fc56bce489cb1b61",
+    "upDual72_scores.csv": "5700cc06114e32793e1c66ca76eb8a8abc3cf6dbf24fc533b475df19367dc82c"
+  },
+  "referenced_outputs": {
+    "upDual72_profiles.csv": 3992897,
+    "upDual72_scores.csv": 3649581
+  },
+  "start_sha256": "fd4dd9935110e88f180b223a6646a9f6045ea53652e1118d4d85a7b4e72bffc0",
+  "summary": "The 2.47335 and 2.46649 um lines are weak and improve just 4/48 and 11/48 PSF comparisons. Counts refer to the midpoint relative to the corrected lower level at transmission 0.85 and unit nuisance scale. The extractions are correlated.",
+  "trial_id": "3e43568014e141c6a93afda32bc7ce6e"
+}

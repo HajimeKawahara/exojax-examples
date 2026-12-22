@@ -1,0 +1,52 @@
+{
+  "command": "NUMBA_CACHE_DIR=/tmp/identify_lines_numba JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 nice -n 13 taskset --cpu-list 38-40 python -u spot_water.py 46",
+  "expected_outputs": [
+    "spot46.npz"
+  ],
+  "external_inputs": {},
+  "format": "mceg-trial-start-v3",
+  "inputs": {
+    "catalog.py": "be24011c3b167bdb415a7fd1890ae5cdc4ea3884891d4d781805c164932fc6ba",
+    "check_atlas.py": "1d11823d6e1504f649fcf72731320e07455da850a10ae6f1409007e26e15a653",
+    "data/1H2-16O__POKAZATEL.pf": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+    "data/1H2-16O__POKAZATEL__04600-04700.trans.bz2": "9882521c0610d36baec508b388d1d41657b0d53b2d95e468ac40cfd4099d6c85",
+    "data/levels.npz": "511e14b28b69a6ca3107b8d627effbbbd400f0ec43961f136b73845cfc1a7477",
+    "spot_water.py": "140769c43011982961ee6a3289d18783353bba5980c2ea678c6846968b4387eb",
+    "torch_water.py": "b5099e1c8501c3550f21dc67163b651ce0ec474438ca0da96ad302c36bba7f71",
+    "water.py": "ca6528ad0b20462ca9de3a2243e6400b502f306f064c283202e19d7cae916c9b"
+  },
+  "max_object_bytes": 1048576,
+  "parents": [
+    {
+      "finish_sha256": "6ce7f0134458485c1042596b9d2871663574bbd42b6bea96de588c33b3077384",
+      "trial_id": "01127ca8db54451f8078a2c6b46d3f60"
+    },
+    {
+      "finish_sha256": "7e82d84ecbb1b9a88fa953808e1d150f460571d46d3100697269eb82cb94c51c",
+      "trial_id": "21173ebf1b3f435f938700615d15e9bc"
+    },
+    {
+      "finish_sha256": "67a4a8b2dfa785309248d590d1050834f03788471352027fc3499875093d0790",
+      "trial_id": "129a971c936a45eebc032982f0935003"
+    }
+  ],
+  "referenced_inputs": {
+    "data/1H2-16O__POKAZATEL__04600-04700.trans.bz2": 372916161,
+    "data/levels.npz": 16650480
+  },
+  "scope": "Calculate POKAZATEL opacity for higher temperatures from the primary transition table. Keep strong transitions and three gridded backgrounds for differential sunspot checks without making a second line list.",
+  "settings": {
+    "backend": "CPU float64",
+    "block": 46,
+    "cutoff": 2e-25,
+    "exojax": "ba07a0c0f1d2ec1ecbdb29c55272c085520af9c6",
+    "jax": "0.10.0",
+    "mceg": "11c80c1c37a1b58cd3bba16d52a5a76a93556f78",
+    "numpy": "2.1.0",
+    "python": "3.12.2",
+    "temperatures": "2700 3000 3300"
+  },
+  "started_at": "2026-12-21T19:39:20.650243Z",
+  "study": "luhman16.ishikawa",
+  "trial_id": "1232b3f1d3444068bff407ef6295579a"
+}
