@@ -7,7 +7,7 @@ import pandas as pd
 
 
 def plot():
-    root = Path(__file__).parent
+    root = Path(__file__).resolve().parents[1]
     data = pd.read_csv(root / "mceg/evidence/pinH_samples.csv")
     ink, teal, muted = "#163347", "#00796e", "#617989"
     fig, axes = plt.subplots(2, 2, figsize=(10.6, 5.4), sharex=True, sharey=True)

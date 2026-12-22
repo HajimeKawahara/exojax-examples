@@ -21,6 +21,25 @@ at 6575.547 ± 0.010 cm⁻¹. At 1.798287 µm the calculation includes a
 second, blended transition. The [scores](mceg/evidence/pinH_fixed.csv)
 separate the contribution of 153353 from that of the other levels.
 
+## Seven H₂S lines in the water blend
+
+The [upper panel](figures/h2s.svg) uses the combined light of A and B
+in IGRINS order 90 on 21 April 2018 (`SDCH_20180421_0035.tar.gz`).
+The [40 samples](figures/h2s_profile.csv) span 1.98110–1.98165 µm.
+They come from `rrSulfur_profiles.csv`, with the contrast from
+`rrSulfur_fits.csv`. The [replay record](mceg/evidence/repRrSulfur.csv)
+gives both source hashes. The [model](scripts/rr_science.py) stores the
+effect of removing seven lines in units of transmission times contrast.
+Adding `no_seven × max(tr, 0.05) × contrast` to `base` recovers the
+predicted relative flux without those lines.
+
+For the lower panel, [selection_audit.py](scripts/selection_audit.py)
+reverses the sign of the projected gain for removing the lines and takes
+the median for each date. The [20 daily values](mceg/evidence/contrast_dates.csv)
+use 56 comparisons within ±50 km/s at a transmission cut of 85%, nuisance
+scale 1 and at least two pixels within ±6 km/s. Positive values favor keeping the lines.
+The dates cover three seasons and share model uncertainties.
+
 ## Tests outside the water list
 
 The [survey matrix](mceg/evidence/expanded_matrix.csv) distinguishes line
@@ -58,6 +77,17 @@ are preserved. Trials use spectral identity for these comparisons.
 
 ## Inspect or replay
 
+### Redraw the figures
+
+Run these commands from `identify_lines/` with NumPy, pandas and Matplotlib.
+They use the [water samples](mceg/evidence/pinH_samples.csv), the
+[H₂S profile](figures/h2s_profile.csv) and the daily values above.
+
+```sh
+python scripts/plot_water.py
+python scripts/plot_h2s.py
+```
+
 ### Check the files in this repository
 
 Run these commands in `identify_lines/` with
@@ -65,19 +95,18 @@ Run these commands in `identify_lines/` with
 installed. The [contract](mceg/contracts/ishikawa.yaml) links each decision
 to its evidence. This checkout includes the records of 1,282 trials,
 including the parents of the trials used by these three decisions.
+The [location map](audit/locations.json) pairs each original script
+path and SHA-256 with its current path in [scripts/](scripts/).
 
 ```sh
 sha256sum -c audit/manifest.sha256
 for decision in regional_closeout principal_replays selection_scope
 do
-    python -m mceg check mceg/contracts/ishikawa.yaml --decision "$decision" --root . --trial-store mceg --plain
+    python -m mceg check mceg/contracts/ishikawa.yaml --decision "$decision" \
+        --root . --artifact-locations audit/locations.json --trial-store mceg --plain
 done
 python -m mceg trial graph --store mceg --study luhman16.ishikawa
 ```
-
-The checks verify the selected evidence files and decision records.
-To redraw the figure from the [archived samples](mceg/evidence/pinH_samples.csv),
-run `python plot_water.py` with pandas and Matplotlib installed.
 
 ### Read the full study audit
 
@@ -90,21 +119,25 @@ record the separate replays of 33 products from 20 trials.
 The reports give filenames for intermediate results held locally.
 Links inside the original [regional review](mceg/evidence/regions.md),
 [follow-up](mceg/evidence/open_review.md) and [water note](notes/w2024_289313.md)
-also refer to files in that archive. These records are kept byte for byte
-so their hashes can be checked.
+also refer to files in that archive. These records retain their original
+paths so their hashes can be checked. For the two code examples in the
+water note, see [catalog.py](scripts/catalog.py#L26-L36) and
+[model.py](scripts/model.py#L128-L137) in the scripts directory.
 
 ### Replay with the full local archive
 
 Raw observations, intermediate files, work directories and archived
-MCEG objects stay local. Restoring earlier trials or rebuilding the
-full audit with `python audit_study.py` requires those files.
+MCEG objects stay local. Restoring earlier trials requires those files.
+The archived [audit script](scripts/audit_study.py) expects the
+[original directory layout](https://github.com/HajimeKawahara/exojax-examples/tree/8e224e5edb2ad8375d3537f23ed441ba49ffed11/identify_lines).
+For checks in this layout, use the location map above.
 The study used Python 3.12, NumPy 2.1, JAX 0.10.0 and ExoJAX ba07a0c.
 Earlier trials used MCEG d67531e, deb45ab and 1130cab. Trial settings
 record the revisions. Treat hard-linked inputs as immutable.
 The [storage audit](audit/storage.json) counts shared files only once.
 
 New trials use the [MCEG storage limit](https://github.com/HajimeKawahara/mceg/blob/11c80c1c37a1b58cd3bba16d52a5a76a93556f78/docs/en/trials.md#limit-storage-for-large-local-files).
-The [trial helper](stage_trial.py) calls `trial.begin` with
+The [trial helper](scripts/stage_trial.py) calls `trial.begin` with
 `max_object_bytes=262144` (256 KiB), down from 1 MiB so each APOGEE
 visit also fits the reference policy. MCEG records larger files by
 path, size and SHA-256. Keep the referenced files and an independent
@@ -118,7 +151,7 @@ id=$(cut -d. -f1 "work/$job.ticket")
 python -m mceg trial verify "$id" --store mceg --work "work/$job"
 ```
 
-For a numerical replay, [the helper](stage_trial.py) checks local
+For a numerical replay, [the helper](scripts/stage_trial.py) checks local
 data against the trial hashes, links each matching file and restores the
 small Python sources from the archive. A missing or changed data file
 stops staging. Use a new directory on the same filesystem.
@@ -127,7 +160,7 @@ stops staging. Use a new directory on the same filesystem.
 id=a0ddcc50e2ca404b9987f59e6f885001
 python -m mceg trial verify "$id" --store mceg
 mkdir -p work
-python stage_trial.py "$id" work/replay-water
+python scripts/stage_trial.py "$id" work/replay-water
 (cd work/replay-water && python check_water.py > water.csv 2> states.txt)
 diff mceg/evidence/water.csv work/replay-water/water.csv
 ```
@@ -142,9 +175,9 @@ Install the study dependencies, including ExoJAX, for the initial survey.
 Subsequent trials declare additional inputs.
 
 ```sh
-JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 python check_atlas.py hf
-python check_atlas.py coverage
-python check_water.py
+JAX_PLATFORMS=cpu JAX_ENABLE_X64=1 python scripts/check_atlas.py hf
+python scripts/check_atlas.py coverage
+python scripts/check_water.py
 ```
 
 ## Data and attribution

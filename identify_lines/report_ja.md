@@ -100,7 +100,7 @@
 
 指定の [Zenodo](https://zenodo.org/records/15001025) はこの環境から HTTP 403 を返した。著者の [Harvard Dataverse v1.0](https://doi.org/10.7910/DVN/TKY3KC) から合成スペクトル92件と適合結果2表を取得し、MD5 を照合した。Zenodo 版とのバイト単位の一致は未確認である。比較用アーカイブ、実験室データ、引用・謝辞、投稿前の RRISA の確認手続きは [データ出典](methods.md#data-and-attribution) にまとめた。
 
-放射輸送と射影計算には [ExoJAX と OrthRAMP](methods.md#tests-outside-the-water-list)、最終試行の記録には [MCEG 0.2.3](methods.md#inspect-or-replay) を使用した。[保存監査](audit/storage.json) では試行ディレクトリにあるデータ入力45,512件がハードリンクで、独立した複製は0件だった。944試行で保存上限を有効にし、1 MiB から256 KiB に引き下げた。参照方式のファイルのうちオブジェクト保管庫に実体がない分は重複を除いて2,941,454,995バイトだった。ハードリンクは書き換えも共有するため、元データ、参照された出力、作業ディレクトリ、過去の保存オブジェクトを保持し、バックアップは別途確保する必要がある。[追加実装](new_features.md) · [監査コード](audit_study.py) · [最終ファイルの照合値](audit/manifest.sha256)
+放射輸送と射影計算には [ExoJAX と OrthRAMP](methods.md#tests-outside-the-water-list)、最終試行の記録には [MCEG 0.2.3](methods.md#inspect-or-replay) を使用した。[保存監査](audit/storage.json) では試行ディレクトリにあるデータ入力45,512件がハードリンクで、独立した複製は0件だった。944試行で保存上限を有効にし、1 MiB から256 KiB に引き下げた。参照方式のファイルのうちオブジェクト保管庫に実体がない分は重複を除いて2,941,454,995バイトだった。ハードリンクは書き換えも共有するため、元データ、参照された出力、作業ディレクトリ、過去の保存オブジェクトを保持し、バックアップは別途確保する必要がある。[追加実装](new_features.md) · [監査コード](scripts/audit_study.py) · [最終ファイルの照合値](audit/manifest.sha256)
 
 ## 付録　全40領域の判定根拠
 

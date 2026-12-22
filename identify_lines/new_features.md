@@ -3,7 +3,7 @@
 This log covers functionality needed in this experiment that I could not find as a
 ready-made operation in the checked ExoJAX and MCEG revisions. It distinguishes
 dataset-specific work from reusable additions. Revision IDs and inputs are in the
-MCEG trial plans.
+MCEG trial plans. The analysis files named below are in [scripts/](scripts/).
 
 ## Dataset adapters
 
