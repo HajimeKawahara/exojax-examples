@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="24" viewBox="0 0 112 24" role="img" aria-labelledby="status">
+  <title id="status">Supported</title>
+  <style>
+    rect { fill: #e4f2eb }
+    text { fill: #245b48 }
+    path { stroke: #34745d }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #1e3d33 }
+      text { fill: #bce6d4 }
+      path { stroke: #92cfb6 }
+    }
+  </style>
+  <rect width="112" height="24" rx="6"/>
+  <path d="M9 12l3.5 3.5 7-7" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="25" y="17" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Supported</text>
+</svg>

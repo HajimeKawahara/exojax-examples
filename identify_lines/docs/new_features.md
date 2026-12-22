@@ -3,7 +3,12 @@
 This log covers functionality needed in this experiment that I could not find as a
 ready-made operation in the checked ExoJAX and MCEG revisions. It distinguishes
 dataset-specific work from reusable additions. Revision IDs and inputs are in the
-MCEG trial plans. The analysis files named below are in [scripts/](scripts/).
+MCEG trial plans. The analysis code is in [scripts/](../scripts/) and
+the input tables are in [tables/](../tables/).
+
+[prepare_workspace.py](../scripts/prepare_workspace.py) recreates the
+original input names in `work/analysis/` using links. It also makes each
+input available by digest to the existing trial replay code.
 
 ## Dataset adapters
 

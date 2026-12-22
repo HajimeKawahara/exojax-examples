@@ -4,12 +4,12 @@ We use ExoJAX to investigate the unidentified features in the IGRINS
 spectra of two brown dwarfs reported by [Ishikawa et al. (2025), §4.3](https://doi.org/10.1093/mnras/staf487).
 A misplaced absorption line can leave both a peak and a trough when we
 subtract the model. Grouping these pairs and overlapping spectral orders
-turns the 45 entries at 44 wavelengths in [Table 4](table4.csv) into
+turns the 45 entries at 44 wavelengths in [Table 4](tables/table4.csv) into
 **40 regions**.
 
 [Water figure](#water-line-positions) · [H₂S figure](#hydrogen-sulfide) ·
-[English report](report_en.md) · [Japanese report](report_ja.md) ·
-[Illustrated summary in Japanese (PDF)](summary_ja.pdf)
+[English report](docs/report_en.md) · [Japanese report](docs/report_ja.md) ·
+[Illustrated summary in Japanese (PDF)](docs/summary_ja.pdf)
 
 ## Results
 
@@ -23,7 +23,7 @@ explanations. Unresolved rows show which candidates we tested.
 
 | Region | Wavelength (µm) | Candidate or effect tested | Assessment |
 | ---: | --- | --- | --- |
-| [01](mceg/evidence/regions.md#1--244152-µm--supported) | 2.44152 | H₂O line position | **Supported** |
+| [01](mceg/evidence/regions.md#1--244152-µm--supported) | 2.44152 | H₂O line position | ![Supported](figures/supported.svg) |
 | [02](mceg/evidence/regions.md#2--234465-µm--unresolved) | 2.34465 | Blend of H₂O and CO isotopologues | Unresolved |
 | [03](mceg/evidence/regions.md#3--234201-µm--hypothesis) | 2.34201 | Excess H₂O absorption in the model | Hypothesis |
 | [04](mceg/evidence/regions.md#4--232392-µm--unresolved) | 2.32392 | Blend of CO 3–1 R(42) and H₂O | Unresolved |
@@ -36,13 +36,13 @@ explanations. Unresolved rows show which candidates we tested.
 | [11](mceg/evidence/regions.md#11--216681-µm--unresolved) | 2.16681 | Correction for hydrogen Brackett γ | Unresolved |
 | [12](mceg/evidence/regions.md#12--214736-µm--instrumental) | 2.14736 | Detector defect in A | Instrumental |
 | [13](mceg/evidence/regions.md#13--209493-µm--provisional) | 2.09493 | H₂O line position | Provisional |
-| [14](mceg/evidence/regions.md#14--208698-µm--supported) | 2.08698 | H₂O level 198288 | **Supported** |
+| [14](mceg/evidence/regions.md#14--208698-µm--supported) | 2.08698 | H₂O level 198288 | ![Supported](figures/supported.svg) |
 | [15](mceg/evidence/regions.md#15--208420-µm--provisional) | 2.08420 | Blend of two H₂O lines | Provisional |
 | [16](mceg/evidence/regions.md#16--207405-µm--hypothesis) | 2.07405 | Telluric CO₂ and a blend of H₂O and H₂S | Hypothesis |
 | [17](mceg/evidence/regions.md#17--202351-µm--provisional) | 2.02351 | H₂O blend with possible telluric CO₂ | Provisional |
-| [18](mceg/evidence/regions.md#18--198139-µm--supported) | 1.98139 | H₂S absorption blended with H₂O | **Supported** |
+| [18](mceg/evidence/regions.md#18--198139-µm--supported) | 1.98139 | H₂S absorption blended with H₂O | ![Supported](figures/supported.svg) |
 | [19](mceg/evidence/regions.md#19--194519-µm--unresolved) | 1.94519 | Hydrogen Brackett δ and telluric absorption | Unresolved |
-| [20](mceg/evidence/regions.md#20--179740-µm--supported) | 1.79740 | Blend of three H₂O lines | **Supported** |
+| [20](mceg/evidence/regions.md#20--179740-µm--supported) | 1.79740 | Blend of three H₂O lines | ![Supported](figures/supported.svg) |
 | [21](mceg/evidence/regions.md#21--178683-178667-µm--provisional) | 1.78683, 1.78667 | H₂O level 289313 | Provisional |
 | [22](mceg/evidence/regions.md#22--178081-µm--instrumental) | 1.78081 | Calibration difference between orders in A | Instrumental |
 | [23](mceg/evidence/regions.md#23--175665-µm--provisional) | 1.75665 | H₂O level 282830 | Provisional |
@@ -52,17 +52,17 @@ explanations. Unresolved rows show which candidates we tested.
 | [27](mceg/evidence/regions.md#27--172719-µm--provisional) | 1.72719 | Blend of three H₂O lines | Provisional |
 | [28](mceg/evidence/regions.md#28--169776-µm--hypothesis) | 1.69776 | Trend along an H₂O rotational sequence | Hypothesis |
 | [29](mceg/evidence/regions.md#29--162739-µm--unresolved) | 1.62739 | Blend of H₂O, FeH, CH₄ and CO | Unresolved |
-| [30](mceg/evidence/regions.md#30--156890-µm--supported) | 1.56890 | Revised energies of two H₂O levels | **Supported** |
-| [31](mceg/evidence/regions.md#31--156397-156383-µm--supported) | 1.56397, 1.56383 | Ortho–para pair of H₂O lines | **Supported** |
-| [32](mceg/evidence/regions.md#32--155114-µm--supported) | 1.55114 | H₂O line position | **Supported** |
+| [30](mceg/evidence/regions.md#30--156890-µm--supported) | 1.56890 | Revised energies of two H₂O levels | ![Supported](figures/supported.svg) |
+| [31](mceg/evidence/regions.md#31--156397-156383-µm--supported) | 1.56397, 1.56383 | Ortho–para pair of H₂O lines | ![Supported](figures/supported.svg) |
+| [32](mceg/evidence/regions.md#32--155114-µm--supported) | 1.55114 | H₂O line position | ![Supported](figures/supported.svg) |
 | [33](mceg/evidence/regions.md#33--154166-µm--hypothesis) | 1.54166 | Trend along an H₂O rotational sequence | Hypothesis |
 | [34](mceg/evidence/regions.md#34--153842-µm--provisional) | 1.53842 | H₂O line position | Provisional |
 | [35](mceg/evidence/regions.md#35--152595-µm--hypothesis) | 1.52595 | Trend along an H₂O rotational sequence | Hypothesis |
-| [36](mceg/evidence/regions.md#36--152085-µm--supported) | 1.52085 | H₂O level 153353 | **Supported** |
+| [36](mceg/evidence/regions.md#36--152085-µm--supported) | 1.52085 | H₂O level 153353 | ![Supported](figures/supported.svg) |
 | [37](mceg/evidence/regions.md#37--151877-µm--unresolved) | 1.51877 | Order edge and OH airglow | Unresolved |
 | [38](mceg/evidence/regions.md#38--151700-151689-µm--provisional) | 1.51700, 1.51689 | H₂O line position | Provisional |
 | [39](mceg/evidence/regions.md#39--150227-µm--provisional) | 1.50227 | Blend of two H₂O lines | Provisional |
-| [40](mceg/evidence/regions.md#40--148459-µm--supported) | 1.48459 | Blend of two H₂O lines | **Supported** |
+| [40](mceg/evidence/regions.md#40--148459-µm--supported) | 1.48459 | Blend of two H₂O lines | ![Supported](figures/supported.svg) |
 
 Eight regions support an H₂O contribution and one supports H₂S. These
 contributions may explain only part of a blend. The [full results (CSV)](mceg/evidence/reassessment.csv)
@@ -108,12 +108,12 @@ survive the 85% cut. The NH₃ pair at 2.18466 µm is sensitive to calibration.
 
 ## Inspect or replay
 
-ExoJAX models the spectra. [OrthRAMP](methods.md#tests-outside-the-water-list)
+ExoJAX models the spectra. [OrthRAMP](docs/methods.md#tests-outside-the-water-list)
 helps separate line changes from continuum and velocity shifts.
 [MCEG](mceg/contracts/ishikawa.yaml) links decisions to trial records.
 We chose tests as the search progressed, so the 1,997 trials cannot
 establish a study-wide false-positive rate.
 
-See the [analysis scripts](scripts/) and [data sources](methods.md#data-and-attribution).
-The [reproduction guide](methods.md#inspect-or-replay) explains how to redraw
+See the [analysis scripts](scripts/) and [data sources](docs/methods.md#data-and-attribution).
+The [reproduction guide](docs/methods.md#inspect-or-replay) explains how to redraw
 both figures and verify three decisions using the 1,282 trial records included here.

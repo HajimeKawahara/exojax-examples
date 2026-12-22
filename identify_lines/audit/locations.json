@@ -112,6 +112,11 @@
       "stored_path": "scripts/analog_velocity.py"
     },
     {
+      "source": "anchors.csv",
+      "sha256": "f9fa2512256850494db6134ca99d0d7a2dd9fe9f78674c8efc87e39618f79d59",
+      "stored_path": "tables/anchors.csv"
+    },
+    {
       "source": "anchors.py",
       "sha256": "5aef82040c1d74298a73c86016df8230ca14744c9266bac4ac986c78a368bc94",
       "stored_path": "scripts/anchors.py"
@@ -132,6 +137,11 @@
       "stored_path": "scripts/apogee_lines.py"
     },
     {
+      "source": "apogee_queries.sql",
+      "sha256": "f0e399e38dc11e09043ae4d178686157e36d636200b0177f915ee86071255933",
+      "stored_path": "scripts/apogee_queries.sql"
+    },
+    {
       "source": "apogee_review.py",
       "sha256": "58ac6dd5f5df0562dd41d814be0b148b46f869421f87d72ce993a98e3bab454e",
       "stored_path": "scripts/apogee_review.py"
@@ -140,6 +150,11 @@
       "source": "apogee_rv.py",
       "sha256": "0c2e81ff3bf0807e120decafc9b255a10ab25a7a71fe390c4cd84e66ab176bc5",
       "stored_path": "scripts/apogee_rv.py"
+    },
+    {
+      "source": "assessment.csv",
+      "sha256": "953d9e051622df310a3478de9e2201b2353a56d5444fd2c2f746a53159a30103",
+      "stored_path": "tables/assessment.csv"
     },
     {
       "source": "audit_study.py",
@@ -627,6 +642,16 @@
       "stored_path": "scripts/feh_scales.py"
     },
     {
+      "source": "followup.csv",
+      "sha256": "d1e4a1fbe139ec87f55b8549a4a93438fb934821fb121feaea66d119dc36b6c6",
+      "stored_path": "tables/followup.csv"
+    },
+    {
+      "source": "followup_assessment.csv",
+      "sha256": "0afad15077959d0458e3d69cf288cfc951ad1e65e19d73b2934de9c9ddb61a56",
+      "stored_path": "tables/followup_assessment.csv"
+    },
+    {
       "source": "foreground.py",
       "sha256": "58d9caec5efaba9cebdd68985aaad0d2dc13f0982feb1662e3c90f03f35cc17d",
       "stored_path": "scripts/foreground.py"
@@ -822,6 +847,11 @@
       "stored_path": "scripts/narrow.py"
     },
     {
+      "source": "neighbors.csv",
+      "sha256": "e200ecfb5a0d70c7fed4e9426f59d088bc177f35dadba4d9c7e20a4efd7a19ba",
+      "stored_path": "tables/neighbors.csv"
+    },
+    {
       "source": "network.py",
       "sha256": "d121d8d46caefb7c120f1ce715e9382c2f07121a249d97ff7b1afce6bf772b11",
       "stored_path": "scripts/network.py"
@@ -985,6 +1015,11 @@
       "source": "reference.py",
       "sha256": "ceae365657c5b9cfe62941efe424963bf655205d02a8e7c8640ef4306bdce736",
       "stored_path": "scripts/reference.py"
+    },
+    {
+      "source": "regional_review.csv",
+      "sha256": "57dd9e9ac6bd48e668c7fd42528ee76a157fc101bc35cbfedf889223e3e85a1e",
+      "stored_path": "tables/regional_review.csv"
     },
     {
       "source": "revisions.py",
@@ -1275,6 +1310,11 @@
       "source": "t6_positions.py",
       "sha256": "f4a0c2f2cb9839e72bca57140b5ff463ed236abd88ae9ee901aad9806697406d",
       "stored_path": "scripts/t6_positions.py"
+    },
+    {
+      "source": "table4.csv",
+      "sha256": "a3d378a52222f1fdebdea1ae6d0c5492b51f2006a51bc97c939f11195823169f",
+      "stored_path": "tables/table4.csv"
     },
     {
       "source": "table_audit.py",
