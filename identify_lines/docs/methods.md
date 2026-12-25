@@ -113,6 +113,8 @@ python -m mceg trial graph --store mceg --study luhman16.ishikawa
 
 The [trial inventory](../audit/trials.csv) covers all 1,997 trials. All 57
 [scoped decisions](../audit/decisions.csv) passed in the full workspace.
+The trial and [storage](../audit/storage.json) audits describe the original
+workspace before the [local archive was reduced](#check-the-retained-local-archive).
 The [overall check](../audit/contract.txt) returned UNKNOWN for
 `evidence_reuse`. The [numerical comparisons](../mceg/evidence/reproducibility.csv)
 record the separate replays of 33 products from 20 trials.
@@ -141,6 +143,33 @@ The [setup script](../scripts/prepare_workspace.py) creates links in
 The links share storage with the source files. Keep the inputs on the
 same filesystem and treat them as read-only.
 
+### Check the retained local archive
+
+The local MCEG archive retains all 1,997 trial records and 5,652 objects.
+We removed 110 downloadable ExoMol transition files (64.70 GiB) from the
+object store. We kept every archived output and all seven locally filtered
+H₂S transition files. The [download list](../audit/exomol_transitions.csv)
+gives the URL, compressed size in bytes and SHA-256 for each omitted input.
+
+The full local archive includes `mceg/retention.json`. Git tracks its
+[checksum](../audit/retention.sha256) alongside the download list. To check
+the retained objects and trial history, run these commands with
+[MCEG 0.2.4](https://github.com/HajimeKawahara/mceg/tree/b511d0026f75b4ae94b29b83b36a82f34e9a6ba2)
+in the local archive. For a regular checkout, use the
+[repository checks](#check-the-files-in-this-repository).
+
+```sh
+sha256sum -c audit/retention.sha256
+python -m mceg trial audit --store mceg --sha256 "$(cut -d ' ' -f1 audit/retention.sha256)"
+```
+
+`trial audit` checks the retained snapshot. Individual `trial verify` checks
+still require each originally archived input. For an omitted file, look up
+its hash in the download list. Reuse a matching file from `data/` or download
+it from ExoMol. Check the compressed bytes against the recorded SHA-256
+before restoring a separate copy to `mceg/objects/sha256/<first two hex digits>/<sha256>`.
+Keep the input at its original path from `start.json` for numerical replay.
+
 ### Replay with the full local archive
 
 Raw observations, intermediate files, work directories and archived
@@ -151,7 +180,6 @@ For checks in this layout, use the location map above.
 The study used Python 3.12, NumPy 2.1, JAX 0.10.0 and ExoJAX ba07a0c.
 Earlier trials used MCEG d67531e, deb45ab and 1130cab. Trial settings
 record the revisions. Treat hard-linked inputs as immutable.
-The [storage audit](../audit/storage.json) counts shared files only once.
 
 New trials use the [MCEG storage limit](https://github.com/HajimeKawahara/mceg/blob/11c80c1c37a1b58cd3bba16d52a5a76a93556f78/docs/en/trials.md#limit-storage-for-large-local-files).
 The [trial helper](../scripts/stage_trial.py) calls `trial.begin` with
