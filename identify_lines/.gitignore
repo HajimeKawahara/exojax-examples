@@ -1,6 +1,8 @@
 /data/
 /work/
 /mceg/objects/
+# The retention receipt covers the full local trial history.
+/mceg/retention.json
 # Only publish evidence and trial records selected for the archived decisions.
 /mceg/evidence/
 /mceg/trials/
