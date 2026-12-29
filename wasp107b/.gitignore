@@ -1,0 +1,19 @@
+# Ship observations, local catalogs, results and the trial store privately.
+/*
+!/.gitignore
+!/AGENTS.md
+!/MIGRATION.md
+!/covariance.py
+!/criteria.py
+!/equilibrium.py
+!/instrument.py
+!/noise.py
+!/sources.py
+!/trial.py
+!/gpu/
+!/unified/
+/gpu/*
+/unified/*
+!/gpu/*.py
+!/unified/*.py
+!/unified/env.sh
