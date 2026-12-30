@@ -1,0 +1,151 @@
+schema_version: '0.6'
+model:
+  id: survey.wasp39
+  name: WASP-39 b conditional forecast
+  description: Test the change in molecular odds from the residuals of one public G395H spectrum.
+  implementation: &code
+    repository: https://github.com/HajimeKawahara/exojax-examples
+    revision: local-pilot39-v1
+    entry_points: [wasp39/detail.py:Detail, wasp39/forecast.py:forecasts, wasp39/score.py:score]
+assumptions:
+  - statement: Bins are disjoint inverse-variance means and the only correlated noise modes in this check are constant detector offsets.
+    evidence: [verification]
+limitations:
+  - statement: These fixtures cannot verify the astrophysical model, the true error covariance or the sampling of a continuous posterior.
+    evidence: [verification]
+domains:
+  - kind: scientific_applicability
+    status: unknown
+    conditions: []
+    description: Synthetic draws use the real sampling and quoted uncertainties.
+    evidence: [verification]
+subjects:
+  - id: forecast
+    implementation: *code
+    selected_files:
+      wasp39/score.py: 0324685d088047aeaf8a9626ff68e10e0240108dc6e14522501fd9346683d16b
+      wasp39/forecast.py: 29334e02b737ce2d3c22cc44a5c9575596de7e1e33bb4de098cbcb2f8ecd5b28
+      wasp39/detail.py: 5c50475e1747cf1ab52f3abee723494c26088c0bbd4f9b73548bed852ea53f98
+      wasp39/likelihood.py: b2ec133a516c025f7d6e04207ea769f4b4cbaddcf49b751225a5ba70e20b8c9f
+      wasp39/measure.py: f41ab5350b3c0ce6c69a4ad72f84356246f4a4eab8bf863281af77b760b2c511
+      wasp39/posterior.py: 7af2fcf430f8ce16a0c67d5847c0cf47469766865696112d32173ae53b64d4fa
+      wasp39/check_forecast.py: 77eb682edf7b708f68c2be95140ee430a2c4bf09a75d177cca3a46b932b12e07
+      wasp39/check_detail.py: 6dc9c55121013578e9b5b26cbbc1e559569f1dfed7c64f98857b2f20224a6118
+contexts:
+  - id: synthetic
+    scope: &test Five disjoint projections and 30 signal or null scores on the G395H wavelength grid with independent Gaussian measurement noise.
+    settings:
+      python: "3.12.2"
+      exodepot: 12c15539560fb90d8191f21ef201cafa3f61c7e2
+      mceg: "0.3.3"
+  - id: development
+    scope: &scope39 Frozen conditional forecast on the public WASP-39 b G395H transit jw01366-o003.
+    settings: {protocol: wasp39/protocol.md, column_count: 3328, bins: 178, primary: GS}
+claims:
+  - id: calibration
+    revision: "1"
+    kind: numerical_verification
+    scope: *test
+    statement: Projection agrees with direct log likelihoods and discrete mixture integrals within 1e-8. The simulated signal and null log odds match analytic values within 1e-10.
+  - id: preparation
+    revision: "1"
+    kind: numerical_verification
+    scope: *scope39
+    statement: All 18 binned integrals use at least two independent runs with combined ESS above 500 and peak weight at most 0.05. All 15 predictive simulations meet the recorded tolerances.
+evidence:
+  - id: verification
+    kind: numerical_test
+    result: passed
+    subject: forecast
+    context: synthetic
+    scope: *test
+    summary: &result All projection errors were below 1e-12. All 30 scores met tolerance. The maximum absolute deviation of the simulated false positive rate from 0.002 was 0.000274.
+    sources: [wasp39/check_detail.py, wasp39/check_forecast.py, mceg/evidence/projection39.csv, mceg/evidence/simulation39.json]
+    artifacts:
+      - source: wasp39/check_detail.py
+        sha256: 6dc9c55121013578e9b5b26cbbc1e559569f1dfed7c64f98857b2f20224a6118
+      - source: wasp39/check_forecast.py
+        sha256: 77eb682edf7b708f68c2be95140ee430a2c4bf09a75d177cca3a46b932b12e07
+      - source: mceg/evidence/projection39.csv
+        sha256: e660aa9bb7d439299cea1a4917d4afcacb2251cee83558c66c3804d1eb558e29
+      - source: mceg/evidence/simulation39.json
+        sha256: f124204883be963886624e269262e3e4fc8f5ee6be105f39294e195e4d59df34
+    provenance:
+      role: primary
+      location: mceg/evidence/projection39.csv
+      inspection: inspected
+      note: Ran both fixtures, inspected the output and verified the two local trials.
+    reviews:
+      - actor: ai
+        human_verification: none
+        scope: *test
+        method: &method Compare dense solves, ExoDepot conditional projections and analytic predictions under a known signal and a featureless null.
+  - id: registered39
+    kind: numerical_test
+    result: passed
+    subject: forecast
+    context: development
+    scope: *scope39
+    summary: &ready Minimum pooled ESS 4903.76, largest weight 0.0038752. All projected null and recovery tests passed before opening the native contrasts.
+    sources: [mceg/evidence/registration39.json, mceg/evidence/power39.csv, wasp39/release.py]
+    artifacts:
+      - source: mceg/evidence/registration39.json
+        sha256: e8aed785dd35c5782017a8f2ba0411e82d85ad0cd8683ea4a5e1ed3139cc3eec
+      - source: mceg/evidence/power39.csv
+        sha256: aba1cd517058cea74ebf57b4e302c258857e4b45a63b0d363ba622fe4a91c510
+      - source: wasp39/release.py
+        sha256: 14886da777808eac38e5a8f6b48112e5dcab59b57b14dc0edc9e07ea5b370338
+    provenance:
+      role: primary
+      location: mceg/evidence/registration39.json
+      inspection: inspected
+      note: The local trial store pins the numerical forecast, replay manifests and scorer. The public record contains only checksums and diagnostics.
+    reviews:
+      - actor: ai
+        human_verification: none
+        scope: *scope39
+        method: &verify39 Verify the prediction trial and digests. Compare pooled importance weights with the protocol and injections with the two predictive laws.
+assessments:
+  - id: test39
+    kind: evidence_support
+    origin: reviewed
+    claim: calibration
+    claim_revision: "1"
+    subject: forecast
+    context: synthetic
+    method: {id: direct, revision: "1", description: *method}
+    evidence: [verification]
+    status: supported
+    reasons: [*result]
+  - id: ready39
+    kind: evidence_support
+    origin: reviewed
+    claim: preparation
+    claim_revision: "1"
+    subject: forecast
+    context: development
+    method: {id: verify, revision: "1", description: *verify39}
+    evidence: [registered39]
+    status: supported
+    reasons: [*ready]
+decisions:
+  - id: open39
+    revision: "1"
+    question: Should the first scoring access proceed for this forecast?
+    scope: *scope39
+    subject: forecast
+    context: development
+    options:
+      - id: score_once
+        description: Log access and score the frozen forecast once.
+      - id: defer
+        description: Keep the contrasts withheld for additional numerical work.
+    selected: score_once
+    reasons: [*ready]
+    basis:
+      - {kind: assessment, id: ready39, sha256: 90022d7c5acd661c1b299bf44ac7c4a2cd101a018ed4d72633e2180849a5936b}
+      - {kind: assessment, id: test39, sha256: 13f910991edc2018660ff529b27a80b93ab90afa297e54cd5d7208792aa70942}
+    limitations:
+      - Same-transit conditional test with known published results and assumed column errors.
+    reconsider_when:
+      - Stop before access on a checksum or ledger mismatch. Keep the first score after access.

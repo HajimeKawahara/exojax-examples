@@ -1,0 +1,6 @@
+{
+  "max_false_alarm_error": 0.00027355957031249996,
+  "max_power_error": 0.0020048889290603666,
+  "analytic_score_tests": 30,
+  "absolute_tolerance": 1e-10
+}

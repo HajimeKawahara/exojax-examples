@@ -1,0 +1,73 @@
+schema_version: '0.6'
+model:
+  id: survey.response
+  name: Finite pixel integration
+  description: Test fixed photon weights and the derivative with respect to incident depths.
+  implementation: &code
+    repository: https://github.com/HajimeKawahara/exojax-examples
+    revision: local-response39-v1
+    entry_points: [wasp39/check_response.py:benchmark]
+assumptions:
+  - statement: Fixed positive stellar spectrum, fixed Gaussian widths and fixed velocity.
+    evidence: [fixture]
+limitations:
+  - statement: These timings cover a small array. Changes to the stellar or wavelength model require new weights.
+    evidence: [fixture]
+domains:
+  - kind: scientific_applicability
+    status: unknown
+    conditions: []
+    description: Synthetic detector only.
+    evidence: [fixture]
+subjects:
+  - id: response
+    implementation: *code
+    selected_files:
+      wasp39/check_response.py: b9f1b3e2c8b5547d5b6c34387011ed4a38c7f25debcafa5117633ab1fd1033a9
+contexts:
+  - id: fixed
+    scope: &scope One double-precision artificial spectrum sampled on 96 finite pixels with 32768 incident samples on CPU and A100.
+    settings:
+      exojax: 21ad0c5f49fc3eae40acc3c5cab39f9a1b3b0aec
+      exodepot: 12c15539560fb90d8191f21ef201cafa3f61c7e2
+      jax: "0.10.0"
+claims:
+  - id: adjoint
+    revision: "1"
+    kind: numerical_verification
+    scope: *scope
+    statement: Cached and direct local integrations and the reverse derivative agree within 1e-12. Six full-grid checks agree within 1e-9.
+evidence:
+  - id: fixture
+    kind: benchmark
+    result: passed
+    subject: response
+    context: fixed
+    scope: *scope
+    summary: &result All eight runs passed the numerical checks. GPU setup amortized after 22 to 25 calls in three isolated runs and did not amortize during concurrent sampling.
+    sources: [wasp39/check_response.py, mceg/evidence/response39.csv]
+    artifacts:
+      - source: mceg/evidence/response39.csv
+        sha256: 76e283652fbfaa2f13f3a7deb105883787e17dec678ea37414a5e31e0ff35907
+    provenance:
+      role: primary
+      location: mceg/evidence/response39.csv
+      inspection: inspected
+      note: Inspected measured preparation cost, execution times, memory and agreement for the local fixture.
+    reviews:
+      - actor: ai
+        human_verification: none
+        scope: *scope
+        method: &method Compare direct quadrature with cached weights and JAX reverse differentiation with a sparse transpose.
+assessments:
+  - id: test_response
+    kind: evidence_support
+    origin: reviewed
+    claim: adjoint
+    claim_revision: "1"
+    subject: response
+    context: fixed
+    method: {id: quadrature, revision: "1", description: *method}
+    evidence: [fixture]
+    status: supported
+    reasons: [*result]

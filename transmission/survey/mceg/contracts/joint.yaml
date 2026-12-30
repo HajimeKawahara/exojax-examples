@@ -1,0 +1,77 @@
+schema_version: '0.6'
+model:
+  id: survey.joint
+  name: Conditional spectra with auxiliary channels
+  description: Keep the auxiliary measurements in the conditioning vector.
+  implementation: &code
+    repository: https://github.com/HajimeKawahara/exodepot
+    revision: 12c15539560fb90d8191f21ef201cafa3f61c7e2
+    entry_points: [methods/conditional_spectra/conditional.py:Conditional]
+assumptions:
+  - statement: The bin means are exact projections and both predictions use the same fixed Gaussian covariance.
+    evidence: [comparison]
+limitations:
+  - statement: The calibration pattern is synthetic. Real instrument covariance and atmospheric retrievals remain untested.
+    evidence: [comparison]
+domains:
+  - kind: scientific_applicability
+    status: unknown
+    conditions: []
+    description: Only the wavelength coordinates come from an observed spectrum.
+    evidence: [comparison]
+subjects:
+  - id: conditional
+    implementation: *code
+    selected_files:
+      check_joint.py: e273d748bdcfd2e9b3746ef1bfa56cfcd284bca266f0b01768049a99d08b470c
+contexts:
+  - id: toy
+    scope: &scope Two sets of 64 columns flanking a gap, two auxiliary measurements and three bin widths with and without a shared nuisance.
+    settings:
+      python: "3.12.2"
+      numpy: "2.1.0"
+      scipy: "1.17.1"
+      conditional_sha256: 03f3120f7adb36d19d1bd6ebf9fd8444d1d0ded6585881325479b4319f72829c
+      wavelength_sha256: 047a2605f3e558307471fe96283f9585fb70f7a1683c299c863fe35b96e86c86
+claims:
+  - id: partition
+    revision: "1"
+    kind: numerical_verification
+    scope: *scope
+    statement: Joint conditioning recovers the direct fixed-model log likelihood ratio within 1e-10 in these six cases.
+evidence:
+  - id: comparison
+    kind: numerical_test
+    result: passed
+    subject: conditional
+    context: toy
+    scope: *scope
+    summary: &outcome The maximum absolute error was below 9e-15. Using G395H-only contrasts with a joint coarse fit missed by 0.00846 to 0.125 in the three shared cases.
+    sources: [check_joint.py, mceg/evidence/joint.txt]
+    artifacts:
+      - source: check_joint.py
+        sha256: e273d748bdcfd2e9b3746ef1bfa56cfcd284bca266f0b01768049a99d08b470c
+      - source: mceg/evidence/joint.txt
+        sha256: ac32c37c2b6a9979f3c1ee5ccd7f367b5165d14f48cc6a67f6a92d82c4944e21
+    provenance:
+      role: primary
+      location: mceg/evidence/joint.txt
+      inspection: inspected
+      note: Ran the CPU test and verified the local trial, including the method and wavelength inputs.
+    reviews:
+      - actor: ai
+        human_verification: none
+        scope: *scope
+        method: &method Compare the two likelihood terms against full and compressed covariance solves. Vary the shared mode as a control.
+assessments:
+  - id: check_joint
+    kind: evidence_support
+    origin: reviewed
+    claim: partition
+    claim_revision: "1"
+    subject: conditional
+    context: toy
+    method: {id: direct, revision: "1", description: *method}
+    evidence: [comparison]
+    status: supported
+    reasons: [*outcome]

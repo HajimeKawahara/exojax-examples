@@ -1,0 +1,104 @@
+format: mceg-study-v1
+id: jwst.transmission.survey
+deliverable: investigation
+question: When do individual G395H detector columns change a molecular inference from binned data, and does wider coverage make the change predictive across visits and planets?
+contributions:
+  - actor: human
+    kind: research_question
+    summary: Develop a systematic JWST transmission program with autonomous tests, short feedback through ExoDepot and distillation into ExoFamily.
+  - actor: ai
+    kind: test_design
+    summary: Matched archive metadata, proposed paired sampling and coverage comparisons and checked a shared calibration mode on synthetic depths.
+  - actor: ai
+    kind: development
+    summary: Transferred the forward model, binned fits and conditional scoring tests to the public WASP-39 b example.
+goals:
+  - id: pilot39
+    revision: "1"
+    scope: A conditional development test on WASP-39 b, with public results known in advance.
+    protocol: wasp39/protocol.md
+    protocol_sha256: 0333a1e36a173470af0963346d7b61a41d60a5f7180e669fa11ac7eb006df2e8
+    completion: Record one verified forecast and score it once. Report paired odds, abundance intervals, numerical checks, controls and failure cases.
+    disposition: answered
+    answer: The H2O, CO2 and CO projections passed the conditional rule in the Tada spectrum with SOSS. The CH4 and SO2 projections had low power. All 15 paired estimates passed numerical checks at reference settings after supplementary integration. One public transit cannot establish repeatability.
+    sensitivity: The GS increase in log odds for CO2 fell from 13.53 to 9.35 on the finer temperature grid. On matched intervals the CO update fell from 4.23 to 0.43 when changing both the radii and quoted errors to the fitted limb-darkening product.
+    selection:
+      contract: mceg/contracts/posterior.yaml
+      claim: numerical_score@1
+      subject: integrals
+      context: opened
+      assessment: score39
+      assessment_sha256: f47924e7efd7122e934e5c2464be32690e29c4dc03320c701a5a1ed99ba7a459
+      reason: Retain the registered result and identify the estimates supported by complementary proposals after the one recorded access.
+    progress:
+      - contract: mceg/contracts/wasp39.yaml
+        claim: calibration@1
+        subject: forecast
+        context: synthetic
+        assessment: test39
+        reason: Check the likelihood partition and forecast scores on synthetic data before using the public residuals.
+      - contract: mceg/contracts/wasp39.yaml
+        claim: preparation@1
+        subject: forecast
+        context: development
+        assessment: ready39
+        assessment_sha256: 90022d7c5acd661c1b299bf44ac7c4a2cd101a018ed4d72633e2180849a5936b
+        reason: Verify the frozen distributions and numerical support for the development test.
+    decision_points:
+      - id: open39
+        when: Before the first analyst access to the within-bin residuals of the development spectrum.
+        record: {contract: mceg/contracts/wasp39.yaml, revision: "1", timing: contemporaneous}
+  - id: sample
+    revision: "1"
+    scope: Archived transits screened by program, observation, mode and access.
+    protocol: candidates.csv
+    protocol_sha256: f717b55846aaf8c2e47a52bb52d90d324fad7e37638a5201a3d39cdd44dfe8b4
+    completion: Reconcile candidates.csv against visit identity, product quality, native coverage, prior access and held-out host systems. Account for every exclusion.
+    decision_points:
+      - id: cohort
+        when: Before using molecular results to compare targets.
+  - id: sampling
+    revision: "1"
+    scope: Paired G395H projections with and without SOSS, plus a separate LRS extension.
+    protocol: README.md
+    completion: Validate the response and likelihood with injections and nulls. Estimate changes in molecular log Bayes factors and abundances with numerical errors for each usable planet.
+    progress:
+      - contract: mceg/contracts/joint.yaml
+        claim: partition@1
+        subject: conditional
+        context: toy
+        assessment: check_joint
+        reason: A shared calibration error requires conditioning on auxiliary channels as well as bin means.
+    decision_points:
+      - id: estimator
+        when: Before applying the survey score to a new validation cohort.
+  - id: prediction
+    revision: "1"
+    scope: Repeated transits and systems excluded from method development.
+    protocol: README.md
+    completion: Score fixed conditional predictions on each reserved visit once. Report power, failed controls, unavailable tests and host-level uncertainty.
+    decision_points:
+      - id: release
+        when: Before any first access to reserved observations, in addition to the individual verified visit registrations.
+  - id: feedback
+    revision: "1"
+    scope: Reuse and repair of scientific methods across systems.
+    protocol: README.md
+    completion: Compare an unchanged procedure to the procedure informed by ExoDepot under the same budget on unseen systems. Record unsuccessful transfers and a justified upstream or retain decision.
+    progress:
+      - contract: mceg/contracts/response.yaml
+        claim: adjoint@1
+        subject: response
+        context: fixed
+        assessment: test_response
+        reason: Measure the cost and accuracy of reusing a fixed response before proposing a library interface.
+      - contract: mceg/contracts/posterior.yaml
+        claim: warning@1
+        subject: risk
+        context: two_modes
+        assessment: risk39
+        assessment_sha256: 38f925360412050230419ac046b59b7d4f0c487abb5c303af78fe0732f90b9fe
+        reason: Check the competing-forecast diagnostic on a synthetic example before testing its value for another host.
+    decision_points:
+      - id: distillation
+        when: Before selecting a primitive for ExoFamily or retaining the method in ExoDepot.

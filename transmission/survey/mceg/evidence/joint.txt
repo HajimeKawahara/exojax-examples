@@ -1,0 +1,6 @@
+R=100 shared=False joint_error=0 separate_error=8.88e-15
+R=100 shared=True joint_error=5.33e-15 separate_error=0.115
+R=300 shared=False joint_error=8.88e-15 separate_error=0
+R=300 shared=True joint_error=1.78e-15 separate_error=0.125
+R=600 shared=False joint_error=5.33e-15 separate_error=5.33e-15
+R=600 shared=True joint_error=1.78e-15 separate_error=0.00846

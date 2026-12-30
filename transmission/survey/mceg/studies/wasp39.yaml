@@ -1,0 +1,52 @@
+# Frozen selection of pilot39 from survey.yaml. The multi-host study remains open.
+format: mceg-study-v1
+id: jwst.transmission.survey.pilot39
+deliverable: investigation
+question: What do the individual G395H columns add to the R = 300 means for the public WASP-39 b transit, alone and with SOSS and LRS?
+answer: The within-bin contrasts supported the H2O, CO2 and CO predictions with SOSS. Adding SOSS reduced their median abundance shifts. The CO2 odds depend on opacity interpolation and the CO odds on extraction and quoted errors. This is a conditional test of one transit.
+contributions:
+  - actor: human
+    kind: research_question
+    summary: Develop a systematic JWST transmission program with autonomous tests, short feedback through ExoDepot and distillation into ExoFamily.
+  - actor: ai
+    kind: test_design
+    summary: Matched archive metadata, proposed paired sampling and coverage comparisons and checked a shared calibration mode on synthetic depths.
+  - actor: ai
+    kind: development
+    summary: Transferred the forward model, binned fits and conditional scoring tests to the public WASP-39 b example.
+goals:
+  - id: pilot39
+    revision: "1"
+    scope: A conditional development test on WASP-39 b, with public results known in advance.
+    protocol: wasp39/protocol.md
+    protocol_sha256: 0333a1e36a173470af0963346d7b61a41d60a5f7180e669fa11ac7eb006df2e8
+    completion: Record one verified forecast and score it once. Report paired odds, abundance intervals, numerical checks, controls and failure cases.
+    disposition: answered
+    answer: The H2O, CO2 and CO projections passed the conditional rule in the Tada spectrum with SOSS. The CH4 and SO2 projections had low power. All 15 paired estimates passed numerical checks at reference settings after supplementary integration. One public transit cannot establish repeatability.
+    sensitivity: The GS increase in log odds for CO2 fell from 13.53 to 9.35 on the finer temperature grid. On matched intervals the CO update fell from 4.23 to 0.43 when changing both the radii and quoted errors to the fitted limb-darkening product.
+    selection:
+      contract: mceg/contracts/posterior.yaml
+      claim: numerical_score@1
+      subject: integrals
+      context: opened
+      assessment: score39
+      assessment_sha256: f47924e7efd7122e934e5c2464be32690e29c4dc03320c701a5a1ed99ba7a459
+      reason: Retain the registered result and identify the estimates supported by complementary proposals after the one recorded access.
+    progress:
+      - contract: mceg/contracts/wasp39.yaml
+        claim: calibration@1
+        subject: forecast
+        context: synthetic
+        assessment: test39
+        reason: Check the likelihood partition and forecast scores on synthetic data before using the public residuals.
+      - contract: mceg/contracts/wasp39.yaml
+        claim: preparation@1
+        subject: forecast
+        context: development
+        assessment: ready39
+        assessment_sha256: 90022d7c5acd661c1b299bf44ac7c4a2cd101a018ed4d72633e2180849a5936b
+        reason: Verify the frozen distributions and numerical support for the development test.
+    decision_points:
+      - id: open39
+        when: Before the first analyst access to the within-bin residuals of the development spectrum.
+        record: {contract: mceg/contracts/wasp39.yaml, revision: "1", timing: contemporaneous}

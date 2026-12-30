@@ -1,0 +1,36 @@
+{
+  "time_utc": "2026-12-30T10:24:44.046533+00:00",
+  "action": "score_once",
+  "study": "pilot39/open39",
+  "use": "Within-bin contrasts on the public WASP-39 b development spectrum only",
+  "observation": "jw01366-o003",
+  "forecast": "92252aada1737e273f9befd1e57bd739ca4118f09d18f58cb40dd7221754fdae",
+  "locked_files": {
+    "power.csv": "aba1cd517058cea74ebf57b4e302c258857e4b45a63b0d363ba622fe4a91c510",
+    "forecast.npz": "da63669ee65e8445afb015fc6c5b550fcb3dd7c511b8bb90bca9b555c7a11c97"
+  },
+  "mixtures": [
+    "5b7913e75f8b4ecec79488f4dac2ba1cda7ce503909977b3fc5c3370fe6fe60a",
+    "c673d2abcc87b3e01493bb882ac70b398aa42874efa64bbfaa2669f1d002261b"
+  ],
+  "cases": [
+    "G",
+    "GS",
+    "GSM"
+  ],
+  "models": [
+    "all",
+    "H2O",
+    "CO2",
+    "CO",
+    "CH4",
+    "SO2"
+  ],
+  "min_ess": 4903.764352817283,
+  "max_weight": 0.0038751562729221435,
+  "alpha": 0.002,
+  "injections_per_law": 65536,
+  "protocol": "0333a1e36a173470af0963346d7b61a41d60a5f7180e669fa11ac7eb006df2e8",
+  "scorer": "0324685d088047aeaf8a9626ff68e10e0240108dc6e14522501fd9346683d16b",
+  "gate": "14886da777808eac38e5a8f6b48112e5dcab59b57b14dc0edc9e07ea5b370338"
+}

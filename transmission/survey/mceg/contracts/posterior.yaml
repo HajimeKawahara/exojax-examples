@@ -1,0 +1,172 @@
+schema_version: '0.6'
+model:
+  id: survey.posterior
+  name: Numerical support for conditional predictions
+  description: Assess effective samples before and after a change of spectral sampling.
+  implementation: &code
+    repository: https://github.com/HajimeKawahara/exojax-examples
+    revision: local-posterior39-v1
+    entry_points: [wasp39/support_risk.py:risk, wasp39/followup.py:evaluate]
+assumptions:
+  - statement: The projected noise is Gaussian with identity covariance.
+    evidence: [toy]
+  - statement: Each pair uses the same column measurements, atmospheric priors, response and noise model at both samplings.
+    evidence: [odds]
+limitations:
+  - statement: Weight diagnostics can miss regions absent from every proposal.
+    evidence: [toy]
+  - statement: This is a numerical check on one public transit. The true noise covariance, stellar spectrum and physical completeness remain uncertain.
+    evidence: [odds]
+domains:
+  - kind: scientific_applicability
+    status: unknown
+    conditions: []
+    description: The failure threshold has not been tested on a new host.
+    evidence: [toy]
+subjects:
+  - id: risk
+    implementation: *code
+    selected_files:
+      wasp39/support_risk.py: 58a14153a88fe844337b6d1f0281b6f8af4833ae8ff063bc0e1e79407afcf6d4
+      wasp39/check_risk.py: 3cccf396d565af3c9fb6b6eb0a3c12852c580bd9a96cccbf85f46f886cb3095c
+  - id: integrals
+    implementation: *code
+    selected_files:
+      wasp39/refit.py: 4bed0c51d1d730c177388b9a72be9dcbf1fc2ae05f1d9bd6e29340b2be4d3995
+      wasp39/pool.py: 7d6b68f38fddd57555bcdb45dfcf22e546d1a8fbef5157986a522eca84e33556
+      wasp39/followup.py: 9edb5b993c7aeaeb9522aee01c0eaa81c59133127301b54c2d22258e47c47808
+      wasp39/coverage_check.py: a6020fc79e57a05abd2ff6a73675f423128d0ef1e9a3243500350e6bdc8637d6
+      wasp39/filter_noise.py: 52cca95ea8eb52f89e27000e1b7bb3ffd7acb6ed99b987898c9193f23d7c9927
+      wasp39/check_results.py: 678aa8dbc23d1957dbabbbeefeb308163c8c591cc8ed5f5ddd05a107d7b93fc8
+      wasp39/resolution.py: db04c6a4d1cfcbc2ecc7dd5d4d13a598e6254ffd5d6da58b43ee80d924648c99
+      wasp39/tail_support.py: 4305e7f64d400d181a83bdec47d27615207c92b2353774f3e6e370d1b412981e
+      wasp39/temperature.py: 946b4ccf71373e25775823e38f6bc2f439c07127c3363981fc9124925fd85162
+      wasp39/opacities.py: ecc62ade208285ddb49ca3d5b3b289eea00258c5fa38323cbff7f076f85f5a14
+      wasp39/model.py: 4c3817fb5f5546f0fbe61bb88ee50ee72453f67f42e51484b0d2acf5bb5f7a0c
+      wasp39/separate.py: df57f4a42909015b944a6cefeffa9e5f721f6422372b9a7c6068620823131560
+      wasp39/competition.py: cadf84a92c219b1ed2a345e8a5a3e1fe4c32de3bc00cf05e5f4cb1dc6e789715
+      wasp39/alt_refit.py: c0440972fcce4d34fb92a33aa48eca48c6fd55d8af23a9d040bdcf7df10d8823
+      wasp39/alternate.py: b0c9f686a2fa9a0c46946d24938fea22e6b39f6a33bbd8e94f0bcf81a9a67d1b
+      wasp39/convergence.py: bfce5147ad87f25b4f80911520eca05461752cd3d16b8561a965fa5a8d043c1c
+      wasp39/overview.py: d454d5da1fd9068611a0ecfdc6bea717be3bc4b3ff27ce2d5b2d0bc120a3767b
+      wasp39/extraction.py: 471cc9e7f8349d0520a78231ad97584668dcc82cabac2a9b66a2010d4e0ac484
+      wasp39/noise.py: 3e28db72c169fca751d374c6a95c269bd01503fb77b4580bbcbac3db4b2dc90e
+      wasp39/sensitivity.py: 93215940db25389bf84886745c6c4377b715ffef640f65b4cc30ad11317bfa90
+contexts:
+  - id: two_modes
+    scope: &toy One Gaussian contrast with 2048 equal base weights and either one or twenty rows predicting a signal five noise units higher than the rest.
+    settings:
+      exodepot: 12c15539560fb90d8191f21ef201cafa3f61c7e2
+      mceg: "0.4.0"
+  - id: opened
+    scope: &opened One WASP-39 b G395H transit, five gas omissions, three wavelength selections and the original R = 300 partition with 150 K temperature spacing.
+    settings:
+      mceg: "0.4.0"
+      forecast: mceg/evidence/registration39.json
+      release: pilot39/open39
+      scope_limit: Same-transit development with known published results. Follow-up sampling used the opened data.
+claims:
+  - id: warning
+    revision: "1"
+    kind: numerical_verification
+    scope: *toy
+    statement: The predicted frequency of effective sample size below 200 or peak weight above 0.05 agrees with Gaussian tails within half of one interval on a 4097-point quantile grid.
+  - id: numerical_score
+    revision: "1"
+    kind: numerical_verification
+    scope: *opened
+    statement: All 15 paired updates meet the specified effective size, peak weight and repeat criteria after retaining the successful estimates and separately reintegrating the water and carbon dioxide comparisons.
+evidence:
+  - id: toy
+    kind: numerical_test
+    result: passed
+    subject: risk
+    context: two_modes
+    scope: *toy
+    summary: &result All four frequencies agreed to within 0.00010. The two examples exercise different failure criteria.
+    sources: [wasp39/check_risk.py, mceg/evidence/risk-check39.csv]
+    artifacts:
+      - source: mceg/evidence/risk-check39.csv
+        sha256: 1d92e96433072f5714748394b442aa818640315050f43111c9954d668de66277
+    provenance:
+      role: primary
+      location: mceg/evidence/risk-check39.csv
+      inspection: inspected
+      note: Ran the deterministic fixture and compared it with the analytic Gaussian thresholds.
+    reviews:
+      - actor: ai
+        human_verification: none
+        scope: *toy
+        method: &method Solve for the critical posterior mass, check both sides with ExoDepot and integrate the warning over normal quantiles.
+  - id: odds
+    kind: numerical_test
+    result: passed
+    subject: integrals
+    context: opened
+    scope: *opened
+    summary: &odds Four initial estimates had fewer than 200 effective draws. The six balanced estimates had at least 6124 effective draws, peak weight below 0.004 and repeat spread below 0.065. Split integration agreed within 0.030 in the paired log odds. The GS CO2 update was +13.53 at the reference grid and +9.35 in separate direct integrations at 18.75 K. The CO update was sensitive to the reduction.
+    sources: [wasp39/check_results.py, mceg/evidence/verification39.csv, mceg/evidence/scores39.csv]
+    artifacts:
+      - {source: mceg/evidence/registration39.json, sha256: e8aed785dd35c5782017a8f2ba0411e82d85ad0cd8683ea4a5e1ed3139cc3eec}
+      - {source: mceg/evidence/event39.json, sha256: 0c7a630942a99a063f5b2deb12dd975b3a35a1437571a2be357f466d0bedee93}
+      - {source: mceg/evidence/scores39.csv, sha256: 37ac7f31a4caf6681f206a186ef614056898c5d857213383f912e30d4bdc6171}
+      - {source: mceg/evidence/precision39.csv, sha256: 519f6820c4199c6b239eaad877676623837b50eea3c460b77ec5e5088f93b856}
+      - {source: mceg/evidence/verification39.csv, sha256: ef54c27be698f5e494d496c2ad63f10e6dc1cead5ec8f178a90d3daef2babc72}
+      - {source: mceg/evidence/support39.csv, sha256: cf4e9aaaf2fad96ef396624084a41f212bc3bad3fd50748489b8249b8d60ac23}
+      - {source: mceg/evidence/abundance39.csv, sha256: 7673e56c556b64db818a86c95c95ad5bdda66f6275c7c4dcf6b98e0c48f1c319}
+      - {source: mceg/evidence/followupAbundance39.csv, sha256: 78ccdb1f3fd71311b35a1ea2761d86657faf1a1a3745d4e4d4f51a9df4816c8c}
+      - {source: mceg/evidence/tails39.csv, sha256: 2ddce992fa54bba0f0b0c99cd343092c59ff61bf9a427f8c61064eb117e93d26}
+      - {source: mceg/evidence/posteriorTails39.csv, sha256: 4bcbad2e4bfd3092e45e58fc30750bc462b9dddcf1bcb8adaffd71338118e57b}
+      - {source: mceg/evidence/tailSupport39.csv, sha256: 3fc61eed3c5cd83ed1e476cf6709e78a8e69198bfab8ef812c6c355b04971104}
+      - {source: mceg/evidence/resolution39.csv, sha256: 725ba22243521d4314150afd556add7c163f540e8798046c179fea267b64bf0b}
+      - {source: mceg/evidence/sensitivity39.csv, sha256: d97c0865164aa2a2e643ed6b0714c8c03ceab31496ed2627cf921e52948b9363}
+      - {source: mceg/evidence/diagnostics39.csv, sha256: d959defc65a66620c8c1fbd1844b174e571bae6077faf833361dc99a3f7b4dbf}
+      - {source: mceg/evidence/competition39.csv, sha256: 085880f7ae351d97b049abefdc70854b653c525f106ceee2b9f5fa4cc28078c5}
+      - {source: mceg/evidence/grids39.csv, sha256: fb054054e3f1c4c59c2abf36cd662c90534f92c30685072cf2812aa924fe37d4}
+      - {source: mceg/evidence/alternate39.csv, sha256: ea7d7aeca5d086131f3a73490b2fe59a13239a9a25845dcd4cc7ff992711dfba}
+      - {source: mceg/evidence/alternateAbundance39.csv, sha256: dab97e156e626f11a32bafdf8e4c908ef75e9a3382caeaaba4ba728121aa50e3}
+      - {source: mceg/evidence/alternateChecks39.csv, sha256: d71470c1f70fd5020d6661f95e18247d499c830e3bb50b98aed067539f4708c8}
+      - {source: mceg/evidence/temperature39.csv, sha256: b63f2d1398c45c6fffc6b872173487cb59f9656db30321be188c31e615031eec}
+      - {source: mceg/evidence/thermalSupport39.csv, sha256: 8f8df264ce8aabf3ca35decc95c1d4ba7367f7e20f0fc489a892d88533000a7d}
+      - {source: mceg/evidence/thermalModes39.csv, sha256: 0a1240ba2b1cf5d7e1eb424909c67db7ac73317a2d64297b32c9fb545ade9100}
+      - {source: mceg/evidence/thermalMarginals39.csv, sha256: b5f02e0c78fa86968067965bff2092ce1daebd2d29a3fbfada5966b00ae2a8e8}
+      - {source: mceg/evidence/extraction39.csv, sha256: f33fbc2b5f78d59e95417ed54979e0ee9585aa8c6917bc2bcac5942076fffd2b}
+      - {source: mceg/evidence/offsets39.csv, sha256: ea578165fe3c811eed15e5680cba26e3da068ba50a9ea25ccd11be57fb7e8b4f}
+      - {source: mceg/evidence/power39.csv, sha256: aba1cd517058cea74ebf57b4e302c258857e4b45a63b0d363ba622fe4a91c510}
+      - {source: mceg/evidence/noise39.csv, sha256: 46cb790be8b52e6719c667308253c7c1406df50fb303c28ee44d603225b6eecc}
+      - {source: mceg/evidence/posteriorCalibration39.csv, sha256: 3700a59666de97d9489b2dc346677f0f4e46149d446dea2400ece0014f53928f}
+      - {source: mceg/evidence/locality39.csv, sha256: d8e3e9065f0bb51e542f15d75c5b4e88e9de4b4e1a82e29c36db244624c4a74c}
+      - {source: mceg/evidence/risk39.csv, sha256: 56bd581c5b9c247d3994cd36f9d2937e83917c2ea1078cb957bf9e24eade962c}
+    provenance:
+      role: primary
+      location: mceg/evidence/verification39.csv
+      inspection: inspected
+      note: The original score was retained. Later fits are sensitivity checks on the same public observation. The numerical review tests posterior sampling at fixed reference settings. Crossed errors, stellar perturbations and grid refinements probe sensitivity separately.
+    reviews:
+      - actor: ai
+        human_verification: none
+        scope: *opened
+        method: &integrate Check the first access and aggregate tables. Compare two independent pairs of sampling designs, disjoint integration and balance weights at fixed priors.
+assessments:
+  - id: risk39
+    kind: evidence_support
+    origin: reviewed
+    claim: warning
+    claim_revision: "1"
+    subject: risk
+    context: two_modes
+    method: {id: analytic, revision: "1", description: *method}
+    evidence: [toy]
+    status: supported
+    reasons: [*result]
+  - id: score39
+    kind: evidence_support
+    origin: reviewed
+    claim: numerical_score
+    claim_revision: "1"
+    subject: integrals
+    context: opened
+    method: {id: balance, revision: "1", description: *integrate}
+    evidence: [odds]
+    status: supported
+    reasons: [*odds]
