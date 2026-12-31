@@ -1,0 +1,585 @@
+{
+  "role": "G2",
+  "visit": "04105001001",
+  "action": "defer",
+  "visits": {
+    "G1": "7699ac0554cd5281abc8456554de6623852edc22582526f4a81edc92ef23932a",
+    "G2": "233c488f530e5b91bc013651ce66b6c54ed0e47e885d517dd0c747f8323f4d46",
+    "S": "93ae9c7479460dbc144dc5f0349c8911900d46aaae9865d2bb3ba1d990dd7dba",
+    "M": "dc8a63781cb4d63c0a88568725f389c3572c4e656b44bd2cf4145acb339110de"
+  },
+  "design": "67c7be19823c3b488987aa7d8329299fc25d67ab2abe8757c500be2a7024e258",
+  "forecast": "cc4903cb097628dcb693beaa36089d26df3b0a6498ef85461d495a139d21fbef",
+  "checks": "61c8e4a148f8a4e5ead2222855800422a9db5572a80ed2c1c6531a6fa00b873b",
+  "power": "defda9f5529d5ef85f259f51fd21973f7c312584f4839b5377bd05b3a3051f45",
+  "arms": [
+    "B",
+    "N",
+    "BS",
+    "NS",
+    "BSM",
+    "NSM"
+  ],
+  "estimand": "Joint log predictive density of H y in nats. NS minus BS. No conditioning on means.",
+  "nuisance": "Independent uniform coverage on [0,0.2], GL6 and GL12. Analytic Gaussian calibration.",
+  "controls": "Matched +/-8, no wrap. Two independent integrations. See design.md.",
+  "job": "lock1",
+  "trial": "75132baed9f940f1a60daa228a9ff483",
+  "finish_sha256": "1263fb2babf349f3ef0a0eeda575e77e818838e26cb8d9fa277d8fde32a5b775",
+  "freeze": "a1f3a5ff3445049b0854806d181dbddd8db4271031a84d20ce3e836799520ad1",
+  "registration_utc": "2026-12-31T15:17:56.996667Z",
+  "first_access_at_registration": false,
+  "scope": "The prospective test applies to the independent G2 transit only. S is a later auxiliary observation.",
+  "registrations": {
+    "G1": "04105002001",
+    "G2": "04105001001",
+    "S": "05924001001",
+    "M": "02950003001"
+  },
+  "forecast_inputs": "Independent single-visit G1, S and exploratory M only. G2 has catalog metadata and a planned response based on G1.",
+  "preconditions": {
+    "independence": true,
+    "extraction": true,
+    "gas_grid": true,
+    "integration": true,
+    "access_tests": true,
+    "calibration": true,
+    "false_alarms": true,
+    "power": false,
+    "replication": false,
+    "support": false
+  },
+  "blocked_by": [
+    "power",
+    "replication",
+    "support"
+  ],
+  "scoring": {
+    "hatp11b/gate.py": "8b95e26ce17b8e11546c597299596cc231fc78a3f7aca7ebf35a16f2ad4b3bbe",
+    "hatp11b/release.py": "1d7f70aec1b03cb1be4d91d93a0741692f415bfc4a9cb1538a34b47859e43789",
+    "hatp11b/predict.py": "5b2b73adfb662ddb4e974cda987a54812c83c40ac3d377337c1a6b0a2ec98659",
+    "hatp11b/power.py": "3625b2d0b128780df908da622f72b9a075914bf36d031457e455048bf6fc0742",
+    "hatp11b/design.md": "dcfcc2c555e12d61b3ec07977b2d4b55b98da502109b57a1462c706fc2a9bd33",
+    "hatp11b/supplement.md": "bf04d295534ff3b7a93b5275a10c779d165cd3a24fc538f8d379e3ee7fd9fa39"
+  },
+  "settings": {
+    "calibration": 11041051,
+    "verification": 11041052,
+    "diagnostics": 11041053,
+    "count": 1024,
+    "diagnostic_count": 256,
+    "min_signal": 5,
+    "min_ess": 500,
+    "peak": 0.05,
+    "max_error": 0.5
+  },
+  "diagnostic4": {
+    "scope": "Additional precision diagnostic only. Use the original three banks and thresholds for the decision.",
+    "summary_sha256": "123b3795e52abf213a04c1e145459b96b58e1f0beabfe7bde24b32573b1f72a8",
+    "minimum": {
+      "original_paired": [
+        -2.3628887450027833,
+        -1.0746316033419134,
+        -0.12314013066861669
+      ],
+      "original_positive": 0.953125,
+      "before_hits": 391,
+      "after_hits": 389,
+      "different_hits": 14,
+      "fourth_hits": 401,
+      "fourth_vs_original95": 0.19416742677731233,
+      "pooled_vs_original95": 0.05015917036143943,
+      "pooled_supported": 0.6669921875
+    },
+    "count": 127744,
+    "seed": 810514
+  },
+  "support": {
+    "seeds": [
+      310101,
+      493101
+    ],
+    "counts": [
+      23040,
+      25344
+    ],
+    "ess": [
+      11715.226376767558,
+      11527.24364174825,
+      5428.994073093339,
+      4575.854133642089,
+      3931.156864201537,
+      6973.046827202387
+    ],
+    "peak": [
+      0.0009046135500827573,
+      0.001008794368012765,
+      0.005333163498460175,
+      0.0065867185615382275,
+      0.007437834012964911,
+      0.002868958698122354
+    ],
+    "spread": [
+      0.0023801513043082423,
+      0.0017237926199413778,
+      0.03732403935214279,
+      0.050588966700615856,
+      0.014327190343863094,
+      0.013515652575506465
+    ]
+  },
+  "calibration": {
+    "method": "mc",
+    "seeds": [
+      810511,
+      810512,
+      810513
+    ],
+    "trials": 17664,
+    "cutoffs": {
+      "flat": 0.7060041918339266,
+      "minus8": 0.020731918863020837,
+      "plus8": 0.03465976379084168,
+      "spot": 0.13450429143267684,
+      "wave": 0.6745020599992131
+    },
+    "threshold": 0.7060041918339266,
+    "spread95": 0.5508719896090042,
+    "tests": {
+      "false_alarms": true,
+      "power": false,
+      "replication": false,
+      "support": false
+    },
+    "adverse": {
+      "flat": {
+        "k": 237,
+        "n": 1024,
+        "rate": 0.2314453125,
+        "lower95": 0.2098698973819381,
+        "upper95": 0.2541721264042905
+      },
+      "minus8": {
+        "k": 326,
+        "n": 1024,
+        "rate": 0.318359375,
+        "lower95": 0.2943353408130224,
+        "upper95": 0.3431601560939544
+      },
+      "plus8": {
+        "k": 348,
+        "n": 1024,
+        "rate": 0.33984375,
+        "lower95": 0.31537267222097304,
+        "upper95": 0.36499942033729216
+      },
+      "spot": {
+        "k": 56,
+        "n": 1024,
+        "rate": 0.0546875,
+        "lower95": 0.04347765199805738,
+        "upper95": 0.06785090558564613
+      },
+      "wave": {
+        "k": 234,
+        "n": 1024,
+        "rate": 0.228515625,
+        "lower95": 0.20704298310536684,
+        "upper95": 0.2511523689382437
+      },
+      "minimum": {
+        "k": 208,
+        "n": 1024,
+        "rate": 0.203125,
+        "lower95": 0.18260778755506202,
+        "upper95": 0.2249167124154399
+      }
+    },
+    "passed": false
+  },
+  "verification": {
+    "flat": {
+      "n": 1024,
+      "k": 15,
+      "rate": 0.0146484375,
+      "lower95": 0.00905069350801227,
+      "upper95": 0.022466546679754625,
+      "q": [
+        [
+          -0.2696778994071792,
+          -0.16732523415030298
+        ],
+        [
+          0.06916594029280532,
+          0.10663725078484276
+        ],
+        [
+          0.5238967058836351,
+          0.4898751558674116
+        ]
+      ],
+      "abs_change95": 0.14895552653324548,
+      "ess05": 92.67354245065205,
+      "predictive_ess05": 83.1259124213595,
+      "peak95": 0.1023742225545976,
+      "supported": 0.7744140625
+    },
+    "minus8": {
+      "n": 1024,
+      "k": 0,
+      "rate": 0,
+      "lower95": 0,
+      "upper95": 0.0029212446353880273,
+      "q": [
+        [
+          -3.3455107182830033,
+          -1.5693170172649842
+        ],
+        [
+          -1.2892337141656753,
+          -0.5975350376156712
+        ],
+        [
+          -0.20921068174866392,
+          -0.0432257182254037
+        ]
+      ],
+      "abs_change95": 0.30263385576490676,
+      "ess05": 40.43990509798829,
+      "predictive_ess05": 63.10668213565695,
+      "peak95": 0.1498569965659021,
+      "supported": 0.681640625
+    },
+    "plus8": {
+      "n": 1024,
+      "k": 0,
+      "rate": 0,
+      "lower95": 0,
+      "upper95": 0.0029212446353880273,
+      "q": [
+        [
+          -3.1125303988083033,
+          -1.4150572312768417
+        ],
+        [
+          -1.200468293578524,
+          -0.5899803502052237
+        ],
+        [
+          -0.09469964726577057,
+          -0.04109143929672444
+        ]
+      ],
+      "abs_change95": 0.32335391529722973,
+      "ess05": 32.0110369601369,
+      "predictive_ess05": 58.36594174617678,
+      "peak95": 0.15979640733918316,
+      "supported": 0.66015625
+    },
+    "spot": {
+      "n": 1024,
+      "k": 2,
+      "rate": 0.001953125,
+      "lower95": 0.00034714203623707437,
+      "upper95": 0.006135352396230428,
+      "q": [
+        [
+          -0.11545297198154,
+          -0.09189582033432088
+        ],
+        [
+          0.005609998772342806,
+          0.003159578560371301
+        ],
+        [
+          0.10846398482553887,
+          0.09868382601798635
+        ]
+      ],
+      "abs_change95": 0.05913563283793335,
+      "ess05": 531.30609194821,
+      "predictive_ess05": 420.1205243506675,
+      "peak95": 0.031841165123344735,
+      "supported": 0.9453125
+    },
+    "wave": {
+      "n": 1024,
+      "k": 20,
+      "rate": 0.01953125,
+      "lower95": 0.012980566596226446,
+      "upper95": 0.028255096855617556,
+      "q": [
+        [
+          -0.29437546364206346,
+          -0.20005352327534637
+        ],
+        [
+          0.05238086927056429,
+          0.09675568530474266
+        ],
+        [
+          0.485443834742909,
+          0.4982381749856354
+        ]
+      ],
+      "abs_change95": 0.15342419800126653,
+      "ess05": 94.97068905433922,
+      "predictive_ess05": 108.18212921179743,
+      "peak95": 0.10181664422213195,
+      "supported": 0.7822265625
+    },
+    "weak": {
+      "n": 1024,
+      "k": 17,
+      "rate": 0.0166015625,
+      "lower95": 0.010605118958210084,
+      "upper95": 0.0247981387541244,
+      "q": [
+        [
+          -0.419932367984984,
+          -0.29462215148123505
+        ],
+        [
+          0.1882250316793943,
+          0.03585650841523602
+        ],
+        [
+          1.2762832183703703,
+          0.494657093954447
+        ]
+      ],
+      "abs_change95": 0.16395401306272075,
+      "ess05": 79.10177895664113,
+      "predictive_ess05": 61.096348079010085,
+      "peak95": 0.11997773512582223,
+      "supported": 0.728515625
+    },
+    "minimum": {
+      "n": 1024,
+      "k": 391,
+      "rate": 0.3818359375,
+      "lower95": 0.35665008002035925,
+      "upper95": 0.4075265807652114,
+      "q": [
+        [
+          0.4947535709519798,
+          0.03135495225269554
+        ],
+        [
+          1.7394111505800538,
+          0.5759307850330515
+        ],
+        [
+          3.404048073965168,
+          1.57385769350767
+        ]
+      ],
+      "abs_change95": 0.4380673734356604,
+      "ess05": 49.39892863067617,
+      "predictive_ess05": 21.595520912110477,
+      "peak95": 0.217958512631026,
+      "supported": 0.5830078125
+    },
+    "strong": {
+      "n": 1024,
+      "k": 1006,
+      "rate": 0.982421875,
+      "lower95": 0.9740445817334388,
+      "upper95": 0.9886084147618731,
+      "q": [
+        [
+          2.100946062653384,
+          0.9162799676971191
+        ],
+        [
+          4.468828418202975,
+          2.09979378924254
+        ],
+        [
+          7.322596949068974,
+          4.079580470414294
+        ]
+      ],
+      "abs_change95": 1.5569192274924715,
+      "ess05": 16.08488050696277,
+      "predictive_ess05": 3.6606116202113066,
+      "peak95": 0.5245347416871137,
+      "supported": 0.2001953125
+    }
+  },
+  "gl6": {
+    "threshold": 0.694410902709933,
+    "tests": {
+      "false_alarms": true,
+      "power": false,
+      "replication": true,
+      "support": false
+    },
+    "passed": false,
+    "abs_score_change": [
+      0.0033201706519321306,
+      0.08839206164375352,
+      1.5306912310770713
+    ],
+    "spread95": 0.4624709619038183,
+    "sha256": "fc7612e513fa571b45067a0a8d9888bf64169ee1b208ec56bd1d6b0bb57962a8"
+  },
+  "gl6_minimum": {
+    "n": 1024,
+    "k": 405,
+    "rate": 0.3955078125,
+    "lower95": 0.3701325124209086,
+    "upper95": 0.4213294253146734
+  },
+  "calibration_units": "Natural logs. Each q row gives the pair of changes without and with S, at 5, 50 and 95 percent. Binomial bounds are one-sided 95 percent.",
+  "controls_after_release": "Require the registered support, calibration and noise, matched displacements, predictive mass and numerical separation. One attempt including all forecasts. Any failure is recorded.",
+  "trials": {
+    "design1": {
+      "trial": "9528f6176587403a8117ce9cb76bdd82",
+      "finish_sha256": "2463ad77b9e7960dec03f10c7d7f8c2c821c15ce2836b378d68b7f2ff00f7c92"
+    },
+    "planned1": {
+      "trial": "7e8f3ded02b14e3ea838f116acb54541",
+      "finish_sha256": "ecb4a6cadeabc6c61857d6781e6c4132fc95a112c554a816df30cfbf660c8cac"
+    },
+    "injectLight1": {
+      "trial": "56413f1eedda4c219d289af0d99f2a1f",
+      "finish_sha256": "112a3e727bed581338ee3632f4e987c5e222470c7c97ed6b87e488467665a1b7"
+    },
+    "refitTest2": {
+      "trial": "eb3508b2733a4eee8be9d54579277bac",
+      "finish_sha256": "849c259dcab99f8fcbba9f01a2ace67864332ff9301e0008197c77776f73513c"
+    },
+    "gateTest4": {
+      "trial": "df4f78f13f7042e89e32de77007e44fa",
+      "finish_sha256": "ef5749db8b7740a3a47cd6c7b16194cadf2a968d2834963ee950793e5c954a51"
+    },
+    "releaseTest1": {
+      "trial": "b840770f1b2e4564abab965ede0d2df8",
+      "finish_sha256": "22404cb29054a2b228a27c487425475d8ce1e2461d3140bb47f4521866d18097"
+    },
+    "pairs1": {
+      "trial": "b89818bfe48d48b4838cbda5b9ef4259",
+      "finish_sha256": "ebd536d3a329cd5b1f99514d6aed65978ce6384433abd11604c4af19be963bb9"
+    },
+    "support1": {
+      "trial": "761656ea2c354e8b967317a7d9c5e89a",
+      "finish_sha256": "75b08cb6e36399514af7dfe06a2c64ff11718b18201989f8428fc9ad7544cc55"
+    },
+    "support2": {
+      "trial": "e5eeb568eed3487b8c57ca8729fff857",
+      "finish_sha256": "6afcb99b79a82df87a7e50fc4803e04de2991be0d3e0352f54343771c07f9dd1"
+    },
+    "support3": {
+      "trial": "b49986acad7c47ffb0c3a68f9150f578",
+      "finish_sha256": "7bd15735cd5a27a78613ce658f50a66a1b96c48603fb25ce247d39cd520d4c4b"
+    },
+    "power1": {
+      "trial": "8b0fdf8268cf4a8096ca629c426a44f3",
+      "finish_sha256": "cb9cc1d90651f83a18ec4ba06632aeb4b4823e61c342186f062a730189724145"
+    },
+    "power2": {
+      "trial": "5abffc011b3c431e965796d4e35f50db",
+      "finish_sha256": "74999f02b54e2cddc32c7f135257ba51744ac7eda4bdcbfab1f8bfaa2dd6899c"
+    },
+    "power3": {
+      "trial": "8c60afe7542f4f7b9f0f2432fd2c8a09",
+      "finish_sha256": "e832a8be67a5454c13465333b76167a6a266ab80877d033ec64449dca9c9d456"
+    },
+    "quad1": {
+      "trial": "1b627e5d9ddf4d82994435389ea9f7dc",
+      "finish_sha256": "80d619b1e7184663f3310ff874d24b2d738cea8a361844946aeb54742f703cba"
+    },
+    "quad2": {
+      "trial": "103f3597e8334d8990833e8ae41084aa",
+      "finish_sha256": "ed8ca0dbfeebb2568222640e07f4102ca6723148f8197786a53336b338d99b8b"
+    },
+    "quad3": {
+      "trial": "31925501351242f3a4af530b432ff168",
+      "finish_sha256": "3a0f08c9b054ccbd6437c2dc67ed08e731172e3c8cf7cc8ba7f423cd4f74e1fa"
+    },
+    "testPower1": {
+      "trial": "44521c16532b4d58941e326fab827881",
+      "finish_sha256": "c84192ca1c3dedb6fb5e0446e12e0a254b1bec19272396f91fc99ad1752ff9aa"
+    },
+    "testQuad1": {
+      "trial": "d155452aa6334d51b60d4e1fe43ba848",
+      "finish_sha256": "426abfae2cc81aa89f2a605d0a0d24cbd68a20cb8e42635ec30e8f4a4d886841"
+    },
+    "bank4": {
+      "trial": "613ca224cf8a44afbd01a13c089cfc08",
+      "finish_sha256": "17fe7c821522eacdc79cd1450d52668fb1bcfebc48f06198233a8aa2165fc63b"
+    },
+    "support4": {
+      "trial": "d4fe166f569d4a39a3379ad61c8e96e2",
+      "finish_sha256": "9532854add3691101ac52d604df52d173c458b4a1d81e33dec3824f82073e050"
+    },
+    "power4": {
+      "trial": "0db0bc4523934715a7b0c01b21ce637c",
+      "finish_sha256": "9da52c60264eaed2db185a2663435740ed852dae07ebd57bfa760c8b5de23ee3"
+    },
+    "quad4": {
+      "trial": "98a56add3d01455888000617f5fee571",
+      "finish_sha256": "a015218de11cd7e62d7903293d0446ec3b5cd73d6e757c1192614448a3085986"
+    },
+    "precision1": {
+      "trial": "763ebeacbd6e46cbab388278b41b0573",
+      "finish_sha256": "d8d0edd4dc8adc8de3974411adc64af33a7cbd9812647e9b53ed710e6221ac2f"
+    }
+  },
+  "observed": {
+    "status": "unmeasured",
+    "visit": "04105001001",
+    "delta_S": null,
+    "delta_0": null,
+    "delta_S_minus_delta_0": null,
+    "delta_SM": null,
+    "numerical_error": null,
+    "detector_scores": null,
+    "displacement_controls": null,
+    "reason": "The registered prediction failed pre-access checks. There is no observation or observed score for this experiment."
+  },
+  "arms_note": "B is the R=300 compression of G1. N uses its retained columns. S is SOSS order 1. M is the exploratory LRS visit. log weights are normalized separately for each column.",
+  "scoring_support": "3201 nominal columns, 165 detector-specific bins and 3036 within-bin Helmert contrasts. Only the G1-based design and G2 catalog are registered.",
+  "failure_policy": "Preserve every failed check. No release from a diagnostic or a recorded hold. If a future protocol allows an attempt, record access first and never repeat it.",
+  "simulations": {
+    "1": {
+      "seed": 810511,
+      "calls": 187136,
+      "count": 148480
+    },
+    "2": {
+      "seed": 810512,
+      "calls": 899840,
+      "count": 861184
+    },
+    "3": {
+      "seed": 810513,
+      "calls": 131584,
+      "count": 83968
+    },
+    "4": {
+      "seed": 810514,
+      "calls": 187904,
+      "count": 127744
+    }
+  },
+  "trial_exceptions": {
+    "gateTest1": {
+      "trial": "87fca611c8cc4039bd7a01fd110ab0de",
+      "finish_sha256": "7f454c02ae2b9a25e5e9c322a88ef4f22892c15235efcdb599cce290af4b3146"
+    },
+    "gateTest2": {
+      "trial": "5023d0f7b4d34b44a5b6e3c1e8c97286",
+      "finish_sha256": "8dd8d8e6d3dffcb80d3e58ff7c871c39c3706946a29e4d7527d7cec74398fb95"
+    },
+    "omit2": {
+      "trial": "08da1178ba384ac2b4fae3c4dd8e35d7",
+      "finish_sha256": "793599786795fa05ec4f6f78ccc1b385abf9d40630a59258ed63713d5c7bde94"
+    },
+    "refPrior1": {
+      "trial": "bf53186a6dc248caaf32acc3dad9c828",
+      "finish_sha256": "d3fe26d4c5e0484577709110e9b1cd385d757f8e0ad5a85ec9e8d539c67b8683"
+    }
+  }
+}

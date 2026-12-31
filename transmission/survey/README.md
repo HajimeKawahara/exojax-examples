@@ -20,6 +20,13 @@ The [MCEG release](mceg/wasp39_release.json) covers only the
 [WASP-39 b pilot](mceg/studies/wasp39.yaml), including its original
 forecast decision and subsequent numerical checks.
 
+The [HAT-P-11 b experiment](hatp11b/README.md) ended at its stopping rule.
+The lower 95% power bound was 35.7% against an 80% requirement. The
+held-out G395H transit remains unopened. The observed difference in
+predictive scores is unknown. The tag `hatp11b-g395h-v1` and the
+[MCEG release](mceg/hatp11b_release.json) preserve the training results,
+six forecasts by digest, the diagnostic failures and the decision to defer.
+
 ## Select by coverage before inspecting molecular results
 
 The [2026-12-30 inventory](candidates.csv) starts with 71 planets and 109
@@ -46,6 +53,8 @@ independent visits or the availability of per-column depths and covariance.
    SOSS and LRS. Reconcile times, failed segments, prior access, products,
    stellar activity and overlap. Treat each alternative extraction as a
    sensitivity check on the same photons. Keep a reason for each exclusion.
+   The [HAT-P-11 b audit](hatp11b/eligibility.md) identified two separate
+   transits. Its [stopping rule](hatp11b/design.md) applies only to that host.
 3. Use G395H plus SOSS as the main survey. Assess adding LRS within its
    subset. Keep NIRCam, PRISM and phase curves in separate extensions.
    Split by host before training or tuning. Reserve entire visits within
@@ -138,20 +147,29 @@ the alternatives cannot be distinguished at the calibrated sensitivity.
   and rerun the survey checks against it. ExoFamily stays independent of
   ExoDepot. Retaining a method in ExoDepot is a valid outcome.
 
+## Share line tables across targets
+
+Use the [private opacity store](STORAGE.md) to look up an exact grid
+configuration, stage the arrays on the working disk or read them from the
+archive, and verify their digests. Rebuild stellar and detector responses
+for each new target. The guide also describes the WASP-39 b archive and
+the local paths needed for MCEG verification.
+
 ## Reproduce the initial check
 
 Use Python 3.12 in this directory and an ExoDepot checkout at
 [`12c1553`](https://github.com/HajimeKawahara/exodepot/tree/12c15539560fb90d8191f21ef201cafa3f61c7e2).
-Set `EXODEPOT` to the checkout path. The survey pins MCEG 0.4.0 in
-[requirements.txt](requirements.txt) with the synthetic test dependencies.
-The historical WASP-107 b replay retains MCEG 0.3.2. Both versions
-verified the same frozen study with 53 pinned files and 12 goals.
+Set `EXODEPOT` to the checkout path. The survey uses MCEG 0.5.0 with
+symbolic support in [requirements.txt](requirements.txt). The WASP-39 b
+freeze used 0.4.0. The historical WASP-107 b replay retains 0.3.2.
+Both 0.3.2 and 0.4.0 verified its 53 pinned files and 12 goals.
 
 ```sh
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python -m pip check
 .venv/bin/python -m mceg state mceg/studies/wasp39.yaml --verify mceg/wasp39_release.json
+.venv/bin/python -m mceg state mceg/studies/hatp11b.yaml --verify mceg/hatp11b_release.json
 .venv/bin/python -m mceg state mceg/studies/survey.yaml --require-deliverable investigation --require-decision pilot39/open39
 .venv/bin/python -m mceg check mceg/contracts/joint.yaml --assessment check_joint --root .
 .venv/bin/python -m mceg check mceg/contracts/posterior.yaml --assessment score39 --root .
@@ -166,3 +184,18 @@ synthetic vectors. See the [numerical assessment](mceg/contracts/joint.yaml)
 and [scope of the result](uses/joint_calibration.md). The
 [aggregate checks](wasp39/check_results.py) use only the standard library,
 local source files and the recorded tables. They do not read observations.
+
+## Read the Planetlib catalog
+
+[Planetlib 0.0.1](https://github.com/HajimeKawahara/planetlib/blob/v0.0.1/pyproject.toml)
+pins its reader to MCEG 0.2.3. Install it separately and pass only the
+catalog files to the survey reader.
+
+```sh
+.venv/bin/python -m venv work/planetlib001/.venv
+reader=work/planetlib001/.venv/bin/python
+"$reader" -m pip install planetlib-mceg==0.0.1
+"$reader" -m pip check
+file=$("$reader" -c 'from importlib.resources import files; print(files("planetlib.catalog") / "radiation" / "spherical_transmission.yaml")')
+.venv/bin/python -m mceg "$file"
+```

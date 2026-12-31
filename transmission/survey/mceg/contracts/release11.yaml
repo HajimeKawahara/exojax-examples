@@ -1,0 +1,136 @@
+schema_version: '0.6'
+model:
+  id: survey.release11
+  name: "HAT-P-11 b forecast11"
+  description: "Prospective G2 forecast lock for 04105001001 with full G1 and common SOSS training."
+  implementation: &code
+    repository: https://github.com/HajimeKawahara/exojax-examples
+    revision: local-release11-v1
+    entry_points: [hatp11b/forecast.py, hatp11b/gate.py, hatp11b/release.py]
+assumptions:
+  - statement: "Both predictions concern the same nominal 3036 contrasts. The primary comparison uses a new spot fraction and analytic Gaussian calibration. G2 means are excluded."
+    evidence: [record]
+limitations:
+  - statement: "These are operating characteristics of simulated refits conditional on the chosen signal family. Some refits have poor weight support. The actual G2 predictive differences and their uncertainty are unmeasured."
+    evidence: [record]
+domains:
+  - kind: scientific_applicability
+    status: unknown
+    conditions: []
+    evidence: [record]
+    description: "These are operating characteristics of simulated refits conditional on the chosen signal family. Some refits have poor weight support. The actual G2 predictive differences and their uncertainty are unmeasured."
+subjects:
+  - id: forecast11
+    implementation: *code
+    selected_files:
+      hatp11b/design.md: dcfcc2c555e12d61b3ec07977b2d4b55b98da502109b57a1462c706fc2a9bd33
+      hatp11b/supplement.md: bf04d295534ff3b7a93b5275a10c779d165cd3a24fc538f8d379e3ee7fd9fa39
+      hatp11b/forecast.py: bd24c550ebd523fa550260cb1c166cd05182000b2c9b91ca1c36b258a980af82
+      hatp11b/gate.py: 8b95e26ce17b8e11546c597299596cc231fc78a3f7aca7ebf35a16f2ad4b3bbe
+      hatp11b/release.py: 1d7f70aec1b03cb1be4d91d93a0741692f415bfc4a9cb1538a34b47859e43789
+      hatp11b/check_gate.py: 86ebdfac821dfc5469d96b544de8379b9ea463031a795a155f3522b9280749da
+      hatp11b/check_release.py: 25fd663213915bbcbb523d89462f6d3a40ba90b782c8bcde41e946ece953ab14
+      hatp11b/predict.py: 5b2b73adfb662ddb4e974cda987a54812c83c40ac3d377337c1a6b0a2ec98659
+      hatp11b/injections.py: f30e3b9d451c75ee2259fe96b08c37c88e7954f4c09c7d3840f512ac1ee22411
+      hatp11b/simulated.py: 456949450ee52c40cb8d975d9832dbf5c7432e1b22748fbb51929e3e31652499
+      hatp11b/bank.py: ee42aa295967ba91abc4eb46b5faa2d6ddca2141c3f6ee21445a5707ed4914b8
+      hatp11b/simulate_bank.py: 6a988d40520fb6eb214db518ee6b13805a43bf4970fd027457a525d28e07669f
+      hatp11b/power.py: 3625b2d0b128780df908da622f72b9a075914bf36d031457e455048bf6fc0742
+      hatp11b/check_power.py: 5291baad0e6063210dbc7ed32e43c9128a2a1b3d67d01e52ac4118b0be2430ba
+      hatp11b/precision.py: 3a71ec637fb3b8bf25cec917666ddff03c9c7bba16edba2b4402f016e37e7f0c
+      hatp11b/trial.py: b28a9f060c721d94f10167bddd21a4336023e2665d16b5392ad6ba663613904c
+      hatp11b/audit.py: 166f39fc09924b6b1a93be6b26c934c8938772ce57d45b4d1bc0450d357ff2c3
+contexts:
+  - id: visit11
+    scope: &scope "Prospective G2 forecast lock for 04105001001 with full G1 and common SOSS training."
+    settings: {mceg: "0.5.0", target: HAT-P-11 b}
+claims:
+  - id: release11
+    revision: "1"
+    kind: numerical_verification
+    scope: *scope
+    statement: "The verified stopping rule requires a hold. The primary synthetic power, replication and mass support checks fail before the first reserved data access."
+evidence:
+  - id: record
+    kind: numerical_test
+    result: passed
+    subject: forecast11
+    context: visit11
+    scope: *scope
+    summary: &result "At 0.706004 nat the norm-five injection exceeded the cutoff in 391 of 1024 pairs. Its one-sided 95 percent lower bound is 0.35665 against a minimum of 0.80. The 95th percentile of the score range is 0.55087 nat against 0.50. The largest nominal false-alarm upper bound is 0.02826, increasing to 0.36500 with insufficient support counted adversely."
+    sources: [hatp11b/design.md, hatp11b/supplement.md, hatp11b/forecast.py, hatp11b/gate.py, hatp11b/release.py, hatp11b/check_gate.py, hatp11b/check_release.py, hatp11b/predict.py, hatp11b/injections.py, hatp11b/simulated.py, hatp11b/bank.py, hatp11b/simulate_bank.py, hatp11b/power.py, hatp11b/check_power.py, hatp11b/precision.py, hatp11b/trial.py, hatp11b/audit.py, mceg/evidence/registration11.json]
+    artifacts:
+      - source: hatp11b/design.md
+        sha256: dcfcc2c555e12d61b3ec07977b2d4b55b98da502109b57a1462c706fc2a9bd33
+      - source: hatp11b/supplement.md
+        sha256: bf04d295534ff3b7a93b5275a10c779d165cd3a24fc538f8d379e3ee7fd9fa39
+      - source: hatp11b/forecast.py
+        sha256: bd24c550ebd523fa550260cb1c166cd05182000b2c9b91ca1c36b258a980af82
+      - source: hatp11b/gate.py
+        sha256: 8b95e26ce17b8e11546c597299596cc231fc78a3f7aca7ebf35a16f2ad4b3bbe
+      - source: hatp11b/release.py
+        sha256: 1d7f70aec1b03cb1be4d91d93a0741692f415bfc4a9cb1538a34b47859e43789
+      - source: hatp11b/check_gate.py
+        sha256: 86ebdfac821dfc5469d96b544de8379b9ea463031a795a155f3522b9280749da
+      - source: hatp11b/check_release.py
+        sha256: 25fd663213915bbcbb523d89462f6d3a40ba90b782c8bcde41e946ece953ab14
+      - source: hatp11b/predict.py
+        sha256: 5b2b73adfb662ddb4e974cda987a54812c83c40ac3d377337c1a6b0a2ec98659
+      - source: hatp11b/injections.py
+        sha256: f30e3b9d451c75ee2259fe96b08c37c88e7954f4c09c7d3840f512ac1ee22411
+      - source: hatp11b/simulated.py
+        sha256: 456949450ee52c40cb8d975d9832dbf5c7432e1b22748fbb51929e3e31652499
+      - source: hatp11b/bank.py
+        sha256: ee42aa295967ba91abc4eb46b5faa2d6ddca2141c3f6ee21445a5707ed4914b8
+      - source: hatp11b/simulate_bank.py
+        sha256: 6a988d40520fb6eb214db518ee6b13805a43bf4970fd027457a525d28e07669f
+      - source: hatp11b/power.py
+        sha256: 3625b2d0b128780df908da622f72b9a075914bf36d031457e455048bf6fc0742
+      - source: hatp11b/check_power.py
+        sha256: 5291baad0e6063210dbc7ed32e43c9128a2a1b3d67d01e52ac4118b0be2430ba
+      - source: hatp11b/precision.py
+        sha256: 3a71ec637fb3b8bf25cec917666ddff03c9c7bba16edba2b4402f016e37e7f0c
+      - source: hatp11b/trial.py
+        sha256: b28a9f060c721d94f10167bddd21a4336023e2665d16b5392ad6ba663613904c
+      - source: hatp11b/audit.py
+        sha256: 166f39fc09924b6b1a93be6b26c934c8938772ce57d45b4d1bc0450d357ff2c3
+      - source: mceg/evidence/registration11.json
+        sha256: 8e4459d9d588728a8d7391f3ad067a6630f0607a04c496ee3a20bae8a0d93811
+    provenance:
+      role: primary
+      location: mceg/evidence/registration11.json
+      inspection: inspected
+      note: "Verify the lock and individual visit hashes, reconstruct scores and invert binomial tails independently. Test altered, missing and repeated registrations in a synthetic store. Compare six-node quadrature and a separate fourth integration without revising the original cutoff."
+    reviews:
+      - actor: ai
+        human_verification: none
+        scope: *scope
+        method: &method "Verify the lock and individual visit hashes, reconstruct scores and invert binomial tails independently. Test altered, missing and repeated registrations in a synthetic store. Compare six-node quadrature and a separate fourth integration without revising the original cutoff."
+assessments:
+  - id: release11
+    kind: evidence_support
+    origin: reviewed
+    claim: release11
+    claim_revision: "1"
+    subject: forecast11
+    context: visit11
+    method: {id: direct, revision: "1", description: *method}
+    evidence: [record]
+    status: supported
+    reasons: [*result]
+decisions:
+  - id: release
+    revision: "1"
+    question: "May the reserved HAT-P-11 b visit be read once for the registered comparison?"
+    scope: "G2 visit 04105001001 and the registered six forecasts only."
+    subject: forecast11
+    context: visit11
+    options:
+      - {id: defer, description: "Keep the complete G2 observation closed. Record the failed prerequisites and no measured score."}
+      - {id: score_once, description: "Read the registered visit once and score all forecasts with the locked implementation."}
+    selected: defer
+    reasons: ["The independent synthetic power lower bound of 35.7 percent falls short of 80 percent. Numerical replication and mass support also fail. A separate six-node check and the fourth-bank diagnostic do not change the decision."]
+    basis:
+      - {kind: assessment, id: release11, sha256: 300ac1c9d647be3606f3a1db081619e9fc3c5c7d183214a7766f9b097192e93f}
+    limitations: ["No inference on whether retaining columns improves the actual second transit follows from this hold. The scaled synthetic pattern need not be a physical atmosphere."]
+    reconsider_when: ["A separately reviewed design on development data would require a new prospective decision and verified visit registration before any access. No diagnostic can authorize this release."]

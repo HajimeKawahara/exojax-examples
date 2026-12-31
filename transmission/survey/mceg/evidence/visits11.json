@@ -1,0 +1,71 @@
+{
+  "catalog": "MAST JWST Filtered, Level 2b X1DINTS and ASN membership",
+  "date_utc": "2026-12-31",
+  "candidates_sha256": "f717b55846aaf8c2e47a52bb52d90d324fad7e37638a5201a3d39cdd44dfe8b4",
+  "candidates": 71,
+  "repeats_with_soss_lrs": [
+    "HAT-P-11 b",
+    "K2-18 b",
+    "TOI-270 d"
+  ],
+  "visits": {
+    "G1": {
+      "visit": "04105002001",
+      "detectors": [
+        "nrs1",
+        "nrs2"
+      ],
+      "integrations": 5218,
+      "files": 8,
+      "catalog_sha256": "7bccbdc7a9835b5e1ea8b8da0023d9b3d86859f395133fbb9ed482fa598cd281",
+      "sum_bytes": 2428758720,
+      "calibration": [
+        "3.0.0/jwst_1584.pmap"
+      ]
+    },
+    "G2": {
+      "visit": "04105001001",
+      "detectors": [
+        "nrs1",
+        "nrs2"
+      ],
+      "integrations": 5218,
+      "files": 8,
+      "catalog_sha256": "e69aa4561e6a17a7b0a9bd98d37bfd08c1bc00c37d5909afcf62345badd98f77",
+      "sum_bytes": 2428758720,
+      "calibration": [
+        "3.0.0/jwst_1584.pmap"
+      ]
+    },
+    "S": {
+      "visit": "05924001001",
+      "detectors": [
+        "nis"
+      ],
+      "integrations": 2326,
+      "files": 5,
+      "catalog_sha256": "accbd0fe229a07b594063182f79f8b4bb4f99ec8f77d0c4c5bed2be370cdeec9",
+      "sum_bytes": 1249246080,
+      "calibration": [
+        "3.0.0/jwst_1584.pmap"
+      ]
+    },
+    "M": {
+      "visit": "02950003001",
+      "detectors": [
+        "mirimage"
+      ],
+      "integrations": 15229,
+      "files": 8,
+      "catalog_sha256": "716f619a3e8a284d1b1be5083509169427bc97cf88c6ce19b8e25651f738141f",
+      "sum_bytes": 833647680,
+      "calibration": [
+        "3.0.0/jwst_1584.pmap"
+      ]
+    }
+  },
+  "reserved": "G2",
+  "selection": "First host in the priority list. Defer all others. No cross-host inference.",
+  "knowledge": "On 2026-12-31 UTC the investigator reported no prior access by the team and no use of known results in selecting the method or target. This session has seen metadata only. No claim about model pretraining.",
+  "rule": "Use single-visit extraction only. No joint products. G2 requires a separate release."
+}

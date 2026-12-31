@@ -1,0 +1,47 @@
+{
+  "seed": 411002,
+  "n": 52,
+  "S": 2,
+  "tests": [
+    {
+      "R": 300,
+      "phase": 0.0,
+      "means": 4,
+      "contrasts": 48,
+      "rank": 52,
+      "abs_logpdf_error": 0.0,
+      "identical_delta": 0.0
+    },
+    {
+      "R": 300,
+      "phase": 0.5,
+      "means": 6,
+      "contrasts": 46,
+      "rank": 52,
+      "abs_logpdf_error": 0.0,
+      "identical_delta": 0.0
+    },
+    {
+      "R": 100,
+      "phase": 0.0,
+      "means": 3,
+      "contrasts": 49,
+      "rank": 52,
+      "abs_logpdf_error": 1.4210854715202004e-14,
+      "identical_delta": 0.0
+    },
+    {
+      "R": 600,
+      "phase": 0.0,
+      "means": 7,
+      "contrasts": 45,
+      "rank": 52,
+      "abs_logpdf_error": 1.4210854715202004e-14,
+      "identical_delta": 0.0
+    }
+  ],
+  "shifts": [
+    -8,
+    8
+  ]
+}

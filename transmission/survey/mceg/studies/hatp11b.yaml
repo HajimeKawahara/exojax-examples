@@ -1,0 +1,157 @@
+# HAT-P-11 b only. The registered decision prohibits opening the reserved transit.
+format: mceg-study-v1
+id: jwst.transmission.survey.hatp11b
+deliverable: investigation
+question: What changed when retaining G395H columns on HAT-P-11 b, and did the registered comparison qualify
+  for a second transit?
+answer: With SOSS, retaining the G1 columns lowered the CO2 log Bayes factor by 0.428 nat. The power and
+  numerical checks required a hold. No G2 outcome is known.
+contributions:
+- actor: human
+  kind: research_question
+  summary: Requested a prospective repeat-transit comparison and reported no prior access to held-out
+    results by the investigators.
+- actor: ai
+  kind: analysis
+  summary: Checked the visit split, estimated six posteriors, simulated refits and registered the forecasts
+    and stopping decision.
+  attachments:
+  - source: hatp11b/README.md
+    sha256: 8f14b352343b832db594bfc9bd22c014c6e05aaf49603f4301d3acfb7938d73b
+  - source: hatp11b/acquire.py
+    sha256: 015d3f59c64cde710b1a23eb9aed548e33aba427f2f148adb540a72d44a9c4e5
+  - source: hatp11b/calibration.py
+    sha256: e9652b2fb084c7e0972c49cd14f34990da67feae2763c3b1e06e830a1ea91389
+  - source: hatp11b/env.sh
+    sha256: dcc0b1fd52dff6f71693c73cab267c61cf02756507341a3e70dae10bd5264395
+  - source: hatp11b/lines.py
+    sha256: ba23c1fd8debb8f378a952b16758de738acc4b3bf0ee3e0c7c765fe02ddcf2cc
+  - source: hatp11b/metadata.py
+    sha256: 4baaeb3de31a55437a0c982c7b3dd18da6bdfe59858c198afd51a890b43dc8d8
+  - source: hatp11b/pages.py
+    sha256: 93e74cb012cf4700b70f1f9146b5a609b909ce38b72dde0ddb3b4401f984572e
+  - source: hatp11b/report.py
+    sha256: aaae61029e00ae86b59b06624e6f413124b1f763128a6cd32db90dbb15866112
+  - source: hatp11b/requirements.txt
+    sha256: e7d6e3a4d07b723d4279892f5afbe3ab4192ef5a09c3d6743b3dfff541c61d34
+  - source: hatp11b/stellar.py
+    sha256: cc68494479cd146c1cab316ee5c366c2c27d755b83443582a74b2a991d2d1c85
+  - source: hatp11b/white.py
+    sha256: 6a17513b72d6ad66a3df988d15b88742bb304e89b71db21bf2477d8d80844d08
+  - source: wasp39/env.sh
+    sha256: 148e1dced10fac562bbe176efb091f552ec48c0c3948bc606f5e6b29c14d749d
+  - source: wasp39/opacities.py
+    sha256: ecc62ade208285ddb49ca3d5b3b289eea00258c5fa38323cbff7f076f85f5a14
+  - source: opacity_store.py
+    sha256: 3379ad73d080e78745925bdcd90e2ca7e04e95b30914fb31042e14f893a81ea6
+goals:
+- id: sample
+  revision: '1'
+  scope: The two G395H visits and separate SOSS and LRS observations of HAT-P-11 b.
+  protocol: candidates.csv
+  protocol_sha256: f717b55846aaf8c2e47a52bb52d90d324fad7e37638a5201a3d39cdd44dfe8b4
+  completion: Check dates, detectors, segment continuity, science ancestry and the prior-access declaration.
+  disposition: answered
+  answer: Use jw04105-o002 for training and reserve jw04105-o001 in full. Use SOSS in the paired comparison
+    and LRS in the extension.
+  selection:
+    contract: mceg/contracts/intake11.yaml
+    claim: intake11@1
+    subject: selection
+    context: visit11
+    assessment: intake11
+    assessment_sha256: 23bd697161a1845f9f65a3cb761fb250af07c55b4841af42a59ee69ec351dc08
+    reason: Select this host using the survey priority and verify the input lineage before any access.
+  decision_points:
+  - id: cohort
+    when: Before using molecular results to compare targets.
+    record:
+      contract: mceg/contracts/intake11.yaml
+      revision: '1'
+      timing: contemporaneous
+- id: sampling
+  revision: '1'
+  scope: One G1 column vector and its R = 300 means, with the same auxiliary observations in each pair.
+  protocol: hatp11b/design.md
+  protocol_sha256: dcfcc2c555e12d61b3ec07977b2d4b55b98da502109b57a1462c706fc2a9bd33
+  completion: Check the estimand, extraction, response, covariance, independent integrations and five
+    gas omissions.
+  disposition: answered
+  answer: The CO2 log Bayes factor changed by -0.647 ± 0.009 nat without SOSS and -0.428 ± 0.011 nat with
+    SOSS. These errors describe numerical integration only.
+  sensitivity: The SO2 change reverses sign with a half-bin shift. The stellar prior matters. Three SOSS
+    core comparisons lack effective samples.
+  selection:
+    contract: mceg/contracts/training11.yaml
+    claim: training11@1
+    subject: integrals11
+    context: visit11
+    assessment: training11
+    assessment_sha256: ff3d17c00e58d732ba2f82308a311825bef5864aac9a5121c35edb46861a29f6
+    reason: Measure gas evidence changes and posterior intervals on G1, with common SOSS and a separate
+      LRS extension. Preserve sensitivity failures without using any G2 measurements.
+  progress:
+  - contract: mceg/contracts/contrast11.yaml
+    claim: contrast11@1
+    subject: contrasts
+    context: visit11
+    assessment: contrast11
+    assessment_sha256: 07bb3dc8655750af1296a7a7af5c263dc1cc5ae70e153664edc00eb2f7c1bb68
+    reason: Verify the separate-visit estimator and the same linear map of data, model and full covariance
+      before application.
+  - contract: mceg/contracts/measure11.yaml
+    claim: measure11@1
+    subject: measurement
+    context: visit11
+    assessment: measure11
+    assessment_sha256: 7eaa56fb4b4dd336d7022375611e5e9d1c7ce3064b4d54e6f77840e0ce0da9ec
+    reason: Carry the G1 design into a prospective contrast forecast after measurement, response and numerical
+      checks.
+  decision_points:
+  - id: estimator
+    when: Before applying the survey score to a new validation cohort.
+    record:
+      contract: mceg/contracts/contrast11.yaml
+      revision: '1'
+      timing: contemporaneous
+- id: prediction
+  revision: '1'
+  scope: Qualification to open the reserved visit once for the six registered forecasts.
+  protocol: hatp11b/design.md
+  protocol_sha256: dcfcc2c555e12d61b3ec07977b2d4b55b98da502109b57a1462c706fc2a9bd33
+  completion: Evaluate the pre-access power, false alarms, numerical replication, weight support and access
+    controls. Preserve the hold if any prerequisite fails.
+  disposition: answered
+  answer: Defer access. At 0.706004 nat the primary simulated contrast cleared the cutoff in 391 of 1024
+    norm-five pairs. Its one-sided 95% lower power bound of 35.7% fell short of 80%. The observed scores
+    and their errors remain unmeasured.
+  sensitivity: The 95th percentile of the numerical range was 0.551 nat against 0.5. Six-node quadrature
+    and a fourth integration left power inadequate. A test of fitted forecast overlap is diagnostic only.
+  reconsider_when: A separate prospective design must establish power, numerical precision and support
+    on development data before a new access decision.
+  selection:
+    contract: mceg/contracts/release11.yaml
+    claim: release11@1
+    subject: forecast11
+    context: visit11
+    assessment: release11
+    assessment_sha256: 300ac1c9d647be3606f3a1db081619e9fc3c5c7d183214a7766f9b097192e93f
+    reason: Register the six predictive distributions for the same reserved visit and preserve the failed
+      power, replication and support checks before any access.
+  progress:
+  - contract: mceg/contracts/risk11.yaml
+    claim: risk11@1
+    subject: predictive_overlap
+    context: visit11
+    assessment: risk11
+    assessment_sha256: ca014d6f1783fc532514c0a0a2d696d78f1da7880703765daf73bdfbadf87cd5
+    reason: Test a warning from the pilot on a new host, and distinguish stable predictive integration
+      from the ability to tell two forecasts apart.
+  decision_points:
+  - id: release
+    when: Before any first access to reserved observations, in addition to the individual verified visit
+      registrations.
+    record:
+      contract: mceg/contracts/release11.yaml
+      revision: '1'
+      timing: contemporaneous

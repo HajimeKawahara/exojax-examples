@@ -1,0 +1,185 @@
+{
+  "scope": "Measurement and numerical validation only. No G2 observation.",
+  "receipts": {
+    "design1": {
+      "trial": "9528f6176587403a8117ce9cb76bdd82",
+      "finish_sha256": "2463ad77b9e7960dec03f10c7d7f8c2c821c15ce2836b378d68b7f2ff00f7c92"
+    },
+    "injectLight1": {
+      "trial": "56413f1eedda4c219d289af0d99f2a1f",
+      "finish_sha256": "112a3e727bed581338ee3632f4e987c5e222470c7c97ed6b87e488467665a1b7"
+    },
+    "phys1": {
+      "trial": "1deb424f7e6040df98a19717e284056d",
+      "finish_sha256": "6be092905953d8144f50dc2a93e949aaeb58ca20d1ff91e5ccf43184d41bb2a0"
+    },
+    "gridTest1": {
+      "trial": "6bf1b004e65c48cf9da804fe0a565a63",
+      "finish_sha256": "2086b75cedeef10f08497c0b5b004f9669c7f0915ef6231a6473b69fd229544b"
+    },
+    "scoreTest1": {
+      "trial": "dec077c117764d968adc1fe0492db595",
+      "finish_sha256": "7e81f82dbe5a0717ac7cf586fdfb9270fd1e293de9bfbff2d038b8b2f855666d"
+    },
+    "refitTest1": {
+      "trial": "a8e7ec33230b46bdb0f82214f67d109f",
+      "finish_sha256": "93e540c2dd4e05ce3c8ee9fd4c7fe76fe250297c134ccf26851528a15f7062c4"
+    },
+    "planned1": {
+      "trial": "7e8f3ded02b14e3ea838f116acb54541",
+      "finish_sha256": "ecb4a6cadeabc6c61857d6781e6c4132fc95a112c554a816df30cfbf660c8cac"
+    },
+    "engineering1": {
+      "trial": "f86111de3a6640268509108beab3b2d1",
+      "finish_sha256": "17da3626b3392da505518d26f8c421bea8981979c929e7c40282c802c2285ae6"
+    }
+  },
+  "registered": {
+    "G1": "7699ac0554cd5281abc8456554de6623852edc22582526f4a81edc92ef23932a",
+    "G2": "233c488f530e5b91bc013651ce66b6c54ed0e47e885d517dd0c747f8323f4d46",
+    "S": "93ae9c7479460dbc144dc5f0349c8911900d46aaae9865d2bb3ba1d990dd7dba",
+    "M": "dc8a63781cb4d63c0a88568725f389c3572c4e656b44bd2cf4145acb339110de"
+  },
+  "physics": {
+    "references": {
+      "planetlib.radiation.spherical_transmission.model@1": "c9759f346dfb8faab58f32bf7e50b7e773fcb673e8fda937c12e87dc09a5fb03",
+      "planetlib.atmosphere.columns.model@1": "c3376179ee25ad622f1b38d721cfc8b052f6f0dfb08c1edae294b0cc1c57b9e7"
+    },
+    "cgs_per_bar": 1000000.0174160316,
+    "periastron_phase": 0.8741730167179953,
+    "radius_cm": 53522728046.76677,
+    "planet_gm_cgs": 9.327202023217799e+21,
+    "basis_error_ppm": 1.1141310096718371e-10,
+    "transparent_ppm": 0,
+    "vs_art_ppm": 0,
+    "fast_ppm": 0.00009750625031301752,
+    "deck_ppm": [
+      2704,
+      2820.00099765462,
+      2975.807398091013,
+      2975.8075271511902,
+      2975.8076576260364,
+      3529.3437449263847,
+      3890.038832602312
+    ]
+  },
+  "measurements": {
+    "G1": {
+      "n": 3201,
+      "means": 165,
+      "pass_internal_check": true,
+      "log_density_error": 2.1884716261411086e-12,
+      "adjacent_rms": [
+        0.994383576017028,
+        0.9981249319848172
+      ],
+      "block_ratio": [
+        0.9913702927585705,
+        1.0001199335774968
+      ],
+      "max_lag_error": [
+        0.012769427820062981,
+        0.007149152443683954
+      ]
+    },
+    "S": {
+      "n": 1988,
+      "means": 176,
+      "pass_internal_check": true,
+      "log_density_error": 4.092726157978177e-12,
+      "adjacent_rms": [
+        0.9995810670533776
+      ],
+      "block_ratio": [
+        1.000380361297225
+      ],
+      "max_lag_error": [
+        0.026053342238074297
+      ]
+    },
+    "M": {
+      "n": 233,
+      "means": 46,
+      "pass_internal_check": true,
+      "log_density_error": 7.105427357601002e-14,
+      "adjacent_rms": [
+        0.9900210267019817
+      ],
+      "block_ratio": [
+        1.0189017583797408
+      ],
+      "max_lag_error": [
+        0.07175203332691954
+      ]
+    }
+  },
+  "contrasts": 3036,
+  "nominal": {
+    "role": "G2",
+    "source": "a38be3942ea46128e93764751a65549314376f05cd10eb60dd682e4c57b0b256",
+    "sha256": "45017be4d658c7c9ce1b49e1026110436f112b06af71a27898616f80e3871adb",
+    "response_equal": true,
+    "exodepot_L1": 2.4000517309936306e-8,
+    "derivative_error_ppm": 0.00000182589960218138,
+    "linearization_one_sigma_ppm": 1.4204261021555071,
+    "rows": 3201
+  },
+  "time_series": [
+    {
+      "crossings": [
+        0,
+        0
+      ],
+      "rms": 0.9147242914196451,
+      "clean": 0.00010994767674302544,
+      "passed": true
+    },
+    {
+      "crossings": [
+        1,
+        1
+      ],
+      "rms": 0.965368633441396,
+      "clean": 0.00006062342343582346,
+      "passed": true
+    }
+  ],
+  "max_response_L1": {
+    "G": 2.4000517309936306e-8,
+    "S": 2.1702850055894458e-8,
+    "M": 2.3632788041405104e-8
+  },
+  "grid": {
+    "states": 18,
+    "direct": {
+      "G": [
+        0.00006103515625,
+        0.00006103515625
+      ],
+      "S": [
+        0.00006103515625,
+        0.0001220703125
+      ],
+      "M": [
+        0.00006103515625,
+        0.00006103515625
+      ]
+    },
+    "passed": true,
+    "max_score_change": 0.000013533124729292467,
+    "max_rms_ppm": {
+      "G_T": 0.08779938190395947,
+      "G_frequency": 1.7186505722558663,
+      "G_layers": 0.9765667671868894,
+      "S_T": 0.06089415634928741,
+      "S_frequency": 0.8943543827295046,
+      "S_layers": 0.8855469638326146,
+      "M_T": 0.10020977156815085,
+      "M_frequency": 2.9107427459601074,
+      "M_layers": 0.9103716581870058
+    }
+  },
+  "score": 1.1368683772161603e-13,
+  "identical": 0,
+  "refit": 7.275957614183426e-12
+}

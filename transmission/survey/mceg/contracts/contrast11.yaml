@@ -1,0 +1,94 @@
+schema_version: '0.6'
+model:
+  id: survey.contrast11
+  name: "HAT-P-11 b contrasts"
+  description: "HAT-P-11 b paired G395H projections, optional S and M, with G2 means withheld."
+  implementation: &code
+    repository: https://github.com/HajimeKawahara/exojax-examples
+    revision: local-contrast11-v1
+    entry_points: [hatp11b/contrast.py]
+assumptions:
+  - statement: "The scoring vector excludes all G2 means. The score is a single joint log mixture with full covariance on the common support."
+    evidence: [record]
+limitations:
+  - statement: "No test of predictive power, real data covariance, or permission to access a reserved visit."
+    evidence: [record]
+domains:
+  - kind: scientific_applicability
+    status: unknown
+    conditions: []
+    evidence: [record]
+    description: "No test of predictive power, real data covariance, or permission to access a reserved visit."
+subjects:
+  - id: contrasts
+    implementation: *code
+    selected_files:
+      hatp11b/protocol.md: 8095838d2ee3a83b2f700a01fbfd83738832014d7fe349cb18e8788edd7cd315
+      hatp11b/contrast.py: a2af33e2d1627da97ee60f00bb152ffdf26676d70f128833877c3b541c5cc3c8
+      hatp11b/check_contrast.py: d61497d71d120a9a454c70c705ea154a80a771fdb6b84807c17471eb7d1abddc
+contexts:
+  - id: visit11
+    scope: &scope "HAT-P-11 b paired G395H projections, optional S and M, with G2 means withheld."
+    settings: {mceg: "0.5.0", target: HAT-P-11 b}
+claims:
+  - id: contrast11
+    revision: "1"
+    kind: numerical_verification
+    scope: *scope
+    statement: "Gap-aware detector Helmert rows preserve all within-bin dimensions and yield the normalized mixture log density on a synthetic joint Gaussian."
+evidence:
+  - id: record
+    kind: numerical_test
+    result: passed
+    subject: contrasts
+    context: visit11
+    scope: *scope
+    summary: &result "All four projections gave rank 52 including the means. Identical forecasts gave zero difference. The maximum absolute score error against SciPy was 1.43e-14 nat or smaller."
+    sources: [hatp11b/protocol.md, hatp11b/contrast.py, hatp11b/check_contrast.py, mceg/evidence/contrast11.json]
+    artifacts:
+      - source: hatp11b/protocol.md
+        sha256: 8095838d2ee3a83b2f700a01fbfd83738832014d7fe349cb18e8788edd7cd315
+      - source: hatp11b/contrast.py
+        sha256: a2af33e2d1627da97ee60f00bb152ffdf26676d70f128833877c3b541c5cc3c8
+      - source: hatp11b/check_contrast.py
+        sha256: d61497d71d120a9a454c70c705ea154a80a771fdb6b84807c17471eb7d1abddc
+      - source: mceg/evidence/contrast11.json
+        sha256: bd5a9d0cb9410465e0a5130e620f3797170cd836d4e4b964fef5426a3d9d0581
+    provenance:
+      role: primary
+      location: mceg/evidence/contrast11.json
+      inspection: inspected
+      note: "Run contrast1 with two detectors, a gap, two correlated auxiliary channels, nonuniform weights, two phases and three resolutions. Compare full and transformed covariances, ranks, a separate mixture density and both signed controls."
+    reviews:
+      - actor: ai
+        human_verification: none
+        scope: *scope
+        method: &method "Run contrast1 with two detectors, a gap, two correlated auxiliary channels, nonuniform weights, two phases and three resolutions. Compare full and transformed covariances, ranks, a separate mixture density and both signed controls."
+assessments:
+  - id: contrast11
+    kind: evidence_support
+    origin: reviewed
+    claim: contrast11
+    claim_revision: "1"
+    subject: contrasts
+    context: visit11
+    method: {id: direct, revision: "1", description: *method}
+    evidence: [record]
+    status: supported
+    reasons: [*result]
+decisions:
+  - id: estimator
+    revision: "1"
+    question: "Which predictive quantity will measure the value of the G1 columns?"
+    scope: "HAT-P-11 b only, using G1 for training and a single independent G2 visit for eventual evaluation."
+    subject: contrasts
+    context: visit11
+    options:
+      - {id: helmert, description: "Joint log density difference on G2 Helmert contrasts with no G2 means. Primary N+S minus B+S. Secondary N minus B. Add M only as a separate paired extension."}
+      - {id: conditional, description: "Use a conditional within-observation forecast once a bin mean is available."}
+    selected: helmert
+    reasons: ["This measures repeatability across visits and passes independent Gaussian checks without consuming any G2 mean or counting S twice."]
+    basis:
+      - {kind: assessment, id: contrast11, sha256: 07bb3dc8655750af1296a7a7af5c263dc1cc5ae70e153664edc00eb2f7c1bb68}
+    limitations: ["Needs separate power, calibration, numerical and access checks. The pilot decision does not transfer to other hosts."]
+    reconsider_when: ["Fail closed on any missing check. A changed estimator requires a new pre-access study."]

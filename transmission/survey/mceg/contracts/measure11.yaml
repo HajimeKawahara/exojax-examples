@@ -1,0 +1,126 @@
+schema_version: '0.6'
+model:
+  id: survey.measure11
+  name: "HAT-P-11 b measurement"
+  description: "Internal checks on the three training extractions and synthetic separate-visit predictions at the nominal G1 support."
+  implementation: &code
+    repository: https://github.com/HajimeKawahara/exojax-examples
+    revision: local-measure11-v1
+    entry_points: [hatp11b/register.py, hatp11b/check_grid.py, hatp11b/check_score.py]
+assumptions:
+  - statement: "One measurement per visit and one independent block model per detector. Pixel masks, limb prescriptions, ancillary priors, the empirical variance inflations and response approximations are fixed as documented in design.md."
+    evidence: [record]
+limitations:
+  - statement: "The nominal G2 response and covariance derive from G1. The injection check is conditional on the adopted extraction. The G1 post-transit baseline is short, S has a reduction warning and M has an empirical error floor. There is no check of actual G2 in this record."
+    evidence: [record]
+domains:
+  - kind: scientific_applicability
+    status: unknown
+    conditions: []
+    evidence: [record]
+    description: "The nominal G2 response and covariance derive from G1. The injection check is conditional on the adopted extraction. The G1 post-transit baseline is short, S has a reduction warning and M has an empirical error floor. There is no check of actual G2 in this record."
+subjects:
+  - id: measurement
+    implementation: *code
+    selected_files:
+      hatp11b/design.md: dcfcc2c555e12d61b3ec07977b2d4b55b98da502109b57a1462c706fc2a9bd33
+      hatp11b/register.py: 985fc30c9741a54964156a14d15268bfd5d7a14d2264a0cfc73217e3a52b4fcf
+      hatp11b/check_grid.py: a9b7c7e28246fdedaf4aa5e14faefab727fa5fe993100edd1594da353a3967dc
+      hatp11b/check_light.py: a3faa76cb37457c12dd3ed67e7635db7253dd737a7d9ffbdd9b1236cd0a0110b
+      hatp11b/check_physics.py: fe0fe5229a2af0aca50c080707e0b45d71b202187cef5b512f8af46192b34069
+      hatp11b/check_score.py: 428de8733dd4cc6e91f8f7957d2e08ea80d55583b34b3afe795ef3be979e6c14
+      hatp11b/nominal.py: 49337ea834ce125dcdd6943b35f549226617dc30bceea381b27a5a133608b2bb
+      hatp11b/system.py: 07d46bc462f61832e58edb30dce179bf985844e6778121463c41c60f22be6dca
+      hatp11b/atmosphere.py: fea5ac7bcbdc15ccf750e494d9a8e7490bf458c782b9fa39ccdcd185ea9727a1
+      hatp11b/contrast.py: a2af33e2d1627da97ee60f00bb152ffdf26676d70f128833877c3b541c5cc3c8
+      hatp11b/exposure.py: ffadfde70fb553fd592e6e798d096cb4e68efba81ae0ec8b4300ebf9ca6c06fa
+      hatp11b/photometry.py: aab15d48c0d197ef6e3bb7e97996d4adcc7dcd53328b73ce14a673e056b0c47f
+      hatp11b/depth.py: 2062140d65ffd3569081fe32558f0604a0b5c51079651295b8efc958cb0901a7
+      hatp11b/response.py: 75abbaf1640247e933336b3e082c8c8b095541b980092f8e07c206586231fda0
+      hatp11b/pack.py: 7482673f084636e58d6828755622123f95addf8959e3172ca25344f1174810fc
+      hatp11b/likelihood.py: 630ee8ac0299de5aca3d7bbbefe52b8d8df0291a49175e4e9fe74aa72fb68b47
+      hatp11b/predict.py: 5b2b73adfb662ddb4e974cda987a54812c83c40ac3d377337c1a6b0a2ec98659
+      hatp11b/fixtures.py: 364034f43721588351a869d6661ea4bd149c06a13cd5101c608b28f5844dc59f
+      hatp11b/injections.py: f30e3b9d451c75ee2259fe96b08c37c88e7954f4c09c7d3840f512ac1ee22411
+contexts:
+  - id: visit11
+    scope: &scope "Internal checks on the three training extractions and synthetic separate-visit predictions at the nominal G1 support."
+    settings: {mceg: "0.5.0", target: HAT-P-11 b}
+claims:
+  - id: measure11
+    revision: "1"
+    kind: numerical_verification
+    scope: *scope
+    statement: "The common sampling transforms, Gaussian calibration marginal and separate-visit joint predictive density reproduce the independent numerical checks under the registered design."
+evidence:
+  - id: record
+    kind: numerical_test
+    result: passed
+    subject: measurement
+    context: visit11
+    scope: *scope
+    summary: &result "G1 has 3201 columns, 165 means and 3036 contrasts. G1, S and the exploratory M pass the internal block checks. The dense synthetic log score differs by 1.14e-13 nat, the two injected detail residual RMS values are 0.915 and 0.965, and the greatest primary fixture drift over four grids is 1.36e-5 nat or less."
+    sources: [hatp11b/design.md, hatp11b/register.py, hatp11b/check_grid.py, hatp11b/check_light.py, hatp11b/check_physics.py, hatp11b/check_score.py, hatp11b/nominal.py, hatp11b/system.py, hatp11b/atmosphere.py, hatp11b/contrast.py, hatp11b/exposure.py, hatp11b/photometry.py, hatp11b/depth.py, hatp11b/response.py, hatp11b/pack.py, hatp11b/likelihood.py, hatp11b/predict.py, hatp11b/fixtures.py, hatp11b/injections.py, mceg/evidence/measure11.json]
+    artifacts:
+      - source: hatp11b/design.md
+        sha256: dcfcc2c555e12d61b3ec07977b2d4b55b98da502109b57a1462c706fc2a9bd33
+      - source: hatp11b/register.py
+        sha256: 985fc30c9741a54964156a14d15268bfd5d7a14d2264a0cfc73217e3a52b4fcf
+      - source: hatp11b/check_grid.py
+        sha256: a9b7c7e28246fdedaf4aa5e14faefab727fa5fe993100edd1594da353a3967dc
+      - source: hatp11b/check_light.py
+        sha256: a3faa76cb37457c12dd3ed67e7635db7253dd737a7d9ffbdd9b1236cd0a0110b
+      - source: hatp11b/check_physics.py
+        sha256: fe0fe5229a2af0aca50c080707e0b45d71b202187cef5b512f8af46192b34069
+      - source: hatp11b/check_score.py
+        sha256: 428de8733dd4cc6e91f8f7957d2e08ea80d55583b34b3afe795ef3be979e6c14
+      - source: hatp11b/nominal.py
+        sha256: 49337ea834ce125dcdd6943b35f549226617dc30bceea381b27a5a133608b2bb
+      - source: hatp11b/system.py
+        sha256: 07d46bc462f61832e58edb30dce179bf985844e6778121463c41c60f22be6dca
+      - source: hatp11b/atmosphere.py
+        sha256: fea5ac7bcbdc15ccf750e494d9a8e7490bf458c782b9fa39ccdcd185ea9727a1
+      - source: hatp11b/contrast.py
+        sha256: a2af33e2d1627da97ee60f00bb152ffdf26676d70f128833877c3b541c5cc3c8
+      - source: hatp11b/exposure.py
+        sha256: ffadfde70fb553fd592e6e798d096cb4e68efba81ae0ec8b4300ebf9ca6c06fa
+      - source: hatp11b/photometry.py
+        sha256: aab15d48c0d197ef6e3bb7e97996d4adcc7dcd53328b73ce14a673e056b0c47f
+      - source: hatp11b/depth.py
+        sha256: 2062140d65ffd3569081fe32558f0604a0b5c51079651295b8efc958cb0901a7
+      - source: hatp11b/response.py
+        sha256: 75abbaf1640247e933336b3e082c8c8b095541b980092f8e07c206586231fda0
+      - source: hatp11b/pack.py
+        sha256: 7482673f084636e58d6828755622123f95addf8959e3172ca25344f1174810fc
+      - source: hatp11b/likelihood.py
+        sha256: 630ee8ac0299de5aca3d7bbbefe52b8d8df0291a49175e4e9fe74aa72fb68b47
+      - source: hatp11b/predict.py
+        sha256: 5b2b73adfb662ddb4e974cda987a54812c83c40ac3d377337c1a6b0a2ec98659
+      - source: hatp11b/fixtures.py
+        sha256: 364034f43721588351a869d6661ea4bd149c06a13cd5101c608b28f5844dc59f
+      - source: hatp11b/injections.py
+        sha256: f30e3b9d451c75ee2259fe96b08c37c88e7954f4c09c7d3840f512ac1ee22411
+      - source: mceg/evidence/measure11.json
+        sha256: f34f04d318a30c5bae727a4efa4dd7f4b8788d97a28ee4df8f324077e2a4ada4
+    provenance:
+      role: primary
+      location: mceg/evidence/measure11.json
+      inspection: inspected
+      note: "Verified private trial receipts. Compared full covariance transforms and an explicit Gaussian mixture, tested time series with and without a crossing, rebuilt the nominal response and tested 18 states on refined grids."
+    reviews:
+      - actor: ai
+        human_verification: none
+        scope: *scope
+        method: &method "Verified private trial receipts. Compared full covariance transforms and an explicit Gaussian mixture, tested time series with and without a crossing, rebuilt the nominal response and tested 18 states on refined grids."
+assessments:
+  - id: measure11
+    kind: evidence_support
+    origin: reviewed
+    claim: measure11
+    claim_revision: "1"
+    subject: measurement
+    context: visit11
+    method: {id: direct, revision: "1", description: *method}
+    evidence: [record]
+    status: supported
+    reasons: [*result]

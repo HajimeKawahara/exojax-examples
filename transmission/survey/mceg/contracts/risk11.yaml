@@ -1,0 +1,87 @@
+schema_version: '0.6'
+model:
+  id: survey.risk11
+  name: "HAT-P-11 b predictive_overlap"
+  description: "Synthetic outcomes from the fitted HAT-P-11 b full-atmosphere forecasts, using only the training data and nominal design."
+  implementation: &code
+    repository: https://github.com/HajimeKawahara/exojax-examples
+    revision: local-risk11-v1
+    entry_points: [hatp11b/risk.py, hatp11b/diagnose.py:overlap]
+assumptions:
+  - statement: "The six training integrals have separate normalized weights, both generators use the same nominal support, and the equal mixture is used only for a diagnostic."
+    evidence: [record]
+limitations:
+  - statement: "Both generators may share an error. These results cannot establish the held-out score, the benefit of a repair at equal cost, or suitability for upstream distillation."
+    evidence: [record]
+domains:
+  - kind: scientific_applicability
+    status: unknown
+    conditions: []
+    evidence: [record]
+    description: "Both generators may share an error. These results cannot establish the held-out score, the benefit of a repair at equal cost, or suitability for upstream distillation."
+subjects:
+  - id: predictive_overlap
+    implementation: *code
+    selected_files:
+      hatp11b/probe.py: bf2fc5e650f1779286e06bf930339a5fe01d6c330d5df6ece57e20105f5684e5
+      hatp11b/diagnose.py: cc40848846ae1f5ba4524da4b843bf2d4c1ee0053d90211a4fb3b91b0de16a5f
+      hatp11b/risk.py: 114a4a49051268ca30caa624fd8fb0d47410c5b655ccb1139d80900393a193a0
+      hatp11b/check_release.py: 25fd663213915bbcbb523d89462f6d3a40ba90b782c8bcde41e946ece953ab14
+      hatp11b/check_power.py: 5291baad0e6063210dbc7ed32e43c9128a2a1b3d67d01e52ac4118b0be2430ba
+      uses/forecast11.md: 09183b431d09562bab57ee40cb9e08f6403b9878ea617e081ba6987f24a23a4b
+contexts:
+  - id: visit11
+    scope: &scope "Synthetic outcomes from the fitted HAT-P-11 b full-atmosphere forecasts, using only the training data and nominal design."
+    settings: {mceg: "0.5.0", target: HAT-P-11 b}
+claims:
+  - id: risk11
+    revision: "1"
+    kind: numerical_verification
+    scope: *scope
+    statement: "The competing-forecast diagnostic remains below its weight-concentration warning level in this synthetic test and the fitted predictive distributions overlap substantially."
+evidence:
+  - id: record
+    kind: numerical_test
+    result: passed
+    subject: predictive_overlap
+    context: visit11
+    scope: *scope
+    summary: &result "The highest warning frequency is 5/1024. Equal-prior optimal classification accuracy is estimated at 51.78% under the two fitted generators. A separate full-size synthetic score reproduced the batched differences within 1e-7 nat."
+    sources: [hatp11b/probe.py, hatp11b/diagnose.py, hatp11b/risk.py, hatp11b/check_release.py, hatp11b/check_power.py, uses/forecast11.md, mceg/evidence/risk11.json]
+    artifacts:
+      - source: hatp11b/probe.py
+        sha256: bf2fc5e650f1779286e06bf930339a5fe01d6c330d5df6ece57e20105f5684e5
+      - source: hatp11b/diagnose.py
+        sha256: cc40848846ae1f5ba4524da4b843bf2d4c1ee0053d90211a4fb3b91b0de16a5f
+      - source: hatp11b/risk.py
+        sha256: 114a4a49051268ca30caa624fd8fb0d47410c5b655ccb1139d80900393a193a0
+      - source: hatp11b/check_release.py
+        sha256: 25fd663213915bbcbb523d89462f6d3a40ba90b782c8bcde41e946ece953ab14
+      - source: hatp11b/check_power.py
+        sha256: 5291baad0e6063210dbc7ed32e43c9128a2a1b3d67d01e52ac4118b0be2430ba
+      - source: uses/forecast11.md
+        sha256: 09183b431d09562bab57ee40cb9e08f6403b9878ea617e081ba6987f24a23a4b
+      - source: mceg/evidence/risk11.json
+        sha256: fd08c77ee0f3c2dbc5b84e830698d69da2e6d27478461f94e9a2b44eb7bb7f01
+    provenance:
+      role: primary
+      location: mceg/evidence/risk11.json
+      inspection: inspected
+      note: "Checked two exact classification cases and two simulated likelihood implementations. Verified seven private trial receipts and interpreted both directions of the ExoDepot donor comparison."
+    reviews:
+      - actor: ai
+        human_verification: none
+        scope: *scope
+        method: &method "Checked two exact classification cases and two simulated likelihood implementations. Verified seven private trial receipts and interpreted both directions of the ExoDepot donor comparison."
+assessments:
+  - id: risk11
+    kind: evidence_support
+    origin: reviewed
+    claim: risk11
+    claim_revision: "1"
+    subject: predictive_overlap
+    context: visit11
+    method: {id: direct, revision: "1", description: *method}
+    evidence: [record]
+    status: supported
+    reasons: [*result]

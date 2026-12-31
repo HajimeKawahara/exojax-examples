@@ -1,0 +1,93 @@
+schema_version: '0.6'
+model:
+  id: survey.intake11
+  name: "HAT-P-11 b selection"
+  description: "The first repeated-transit validation candidate in the survey, selected before looking at its measurements."
+  implementation: &code
+    repository: https://github.com/HajimeKawahara/exojax-examples
+    revision: local-intake11-v1
+    entry_points: [hatp11b/intake.py:select]
+assumptions:
+  - statement: "Only one primary extraction per visit will enter a fit."
+    evidence: [record]
+limitations:
+  - statement: "Metadata cannot certify flux quality or absence of unknown historical access. Other hosts have not been adjudicated."
+    evidence: [record]
+domains:
+  - kind: scientific_applicability
+    status: unknown
+    conditions: []
+    evidence: [record]
+    description: "Metadata cannot certify flux quality or absence of unknown historical access. Other hosts have not been adjudicated."
+subjects:
+  - id: selection
+    implementation: *code
+    selected_files:
+      hatp11b/intake.py: 60b5010e87a68438f508c503ae08ea50fbb8b6fafa7683dfb26cb0f93ba02b6d
+      hatp11b/eligibility.md: 006b6a3660d32477d1b74306b1c12c7ec950b8056deaf76a1d7b16eb4cc4383d
+contexts:
+  - id: visit11
+    scope: &scope "The first repeated-transit validation candidate in the survey, selected before looking at its measurements."
+    settings: {mceg: "0.5.0", target: HAT-P-11 b}
+claims:
+  - id: intake11
+    revision: "1"
+    kind: numerical_verification
+    scope: *scope
+    statement: "The 29 Level 2b products each have one same-visit science input and continuous per-detector segment coverage."
+evidence:
+  - id: record
+    kind: numerical_test
+    result: passed
+    subject: selection
+    context: visit11
+    scope: *scope
+    summary: &result "Eight G1 and eight G2 products cover 5218 integrations per detector on distinct dates. S and M have five and eight segments. The investigator declared no prior exposure to the held-out results."
+    sources: [hatp11b/intake.py, hatp11b/eligibility.md, candidates.csv, mceg/evidence/visits11.json]
+    artifacts:
+      - source: hatp11b/intake.py
+        sha256: 60b5010e87a68438f508c503ae08ea50fbb8b6fafa7683dfb26cb0f93ba02b6d
+      - source: hatp11b/eligibility.md
+        sha256: 006b6a3660d32477d1b74306b1c12c7ec950b8056deaf76a1d7b16eb4cc4383d
+      - source: candidates.csv
+        sha256: f717b55846aaf8c2e47a52bb52d90d324fad7e37638a5201a3d39cdd44dfe8b4
+      - source: mceg/evidence/visits11.json
+        sha256: d55a898bcdb5b0af9e3b37eaa60c797970829a8ebf5c29f47a44c6018711ebb2
+    provenance:
+      role: primary
+      location: mceg/evidence/visits11.json
+      inspection: inspected
+      note: "Check program, activity, CAL pipeline, MAST association filenames and science members, inventory and the prior-access statement."
+    reviews:
+      - actor: ai
+        human_verification: none
+        scope: *scope
+        method: &method "Check program, activity, CAL pipeline, MAST association filenames and science members, inventory and the prior-access statement."
+assessments:
+  - id: intake11
+    kind: evidence_support
+    origin: reviewed
+    claim: intake11
+    claim_revision: "1"
+    subject: selection
+    context: visit11
+    method: {id: direct, revision: "1", description: *method}
+    evidence: [record]
+    status: supported
+    reasons: [*result]
+decisions:
+  - id: cohort
+    revision: "1"
+    question: "Which system should enter this independent pilot?"
+    scope: "One target selected by coverage and priority in the locked inventory."
+    subject: selection
+    context: visit11
+    options:
+      - {id: hatp11b_only, description: "Use G1, S and the optional M at HAT-P-11 b and reserve the entire G2 visit."}
+      - {id: defer, description: "Defer all systems."}
+    selected: hatp11b_only
+    reasons: ["This is the first of three hosts with repeat G395H, SOSS and LRS on the survey priority list. The 29 eligible Level 2b products have separate science exposures. Use no molecular outcomes to select a host."]
+    basis:
+      - {kind: assessment, id: intake11, sha256: 23bd697161a1845f9f65a3cb761fb250af07c55b4841af42a59ee69ec351dc08}
+    limitations: ["The remaining 70 planets are outside this single-host study. A wider cohort still needs a full audit."]
+    reconsider_when: ["Stop if the input lineage changes or a prior opening is discovered."]

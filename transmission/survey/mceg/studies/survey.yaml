@@ -54,9 +54,18 @@ goals:
     protocol: candidates.csv
     protocol_sha256: f717b55846aaf8c2e47a52bb52d90d324fad7e37638a5201a3d39cdd44dfe8b4
     completion: Reconcile candidates.csv against visit identity, product quality, native coverage, prior access and held-out host systems. Account for every exclusion.
+    progress:
+      - contract: mceg/contracts/intake11.yaml
+        claim: intake11@1
+        subject: selection
+        context: visit11
+        assessment: intake11
+        assessment_sha256: 23bd697161a1845f9f65a3cb761fb250af07c55b4841af42a59ee69ec351dc08
+        reason: "Select this host using the survey priority and verify the input lineage before any access."
     decision_points:
       - id: cohort
         when: Before using molecular results to compare targets.
+        record: {contract: mceg/contracts/intake11.yaml, revision: "1", timing: contemporaneous}
   - id: sampling
     revision: "1"
     scope: Paired G395H projections with and without SOSS, plus a separate LRS extension.
@@ -69,17 +78,48 @@ goals:
         context: toy
         assessment: check_joint
         reason: A shared calibration error requires conditioning on auxiliary channels as well as bin means.
+      - contract: mceg/contracts/contrast11.yaml
+        claim: contrast11@1
+        subject: contrasts
+        context: visit11
+        assessment: contrast11
+        assessment_sha256: 07bb3dc8655750af1296a7a7af5c263dc1cc5ae70e153664edc00eb2f7c1bb68
+        reason: "Verify the separate-visit estimator and the same linear map of data, model and full covariance before application."
+      - contract: mceg/contracts/measure11.yaml
+        claim: measure11@1
+        subject: measurement
+        context: visit11
+        assessment: measure11
+        assessment_sha256: 7eaa56fb4b4dd336d7022375611e5e9d1c7ce3064b4d54e6f77840e0ce0da9ec
+        reason: "Carry the G1 design into a prospective contrast forecast after measurement, response and numerical checks."
+      - contract: mceg/contracts/training11.yaml
+        claim: training11@1
+        subject: integrals11
+        context: visit11
+        assessment: training11
+        assessment_sha256: ff3d17c00e58d732ba2f82308a311825bef5864aac9a5121c35edb46861a29f6
+        reason: "Measure gas evidence changes and posterior intervals on G1, with common SOSS and a separate LRS extension. Preserve sensitivity failures without using any G2 measurements."
     decision_points:
       - id: estimator
         when: Before applying the survey score to a new validation cohort.
+        record: {contract: mceg/contracts/contrast11.yaml, revision: "1", timing: contemporaneous}
   - id: prediction
     revision: "1"
     scope: Repeated transits and systems excluded from method development.
     protocol: README.md
     completion: Score fixed conditional predictions on each reserved visit once. Report power, failed controls, unavailable tests and host-level uncertainty.
+    progress:
+      - contract: mceg/contracts/release11.yaml
+        claim: release11@1
+        subject: forecast11
+        context: visit11
+        assessment: release11
+        assessment_sha256: 300ac1c9d647be3606f3a1db081619e9fc3c5c7d183214a7766f9b097192e93f
+        reason: "Register the six predictive distributions for the same reserved visit and preserve the failed power, replication and support checks before any access."
     decision_points:
       - id: release
         when: Before any first access to reserved observations, in addition to the individual verified visit registrations.
+        record: {contract: mceg/contracts/release11.yaml, revision: "1", timing: contemporaneous}
   - id: feedback
     revision: "1"
     scope: Reuse and repair of scientific methods across systems.
@@ -99,6 +139,13 @@ goals:
         assessment: risk39
         assessment_sha256: 38f925360412050230419ac046b59b7d4f0c487abb5c303af78fe0732f90b9fe
         reason: Check the competing-forecast diagnostic on a synthetic example before testing its value for another host.
+      - contract: mceg/contracts/risk11.yaml
+        claim: risk11@1
+        subject: predictive_overlap
+        context: visit11
+        assessment: risk11
+        assessment_sha256: ca014d6f1783fc532514c0a0a2d696d78f1da7880703765daf73bdfbadf87cd5
+        reason: "Test a warning from the pilot on a new host, and distinguish stable predictive integration from the ability to tell two forecasts apart."
     decision_points:
       - id: distillation
         when: Before selecting a primitive for ExoFamily or retaining the method in ExoDepot.

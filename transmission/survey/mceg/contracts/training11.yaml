@@ -1,0 +1,111 @@
+schema_version: '0.6'
+model:
+  id: survey.training11
+  name: "HAT-P-11 b integrals11"
+  description: "G1 only, G1 with S and the exploratory LRS pair for HAT-P-11 b."
+  implementation: &code
+    repository: https://github.com/HajimeKawahara/exojax-examples
+    revision: local-training11-v1
+    entry_points: [hatp11b/draw.py, hatp11b/replay.py, hatp11b/posterior.py]
+assumptions:
+  - statement: "Normalization is separate for each data vector and gas model. All six models share the same priors where applicable. Gas comparisons use G1 and auxiliary observations only."
+    evidence: [record]
+limitations:
+  - statement: "Numerical errors do not include model uncertainty or shared missing posterior modes. Spot priors, extraction assumptions and later auxiliary visits limit interpretation. No prediction was evaluated against G2."
+    evidence: [record]
+domains:
+  - kind: scientific_applicability
+    status: unknown
+    conditions: []
+    evidence: [record]
+    description: "Numerical errors do not include model uncertainty or shared missing posterior modes. Spot priors, extraction assumptions and later auxiliary visits limit interpretation. No prediction was evaluated against G2."
+subjects:
+  - id: integrals11
+    implementation: *code
+    selected_files:
+      hatp11b/design.md: dcfcc2c555e12d61b3ec07977b2d4b55b98da502109b57a1462c706fc2a9bd33
+      hatp11b/supplement.md: bf04d295534ff3b7a93b5275a10c779d165cd3a24fc538f8d379e3ee7fd9fa39
+      hatp11b/atmosphere.py: fea5ac7bcbdc15ccf750e494d9a8e7490bf458c782b9fa39ccdcd185ea9727a1
+      hatp11b/surveyfit.py: f1b5dc1afbd5e9fdaad55db4841fd01ae37ea1352aab6199c385a6e60d5bae01
+      hatp11b/likelihood.py: 630ee8ac0299de5aca3d7bbbefe52b8d8df0291a49175e4e9fe74aa72fb68b47
+      hatp11b/draw.py: 7060970bde25447748be9447bcf0b2aae1b0ead227385815fa874ad4ad179f32
+      hatp11b/companion.py: 6f1c737a71945712210d0aa2f349d7387cbcd05061e4a5be7db3ea5c7dbb55f2
+      hatp11b/replay.py: ab87f37aabbd02dcf447f23f8c712ac7f0af8cf5530b88794adaddd9f1471c60
+      hatp11b/posterior.py: b46c18befdc4e8bb11d7fdbbcb6ed110b313ea7db92f874ecddf322b70bb981f
+      hatp11b/sensitivity.py: 8443a6c6935a1531be1cbc557284584cdc1c982818045ac9a537fe600528b8bf
+      hatp11b/diagnose.py: cc40848846ae1f5ba4524da4b843bf2d4c1ee0053d90211a4fb3b91b0de16a5f
+      hatp11b/probe.py: bf2fc5e650f1779286e06bf930339a5fe01d6c330d5df6ece57e20105f5684e5
+      hatp11b/summarize.py: 10132548b8a933d10dde2fe5ffe19e99181f4ddf37136fd27cbbb9eabf1208c3
+      hatp11b/grid_effect.py: d465613352541bb87d550111b12947731dd53acef6d72112a6ee676cd521a3d2
+contexts:
+  - id: visit11
+    scope: &scope "G1 only, G1 with S and the exploratory LRS pair for HAT-P-11 b."
+    settings: {mceg: "0.5.0", target: HAT-P-11 b}
+claims:
+  - id: training11
+    revision: "1"
+    kind: numerical_verification
+    scope: *scope
+    statement: "With independent normalized integrals, the six full-atmosphere fits and the five gas omissions meet the prescribed pooled weight criteria on the reference line grid. The largest absolute wide G395H log Bayes factor change is for CO2."
+evidence:
+  - id: record
+    kind: numerical_test
+    result: passed
+    subject: integrals11
+    context: visit11
+    scope: *scope
+    summary: &result "Retaining G1 columns changes the natural log Bayes factor for CO2 by -0.647 without S and -0.428 with S. The latter numerical standard error is about 0.011. The SO2 change of +0.038 with S reverses sign under a half-bin phase shift. Unresolved perturbations are retained as missing."
+    sources: [hatp11b/design.md, hatp11b/supplement.md, hatp11b/atmosphere.py, hatp11b/surveyfit.py, hatp11b/likelihood.py, hatp11b/draw.py, hatp11b/companion.py, hatp11b/replay.py, hatp11b/posterior.py, hatp11b/sensitivity.py, hatp11b/diagnose.py, hatp11b/probe.py, hatp11b/summarize.py, hatp11b/grid_effect.py, mceg/evidence/training11.json]
+    artifacts:
+      - source: hatp11b/design.md
+        sha256: dcfcc2c555e12d61b3ec07977b2d4b55b98da502109b57a1462c706fc2a9bd33
+      - source: hatp11b/supplement.md
+        sha256: bf04d295534ff3b7a93b5275a10c779d165cd3a24fc538f8d379e3ee7fd9fa39
+      - source: hatp11b/atmosphere.py
+        sha256: fea5ac7bcbdc15ccf750e494d9a8e7490bf458c782b9fa39ccdcd185ea9727a1
+      - source: hatp11b/surveyfit.py
+        sha256: f1b5dc1afbd5e9fdaad55db4841fd01ae37ea1352aab6199c385a6e60d5bae01
+      - source: hatp11b/likelihood.py
+        sha256: 630ee8ac0299de5aca3d7bbbefe52b8d8df0291a49175e4e9fe74aa72fb68b47
+      - source: hatp11b/draw.py
+        sha256: 7060970bde25447748be9447bcf0b2aae1b0ead227385815fa874ad4ad179f32
+      - source: hatp11b/companion.py
+        sha256: 6f1c737a71945712210d0aa2f349d7387cbcd05061e4a5be7db3ea5c7dbb55f2
+      - source: hatp11b/replay.py
+        sha256: ab87f37aabbd02dcf447f23f8c712ac7f0af8cf5530b88794adaddd9f1471c60
+      - source: hatp11b/posterior.py
+        sha256: b46c18befdc4e8bb11d7fdbbcb6ed110b313ea7db92f874ecddf322b70bb981f
+      - source: hatp11b/sensitivity.py
+        sha256: 8443a6c6935a1531be1cbc557284584cdc1c982818045ac9a537fe600528b8bf
+      - source: hatp11b/diagnose.py
+        sha256: cc40848846ae1f5ba4524da4b843bf2d4c1ee0053d90211a4fb3b91b0de16a5f
+      - source: hatp11b/probe.py
+        sha256: bf2fc5e650f1779286e06bf930339a5fe01d6c330d5df6ece57e20105f5684e5
+      - source: hatp11b/summarize.py
+        sha256: 10132548b8a933d10dde2fe5ffe19e99181f4ddf37136fd27cbbb9eabf1208c3
+      - source: hatp11b/grid_effect.py
+        sha256: d465613352541bb87d550111b12947731dd53acef6d72112a6ee676cd521a3d2
+      - source: mceg/evidence/training11.json
+        sha256: fbaef39ee8e7442f5060fd69cf18d99a1eb4b4000b93483e9c818a09d437e4cb
+    provenance:
+      role: primary
+      location: mceg/evidence/training11.json
+      inspection: inspected
+      note: "Verify two seeds per model using all selected points on the reference grid. Compare independent proposals, matched frequency and pressure changes, bin edges, covariance, baselines, stellar priors and the registered sensitivities. Keep the initial posterior and all failures."
+    reviews:
+      - actor: ai
+        human_verification: none
+        scope: *scope
+        method: &method "Verify two seeds per model using all selected points on the reference grid. Compare independent proposals, matched frequency and pressure changes, bin edges, covariance, baselines, stellar priors and the registered sensitivities. Keep the initial posterior and all failures."
+assessments:
+  - id: training11
+    kind: evidence_support
+    origin: reviewed
+    claim: training11
+    claim_revision: "1"
+    subject: integrals11
+    context: visit11
+    method: {id: direct, revision: "1", description: *method}
+    evidence: [record]
+    status: supported
+    reasons: [*result]
